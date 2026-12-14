@@ -89,6 +89,7 @@ CONCEPTS = {
     "houthi": ["houthi", "胡塞"],
     "saudi": ["saudi", "沙特", "沙烏地"],
     "hormuz": ["hormuz", "霍爾木茲", "霍峽"],
+    "oct7inquiry": ["oct. 7", "oct 7", "october 7", "7 october", "10.7襲擊", "十月七日", "10月7日"],
 }
 
 STOP_EN = set("""a an the and or of to in on for at by with from as is are was were be been it its this that these those

@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-14T15:00:23+08:00",
+ "scanned_at": "2026-12-14T21:18:24+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-14T14:56:55+08:00",
+ "rss_fetched_at": "2026-12-14T21:17:24+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,18 +52,16 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 9,
+ "candidate_count": 8,
  "candidates": [
   {
-   "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
-   "link": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+   "title": "AJ Bell investment platform says customers’ data accessed in cyber-attack",
+   "link": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
    "source": "The Guardian（World）",
-   "published": "2026-12-14T12:29:59+08:00",
-   "summary": "Supermarket online shopping remains down after breach a week ago as Origin subsidiary 1Bill takes systems offline while investigating cybersecurity incident Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit in less than a week after a major c",
+   "published": "2026-12-14T20:45:01+08:00",
+   "summary": "Hacking of firm, which says assets or investments remain secure, follows incident at Hargreaves Lansdown Business live – latest updates AJ Bell has said its customers’ data has been accessed after it was targeted by a cyber-attack over the weekend, as the investment platform becomes the latest busin",
    "keywords": [
-    "customer data",
-    "cyber-attack",
-    "stolen customer"
+    "cyber-attack"
    ],
    "hong_kong_related": false,
    "status": "非香港事件",
@@ -71,35 +69,40 @@
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   },
   {
-   "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
-   "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate",
-   "source": "Al Jazeera",
-   "published": "2026-12-14T11:41:08+08:00",
-   "summary": "Opposition says Australia is 'under cyber siege' as data of millions exposed in tsunami of hacks.",
+   "title": "香港量子安全聯絡小組舉行首次會議（附圖）",
+   "link": "https://www.info.gov.hk/gia/general/202612/14/P2026121400586.htm",
+   "source": "政府新聞公報",
+   "published": "2026-12-14T19:06:00+08:00",
+   "summary": "香港量子安全聯絡小組今日（十二月十四日）舉行首次會議，就應對社會各界的量子安全挑戰、提升供應鏈的準備度及透明度，以及推動社會層面的後量子密碼學過渡準備交換意見。聯絡小組亦建立成員之間的資訊共享與協作機制，以及共同推行跨界別推廣和技術交流活動等安排。 量子計算發展迅速，在帶來機遇的同時，亦對網絡安全帶來挑戰。隨着相關技術日趨成熟，未來的量子電腦將有潛力快速破解現時廣泛使用的加密技術。後量子密碼學（post-quantum cryptography, PQC）屬新一代加密技術，其設計即使面對量子電腦的威脅，仍能維持保安強度。量子安全涵蓋的範圍較廣，而後量子密碼學是達致量子安全的核心技術手段；及早有",
    "keywords": [
+    "私隱專員",
+    "個人資料私隱"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2009-12-06-police-foxy",
+     "organization": "香港警務處（多個分區／投訴警察課等文件）",
+     "date": "2009-12-06"
+    }
+   ],
+   "note": "提及已收錄機構：香港警務處；報道日期遲過專題庫已知最新日期 2009-12-06，請人手核實係咪新進展。"
+  },
+  {
+   "title": "CNA Explains: What's behind the recent wave of cyberattacks?",
+   "link": "https://www.channelnewsasia.com/world/cna-explains-cybersecurity-breach-ai-australia-singapore-6709271",
+   "source": "CNA（World）",
+   "published": "2026-12-14T18:03:20+08:00",
+   "summary": "From supermarkets to banks and government agencies, a wave of cyberattacks has disrupted everyday services and exposed the personal data of millions of people. CNA looks at why so many organisations are falling victim.",
+   "keywords": [
+    "personal data",
     "cyberattack"
    ],
    "hong_kong_related": false,
    "status": "非香港事件",
    "matched_records": [],
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "孖士打料AI成網絡襲擊幕後推手 黑客暗網賣資料「賺住先」 勒索苦主暫不多",
-   "link": "https://www.stheadline.com/realtime-finance/3647750/孖士打料AI成網絡襲擊幕後推手-黑客暗網賣資料賺住先-勒索苦主暫不多",
-   "source": "星島頭條",
-   "published": "2026-12-14T10:27:04+08:00",
-   "summary": "本港近期由網絡襲擊引致個人資料外洩的案件大增，孖士打律師行合夥人梁樂鋒估計，此主要由人工智能（AI）應用推動，惟目前案件主要是偷竊資料，部分將資料於暗網售賣，「賺住先」；惟後續向「苦主」勒索的情況暫時不多，他估計有機會是黑客直接透過AI進行勒索的技術尚未成熟所致。 他解釋，勒索技術是指在網絡攻擊者攻入系統後，植入並執行勒索軟件，將受害者系統和數據加密。現時留意到越來越多的攻擊在入侵系統後，利用AI",
-   "keywords": [
-    "資料外洩",
-    "個人資料外",
-    "勒索軟件",
-    "暗網"
-   ],
-   "hong_kong_related": true,
-   "status": "一般評論／趨勢，非個別事件",
-   "matched_records": [],
-   "note": "講資料外洩趨勢或工具風險，冇指明個別香港機構，一般唔需要加入專題庫。"
   },
   {
    "title": "Australia's Woolworths says it took US$117 million sales hit since cyberattack",
@@ -116,29 +119,11 @@
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   },
   {
-   "title": "英媒：Muse疑越權讀取Signal加密訊息、吐出他人銀行資料 惹私隱外洩憂慮",
-   "link": "https://www.stheadline.com/realtime-world/3647736/英媒Muse疑越權讀取Signal加密訊息吐出他人銀行資料-惹私隱外洩憂慮",
-   "source": "星島頭條",
-   "published": "2026-12-14T09:15:16+08:00",
-   "summary": "美國科技巨擘Meta旗下人工智能（AI）代理工具「Muse」於上周四（10日）正式在香港及台灣推出，標榜可連結電郵、行事曆及社交平台代為處理日常事務。然而，路透社早前一項調查報道揭露，Muse在測試期間曾出現懷疑越權讀取通訊軟件Signal加密訊息，甚至吐出疑似他人銀行資料的異常情況，引起外界對個人資料外洩及私隱安全的高度關注。香港個人資料私隱專員公署亦提醒，代理式AI的私隱風險較一般聊天機械人更",
-   "keywords": [
-    "資料外洩",
-    "個人資料外",
-    "私隱外洩",
-    "私隱專員",
-    "個人資料私隱"
-   ],
-   "hong_kong_related": true,
-   "status": "一般評論／趨勢，非個別事件",
-   "matched_records": [],
-   "note": "講資料外洩趨勢或工具風險，冇指明個別香港機構，一般唔需要加入專題庫。"
-  },
-  {
    "title": "Data of Zurich Insurance customers in Hong Kong allegedly offered for US$600 on dark web",
    "link": "https://www.scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web",
    "source": "南華早報 SCMP（Hong Kong）",
    "published": "2026-12-14T09:05:38+08:00",
-   "summary": "The personal data of Zurich Insurance customers in Hong Kong, covering at least nine data types, have been put up for sale for US$600 on the dark web, a cybersecurity expert has found, amid a surge in AI-powered automated attacks in the city. The case followed other similar sales on the dark web inv",
+   "summary": "The personal data of Zurich Insurance customers in Hong Kong – including names, phone numbers and billing details – has been put up for sale for US$600 on the dark web, a cybersecurity expert has found, amid a surge in AI-powered automated attacks in the city. The case followed other similar sales o",
    "keywords": [
     "personal data",
     "dark web"
