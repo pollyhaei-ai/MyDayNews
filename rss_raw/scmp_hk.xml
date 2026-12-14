@@ -1,0 +1,658 @@
+<?xml version="1.0"?>
+<rss version="2.0" xml:base="link" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:fb="http://www.facebook.com/2008/fbml" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:media="http://www.rssboard.org/media-rss" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <channel>
+    <title>Hong Kong - South China Morning Post</title>
+    <link>https://www.scmp.com/rss/2/feed</link>
+    <description>Breaking news, analysis and opinion from the SCMP's Hong Kong edition.</description>
+    <language>en</language>
+    <image>
+      <url>https://assets-v2.i-scmp.com/production/static/img/icons/scmp-meta-1200x630.png</url>
+      <title>Hong Kong - South China Morning Post</title>
+      <link>https://www.scmp.com</link>
+    </image>
+    <atom:link href="https://www.scmp.com/rss/2/feed" rel="self" type="application/rss+xml"/>
+    <item>
+      <author>Kristen Cheung</author>
+      <dc:creator>Kristen Cheung</dc:creator>
+      <description>Meta’s services, including WhatsApp, Facebook and its new AI app Muse, suffered widespread disruptions on Monday afternoon, with users across Hong Kong unable to load feeds, log in or send media messages.
+The Company acknowledged the disruptions in response to an inquiry from the South China Morning Post, saying it was working to restore services.
+“We’re aware that some people are having trouble accessing Meta platforms. We’re working to get things back to normal as quickly as possible and we...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377964/global-meta-outage-hits-whatsapp-facebook-and-muse-disrupting-users-hong-kong</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377964/global-meta-outage-hits-whatsapp-facebook-and-muse-disrupting-users-hong-kong</link>
+      <pubDate>Mon, 14 Dec 2026 06:27:40 +0000</pubDate>
+      <title>Global Meta outage hits WhatsApp, Facebook and Muse, disrupting users in Hong Kong</title>
+      <enclosure length="3000" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/dceb632e-f566-4f3a-89fc-74b43107dee1_134ff9b9.jpg?itok=fYj_vT2n&amp;v=1797229652"/>
+      <media:content height="2000" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/dceb632e-f566-4f3a-89fc-74b43107dee1_134ff9b9.jpg?itok=fYj_vT2n&amp;v=1797229652" width="3000"/>
+    </item>
+    <item>
+      <author>Roetta Wang</author>
+      <dc:creator>Roetta Wang</dc:creator>
+      <description>Hong Kong recorded more than 50 million visitor arrivals in the first 11 months of this year, marking a 12 per cent year-on-year increase and surpassing the total for the whole of 2025, after a strong November driven by major concerts and events.
+The Hong Kong Tourism Board said on Monday that provisional visitor arrivals reached over 4.6 million in November, up 11 per cent year on year. That brought the total arrivals for the first 11 months to 50.5 million, beating the 49.9 million recorded in...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377962/hong-kong-records-over-50-million-arrivals-first-11-months-topping-2025-total</guid>
+      <link>https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377962/hong-kong-records-over-50-million-arrivals-first-11-months-topping-2025-total</link>
+      <pubDate>Mon, 14 Dec 2026 06:12:44 +0000</pubDate>
+      <title>Hong Kong records over 50 million arrivals in first 11 months, topping 2025 total</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/4eb765ba-cd3c-4c6c-8043-3f85e662a39a_a3e2883a.jpg?itok=9Ee0n_YI&amp;v=1797228753"/>
+      <media:content height="2634" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/4eb765ba-cd3c-4c6c-8043-3f85e662a39a_a3e2883a.jpg?itok=9Ee0n_YI&amp;v=1797228753" width="4096"/>
+    </item>
+    <item>
+      <author>Danny Mok</author>
+      <dc:creator>Danny Mok</dc:creator>
+      <description>A Hong Kong man lost more than HK$15 million (US$1.9 million) in Ethereum to an online romance scam after someone posing as a cryptocurrency investment expert allegedly lured him into a fake scheme promising guaranteed returns.
+His case was one of more than 30 online romance scams reported to police over the past two weeks. Together, the victims lost over HK$22 million.
+According to the police’s CyberDefender social media page, the middle-aged victim met someone on an online dating platform.
+The...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/law-and-crime/article/3377960/hong-kong-man-loses-hk15-million-ethereum-romance-scam</guid>
+      <link>https://www.scmp.com/news/hong-kong/law-and-crime/article/3377960/hong-kong-man-loses-hk15-million-ethereum-romance-scam</link>
+      <pubDate>Mon, 14 Dec 2026 05:44:00 +0000</pubDate>
+      <title>Hong Kong man loses HK$15 million in Ethereum romance scam</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/656920dc-0ed2-49fb-9e2f-ab9e5c4fccd8_544110b6.jpg?itok=R0AQ_mwF&amp;v=1797227037"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/656920dc-0ed2-49fb-9e2f-ab9e5c4fccd8_544110b6.jpg?itok=R0AQ_mwF&amp;v=1797227037" width="4095"/>
+    </item>
+    <item>
+      <author>William Yiu</author>
+      <dc:creator>William Yiu</dc:creator>
+      <description>The Hong Kong University of Science and Technology (HKUST) has reappointed neuroscientist Nancy Ip Yuk-yu as president for a second five-year term, with the governing council praising her role in helping the institution secure authorities’ approval to establish the city’s third medical school.
+Upon securing her second term on Monday, Ip pledged to deliver even better results for Hong Kong, the country and the world while leveraging the development of the Northern Metropolis, a megaproject near...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/education/article/3377952/hkust-reappoints-nancy-ip-president-second-5-year-term</guid>
+      <link>https://www.scmp.com/news/hong-kong/education/article/3377952/hkust-reappoints-nancy-ip-president-second-5-year-term</link>
+      <pubDate>Mon, 14 Dec 2026 04:45:38 +0000</pubDate>
+      <title>HKUST reappoints Nancy Ip as president for second 5-year term</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/c4e302e0-2e6c-4f2e-bbc1-23e30bb53c01_eda0214b.jpg?itok=RE2ZNnvM&amp;v=1797223532"/>
+      <media:content height="2642" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/c4e302e0-2e6c-4f2e-bbc1-23e30bb53c01_eda0214b.jpg?itok=RE2ZNnvM&amp;v=1797223532" width="4096"/>
+    </item>
+    <item>
+      <author>Matthew Cheng,Leopold Chen</author>
+      <dc:creator>Matthew Cheng,Leopold Chen</dc:creator>
+      <description>Hong Kong’s governing team must uphold strict discipline and boost efficiency as the city implements its first five-year plan, the chief executive has said, calling these, along with a strong sense of responsibility, the qualities local governance needs the most.
+Speaking at a seminar on promoting the spirit of the fifth plenary session of the Communist Party’s 20th Central Committee, John Lee Ka-chiu said on Monday that studying and applying the plenary’s directives would give the city...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/politics/article/3377944/take-plenums-spirit-strict-discipline-heart-john-lee-tells-officials</guid>
+      <link>https://www.scmp.com/news/hong-kong/politics/article/3377944/take-plenums-spirit-strict-discipline-heart-john-lee-tells-officials</link>
+      <pubDate>Mon, 14 Dec 2026 04:26:38 +0000</pubDate>
+      <title>Take plenum’s spirit of ‘strict discipline’ to heart, John Lee tells officials</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/79c3b476-f4bb-4f8a-b6aa-abc3299fb07e_d691cc51.jpg?itok=CbUzpL7K&amp;v=1797222392"/>
+      <media:content height="2732" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/79c3b476-f4bb-4f8a-b6aa-abc3299fb07e_d691cc51.jpg?itok=CbUzpL7K&amp;v=1797222392" width="4096"/>
+    </item>
+    <item>
+      <author>Jess Ma</author>
+      <dc:creator>Jess Ma</dc:creator>
+      <description>Temperatures will plunge below 10 degrees Celsius (50 Fahrenheit) in six districts across Hong Kong early next week, as an intense winter monsoon is set to hit the city.
+The Hong Kong Observatory’s forecast for temperatures across the city next Monday, a day before the winter solstice, showed a range between 6 and 13 degrees at 6am, with single-digit readings expected in six districts.
+“A cold front is expected to move across the coast of southern China on Saturday. There will be rain with...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377936/temperatures-below-10-degrees-celsius-expected-6-hong-kong-districts-early-next-week</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377936/temperatures-below-10-degrees-celsius-expected-6-hong-kong-districts-early-next-week</link>
+      <pubDate>Mon, 14 Dec 2026 03:45:30 +0000</pubDate>
+      <title>Temperatures below 10 degrees Celsius expected in 6 Hong Kong districts early next week</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/5db531df-71e4-48fa-8e3c-160ffa9f5d4d_3124ca12.jpg?itok=ACkYEpPc&amp;v=1797219927"/>
+      <media:content height="2750" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/5db531df-71e4-48fa-8e3c-160ffa9f5d4d_3124ca12.jpg?itok=ACkYEpPc&amp;v=1797219927" width="4095"/>
+    </item>
+    <item>
+      <author>Denise Tsang</author>
+      <dc:creator>Denise Tsang</dc:creator>
+      <description>HK Express, Cathay Pacific Airways’ low-cost carrier, is showing signs of a turnaround from its losses, with new routes in the pipeline and measures to mitigate higher fuel costs, the group’s chief executive has said.
+Cathay Group CEO Ronald Lam Siu-por said in an exclusive interview with the South China Morning Post that while HK Express’ financial performance “was not great in the last two years”, it was improving.
+“I would say, it is only temporary, and I do see a pathway for HK Express to...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377903/hk-express-course-turn-corner-after-2-years-losses-cathay-ceo-says</guid>
+      <link>https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377903/hk-express-course-turn-corner-after-2-years-losses-cathay-ceo-says</link>
+      <pubDate>Mon, 14 Dec 2026 02:00:27 +0000</pubDate>
+      <title>HK Express on course to turn corner after 2 years of losses, Cathay CEO says</title>
+      <enclosure length="4068" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/b2acb554-a8d0-4f4e-b2ed-479c6dbca523_d59b4a81.jpg?itok=ZidbhBMg&amp;v=1797165105"/>
+      <media:content height="2712" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/b2acb554-a8d0-4f4e-b2ed-479c6dbca523_d59b4a81.jpg?itok=ZidbhBMg&amp;v=1797165105" width="4068"/>
+    </item>
+    <item>
+      <author>Alice Wu</author>
+      <dc:creator>Alice Wu</dc:creator>
+      <description>The annual assessment of how well Hong Kong’s school-age children are handling life’s demands is out. At a time when there is seemingly no end of concerns about children’s well-being, the numbers offer some good news.
+The Hong Kong School Children’s Happiness and Life Worth Living Indices Survey found marked upticks in happiness for Primary Four to Secondary Three students. The city’s students scored 6.98 out of 10 in happiness and 7.14 in the life value index. They’re not perfect scores, but...</description>
+      <guid isPermaLink="true">https://www.scmp.com/opinion/hong-kong-opinion/article/3377747/hong-kong-students-are-more-resilient-now-city-must-make-it-count</guid>
+      <link>https://www.scmp.com/opinion/hong-kong-opinion/article/3377747/hong-kong-students-are-more-resilient-now-city-must-make-it-count</link>
+      <pubDate>Mon, 14 Dec 2026 01:30:08 +0000</pubDate>
+      <title>Hong Kong students are more resilient. Now the city must make it count</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/ef68cca7-5710-49b6-b5f5-995fc1b3e194_a7647361.jpg?itok=eFyuwNCa&amp;v=1796980363"/>
+      <media:content height="2786" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/ef68cca7-5710-49b6-b5f5-995fc1b3e194_a7647361.jpg?itok=eFyuwNCa&amp;v=1796980363" width="4095"/>
+    </item>
+    <item>
+      <author>Theodora Yu</author>
+      <dc:creator>Theodora Yu</dc:creator>
+      <description>The personal data of Zurich Insurance customers in Hong Kong, covering at least nine data types, have been put up for sale for US$600 on the dark web, a cybersecurity expert has found, amid a surge in AI-powered automated attacks in the city.
+The case followed other similar sales on the dark web involving Hong Kong Metropolitan University and the Hong Kong Institute of Certified Public Accountants, with the data priced at between US$300 and US$600.
+Chris Chan Jin-lung, CEO of cybersecurity firm...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web</link>
+      <pubDate>Mon, 14 Dec 2026 01:05:38 +0000</pubDate>
+      <title>Data of Zurich Insurance customers in Hong Kong allegedly offered for US$600 on dark web</title>
+      <enclosure length="4000" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/ce42b78d-44fe-4e50-b89f-af30009332ef_be2b2454.jpg?itok=Zs2M8Uoa&amp;v=1797210329"/>
+      <media:content height="2667" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/ce42b78d-44fe-4e50-b89f-af30009332ef_be2b2454.jpg?itok=Zs2M8Uoa&amp;v=1797210329" width="4000"/>
+    </item>
+    <item>
+      <author>Advertising partner</author>
+      <dc:creator>Advertising partner</dc:creator>
+      <description>[The content of this article has been produced by our advertising partner.]
+Highly skilled migrants arriving in Hong Kong often face an invisible challenge: beneath their professional credentials and language proficiency lies a complex struggle with identity, emotional well-being, and belonging. Prof Gu Mingyue Michelle from the Department of English Language Education at the Faculty of Humanities (FHM), The Education University of Hong Kong (EdUHK), is addressing this overlooked reality through...</description>
+      <guid isPermaLink="true">https://www.scmp.com/presented/news/hong-kong/education/topics/humanistic-research-better-hk/article/3377104/language-and-belonging-eduhks-prof-gu-mingyue-michelle-explores-skilled-migrants-hidden-struggles</guid>
+      <link>https://www.scmp.com/presented/news/hong-kong/education/topics/humanistic-research-better-hk/article/3377104/language-and-belonging-eduhks-prof-gu-mingyue-michelle-explores-skilled-migrants-hidden-struggles</link>
+      <pubDate>Mon, 14 Dec 2026 01:00:13 +0000</pubDate>
+      <title>Language and Belonging: EdUHK’s Prof Gu Mingyue Michelle Explores Skilled Migrants’ Hidden Struggles</title>
+      <enclosure length="640" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/2026/12/10/Hero_MG-10-Dec-2026.jpg?itok=gqU22fzf"/>
+      <media:content height="427" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/2026/12/10/Hero_MG-10-Dec-2026.jpg?itok=gqU22fzf" width="640"/>
+    </item>
+    <item>
+      <author>Zuraidah Ibrahim,Denise Tsang</author>
+      <dc:creator>Zuraidah Ibrahim,Denise Tsang</dc:creator>
+      <description>Hong Kong flag carrier Cathay Pacific Airways aims to maintain a return on capital employed exceeding 10 per cent in the coming years, while significantly ramping up expenditure well beyond its original HK$150 billion (US$19.2 billion) investment target, chief executive Ronald Lam Siu-por has revealed.
+Striking a bullish tone on the carrier’s outlook after a 71 per cent year-on-year surge in net profit to HK$6.24 billion for the first half of 2026, Lam said the group had demonstrated robust...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377905/cathay-eyes-over-10-returns-spend-well-beyond-hk150-billion-expansion</guid>
+      <link>https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377905/cathay-eyes-over-10-returns-spend-well-beyond-hk150-billion-expansion</link>
+      <pubDate>Mon, 14 Dec 2026 00:30:08 +0000</pubDate>
+      <title>Cathay eyes over 10% returns, to spend well beyond HK$150 billion on expansion</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/06cb939a-785b-4090-b068-77b5944c8993_821c77cc.jpg?itok=eZC_WNwX&amp;v=1797168120"/>
+      <media:content height="2731" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/06cb939a-785b-4090-b068-77b5944c8993_821c77cc.jpg?itok=eZC_WNwX&amp;v=1797168120" width="4095"/>
+    </item>
+    <item>
+      <author>Fiona Sun</author>
+      <dc:creator>Fiona Sun</dc:creator>
+      <description>Hong Kong’s largest care home for the elderly will open early next year, welcoming more than 300 residents initially, 13 years after tycoon Lee Shau-kee donated the land for the project in Tuen Mun.
+Located in Lam Tei, the facility has a gross floor area of about 480,000 square feet and provides 1,434 residential care places, of which 924, or 64 per cent, are subsidised. They are spread across 183 rooms in two 10-storey buildings.
+The home will open in three stages, admitting 339 residents in...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377888/hong-kongs-biggest-home-elderly-1434-places-gears-launch</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377888/hong-kongs-biggest-home-elderly-1434-places-gears-launch</link>
+      <pubDate>Sun, 13 Dec 2026 23:00:20 +0000</pubDate>
+      <title>Hong Kong’s biggest home for the elderly with 1,434 places gears for launch</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/8cd0c64a-1d79-4319-995e-98bb41530a05_cba72aee.jpg?itok=YeMWO5PM&amp;v=1797151074"/>
+      <media:content height="2732" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/8cd0c64a-1d79-4319-995e-98bb41530a05_cba72aee.jpg?itok=YeMWO5PM&amp;v=1797151074" width="4096"/>
+    </item>
+    <item>
+      <author>Christine Loh</author>
+      <dc:creator>Christine Loh</dc:creator>
+      <description>When Chief Executive John Lee Ka-chiu goes to Beijing for his annual duty visit, the most revealing question may be the simplest: has Hong Kong improved its executive-led governance?
+A year ago, President Xi Jinping called on Hong Kong to uphold and improve the executive-led system and align proactively with the national five-year plan. In September, Lee released Hong Kong’s first five-year plan alongside his 2026 policy address. This year, what progress can his administration show on...</description>
+      <guid isPermaLink="true">https://www.scmp.com/opinion/hong-kong-opinion/article/3377624/2026-ends-has-hong-kong-improved-its-executive-led-governance</guid>
+      <link>https://www.scmp.com/opinion/hong-kong-opinion/article/3377624/2026-ends-has-hong-kong-improved-its-executive-led-governance</link>
+      <pubDate>Sun, 13 Dec 2026 21:30:06 +0000</pubDate>
+      <title>As 2026 ends, has Hong Kong improved its executive-led governance?</title>
+      <enclosure length="2756" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/c7538aff-9d4e-4fe2-8070-8e1f879a6347_a749dad3.jpg?itok=LAHoott7&amp;v=1796981475"/>
+      <media:content height="1838" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/c7538aff-9d4e-4fe2-8070-8e1f879a6347_a749dad3.jpg?itok=LAHoott7&amp;v=1796981475" width="2756"/>
+    </item>
+    <item>
+      <author>Olga Wong</author>
+      <dc:creator>Olga Wong</dc:creator>
+      <description>Hong Kong authorities have tightened venue management rules and warned of action against a contractor that failed to report a locked toilet cubicle where a man was found dead nearly three days after he was last seen.
+The Leisure and Cultural Services Department announced the new moves on Sunday evening, a day after it said it was investigating whether misconduct or negligence was involved in the death of the 45-year-old man.
+“Preliminary findings show that the same cleaner employed by the...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/law-and-crime/article/3377913/hong-kong-tightens-venue-checks-after-man-found-dead-locked-toilet-cubicle</guid>
+      <link>https://www.scmp.com/news/hong-kong/law-and-crime/article/3377913/hong-kong-tightens-venue-checks-after-man-found-dead-locked-toilet-cubicle</link>
+      <pubDate>Sun, 13 Dec 2026 16:43:26 +0000</pubDate>
+      <title>Hong Kong tightens venue checks after man found dead in locked toilet cubicle</title>
+      <enclosure length="4000" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/37885608-4923-4fd6-a95d-49418b1240eb_55ebe2b5.jpg?itok=2hHgYGrB&amp;v=1797180088"/>
+      <media:content height="2667" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/37885608-4923-4fd6-a95d-49418b1240eb_55ebe2b5.jpg?itok=2hHgYGrB&amp;v=1797180088" width="4000"/>
+    </item>
+    <item>
+      <author>Josh Ball</author>
+      <dc:creator>Josh Ball</dc:creator>
+      <description>Hong Kong Jockey Club boss Winfried Engelbrecht-Bresges was beaming after torrential rain on Sunday morning gave way to sunshine, record-breaking winners and the sort of action that had him declaring an intention to “invest more” in the sport and the city.
+Ka Ying Rising made history with an unprecedented third straight Hong Kong Sprint triumph, with local horses winning all four of the big prizes for the first time since 2018 as the Longines Hong Kong International Races week came to a...</description>
+      <guid isPermaLink="true">https://www.scmp.com/sport/hong-kong/article/3377910/rain-cant-dampen-spirits-local-horses-dominate-hong-kong-international-races</guid>
+      <link>https://www.scmp.com/sport/hong-kong/article/3377910/rain-cant-dampen-spirits-local-horses-dominate-hong-kong-international-races</link>
+      <pubDate>Sun, 13 Dec 2026 16:24:38 +0000</pubDate>
+      <title>Rain can’t dampen spirits as local horses dominate Hong Kong International Races</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/b845753e-7aee-42ef-ab1f-8fbb4eb0f269_bbe6c5ba.jpg?itok=R-jeP-ii&amp;v=1797178845"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/14/b845753e-7aee-42ef-ab1f-8fbb4eb0f269_bbe6c5ba.jpg?itok=R-jeP-ii&amp;v=1797178845" width="4095"/>
+    </item>
+    <item>
+      <author>Theodora Yu</author>
+      <dc:creator>Theodora Yu</dc:creator>
+      <description>Hong Kong’s hygiene authorities have prosecuted 10 of 19 restaurants inspected in Chai Wan on Sunday, as part of wider checks on food premises following the fifth human case this year of rat hepatitis E in a resident of the same district.
+Sunday’s prosecutions bring the cumulative total to 16 since Friday, following a series of district-wide operations that also covered shopping centres, housing estates and rear lanes in Chai Wan.
+“The department will show zero tolerance towards environmental...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/health-environment/article/3377907/10-restaurants-hong-kongs-chai-wan-prosecuted-amid-rat-hepatitis-e-fears</guid>
+      <link>https://www.scmp.com/news/hong-kong/health-environment/article/3377907/10-restaurants-hong-kongs-chai-wan-prosecuted-amid-rat-hepatitis-e-fears</link>
+      <pubDate>Sun, 13 Dec 2026 14:38:22 +0000</pubDate>
+      <title>10 restaurants in Hong Kong’s Chai Wan prosecuted amid rat hepatitis E fears</title>
+      <enclosure length="4000" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/22116eb3-f0ea-401e-8e06-a1090344a11c_8b38282d.jpg?itok=w-CudBte&amp;v=1797172558"/>
+      <media:content height="2667" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/22116eb3-f0ea-401e-8e06-a1090344a11c_8b38282d.jpg?itok=w-CudBte&amp;v=1797172558" width="4000"/>
+    </item>
+    <item>
+      <author>Jess Ma</author>
+      <dc:creator>Jess Ma</dc:creator>
+      <description>A worker who died in an industrial accident had not been paid in three months and worked weekends on Hong Kong construction sites, his family has said, describing him as the household’s sole earner.
+Wang Jianxian, 58, died after falling about five metres into a pit at a construction site on Cheung Sha Wan Road on Sunday morning. Most construction workers are off on Sundays.
+Hours after the accident, Wang’s eldest son, Wang Hongqin, spoke to the press outside the Kwai Chung Public Mortuary. He...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377906/he-rarely-rested-handyman-who-died-pit-fall-worked-weekend-shifts-decade</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377906/he-rarely-rested-handyman-who-died-pit-fall-worked-weekend-shifts-decade</link>
+      <pubDate>Sun, 13 Dec 2026 13:43:17 +0000</pubDate>
+      <title>‘He rarely rested’: handyman who died in pit fall worked weekend shifts for decade</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/e4d708ed-dd5d-4d2c-b37c-b2465b373347_449a3a18.jpg?itok=fzLLBCuU&amp;v=1797168380"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/e4d708ed-dd5d-4d2c-b37c-b2465b373347_449a3a18.jpg?itok=fzLLBCuU&amp;v=1797168380" width="4095"/>
+    </item>
+    <item>
+      <author>Roetta Wang</author>
+      <dc:creator>Roetta Wang</dc:creator>
+      <description>Nearly half of Hong Kong youngsters feel lonely while three in four say they do not get enough sleep, a large-scale survey has found.
+The survey, released by the Chinese YMCA of Hong Kong on Sunday, found that 49.2 per cent of respondents sometimes or often felt socially isolated. Some said they lacked companionship, felt ignored or had no one to confide in.
+Overall, 76.4 per cent said they were short on sleep. Some 43.8 per cent said they stayed up late by choice despite being able to go to bed...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377896/lonely-tired-and-confiding-ai-youngsters-struggle-sleep-isolation</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377896/lonely-tired-and-confiding-ai-youngsters-struggle-sleep-isolation</link>
+      <pubDate>Sun, 13 Dec 2026 11:17:50 +0000</pubDate>
+      <title>Lonely, tired and confiding in AI: youngsters struggle with sleep, isolation</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/afa39404-2aa4-4fd3-961a-d6acb536e854_88d3e05b.jpg?itok=0k6NNozv&amp;v=1797160658"/>
+      <media:content height="2729" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/afa39404-2aa4-4fd3-961a-d6acb536e854_88d3e05b.jpg?itok=0k6NNozv&amp;v=1797160658" width="4095"/>
+    </item>
+    <item>
+      <author>Denise Tsang</author>
+      <dc:creator>Denise Tsang</dc:creator>
+      <description>Hong Kong’s flag carrier, Cathay Pacific Airways, is strengthening its network in mature markets such as North America and Europe, while filling a gap left by a sharp fall in flights between the US and mainland China because of the geopolitical situation, its CEO has said.
+In an exclusive interview with the South China Morning Post, Cathay Group chief executive Ronald Lam Siu-por outlined the firm’s multipronged expansion strategy, which includes code-share deals, the Oneworld alliance, new...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377893/cathay-pacific-eyes-50-new-destinations-2035-it-boosts-north-america-links</guid>
+      <link>https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377893/cathay-pacific-eyes-50-new-destinations-2035-it-boosts-north-america-links</link>
+      <pubDate>Sun, 13 Dec 2026 11:00:06 +0000</pubDate>
+      <title>Cathay Pacific eyes 50 new destinations by 2035 as it boosts North America links</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/6ce5ab03-e939-450c-adb9-289974c11aba_d94f46b7.jpg?itok=WAMVkOBw&amp;v=1797157012"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/6ce5ab03-e939-450c-adb9-289974c11aba_d94f46b7.jpg?itok=WAMVkOBw&amp;v=1797157012" width="4096"/>
+    </item>
+    <item>
+      <author>Ken Ip</author>
+      <dc:creator>Ken Ip</dc:creator>
+      <description>A university degree is usually something people spend years earning and a lifetime putting to use. It is also a public statement that its holder met a recognised academic standard. Can a university take this away years after graduation because of something the graduate does later in life?
+That question is at the heart of a proposed amendment to the Chinese University of Hong Kong (CUHK) Ordinance, introduced by several Legislative Council members who also serve as university council members.
+It...</description>
+      <guid isPermaLink="true">https://www.scmp.com/opinion/hong-kong-opinion/article/3377296/hong-kong-university-degree-should-not-depend-future-conduct</guid>
+      <link>https://www.scmp.com/opinion/hong-kong-opinion/article/3377296/hong-kong-university-degree-should-not-depend-future-conduct</link>
+      <pubDate>Sun, 13 Dec 2026 08:30:08 +0000</pubDate>
+      <title>A Hong Kong university degree should not depend on future conduct</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/c9b9ef3c-9b6f-4c5a-93e5-509f9b8f5359_ace34726.jpg?itok=9LHRMDjL&amp;v=1797127672"/>
+      <media:content height="2648" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/c9b9ef3c-9b6f-4c5a-93e5-509f9b8f5359_ace34726.jpg?itok=9LHRMDjL&amp;v=1797127672" width="4095"/>
+    </item>
+    <item>
+      <author>Cannix Yau</author>
+      <dc:creator>Cannix Yau</dc:creator>
+      <description>Hong Kong is celebrating Christmas with an unprecedented array of light shows across key districts.
+From Central and Causeway Bay to Tsim Sha Tsui, a variety of lighting styles creates picture-perfect, postcard-like backdrops for selfies.
+The South China Morning Post unpacks the highlights.
+
+Where can you watch Christmas light shows?
+The Hong Kong Tourism Board has staged its largest displays in Central, Tsim Sha Tsui and Causeway Bay.
+They sit alongside the traditional displays on both sides of...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377887/snow-globes-elves-and-22-metre-tree-hong-kong-lights-christmas</guid>
+      <link>https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377887/snow-globes-elves-and-22-metre-tree-hong-kong-lights-christmas</link>
+      <pubDate>Sun, 13 Dec 2026 08:29:56 +0000</pubDate>
+      <title>Snow globes, elves and a 22-metre tree: Hong Kong lights up for Christmas</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/d7714acb-5858-4d63-ba83-a909d94c925d_fc0e3d0b.jpg?itok=49r1HW8j&amp;v=1797150578"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/d7714acb-5858-4d63-ba83-a909d94c925d_fc0e3d0b.jpg?itok=49r1HW8j&amp;v=1797150578" width="4095"/>
+    </item>
+    <item>
+      <author>Leopold Chen</author>
+      <dc:creator>Leopold Chen</dc:creator>
+      <description>The Hong Kong government has ordered all bureaus and departments to list their encrypted assets, and started preparing to adopt post-quantum cryptography (PQC) amid growing global warnings over AI-driven cyberthreats.
+Secretary for Innovation, Technology and Industry Sun Dong said on Sunday that the government would also consider calling for special research projects on quantum-resistant security. A task force on emerging technologies would study advanced cryptographic algorithms.
+“Quantum...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat</link>
+      <pubDate>Sun, 13 Dec 2026 08:08:49 +0000</pubDate>
+      <title>Hong Kong weighs move to post-quantum cryptography amid AI cyberthreat</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/06918b2f-50e5-4dcd-9b3d-b43c058cde16_b4438cf5.jpg?itok=_j3p68-y&amp;v=1797149321"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/06918b2f-50e5-4dcd-9b3d-b43c058cde16_b4438cf5.jpg?itok=_j3p68-y&amp;v=1797149321" width="4095"/>
+    </item>
+    <item>
+      <author>Wynna Wong</author>
+      <dc:creator>Wynna Wong</dc:creator>
+      <description>Hong Kong’s finance chief has pledged that the current administration’s final budget will fund initiatives under the city’s first five-year plan and back innovation to drive economic growth and improve livelihoods.
+Financial Secretary Paul Chan Mo-po made the remarks on Sunday as the government launched a public consultation on the fiscal blueprint.
+“We want to consider with the public how to use public resources in a measured and targeted way to promote technological innovation and support...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377879/paul-chan-vows-budget-funding-5-year-plan-consultation-opens</guid>
+      <link>https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377879/paul-chan-vows-budget-funding-5-year-plan-consultation-opens</link>
+      <pubDate>Sun, 13 Dec 2026 07:04:37 +0000</pubDate>
+      <title>Paul Chan vows funding for 5-year plan in 2027-28 budget as consultation opens</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/01ce6331-b4c0-484d-b5ee-6a3f7c92fd14_ffe8274d.jpg?itok=_DbyzugZ&amp;v=1797155346"/>
+      <media:content height="3007" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/01ce6331-b4c0-484d-b5ee-6a3f7c92fd14_ffe8274d.jpg?itok=_DbyzugZ&amp;v=1797155346" width="4095"/>
+    </item>
+    <item>
+      <author>Vivian Au</author>
+      <dc:creator>Vivian Au</dc:creator>
+      <description>Overseas businesses, including from Central Asia and Africa, have visited Hong Kong to learn about a prefabricated building technique and explore investment opportunities, a trend that may help local builders tap into foreign markets, a government official has said.
+Joseph Lo Kwok-kuen, head of the Project Strategy and Governance Office under the Development Bureau, said the city’s strengths in the technique, known as modular integrated construction (MiC), would also broaden international...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377873/central-asian-african-firms-look-hong-kong-modular-building-know-how</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377873/central-asian-african-firms-look-hong-kong-modular-building-know-how</link>
+      <pubDate>Sun, 13 Dec 2026 07:00:07 +0000</pubDate>
+      <title>Central Asian, African firms look to Hong Kong for modular building know-how</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/c36563af-b7e6-4394-b9cb-6bba9a626e5e_3672db09.jpg?itok=kIW5mNna&amp;v=1797141276"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/c36563af-b7e6-4394-b9cb-6bba9a626e5e_3672db09.jpg?itok=kIW5mNna&amp;v=1797141276" width="4095"/>
+    </item>
+    <item>
+      <author>Kristen Cheung</author>
+      <dc:creator>Kristen Cheung</dc:creator>
+      <description>Train services between Central and Tsuen Wan are returning to normal on Sunday afternoon, after a foreign object on the overhead lines caused delays of about an hour, Hong Kong’s rail operator has said.
+At around 12.50pm, the MTR Corporation said journeys between Central and Tsuen Wan were taking 15 to 20 minutes longer because of the obstruction.
+Staff were carrying out repair work on the Tsuen Wan line and commuters were urged to allow extra time.
+The operator advised passengers to consider...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/transport/article/3377874/journeys-hong-kongs-tsuen-wan-line-delayed-after-object-caught-power-lines</guid>
+      <link>https://www.scmp.com/news/hong-kong/transport/article/3377874/journeys-hong-kongs-tsuen-wan-line-delayed-after-object-caught-power-lines</link>
+      <pubDate>Sun, 13 Dec 2026 05:57:52 +0000</pubDate>
+      <title>MTR services back to normal after foreign object cleared from overhead lines</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/218b8b6e-f8db-4229-b8f1-d53702325a75_c735ad4b.jpg?itok=wEwdDzpc&amp;v=1797141465"/>
+      <media:content height="2919" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/218b8b6e-f8db-4229-b8f1-d53702325a75_c735ad4b.jpg?itok=wEwdDzpc&amp;v=1797141465" width="4096"/>
+    </item>
+    <item>
+      <author>Suki Su,Zettie Wang,Natalie Wong</author>
+      <dc:creator>Suki Su,Zettie Wang,Natalie Wong</dc:creator>
+      <description>About 70 per cent of organisations that disclosed data breaches in Hong Kong this year did not say how many people were affected, with many also not mentioning what information was compromised, the South China Morning Post has found.
+The findings prompted cybersecurity specialists to warn that incomplete disclosures could prevent affected individuals from protecting themselves in time.
+Education, retail, insurance, healthcare and financial services were among the hardest-hit sectors.
+Industry...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377851/how-many-victims-most-hong-kong-firms-report-data-breaches-wont-tell</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377851/how-many-victims-most-hong-kong-firms-report-data-breaches-wont-tell</link>
+      <pubDate>Sun, 13 Dec 2026 04:00:15 +0000</pubDate>
+      <title>How many victims? Most Hong Kong firms that report data breaches won’t tell</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/fbaafd87-c2bb-47c8-8cab-6872eae9c42c_9b5400da.jpg?itok=rlyvNJK-&amp;v=1797091427"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/fbaafd87-c2bb-47c8-8cab-6872eae9c42c_9b5400da.jpg?itok=rlyvNJK-&amp;v=1797091427" width="4095"/>
+    </item>
+    <item>
+      <author>Ng Kang-chung</author>
+      <dc:creator>Ng Kang-chung</dc:creator>
+      <description>A worker was killed and another injured after they fell about five metres into a pit at a construction site in Sham Shui Po on Sunday morning.
+The two men were reportedly installing cotton fibre insulation boards when the accident happened at about 8.40am at 282-284 Cheung Sha Wan Road.
+They were trapped for more than two hours before being pulled to safety. Police said both were unconscious after the fall.
+The first worker rescued, a 69-year-old man, was conscious and waved to reporters as he...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377862/rescue-under-way-two-hong-kong-construction-workers-after-5-metre-fall</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377862/rescue-under-way-two-hong-kong-construction-workers-after-5-metre-fall</link>
+      <pubDate>Sun, 13 Dec 2026 03:05:04 +0000</pubDate>
+      <title>Worker dies, another injured after 5-metre fall at Hong Kong construction site</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/3ba453b6-003f-4f66-b553-7306fccee93f_d1be8bde.jpg?itok=AODTC3Iv&amp;v=1797137067"/>
+      <media:content height="2608" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/3ba453b6-003f-4f66-b553-7306fccee93f_d1be8bde.jpg?itok=AODTC3Iv&amp;v=1797137067" width="4095"/>
+    </item>
+    <item>
+      <author>SCMP Reporter</author>
+      <dc:creator>SCMP Reporter</dc:creator>
+      <description>The Hong Kong Observatory issued an amber rainstorm signal for about an hour on Sunday morning, its second in five days, warning of squally thunderstorms during the rest of the day and a drop in temperature to as low as 12 degrees Celsius (53.6 Fahrenheit) next weekend.
+The signal, which was issued at 9.50am, meant that heavy rain exceeding 30mm in an hour had fallen or was expected to fall over Hong Kong and was likely to continue. It was cancelled at 10.45am.
+“Heavy rain may bring about flash...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377861/hong-kong-raises-second-rainstorm-signal-five-days-wet-december-continues</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377861/hong-kong-raises-second-rainstorm-signal-five-days-wet-december-continues</link>
+      <pubDate>Sun, 13 Dec 2026 02:29:45 +0000</pubDate>
+      <title>Hong Kong’s wet December to continue ahead of chilly weather next weekend</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/993f74f0-8631-4b70-9589-2339306e3d87_aa0b084b.jpg?itok=LtkcWO6v&amp;v=1797128973"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/993f74f0-8631-4b70-9589-2339306e3d87_aa0b084b.jpg?itok=LtkcWO6v&amp;v=1797128973" width="4095"/>
+    </item>
+    <item>
+      <author>Matthew Cheng</author>
+      <dc:creator>Matthew Cheng</dc:creator>
+      <description>Hong Kong’s powerful rural body, the Heung Yee Kuk, has rented out its headquarters for concerts and fan meetings by overseas stars, the South China Morning Post has found, sparking concerns over a possible breach of a land grant condition.
+The condition restricts the site to non-profit-making activities and to serving the organisation’s objectives, with lawyers questioning whether hosting commercial entertainment events ran counter to the purpose of the land lot.
+At least 10 events featuring...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377853/rural-body-hires-out-building-shows-fan-events-raising-land-grant-concerns</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377853/rural-body-hires-out-building-shows-fan-events-raising-land-grant-concerns</link>
+      <pubDate>Sun, 13 Dec 2026 01:00:11 +0000</pubDate>
+      <title>Rural body hires out building for shows, fan events, raising land grant concerns</title>
+      <enclosure length="4000" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/65c19217-3734-4ad4-a101-ee36f1d92fe9_7510cb11.jpg?itok=oUGyCTPq&amp;v=1797094659"/>
+      <media:content height="2600" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/65c19217-3734-4ad4-a101-ee36f1d92fe9_7510cb11.jpg?itok=oUGyCTPq&amp;v=1797094659" width="4000"/>
+    </item>
+    <item>
+      <author>Ambrose Li</author>
+      <dc:creator>Ambrose Li</dc:creator>
+      <description>Hong Kong’s elite descended on Wan Chai on Saturday for the star-studded wedding of billionaire heir Eric Fok Kai-shan and Russian-Mongolian model and actress Narana Erdyneeva in one of the biggest society events of the year.
+The private reception, attended by more than 800 guests, at the luxury Grand Hyatt hotel drew a who’s who of the city’s leadership, including Chief Executive John Lee Ka-chiu, who was greeted at the door at about 4.30pm by Eric’s elder brother, lawmaker Kenneth Fok...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377845/elite-gather-billionaire-heir-eric-foks-wedding-actress-narana-erdyneeva</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377845/elite-gather-billionaire-heir-eric-foks-wedding-actress-narana-erdyneeva</link>
+      <pubDate>Sat, 12 Dec 2026 13:11:18 +0000</pubDate>
+      <title>Elite gather for billionaire heir Eric Fok’s wedding to actress Narana Erdyneeva</title>
+      <enclosure length="4000" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/638aaa72-32ae-4668-b9c0-f8590173f4a9_a07b71be.jpg?itok=hKtS8Rm1&amp;v=1797080918"/>
+      <media:content height="2667" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/638aaa72-32ae-4668-b9c0-f8590173f4a9_a07b71be.jpg?itok=hKtS8Rm1&amp;v=1797080918" width="4000"/>
+    </item>
+    <item>
+      <author>Cannix Yau,Lam Ka-sing</author>
+      <dc:creator>Cannix Yau,Lam Ka-sing</dc:creator>
+      <description>Officials have launched an urgent investigation after a man’s body lay undiscovered in a Hong Kong public toilet for nearly three days, even though staff and cleaners repeatedly noticed that his cubicle door was locked.
+The Leisure and Cultural Services Department said on Saturday that it was investigating whether misconduct or negligence was involved in the death of the 45-year-old.
+Police found Auyeung Siu-ho unconscious on a toilet seat inside a locked cubicle at Sham Shui Po Sports Ground on...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377844/body-found-locked-toilet-cubicle-after-3-days-investigation-launched</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377844/body-found-locked-toilet-cubicle-after-3-days-investigation-launched</link>
+      <pubDate>Sat, 12 Dec 2026 13:01:30 +0000</pubDate>
+      <title>Body found in locked toilet cubicle after 3 days, investigation launched</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/6eb6fa41-fe70-463e-9a9f-3fe35290ac42_ebab7e78.jpg?itok=zxw7Q47H&amp;v=1797080478"/>
+      <media:content height="2742" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/6eb6fa41-fe70-463e-9a9f-3fe35290ac42_ebab7e78.jpg?itok=zxw7Q47H&amp;v=1797080478" width="4095"/>
+    </item>
+    <item>
+      <author>Fiona Sun</author>
+      <dc:creator>Fiona Sun</dc:creator>
+      <description>Law enforcement officers from a government task force have attended an owners’ meeting at a large private housing estate in Hong Kong, in a move some residents hope will deter bid-rigging in a future maintenance project.
+More than 100 homeowners at Tsuen Wan’s Allway Gardens turned up on Saturday at the meeting, where the agenda included reports on the mandatory building inspection and the latest building maintenance regulatory regime.
+According to a source, the joint task force sent five...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/law-and-crime/article/3377841/residents-welcome-bid-rigging-task-force-hong-kong-estate-meeting</guid>
+      <link>https://www.scmp.com/news/hong-kong/law-and-crime/article/3377841/residents-welcome-bid-rigging-task-force-hong-kong-estate-meeting</link>
+      <pubDate>Sat, 12 Dec 2026 12:21:02 +0000</pubDate>
+      <title>Residents welcome bid-rigging task force at Hong Kong estate meeting</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/e51df8b5-1ef1-45ba-9d52-e416c9e7d021_3296aa9b.jpg?itok=WQJl3DRk&amp;v=1797078048"/>
+      <media:content height="2704" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/e51df8b5-1ef1-45ba-9d52-e416c9e7d021_3296aa9b.jpg?itok=WQJl3DRk&amp;v=1797078048" width="4095"/>
+    </item>
+    <item>
+      <author>Ng Kang-chung</author>
+      <dc:creator>Ng Kang-chung</dc:creator>
+      <description>Hong Kong businesswoman Lily Chow has lost her legal bid to claim an interest in the HK$796 million controlling stake in Chevalier Group, the multinational conglomerate founded by her late father, entrepreneur and philanthropist Chow Yei-ching.
+This week’s court ruling upheld the tycoon’s 2015 will and finally ended the seven-year legal battle launched by his eldest daughter.
+Family members suing each other over millions, even billions, is hardly new in Hong Kong. Here are five of the city’s...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377837/money-thicker-blood-5-hong-kongs-most-bitter-family-feuds</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377837/money-thicker-blood-5-hong-kongs-most-bitter-family-feuds</link>
+      <pubDate>Sat, 12 Dec 2026 12:00:14 +0000</pubDate>
+      <title>Money thicker than blood? 5 of Hong Kong’s most bitter family feuds</title>
+      <enclosure length="2951" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/c4ce6044-b89d-4a56-85c8-5b79d078e64a_9d648472.jpg?itok=cXI-EQ6A&amp;v=1797073300"/>
+      <media:content height="1967" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/c4ce6044-b89d-4a56-85c8-5b79d078e64a_9d648472.jpg?itok=cXI-EQ6A&amp;v=1797073300" width="2951"/>
+    </item>
+    <item>
+      <author>Lo Hoi-ying</author>
+      <dc:creator>Lo Hoi-ying</dc:creator>
+      <description>Hong Kong’s education chief has pledged to crack down on fake qualifications and closely monitor false advertising by unlicensed agents, after non-local students were found to have enrolled in universities using forged documents, but said the situation had “much improved”.
+Secretary for Education Christine Choi Yuk-lin said her bureau was working with enforcement agencies, such as the Immigration Department, to tackle such cases.
+“Tertiary institutions have also come up with ways to use...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/education/article/3377838/hong-kong-step-fight-against-fake-qualifications-rogue-agents</guid>
+      <link>https://www.scmp.com/news/hong-kong/education/article/3377838/hong-kong-step-fight-against-fake-qualifications-rogue-agents</link>
+      <pubDate>Sat, 12 Dec 2026 11:48:18 +0000</pubDate>
+      <title>Hong Kong to step up fight against fake qualifications, rogue agents</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/276d9568-ab18-49eb-84cb-a45c6dba6d71_ac2a546b.jpg?itok=YF2fin82&amp;v=1797075557"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/276d9568-ab18-49eb-84cb-a45c6dba6d71_ac2a546b.jpg?itok=YF2fin82&amp;v=1797075557" width="4095"/>
+    </item>
+    <item>
+      <author>Cannix Yau</author>
+      <dc:creator>Cannix Yau</dc:creator>
+      <description>Hong Kong household goods and furniture retailer Pricerite has been hacked, potentially exposing the data of more than 1.3 million members amid a recent wave of cybersecurity breaches across the city.
+The privacy watchdog said on Saturday that it had received a data breach report from Pricerite on November 18. The firm said account data for its members had been illegally accessed on November 9.
+Preliminary information showed the incident could have affected the personal data of about 1.34...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377831/hong-kong-retailer-pricerite-hit-data-breach-affecting-13-million-members</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377831/hong-kong-retailer-pricerite-hit-data-breach-affecting-13-million-members</link>
+      <pubDate>Sat, 12 Dec 2026 08:59:56 +0000</pubDate>
+      <title>Hong Kong retailer Pricerite hit by data breach affecting 1.3 million members</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/4bbf6e48-6cbd-40b7-bd7f-0083b7ba2a69_95e8741d.jpg?itok=1slip0Ep&amp;v=1797065899"/>
+      <media:content height="2767" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/4bbf6e48-6cbd-40b7-bd7f-0083b7ba2a69_95e8741d.jpg?itok=1slip0Ep&amp;v=1797065899" width="4095"/>
+    </item>
+    <item>
+      <author>Lo Hoi-ying</author>
+      <dc:creator>Lo Hoi-ying</dc:creator>
+      <description>A curved teapot made in Hong Kong decades ago, an ice bucket shaped like a diver’s helmet and locally made milk tea pots have drawn heritage enthusiasts and the curious to a factory shop after online posts about its warehouse sale went viral.
+Shoppers hoping to pick up locally made vintage pots and pans jostled between the heavy metal gates of Ting Tai, a company founded in 1949 that usually serves only wholesalers, on Saturday. The factory shop is located in an industrial zone of Tsuen Wan,...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377830/diver-helmets-owls-and-retro-teapots-factory-sale-draws-heritage-hunters</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377830/diver-helmets-owls-and-retro-teapots-factory-sale-draws-heritage-hunters</link>
+      <pubDate>Sat, 12 Dec 2026 08:58:11 +0000</pubDate>
+      <title>Diver helmets, owls and retro teapots: factory sale draws heritage hunters</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/d9ffaff2-ecec-4d79-b881-2b09ae3f5b2b_c525b571.jpg?itok=A_Scz0pB&amp;v=1797065876"/>
+      <media:content height="2875" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/d9ffaff2-ecec-4d79-b881-2b09ae3f5b2b_c525b571.jpg?itok=A_Scz0pB&amp;v=1797065876" width="4095"/>
+    </item>
+    <item>
+      <author>Ng Kang-chung</author>
+      <dc:creator>Ng Kang-chung</dc:creator>
+      <description>Hong Kong remains confident it can overcome competition from Singapore and develop into a major international bullion trading hub, the city’s financial officials have said.
+Secretary for Financial Services and the Treasury Christopher Hui Ching-yu said on Saturday that Hong Kong aimed to build up an “ecosystem” rather than just expand its gold storage capacity.
+Hui was commenting on Singapore’s recent launch of a gold storage service for foreign central banks, international financial...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377821/hong-kong-aiming-gold-standard-bullion-trading-not-just-storage-officials</guid>
+      <link>https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377821/hong-kong-aiming-gold-standard-bullion-trading-not-just-storage-officials</link>
+      <pubDate>Sat, 12 Dec 2026 05:47:05 +0000</pubDate>
+      <title>Hong Kong aiming for gold standard in bullion trading, not just storage: officials</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/60b0e4d2-39de-4682-81d8-a62bcaab68d1_0f3dc2b6.jpg?itok=TF9zoaOM&amp;v=1797054415"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/60b0e4d2-39de-4682-81d8-a62bcaab68d1_0f3dc2b6.jpg?itok=TF9zoaOM&amp;v=1797054415" width="4095"/>
+    </item>
+    <item>
+      <author>Cannix Yau</author>
+      <dc:creator>Cannix Yau</dc:creator>
+      <description>Hong Kong’s flag carrier, Cathay Pacific Airways, is working with South African authorities to find out how a 16-year-old boarded a flight from Johannesburg without completing the required immigration checks.
+The teenager was returned to South Africa on arrival in Hong Kong.
+Airports Company South Africa (ACSA) and the Border Management Authority (BMA) said in a statement on Thursday that they were investigating the incident, which took place at Johannesburg’s O.R. Tambo International Airport on...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/transport/article/3377819/cathay-helps-probe-how-teen-boarded-south-africa-hong-kong-flight-without-checks</guid>
+      <link>https://www.scmp.com/news/hong-kong/transport/article/3377819/cathay-helps-probe-how-teen-boarded-south-africa-hong-kong-flight-without-checks</link>
+      <pubDate>Sat, 12 Dec 2026 04:29:38 +0000</pubDate>
+      <title>Cathay helps probe how teen boarded Johannesburg-Hong Kong flight without checks</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/4fb5943a-f27e-4e40-8274-12bd94336ba3_3d064627.jpg?itok=g0lq9jI5&amp;v=1797049768"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/4fb5943a-f27e-4e40-8274-12bd94336ba3_3d064627.jpg?itok=g0lq9jI5&amp;v=1797049768" width="4095"/>
+    </item>
+    <item>
+      <author>Elizabeth Cheung</author>
+      <dc:creator>Elizabeth Cheung</dc:creator>
+      <description>A Hong Kong-based pharmaceutical firm backed by CK Hutchison is aiming to expand its research and development operations in the city as it considers entering a flagship cross-border innovation zone between the city and mainland China.
+Johnny Cheng Chig-fung, acting chief executive officer of Hutchmed, told the South China Morning Post that the company was “actively evaluating opportunities” to expand its R&amp;D footprint in the Hong Kong-Shenzhen Innovation and Technology Park (HSITP).
+The park, in...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/health-environment/article/3377804/ck-hutchison-backed-drug-developer-considers-expansion-hetao-innovation-zone</guid>
+      <link>https://www.scmp.com/news/hong-kong/health-environment/article/3377804/ck-hutchison-backed-drug-developer-considers-expansion-hetao-innovation-zone</link>
+      <pubDate>Sat, 12 Dec 2026 04:00:17 +0000</pubDate>
+      <title>CK Hutchison-backed drug developer considers expansion into Hetao innovation zone</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/9aa7008c-2e2e-44a8-8b92-c03bc58380e7_f4da0516.jpg?itok=TJWO2Fkf&amp;v=1797007208"/>
+      <media:content height="2051" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/9aa7008c-2e2e-44a8-8b92-c03bc58380e7_f4da0516.jpg?itok=TJWO2Fkf&amp;v=1797007208" width="4095"/>
+    </item>
+    <item>
+      <author>Chris Tsang</author>
+      <dc:creator>Chris Tsang</dc:creator>
+      <description>Hong Kong-founded manufacturing-technology firm Laservall bought three grade-A office units in Kowloon Bay for HK$35.56 million (US$4.5 million), acquiring the space at a discount from a descendant of the founder of Liu Chong Hing Bank as the district suffers the city’s highest office vacancy rate.
+The recent transaction for three vacant, contiguous units on the 28th floor of Enterprise Square Three at 39 Wang Chiu Road, spanning 7,045 square feet, worked out to HK$5,048 per square foot. That...</description>
+      <guid isPermaLink="true">https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy</guid>
+      <link>https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy</link>
+      <pubDate>Sat, 12 Dec 2026 03:00:10 +0000</pubDate>
+      <title>Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/a2fb4e1b-9e96-46d6-9f67-c4d933fbb52d_e127cfcf.jpg?itok=T9ezmMRd&amp;v=1796980152"/>
+      <media:content height="2852" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/a2fb4e1b-9e96-46d6-9f67-c4d933fbb52d_e127cfcf.jpg?itok=T9ezmMRd&amp;v=1796980152" width="4096"/>
+    </item>
+    <item>
+      <author>Vivian Au</author>
+      <dc:creator>Vivian Au</dc:creator>
+      <description>Hong Kong has saved about HK$3.5 billion (US$448.7 million) a year by reviewing outdated construction standards and adopting new engineering designs, according to a government-backed institute set up as the city pushes to rein in project costs.
+Building Technology Research Institute (BTRi) chairman Hon Chi-keung told the South China Morning Post in an exclusive interview that the savings had been achieved without compromising safety. The institute, set up in 2024, had applied research, updated...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377802/hong-kong-saves-hk35-billion-year-overhauling-construction-standards</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377802/hong-kong-saves-hk35-billion-year-overhauling-construction-standards</link>
+      <pubDate>Sat, 12 Dec 2026 01:00:13 +0000</pubDate>
+      <title>Hong Kong saves HK$3.5 billion a year by overhauling construction standards</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/95466ac4-d571-490b-b252-87386649af82_5ea92121.jpg?itok=6KBZcbCw&amp;v=1797003655"/>
+      <media:content height="2729" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/95466ac4-d571-490b-b252-87386649af82_5ea92121.jpg?itok=6KBZcbCw&amp;v=1797003655" width="4095"/>
+    </item>
+    <item>
+      <author>Ambrose Li</author>
+      <dc:creator>Ambrose Li</dc:creator>
+      <description>Personal data of about 427,000 people could have been compromised as a result of another cybersecurity incident in Hong Kong, this time involving traditional Chinese medicine company Wai Yuen Tong Medicine, the city’s privacy watchdog has said.
+The Office of the Privacy Commissioner for Personal Data said that it had received notification of a data breach from Wai Yuen Tong on Friday. The company detected what appeared to be an SQL injection attack, which resulted in unauthorised access to...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/law-and-crime/article/3377803/data-427000-people-could-be-exposed-wai-yuen-tong-medicine-cyberattack</guid>
+      <link>https://www.scmp.com/news/hong-kong/law-and-crime/article/3377803/data-427000-people-could-be-exposed-wai-yuen-tong-medicine-cyberattack</link>
+      <pubDate>Fri, 11 Dec 2026 16:26:40 +0000</pubDate>
+      <title>Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/5fe98272-a445-4585-8fbc-38499eae5ced_4e8cc4e7.jpg?itok=DMk0xIJi&amp;v=1797006309"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/5fe98272-a445-4585-8fbc-38499eae5ced_4e8cc4e7.jpg?itok=DMk0xIJi&amp;v=1797006309" width="4095"/>
+    </item>
+    <item>
+      <author>Edith Lin</author>
+      <dc:creator>Edith Lin</dc:creator>
+      <description>Hong Kong authorities have proposed to upgrade the city's water network with HK$54.7 billion of investment, fixing about 570km of high-risk mains over 10 years, including a five-year goal to cut pipe bursts and serious leaks by up to 30 per cent.
+The Development Bureau submitted the proposal to the Legislative Council on Friday, covering pipe replacement and repair works, installing additional valves, implementing measures to reduce water pressure in drainage and building a smart supply...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377800/hong-kongs-proposed-hk547b-water-network-upgrade-fix-570km-ageing-mains</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377800/hong-kongs-proposed-hk547b-water-network-upgrade-fix-570km-ageing-mains</link>
+      <pubDate>Fri, 11 Dec 2026 14:56:17 +0000</pubDate>
+      <title>Hong Kong’s proposed HK$54.7b water network upgrade to fix 570km of ageing mains</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/aa94bbb9-79c9-4b91-a3f8-d67a47f8145c_235f4394.jpg?itok=8TE4sYrk&amp;v=1797000961"/>
+      <media:content height="2725" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/aa94bbb9-79c9-4b91-a3f8-d67a47f8145c_235f4394.jpg?itok=8TE4sYrk&amp;v=1797000961" width="4095"/>
+    </item>
+    <item>
+      <author>Danny Mok</author>
+      <dc:creator>Danny Mok</dc:creator>
+      <description>Hong Kong police have arrested a 42-year-old foreign man in connection with 15 unauthorised overseas ATM withdrawals totalling more than HK$240,000, with the South China Morning Post learning that he was charged earlier this month over a skimming device at an HSBC cash machine in Shau Kei Wan.
+Police told the SCMP that they received 15 reports between Saturday and Tuesday of suspected unauthorised overseas bank transactions. Individual losses ranged from HK$2,000 to HK$35,900, totalling about...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/law-and-crime/article/3377779/police-arrest-man-over-unauthorised-uk-atm-withdrawals-hong-kong-accounts</guid>
+      <link>https://www.scmp.com/news/hong-kong/law-and-crime/article/3377779/police-arrest-man-over-unauthorised-uk-atm-withdrawals-hong-kong-accounts</link>
+      <pubDate>Fri, 11 Dec 2026 11:49:35 +0000</pubDate>
+      <title>Police arrest man over unauthorised UK ATM withdrawals from Hong Kong accounts</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/3d12c9f1-4c30-45e1-8123-866ac7e0f6d1_966e232f.jpg?itok=wWJ_Sty8&amp;v=1796989665"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/3d12c9f1-4c30-45e1-8123-866ac7e0f6d1_966e232f.jpg?itok=wWJ_Sty8&amp;v=1796989665" width="4095"/>
+    </item>
+    <item>
+      <author>Edith Lin</author>
+      <dc:creator>Edith Lin</dc:creator>
+      <description>Hong Kong’s Queen Mary Hospital expects to relocate clinical services to its new block in stages from January, about six months after a scandal involving defective lifts at the building in Pok Fu Lam.
+The Health Bureau said on Friday that rectification works, hot-run tests and trial runs on the 28 lifts in the new clinical block were completed earlier this month. The Hospital Authority would gradually open the lifts for staff and the public.
+“The Architectural Services Department plans to...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/health-environment/article/3377776/queen-mary-hospital-relocate-clinical-services-new-block-after-lifts-scandal</guid>
+      <link>https://www.scmp.com/news/hong-kong/health-environment/article/3377776/queen-mary-hospital-relocate-clinical-services-new-block-after-lifts-scandal</link>
+      <pubDate>Fri, 11 Dec 2026 11:27:03 +0000</pubDate>
+      <title>Queen Mary Hospital to move clinical services to new block hit by lifts scandal</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/106f62d2-2186-41a5-8db2-b43d225f2fb4_2a79ab13.jpg?itok=ocJYu02b&amp;v=1796988412"/>
+      <media:content height="2725" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/106f62d2-2186-41a5-8db2-b43d225f2fb4_2a79ab13.jpg?itok=ocJYu02b&amp;v=1796988412" width="4095"/>
+    </item>
+    <item>
+      <author>Ambrose Li</author>
+      <dc:creator>Ambrose Li</dc:creator>
+      <description>Hong Kong authorities seized more than 250 vials and ampoules of suspected unregistered drugs or Part 1 poisons from a Mong Kok beauty parlour, a day after a similar raid in Tsim Sha Tsui.
+The confiscated items included GLP-1 class injectable prescription drugs, commonly known as slimming injections. In the joint operation by the Department of Health and police, a 61-year-old woman, the parlour’s general manager, was arrested.
+“Our understanding is that a registered doctor works there,” Frank...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/health-environment/article/3377774/250-vials-suspected-unregistered-drugs-seized-latest-beauty-parlour-raid</guid>
+      <link>https://www.scmp.com/news/hong-kong/health-environment/article/3377774/250-vials-suspected-unregistered-drugs-seized-latest-beauty-parlour-raid</link>
+      <pubDate>Fri, 11 Dec 2026 11:22:09 +0000</pubDate>
+      <title>250 vials of suspected unregistered drugs seized in latest beauty parlour raid</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/38b36975-1020-4dea-97c3-1928cdd7c1d6_a3a6de6d.jpg?itok=8cW7aDpf&amp;v=1796988122"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/38b36975-1020-4dea-97c3-1928cdd7c1d6_a3a6de6d.jpg?itok=8cW7aDpf&amp;v=1796988122" width="4095"/>
+    </item>
+    <item>
+      <author>Fiona Sun</author>
+      <dc:creator>Fiona Sun</dc:creator>
+      <description>Hong Kong workers are making more inpatient claims on their medical insurance, driven by a rise in minor day procedures, according to an index released on Friday, with researchers warning that the trend raises long-term cost pressure for employers.
+The Hong Kong Employee Health Insurance Index was compiled by the College of Professional and Continuing Education of Polytechnic University (PolyU) and corporate employee benefits consultant GUM.
+It also showed an increase in outpatient expenses from...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/health-environment/article/3377762/minor-day-procedures-test-hong-kong-firms-ability-fund-staff-medical-insurance</guid>
+      <link>https://www.scmp.com/news/hong-kong/health-environment/article/3377762/minor-day-procedures-test-hong-kong-firms-ability-fund-staff-medical-insurance</link>
+      <pubDate>Fri, 11 Dec 2026 10:26:43 +0000</pubDate>
+      <title>Minor day procedures test Hong Kong firms’ ability to fund staff medical insurance</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/91b69bd4-9609-47a9-abfb-12b4fc4a3a85_0222bc3c.jpg?itok=ha50KoJf&amp;v=1796984800"/>
+      <media:content height="2732" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/91b69bd4-9609-47a9-abfb-12b4fc4a3a85_0222bc3c.jpg?itok=ha50KoJf&amp;v=1796984800" width="4096"/>
+    </item>
+    <item>
+      <author>Elizabeth Cheung</author>
+      <dc:creator>Elizabeth Cheung</dc:creator>
+      <description>Hong Kong doctors will need to meet defined standards and complete designated training before they can call themselves “family doctors”, under a government proposal to step up regulation of primary healthcare professionals.
+Secretary for Health Lo Chung-mau told lawmakers on Friday that the proposed Primary Healthcare Bill could help the public identify appropriate services. He added that doctors who did not obtain the family doctor title could continue to practise.
+The bill would strengthen...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/health-environment/article/3377756/hong-kong-plans-restrict-family-doctor-title-those-who-meet-standards</guid>
+      <link>https://www.scmp.com/news/hong-kong/health-environment/article/3377756/hong-kong-plans-restrict-family-doctor-title-those-who-meet-standards</link>
+      <pubDate>Fri, 11 Dec 2026 09:56:42 +0000</pubDate>
+      <title>Hong Kong tightens rules on ‘family doctor’ title under proposed healthcare bill</title>
+      <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/f0541513-b656-4740-84b2-633b787db864_36077531.jpg?itok=vGXO-5Wl&amp;v=1796982998"/>
+      <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/f0541513-b656-4740-84b2-633b787db864_36077531.jpg?itok=vGXO-5Wl&amp;v=1796982998" width="4095"/>
+    </item>
+    <item>
+      <author>Ng Kang-chung</author>
+      <dc:creator>Ng Kang-chung</dc:creator>
+      <description>Hong Kong’s legislative chief has urged the public not to focus on individual lawmakers’ mistakes or stand-out moments and instead judge the Legislative Council by its overall performance.
+Legco president Starry Lee Wai-king said on Friday she appreciated that public expectations of lawmakers were rising and she believed they would learn from criticism and keep improving.
+Reviewing Legco’s work over the past year, Lee described its relationship with the executive branch as “smooth”.
+She said the...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/politics/article/3377722/judge-legco-whole-not-lawmakers-mistakes-starry-lee-says</guid>
+      <link>https://www.scmp.com/news/hong-kong/politics/article/3377722/judge-legco-whole-not-lawmakers-mistakes-starry-lee-says</link>
+      <pubDate>Fri, 11 Dec 2026 07:38:41 +0000</pubDate>
+      <title>Judge us on collective record, not individual blunders, Hong Kong Legco chief urges</title>
+      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/b3f43f18-81c1-424f-a5bf-48a19b8cb5c6_6beb5f09.jpg?itok=45Q3qTsa&amp;v=1796974718"/>
+      <media:content height="2719" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/b3f43f18-81c1-424f-a5bf-48a19b8cb5c6_6beb5f09.jpg?itok=45Q3qTsa&amp;v=1796974718" width="4096"/>
+    </item>
+    <item>
+      <author>Danny Mok</author>
+      <dc:creator>Danny Mok</dc:creator>
+      <description>A suspected liquefied petroleum gas (LPG) leak has triggered an explosion and fire at a Hong Kong flat, shattering glass and window frames, injuring a couple and forcing about 50 residents to evacuate.
+Police said the blast occurred at about 6am on Friday in a flat on Broadway in Mei Foo Sun Chuen, Lai Chi Kok.
+The blast sent an air-conditioning unit and other debris falling to the ground.
+Debris from the building damaged four nearby cars, while part of a dislodged window frame landed on...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/society/article/3377713/suspected-gas-blast-injures-couple-forces-50-residents-out-hong-kong-flats</guid>
+      <link>https://www.scmp.com/news/hong-kong/society/article/3377713/suspected-gas-blast-injures-couple-forces-50-residents-out-hong-kong-flats</link>
+      <pubDate>Fri, 11 Dec 2026 06:54:12 +0000</pubDate>
+      <title>Suspected gas blast injures couple, forces 50 residents out of Hong Kong flats</title>
+      <enclosure length="719" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/c4cea5d8-3060-43ea-9a3b-85f9e27a130c_9d967a4c.png?itok=YP6gFn1O&amp;v=1796976604"/>
+      <media:content height="1198" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/c4cea5d8-3060-43ea-9a3b-85f9e27a130c_9d967a4c.png?itok=YP6gFn1O&amp;v=1796976604" width="719"/>
+    </item>
+  </channel>
+</rss>

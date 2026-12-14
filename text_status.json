@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-14T14:57:38+08:00",
+ "timezone": "Asia/Taipei",
+ "sources": [
+  {
+   "id": "oriental_text",
+   "name": "東方日報／東網（純文字：新聞 sitemap＋列表頁）",
+   "method": "news sitemap + HTML 列表頁",
+   "urls": [
+    "https://hk.on.cc/hk/sitemap/sitemap_bkn_news.xml",
+    "https://hk.on.cc/hk/sitemap/sitemap_bkn_intnews.xml",
+    "https://hk.on.cc/hk/news/index.html",
+    "https://hk.on.cc/hk/intnews/index.html"
+   ],
+   "ok": true,
+   "http": "200; 200; 200; 200",
+   "items": 172,
+   "kept": 163,
+   "newest": "2026-12-14T14:10:17+08:00",
+   "reason": "港聞 sitemap 124 條、國際 sitemap 63 條；列表頁補地區同摘要 54 條"
+  },
+  {
+   "id": "hk01_text",
+   "name": "香港01（純文字：新聞 sitemap＋首頁）",
+   "method": "news sitemap + 首頁內嵌資料",
+   "urls": [
+    "https://www.hk01.com/sitemap.xml",
+    "https://www.hk01.com/"
+   ],
+   "ok": true,
+   "http": "200; 200",
+   "items": 903,
+   "kept": 361,
+   "newest": "2026-12-14T14:39:32+08:00",
+   "reason": "新聞 sitemap 903 條（只保留港聞／國際新聞版）；首頁內嵌摘要 18 條"
+  },
+  {
+   "id": "mingpao_text",
+   "name": "明報（純文字嘗試）",
+   "method": "一般 HTTP 請求（網頁／sitemap）",
+   "urls": [
+    "https://news.mingpao.com/",
+    "https://www.mingpao.com/",
+    "https://ol.mingpao.com/ldy/main.php",
+    "https://news.mingpao.com/htm/News/20261214/index.htm",
+    "https://news.mingpao.com/robots.txt"
+   ],
+   "ok": false,
+   "http": "",
+   "items": 0,
+   "kept": 0,
+   "reason": "https://news.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://www.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://ol.mingpao.com/ldy/main.php → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/htm/News/20261214/index.htm → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/robots.txt → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容"
+  },
+  {
+   "id": "reuters_text",
+   "name": "Reuters（純文字嘗試）",
+   "method": "一般 HTTP 請求（網頁／sitemap）",
+   "urls": [
+    "https://www.reuters.com/",
+    "https://www.reuters.com/world/",
+    "https://www.reuters.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+   ],
+   "ok": false,
+   "http": "",
+   "items": 0,
+   "kept": 0,
+   "reason": "https://www.reuters.com/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/world/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/arc/outboundfeeds/news-sitemap/?outputType=xml → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；另外 https://www.reuters.com/robots.txt 寫明未經 Reuters 事先書面同意，禁止以自動方式收集 reuters.com 內容，而且 User-agent: * 係 Disallow: /"
+  },
+  {
+   "id": "ap_text",
+   "name": "AP（純文字嘗試）",
+   "method": "一般 HTTP 請求（網頁／sitemap）",
+   "urls": [
+    "https://apnews.com/",
+    "https://apnews.com/world-news",
+    "https://apnews.com/hub/world-news",
+    "https://apnews.com/news-sitemap-content.xml"
+   ],
+   "ok": false,
+   "http": "",
+   "items": 0,
+   "kept": 0,
+   "reason": "https://apnews.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/hub/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/news-sitemap-content.xml → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容"
+  }
+ ]
+}

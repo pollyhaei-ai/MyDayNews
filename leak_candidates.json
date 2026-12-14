@@ -1,0 +1,206 @@
+{
+ "scanned_at": "2026-12-14T15:00:23+08:00",
+ "timezone": "Asia/Taipei",
+ "rss_fetched_at": "2026-12-14T14:56:55+08:00",
+ "window_hours": 36,
+ "keywords": [
+  "資料外洩",
+  "資料外泄",
+  "資料泄露",
+  "資料泄漏",
+  "數據外洩",
+  "數據外泄",
+  "數據泄露",
+  "個人資料外",
+  "私隱外洩",
+  "資料被盜",
+  "資料被竊",
+  "資料被竊取",
+  "資料遭",
+  "資料洩露",
+  "資料保安事故",
+  "私隱事故",
+  "資料事故",
+  "未經授權存取",
+  "未經授權查閱",
+  "未經授權取得",
+  "未經授權訪問",
+  "未授權存取",
+  "黑客入侵",
+  "駭客入侵",
+  "遭黑客",
+  "遭駭客",
+  "勒索軟件",
+  "暗網",
+  "私隱專員",
+  "私隱公署",
+  "個人資料私隱",
+  "data breach",
+  "data leak",
+  "leaked data",
+  "customer data",
+  "personal data",
+  "personal information",
+  "dark web",
+  "hacked",
+  "cyberattack",
+  "cyber-attack",
+  "cyber attack",
+  "ransomware",
+  "privacy watchdog",
+  "unauthorised access",
+  "unauthorized access",
+  "stolen customer"
+ ],
+ "candidate_count": 9,
+ "candidates": [
+  {
+   "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
+   "link": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+   "source": "The Guardian（World）",
+   "published": "2026-12-14T12:29:59+08:00",
+   "summary": "Supermarket online shopping remains down after breach a week ago as Origin subsidiary 1Bill takes systems offline while investigating cybersecurity incident Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit in less than a week after a major c",
+   "keywords": [
+    "customer data",
+    "cyber-attack",
+    "stolen customer"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+   "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate",
+   "source": "Al Jazeera",
+   "published": "2026-12-14T11:41:08+08:00",
+   "summary": "Opposition says Australia is 'under cyber siege' as data of millions exposed in tsunami of hacks.",
+   "keywords": [
+    "cyberattack"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "孖士打料AI成網絡襲擊幕後推手 黑客暗網賣資料「賺住先」 勒索苦主暫不多",
+   "link": "https://www.stheadline.com/realtime-finance/3647750/孖士打料AI成網絡襲擊幕後推手-黑客暗網賣資料賺住先-勒索苦主暫不多",
+   "source": "星島頭條",
+   "published": "2026-12-14T10:27:04+08:00",
+   "summary": "本港近期由網絡襲擊引致個人資料外洩的案件大增，孖士打律師行合夥人梁樂鋒估計，此主要由人工智能（AI）應用推動，惟目前案件主要是偷竊資料，部分將資料於暗網售賣，「賺住先」；惟後續向「苦主」勒索的情況暫時不多，他估計有機會是黑客直接透過AI進行勒索的技術尚未成熟所致。 他解釋，勒索技術是指在網絡攻擊者攻入系統後，植入並執行勒索軟件，將受害者系統和數據加密。現時留意到越來越多的攻擊在入侵系統後，利用AI",
+   "keywords": [
+    "資料外洩",
+    "個人資料外",
+    "勒索軟件",
+    "暗網"
+   ],
+   "hong_kong_related": true,
+   "status": "一般評論／趨勢，非個別事件",
+   "matched_records": [],
+   "note": "講資料外洩趨勢或工具風險，冇指明個別香港機構，一般唔需要加入專題庫。"
+  },
+  {
+   "title": "Australia's Woolworths says it took US$117 million sales hit since cyberattack",
+   "link": "https://www.channelnewsasia.com/world/australia-woolworths-cyberattack-sales-hit-6713981",
+   "source": "CNA（World）",
+   "published": "2026-12-14T09:52:00+08:00",
+   "summary": "Woolworths reported a A$180 million sales hit following cyberattacks that allowed hackers to access 14 million customer records.",
+   "keywords": [
+    "cyberattack"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "英媒：Muse疑越權讀取Signal加密訊息、吐出他人銀行資料 惹私隱外洩憂慮",
+   "link": "https://www.stheadline.com/realtime-world/3647736/英媒Muse疑越權讀取Signal加密訊息吐出他人銀行資料-惹私隱外洩憂慮",
+   "source": "星島頭條",
+   "published": "2026-12-14T09:15:16+08:00",
+   "summary": "美國科技巨擘Meta旗下人工智能（AI）代理工具「Muse」於上周四（10日）正式在香港及台灣推出，標榜可連結電郵、行事曆及社交平台代為處理日常事務。然而，路透社早前一項調查報道揭露，Muse在測試期間曾出現懷疑越權讀取通訊軟件Signal加密訊息，甚至吐出疑似他人銀行資料的異常情況，引起外界對個人資料外洩及私隱安全的高度關注。香港個人資料私隱專員公署亦提醒，代理式AI的私隱風險較一般聊天機械人更",
+   "keywords": [
+    "資料外洩",
+    "個人資料外",
+    "私隱外洩",
+    "私隱專員",
+    "個人資料私隱"
+   ],
+   "hong_kong_related": true,
+   "status": "一般評論／趨勢，非個別事件",
+   "matched_records": [],
+   "note": "講資料外洩趨勢或工具風險，冇指明個別香港機構，一般唔需要加入專題庫。"
+  },
+  {
+   "title": "Data of Zurich Insurance customers in Hong Kong allegedly offered for US$600 on dark web",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-14T09:05:38+08:00",
+   "summary": "The personal data of Zurich Insurance customers in Hong Kong, covering at least nine data types, have been put up for sale for US$600 on the dark web, a cybersecurity expert has found, amid a surge in AI-powered automated attacks in the city. The case followed other similar sales on the dark web inv",
+   "keywords": [
+    "personal data",
+    "dark web"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-hkicpa",
+     "organization": "香港會計師公會",
+     "date": "2026-12-05"
+    },
+    {
+     "id": "2026-11-zurich-hk",
+     "organization": "蘇黎世保險（香港）（蘇黎世人壽保險（香港）有限公司、Zurich Insurance Company Limited、Zurich Assurance Ltd）",
+     "date": "2026-11-19"
+    }
+   ],
+   "note": "提及已收錄機構：蘇黎世保險、香港會計師公會；專題庫已記錄到 2026-12-14 的報道，呢篇唔遲過該日期。"
+  },
+  {
+   "title": "01觀點｜黑客圍城不勝防 資料外洩何時了？",
+   "link": "https://www.hk01.com/01觀點/60417017/01觀點-黑客圍城不勝防-資料外洩何時了",
+   "source": "香港01",
+   "published": "2026-12-14T08:00:02+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "How many victims? Most Hong Kong firms that report data breaches won’t tell",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3377851/how-many-victims-most-hong-kong-firms-report-data-breaches-wont-tell",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-13T12:00:15+08:00",
+   "summary": "About 70 per cent of organisations that disclosed data breaches in Hong Kong this year did not say how many people were affected, with many also not mentioning what information was compromised, the South China Morning Post has found. The findings prompted cybersecurity specialists to warn that incom",
+   "keywords": [
+    "data breach"
+   ],
+   "hong_kong_related": true,
+   "status": "一般評論／趨勢，非個別事件",
+   "matched_records": [],
+   "note": "講資料外洩趨勢或工具風險，冇指明個別香港機構，一般唔需要加入專題庫。"
+  },
+  {
+   "title": "資料外泄｜孫東：600企業已申AI保安掃描 政府系統現仍安全可控",
+   "link": "https://www.hk01.com/社會新聞/60421303/資料外泄-孫東-600企業已申ai保安掃描-政府系統現仍安全可控",
+   "source": "香港01",
+   "published": "2026-12-13T11:15:21+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外泄"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  }
+ ],
+ "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"
+}
