@@ -352,6 +352,8 @@ def build_page():
     embedded = json.dumps(db, ensure_ascii=False).replace("</", "<\\/")
     head = f'共 {len(db["records"])} 宗　｜　整理日期：{db.get("compiled_date","")}　｜　生成時間：{db.get("generated_at","").replace("T"," ")[:16]}（Asia/Taipei）'
     page = TEMPLATE.replace("__EMBEDDED__", embedded).replace("__STATIC__", static_cards(db)).replace("__HEADINFO__", H.escape(head))
+    from page_ui import apply_ui  # 返回頂部箭嘴＋淺色／深色切換
+    page = apply_ui(page)
     with open(PAGE, "w", encoding="utf-8") as f:
         f.write(page)
     with open(PAGE_LEGACY, "w", encoding="utf-8") as f:

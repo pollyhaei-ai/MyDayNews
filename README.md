@@ -94,3 +94,36 @@ python3 scan_leak_candidates.py --no-fetch   # 3. 篩選外洩候選（唔加 --
     # 只有核實到新外洩事件或舊事件新進展，先追加 leaks_db.json，再：
     # python3 build_leaks_db.py --page-only   # 產出 leaks.html
     bash publish.sh
+
+## 每日入口 daily_update.sh（2026-12-14 新增）
+
+每日朝早 9:00 同夜晚 9:00（Asia/Taipei）用同一個指令：
+
+    cd /workspace/news-nav
+    bash daily_update.sh
+
+一次過完成：
+
+1. `python3 fetch_rss.py`：抓 RSS。
+2. `python3 fetch_text_sources.py`：抓東方日報／東網、香港01 純文字來源。
+3. 檢查抓取結果：資料必須係今次抓取，最近 40 小時香港同國際可用條目各最少 8 條；唔合格就還原上一次嘅資料同網頁，唔更新、唔推送，並以非 0 結束。東方日報或香港01 冇近期條目只會警告，唔會停止。
+4. `python3 build_daily_news.py --auto`：一律自動精選，生成 `index.html`（同步 `daily_news.html`、`daily_news_日期.html`）。檢查兩個板塊各 8 至 10 條，同埋首頁有跳去 `leaks.html` 嘅按鈕。
+5. `python3 scan_leak_candidates.py --no-fetch`：篩外洩候選。候選屬「可能新事件」或「已收錄機構，可能有新進展」會列做「待核實」；其餘（非香港、一般評論、已收錄未見新進展）唔理。腳本唔會自動寫 `leaks_db.json`。
+6. `bash publish.sh`：`git add .`、有改動先 `git commit -m "update news"`、`git push`（唔會 force push）。
+
+選項：
+
+- `bash daily_update.sh --no-publish`：做晒 1 至 5，但唔 commit、唔 push。
+- `bash daily_update.sh --slot morning` 或 `--slot evening`：手動標明時段。預設 15:00 前當朝早，之後當夜晚。時段只寫入記錄，兩個時段做嘅嘢一樣：每次都重新抓取，並用當時最新新聞自動重新精選。
+
+精選方式：
+
+- `daily_selection.json` 係 2026-12-14 嘅人手精選。每日入口用 `--auto`，所以唔會用佢；換日之後同夜晚再跑都唔會停留喺舊精選。
+- 直接執行 `python3 build_daily_news.py`（唔加 `--auto`）時，如果 `daily_selection.json` 日期係當日，仍然會用人手精選；日期唔係當日就自動精選。
+- 自動精選按報道媒體數目同新鮮程度評分，同一單新聞跨媒體、跨中英文合併，同一主題（例如 G20）有上限。
+
+外洩專題庫：
+
+- 有「待核實」候選時，要人手（或整理新聞嘅助手）核實。確認係新事件或舊事件新進展，先追加落 `leaks_db.json`，再 `python3 build_leaks_db.py --page-only` 更新 `leaks.html`，之後推送。冇新消息就唔改專題庫。
+
+記錄：每次執行寫入 `logs/daily_update_YYYYMMDD_HHMM.log`，最新一次另存 `logs/daily_update_latest.txt`。`logs/` 唔入 repo。

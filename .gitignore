@@ -7,3 +7,4 @@ text_probe/
 *.pat
 .env
 .git-credentials
+logs/

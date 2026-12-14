@@ -6,7 +6,7 @@ build_daily_news.py — 讀取 rss_items.json，合併同一單新聞（跨媒�
 一句背景只取自 RSS 摘要（或標題），唔會自行補充內容。
 用法：python3 build_daily_news.py [--date YYYY-MM-DD]
 """
-import json, os, re, html, argparse
+import json, os, re, html, argparse, sys
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlsplit
 
@@ -317,6 +317,7 @@ def score(cluster_members, now):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=None, help="頁面日期 YYYY-MM-DD（預設今日）")
+    ap.add_argument("--auto", action="store_true", help="唔理 daily_selection.json，一律用自動精選（每日入口 daily_update.sh 會用）")
     args = ap.parse_args()
     data = json.load(open(os.path.join(BASE, "rss_items.json"), encoding="utf-8"))
     status = json.load(open(os.path.join(BASE, "rss_status.json"), encoding="utf-8"))
@@ -636,7 +637,7 @@ def build_page(page_date=None):
     sel_path = os.path.join(BASE, "daily_selection.json")
     hk = intl = None
     mode = "自動"
-    if os.path.exists(sel_path):
+    if os.path.exists(sel_path) and "--auto" not in sys.argv:
         sel = json.load(open(sel_path, encoding="utf-8"))
         if sel.get("date") == page_date:
             hk = apply_selection(cands, sel, "hk")
@@ -652,6 +653,8 @@ def build_page(page_date=None):
     if text_fetched:
         text_fetched = datetime.fromisoformat(text_fetched).strftime("%Y-%m-%d %H:%M")
     out = render_html(page_date, cand["generated_at"], hk, intl, cand["rss_sources"], fetched)
+    from page_ui import apply_ui  # 返回頂部箭嘴＋淺色／深色切換
+    out = apply_ui(out)
     # 主頁：index.html（GitHub Pages 一開網址就睇到）
     path = os.path.join(BASE, "index.html")
     with open(path, "w", encoding="utf-8") as f:
