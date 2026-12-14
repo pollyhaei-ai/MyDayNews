@@ -7,9 +7,9 @@
 | 檔案 | 用途 |
 |---|---|
 | `fetch_rss.py` | 抓香港及國際媒體 RSS，輸出 `rss_items.json`（標題、摘要、原文連結、時間）同 `rss_status.json`（每個來源成功／失敗同原因）；原始 XML 存 `rss_raw/` |
-| `build_daily_news.py` | 將 RSS 條目按同一單新聞合併，分「香港焦點」「國際大事」，生成 `daily_candidates.json`、`daily_news.html` 同 `daily_news_日期.html` |
+| `build_daily_news.py` | 將 RSS 條目按同一單新聞合併，分「香港焦點」「國際大事」，生成 `daily_candidates.json`、主頁 `index.html`（頂部有按鈕跳去 `leaks.html`）、同步副本 `daily_news.html` 同 `daily_news_日期.html` |
 | `daily_selection.json` | 當日人手精選（可選）。`match` 用 RSS 原標題片段搵群組，`merge` 合併未自動併埋嘅同一單新聞，`title` 只可以用 RSS 出現過嘅原標題。日期唔係當日就自動改用自動精選 |
-| `build_leaks_db.py` | 由 `/workspace/hk-data-breaches/incidents.json`（已核實清單）建立 `leaks_db.json` 同 `leaks_tracker.html`。`--page-only` 只用現有 `leaks_db.json` 重新生成網頁（追加新資料後用呢個） |
+| `build_leaks_db.py` | 由 `/workspace/hk-data-breaches/incidents.json`（已核實清單）建立 `leaks_db.json` 同 `leaks.html`（舊檔名 `leaks_tracker.html` 同步保留，返回連結指向 `index.html`）。`--page-only` 只用現有 `leaks_db.json` 重新生成網頁（追加新資料後用呢個） |
 | `scan_leak_candidates.py` | 每日用關鍵字從 RSS 篩選資料外洩相關新聞，輸出 `leak_candidates.json`。**唔會改 leaks_db.json** |
 | `leaks_db.json` | 香港個人資料外洩專題庫（結構化） |
 | `leaks_tracker.html` | 專題庫網頁：按時間倒序（最新在上）、按機構分類、按機構類別；可搜尋機構、摘要、資料類型；可按類別、機構、年份篩選 |
@@ -28,7 +28,7 @@ python3 scan_leak_candidates.py --no-fetch   # 3. 篩選外洩候選（唔加 --
 1. `scan_leak_candidates.py` 只負責搵候選，寫入 `leak_candidates.json`，**永遠唔會自動改寫專題庫已核實內容**。
 2. 冇候選時，腳本會明確輸出：`無新外洩候選，專題庫不改`。
 3. 有候選時，要人手（或由整理新聞嘅助手）逐條核實：
-   - 係**新事件**，或者**舊事件有新進展**（例如人數上調、暗網出售、公署調查結果、機構回應）→ 先核實來源，再將新資料**追加（Append）**落 `leaks_db.json`：新事件加新紀錄；舊事件新進展加入該紀錄嘅 `updates` 同 `links`，唔刪改原本已核實內容。之後執行 `python3 build_leaks_db.py --page-only` 更新 `leaks_tracker.html`。
+   - 係**新事件**，或者**舊事件有新進展**（例如人數上調、暗網出售、公署調查結果、機構回應）→ 先核實來源，再將新資料**追加（Append）**落 `leaks_db.json`：新事件加新紀錄；舊事件新進展加入該紀錄嘅 `updates` 同 `links`，唔刪改原本已核實內容。之後執行 `python3 build_leaks_db.py --page-only` 更新 `leaks.html`。
    - 候選只係已收錄事件、冇新進展，或者係一般評論、非香港事件 → 唔改專題庫。
 4. 冇新消息就唔需要改動專題庫。
 5. 未經核實嘅 RSS 標題唔可以直接寫入 `leaks_db.json`。
@@ -75,3 +75,22 @@ python3 scan_leak_candidates.py --no-fetch   # 3. 篩選外洩候選（唔加 --
     python3 fetch_text_sources.py
     python3 build_daily_news.py
     python3 scan_leak_candidates.py --no-fetch
+
+## GitHub 發佈（2026-12-14 新增）
+
+- Repo：https://github.com/pollyhaei-ai/MyDayNews ，分支 `main`。每日新聞主頁係 `index.html`，外洩專題庫係 `leaks.html`。
+- 每日流程最後一步：`bash publish.sh`。佢會執行 `git add .`；有改動先 `git commit -m "update news"`（冇改動唔會造空 commit）；遠端如有新 commit 會先合併（唔會 force push）；之後 `git push`。
+- Token 唔存喺 repo：由環境變數 `GITHUB_TOKEN`，或者 repo 以外嘅 `/home/box/.config/mydaynews/github_token`（權限 600）讀取，經 `/home/box/.config/mydaynews/askpass.sh`（GIT_ASKPASS）臨時傳畀 git。remote URL 唔含 token。
+- `publish.sh` 提交前會檢查檔案有冇疑似 GitHub token，有就停止。
+- `.gitignore` 排除 `__pycache__/`、`*.bak`、`text_probe/` 同任何 token 檔。
+
+完整每日流程：
+
+    cd /workspace/news-nav
+    python3 fetch_rss.py
+    python3 fetch_text_sources.py
+    python3 build_daily_news.py            # 產出 index.html
+    python3 scan_leak_candidates.py --no-fetch
+    # 只有核實到新外洩事件或舊事件新進展，先追加 leaks_db.json，再：
+    # python3 build_leaks_db.py --page-only   # 產出 leaks.html
+    bash publish.sh
