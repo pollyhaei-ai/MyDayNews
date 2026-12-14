@@ -18,6 +18,7 @@ header h1{padding-right:110px}
 #backTop:hover{filter:brightness(1.15)}
 #backTop:focus-visible,.theme-toggle:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#backTop{transition:none}}
+.topbtns a{margin-bottom:6px}
 @media (max-width:520px){#backTop{right:12px;bottom:14px;width:44px;height:44px;line-height:44px}.theme-toggle{top:10px;right:10px;padding:5px 10px;font-size:13px}}
 /* ---- 深色主題 ---- */
 html[data-theme="dark"]{color-scheme:dark}
@@ -43,6 +44,8 @@ html[data-theme="dark"] a{color:#8cb4ff}
 html[data-theme="dark"] nav a,html[data-theme="dark"] header a{color:#fff}
 html[data-theme="dark"] .btn-leaks{background:#e0a400;color:#1a1a1a}
 html[data-theme="dark"] .btn-leaks:hover{background:#f0b820}
+html[data-theme="dark"] .btn-archive{background:#dbe4f0;color:#16283f}
+html[data-theme="dark"] .btn-archive:hover{background:#eef3fa}
 /* 外洩專題庫 */
 html[data-theme="dark"] .controls input[type=search],html[data-theme="dark"] .controls select,html[data-theme="dark"] .controls button{background:#12161c;color:#e4e7eb;border-color:#3a4554}
 html[data-theme="dark"] .controls button.active{background:#8d3d52;color:#fff;border-color:#8d3d52}

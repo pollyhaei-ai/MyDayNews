@@ -2,7 +2,7 @@
 # daily_update.sh — 每日新聞網頁入口（朝早 9:00 同夜晚 9:00 Asia/Taipei 各跑一次）
 #
 # 用法：
-#   bash daily_update.sh                 # 抓新聞 → 生成 index.html → 篩外洩 → 推送 GitHub
+#   bash daily_update.sh                 # 抓新聞 → 生成 index.html → 存檔 → 篩外洩 → 推送 GitHub
 #   bash daily_update.sh --no-publish    # 同上，但唔 commit、唔 push（只更新本地檔案）
 #   bash daily_update.sh --slot morning|evening   # 手動標明時段（預設：15:00 前當朝早，之後當夜晚；只影響記錄）
 #
@@ -13,6 +13,8 @@
 # - 抓取失敗或新聞太少時，還原上一次嘅資料同網頁，唔會用空白／殘缺頁面覆蓋，亦唔推送。
 # - 外洩：只篩候選。需要核實嘅候選（可能新事件／可能新進展）會列出，並記喺 logs/daily_update_latest.txt。
 #   未經核實唔會寫入 leaks_db.json；冇新消息就唔改專題庫。
+# - 往日新聞存檔：生成 index.html 後，archive_news.py 將當日 index.html 備份到 archive/YYYY-MM-DD.html，
+#   刪除超過 14 日嘅舊存檔，並重新生成 archive.html 目錄頁。存檔失敗都會還原，唔推送。
 # - 最後交畀 publish.sh：git add .、有改動先 git commit -m "update news"、git push（唔會 force push）。
 set -uo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
@@ -41,7 +43,7 @@ exec > >(tee "$LOG") 2>&1
 echo "===== 每日更新開始 $NOW（Asia/Taipei）　時段：$SLOT_ZH ====="
 
 DATA_FILES=(rss_items.json rss_status.json text_items.json text_status.json rss_raw text_raw)
-PAGE_FILES=(index.html daily_news.html "daily_news_$(date '+%Y-%m-%d').html" daily_candidates.json leak_candidates.json)
+PAGE_FILES=(index.html daily_news.html "daily_news_$(date '+%Y-%m-%d').html" daily_candidates.json leak_candidates.json archive.html archive)
 BK="$(mktemp -d /tmp/mydaynews-backup.XXXXXX)"
 for f in "${DATA_FILES[@]}" "${PAGE_FILES[@]}"; do [ -e "$f" ] && cp -a "$f" "$BK/"; done
 HAD_DATED="no"; [ -e "daily_news_$(date '+%Y-%m-%d').html" ] && HAD_DATED="yes"
@@ -114,6 +116,13 @@ for n in $COUNTS; do
   if [ "$n" -lt 8 ] || [ "$n" -gt 10 ]; then fail_stop "板塊條數唔喺 8 至 10 之間：$COUNTS"; fi
 done
 grep -q 'href="leaks.html"' index.html || fail_stop "index.html 冇跳去 leaks.html 嘅按鈕"
+grep -q 'href="archive.html"' index.html || fail_stop "index.html 冇『往日新聞存檔』按鈕"
+
+echo "--- 3b. 往日新聞存檔（archive/$(date '+%Y-%m-%d').html、archive.html）"
+python3 archive_news.py || fail_stop "archive_news.py 執行失敗"
+[ -s "archive/$(date '+%Y-%m-%d').html" ] || fail_stop "冇生成今日存檔 archive/$(date '+%Y-%m-%d').html"
+[ -s archive.html ] || fail_stop "冇生成 archive.html"
+grep -q "archive/$(date '+%Y-%m-%d').html" archive.html || fail_stop "archive.html 冇列出今日存檔"
 
 echo "--- 4. 篩選外洩相關新聞"
 python3 scan_leak_candidates.py --no-fetch || fail_stop "scan_leak_candidates.py 執行失敗"

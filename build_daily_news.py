@@ -579,6 +579,8 @@ nav{{margin-top:10px}}
 .topbtns{{margin:12px 0 4px!important}}
 .btn-leaks{{display:inline-block;background:#ffb703;color:#1f2328;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25)}}
 .btn-leaks:hover{{background:#ffc933}}
+.btn-archive{{display:inline-block;background:#fff;color:#1f3a5f;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25);margin-left:8px}}
+.btn-archive:hover{{background:#e8eef6}}
 nav a{{color:#fff;margin-right:14px;text-decoration:underline}}
 main{{max-width:980px;margin:0 auto;padding:16px}}
 section{{background:#fff;border-radius:10px;padding:14px 18px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}}
@@ -607,7 +609,7 @@ footer{{max-width:980px;margin:0 auto;padding:8px 16px 30px;color:#666;font-size
   <h1>每日新聞導航</h1>
   <p>日期：{e(page_date)}　｜　整理時間：{e(gen)}（Asia/Taipei）　｜　RSS 抓取時間：{e(fet)}（Asia/Taipei）{("　｜　純文字來源抓取時間：" + e(text_fetched) + "（Asia/Taipei）") if text_fetched else ""}</p>
   <p>標題、一句背景同連結取自各媒體 RSS，以及東方日報／東網、香港01 嘅公開新聞 sitemap 同列表頁（純文字抓取）；同一單新聞已合併，並列唔同媒體原文連結。</p>
-  <p class="topbtns"><a class="btn-leaks" href="leaks.html">🔒 香港個人資料外洩專題庫 →</a></p>
+  <p class="topbtns"><a class="btn-leaks" href="leaks.html">🔒 香港個人資料外洩專題庫 →</a> <a class="btn-archive" href="archive.html">🗂️ 往日新聞存檔 →</a></p>
   <nav><a href="#hk">香港焦點</a><a href="#intl">國際大事</a><a href="leaks.html">個人資料外洩專題庫</a><a href="#src">來源狀態</a></nav>
 </header>
 <main>

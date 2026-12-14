@@ -127,3 +127,13 @@ python3 scan_leak_candidates.py --no-fetch   # 3. 篩選外洩候選（唔加 --
 - 有「待核實」候選時，要人手（或整理新聞嘅助手）核實。確認係新事件或舊事件新進展，先追加落 `leaks_db.json`，再 `python3 build_leaks_db.py --page-only` 更新 `leaks.html`，之後推送。冇新消息就唔改專題庫。
 
 記錄：每次執行寫入 `logs/daily_update_YYYYMMDD_HHMM.log`，最新一次另存 `logs/daily_update_latest.txt`。`logs/` 唔入 repo。
+
+## 往日新聞存檔（2026-12-14 新增）
+
+- 首頁 `index.html` 頂部有『🗂️ 往日新聞存檔 →』按鈕，連去 `archive.html`。按鈕由 `build_daily_news.py` 生成，所以每日重新生成都保留。
+- `daily_update.sh` 生成並檢查好 `index.html` 之後（步驟 3b），會執行 `python3 archive_news.py`：
+  1. 將當日最新 `index.html` 完整備份到 `archive/YYYY-MM-DD.html`（日期用 Asia/Taipei 當日；同一日夜晚再跑會用夜晚版本覆蓋）。存檔頁入面嘅相對連結（`leaks.html`、`archive.html`）會改成 `../` 開頭，喺 `archive/` 子目錄都指得啱。只會由 `index.html` 做備份，唔會將存檔頁再備份。
+  2. 刪除 `archive/` 入面日期早過「今日 − 13 日」嘅 `YYYY-MM-DD.html`（即只保留最近 14 日，包括今日）。只刪符合 `YYYY-MM-DD.html` 格式嘅檔案。
+  3. 生成 `archive.html` 目錄頁：列出最近 14 日存檔，新到舊，有「← 返回今日新聞」連結，並沿用 `page_ui.py` 嘅淺色／深色切換同返回頂部箭嘴。
+- 存檔失敗或之後步驟失敗時，`archive/` 同 `archive.html` 會跟其他網頁一齊還原，唔會推送半成品。
+- 可以單獨執行：`python3 archive_news.py`（或 `--date YYYY-MM-DD`）。
