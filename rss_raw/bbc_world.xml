@@ -9,17 +9,25 @@
             <link>https://www.bbc.co.uk/news/world</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 13:17:48 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 01:04:57 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/world/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
         <item>
+            <title><![CDATA[Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now']]></title>
+            <description><![CDATA[Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwe9kepe14mdo#0</guid>
+            <pubDate>Tue, 15 Dec 2026 00:57:29 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[China earthquake kills 61 as rescuers search for survivors in freezing weather]]></title>
             <description><![CDATA[Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6p9d30727jro#0</guid>
-            <pubDate>Mon, 14 Dec 2026 09:43:56 GMT</pubDate>
+            <pubDate>Mon, 14 Dec 2026 15:03:43 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg"/>
         </item>
         <item>
@@ -27,16 +35,24 @@
             <description><![CDATA[It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack. ]]></description>
             <link>https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm930evq1nv1o#0</guid>
-            <pubDate>Mon, 14 Dec 2026 11:03:53 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c46c/live/7ddf72e0-f7a0-11f1-a11e-7d1d67700488.jpg"/>
+            <pubDate>Mon, 14 Dec 2026 16:03:02 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Burnham says he will call out Putin if he joins G20 via video]]></title>
-            <description><![CDATA[The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmwy0zje01glo#0</guid>
-            <pubDate>Mon, 14 Dec 2026 09:15:49 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbb5/live/9b315030-f7a9-11f1-8195-9b194497d3ab.jpg"/>
+            <title><![CDATA[In the absence of answers, rumours swirl over deadly Serbian explosion]]></title>
+            <description><![CDATA[Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm702ly4n49eo#0</guid>
+            <pubDate>Mon, 14 Dec 2026 17:55:28 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7631/live/0a9ed310-f7dd-11f1-a177-cdd300155b36.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Russia confirms Christmas and New Year ceasefires in Ukraine]]></title>
+            <description><![CDATA[If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o#0</guid>
+            <pubDate>Mon, 14 Dec 2026 16:23:19 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg"/>
         </item>
         <item>
             <title><![CDATA[Race to find survivors as dozens feared trapped in India coal mine]]></title>
@@ -47,35 +63,59 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1336/live/6afb3cb0-f78f-11f1-9763-ff4dc6fa8c92.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Billionaire Warren Buffett leaves millions for longtime employees]]></title>
+            <description><![CDATA[The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo#0</guid>
+            <pubDate>Mon, 14 Dec 2026 23:27:58 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Nigeria is world's second-deadliest conflict nation after Ukraine - report]]></title>
             <description><![CDATA[Violence has also raised concerns ahead of the January 2027 presidential election.]]></description>
             <link>https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#0</guid>
-            <pubDate>Mon, 14 Dec 2026 10:00:36 GMT</pubDate>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#1</guid>
+            <pubDate>Mon, 14 Dec 2026 18:06:30 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af96/live/8e5b8e10-f782-11f1-8d39-35e8c7b540ed.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Six soldiers killed and nine injured in drone attacks in Colombia, army says]]></title>
-            <description><![CDATA[Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.]]></description>
+            <title><![CDATA[Satellite images reveal scale of Serbia blast damage]]></title>
+            <description><![CDATA[More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows. ]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cw8084m18ry3o#1</guid>
+            <pubDate>Mon, 14 Dec 2026 18:07:22 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3254/live/c05f9d70-f7e1-11f1-a11e-7d1d67700488.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Teenager pleads not guilty to murder of chef in New York subway attack]]></title>
+            <description><![CDATA[Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15,  will face charges in family court.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o#1</guid>
+            <pubDate>Mon, 14 Dec 2026 22:25:15 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Japanese choose 'storm' as nation's word of the year]]></title>
+            <description><![CDATA["Arashi" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw7823kyn30xo#1</guid>
+            <pubDate>Mon, 14 Dec 2026 17:17:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25dc/live/dcdbf260-f7d6-11f1-81eb-0b0948ae7bf8.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[At least 13 killed in armed attack in Colombia, president says]]></title>
+            <description><![CDATA[No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do#0</guid>
-            <pubDate>Mon, 14 Dec 2026 12:38:03 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/449a/live/ddb3bbf0-f7ae-11f1-8195-9b194497d3ab.jpg"/>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do#1</guid>
+            <pubDate>Mon, 14 Dec 2026 18:16:02 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a0/live/f7707480-f7cb-11f1-a177-cdd300155b36.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns]]></title>
-            <description><![CDATA[Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is "very clear" Putin wants to avoid a war with Nato.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo#1</guid>
-            <pubDate>Mon, 14 Dec 2026 12:36:25 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5a7/live/8c261930-f7be-11f1-8195-9b194497d3ab.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[King Mohammed welcomes first Israeli prime minister with Moroccan roots]]></title>
-            <description><![CDATA[Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.]]></description>
+            <title><![CDATA[Morocco appoints first ambassador to Israel after Eisenkot becomes PM]]></title>
+            <description><![CDATA[King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c820q7g14q55o#1</guid>
-            <pubDate>Mon, 14 Dec 2026 10:55:44 GMT</pubDate>
+            <pubDate>Mon, 14 Dec 2026 22:17:46 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg"/>
         </item>
         <item>
@@ -95,6 +135,15 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8dae/live/eba34030-f78d-11f1-9763-ff4dc6fa8c92.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Some UK defence capabilities will soon be at lowest point, military chief warns]]></title>
+            <description><![CDATA[Air Chief Marshall Sir Richard Knighton said there would be "gaps" as old equipment was retired and replacements were not ready to be deployed.
+]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo#1</guid>
+            <pubDate>Mon, 14 Dec 2026 19:37:42 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81c/live/ecbb4c00-f7f2-11f1-a177-cdd300155b36.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Serbia explosion death toll rises to 14 as thousands still displaced]]></title>
             <description><![CDATA[The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -103,28 +152,20 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Somalia's national airline takes off again after 35 years on the ground]]></title>
-            <description><![CDATA[Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq39gmrkx92do#1</guid>
-            <pubDate>Mon, 14 Dec 2026 05:18:43 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5cc/live/7b4faba0-f771-11f1-808f-110ab1dd92db.jpg"/>
+            <title><![CDATA[Diplomacy and Trump branding collide at G20 summit]]></title>
+            <description><![CDATA[The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c9143dddyrlno#2</guid>
+            <pubDate>Mon, 14 Dec 2026 21:38:18 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Israel's new foreign minister says suffering of Gazans is 'human tragedy']]></title>
-            <description><![CDATA[In his first major speech, Yair Lapid says the plight of Palestinians in the Strip "contributed nothing to Israel's security".]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6p9d3n7981ro#1</guid>
-            <pubDate>Sun, 13 Dec 2026 18:45:13 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Journey drummer Deen Castronovo dies aged 62]]></title>
-            <description><![CDATA[Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo#1</guid>
-            <pubDate>Sun, 13 Dec 2026 20:10:42 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e707/live/dd516b60-f724-11f1-8809-836296c609cb.jpg"/>
+            <title><![CDATA[Thousands dress up as Santa for annual Mexico City race]]></title>
+            <description><![CDATA[Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c5gm3rke4ywro#2</guid>
+            <pubDate>Mon, 14 Dec 2026 19:31:20 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac13/live/60bc1ad0-f7f3-11f1-a11e-7d1d67700488.jpg"/>
         </item>
         <item>
             <title><![CDATA[Scores killed as earthquake strikes mountainous Chinese region]]></title>
@@ -151,12 +192,28 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f93/live/0ff27de0-f75f-11f1-8195-9b194497d3ab.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Volunteers give mattresses and food to those displaced by Serbian blast]]></title>
-            <description><![CDATA[Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.]]></description>
-            <link>https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo#2</guid>
-            <pubDate>Sun, 13 Dec 2026 00:02:27 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ab8/live/3b3c6b00-f683-11f1-8d30-ad70e5403788.jpg"/>
+            <title><![CDATA[A schoolboy killed a girl, then was declared insane. Her mum is suing for answers]]></title>
+            <description><![CDATA[Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cme3dn9gezvwo#3</guid>
+            <pubDate>Mon, 14 Dec 2026 23:08:01 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b0/live/3645bc60-e89f-11f1-88cb-d14f0511e6fd.png"/>
+        </item>
+        <item>
+            <title><![CDATA[How India became the world's 'protest capital']]></title>
+            <description><![CDATA[India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c90k6mnyd54yo#3</guid>
+            <pubDate>Tue, 15 Dec 2026 00:31:52 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c258/live/b5c11ad0-f703-11f1-8356-f92457f632dc.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Will the Nvidia scandal help rival chip makers?]]></title>
+            <description><![CDATA[With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cr8682j969d2o#3</guid>
+            <pubDate>Tue, 15 Dec 2026 00:03:13 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg"/>
         </item>
         <item>
             <title><![CDATA[A year on from Bondi shooting, a divided Australia looks for hope]]></title>
@@ -167,36 +224,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b255/live/2ffc3a50-f78b-11f1-a177-cdd300155b36.jpg"/>
         </item>
         <item>
-            <title><![CDATA[In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record ]]></title>
+            <title><![CDATA[In pictures: Lagos holds pet carnival in bid for Guinness World Record ]]></title>
             <description><![CDATA[Organisers attempted to break the record for the largest gathering of pets in Africa.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqlykmdj3w28o#3</guid>
-            <pubDate>Mon, 14 Dec 2026 11:12:55 GMT</pubDate>
+            <pubDate>Mon, 14 Dec 2026 14:56:59 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6507/live/dfa52650-f79b-11f1-b408-ad166cb0a6eb.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Has Zambia's president gone from democratic darling to 'ruthless autocrat'?]]></title>
-            <description><![CDATA[Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/crz9dln5z720o#3</guid>
-            <pubDate>Mon, 14 Dec 2026 00:28:12 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Should India's bank customers be worried about their money?]]></title>
-            <description><![CDATA[Global attacks are fuelling customer fears, even as lenders strengthen safeguards.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6lym1534vj5o#3</guid>
-            <pubDate>Sun, 13 Dec 2026 23:34:11 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The hunt for missing flight MH370 is back on - but will finding it solve the mystery?]]></title>
-            <description><![CDATA[The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6x29kex5ly4o#3</guid>
-            <pubDate>Sun, 13 Dec 2026 00:27:57 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg"/>
         </item>
     </channel>
 </rss>

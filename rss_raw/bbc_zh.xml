@@ -9,11 +9,19 @@
             <link>https://www.bbc.com/zhongwen/trad</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 13:17:49 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 01:05:00 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[英國廣播公司 版權所有 ]]></copyright>
         <language><![CDATA[zh-hant]]></language>
         <ttl>15</ttl>
+        <item>
+            <title><![CDATA[少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道]]></title>
+            <description><![CDATA[女兒在校園遇害後，黃麗萍如今向涉案男生及其父母、校方人員和馬來西亞政府提出民事訴訟。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad#0</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:51 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png"/>
+        </item>
         <item>
             <title><![CDATA[習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？]]></title>
             <description><![CDATA[習近平抵美出席G20，特朗普未親自接機。白宮提前降低會晤期待，專家分析接待規格及中美關係難有突破的原因。]]></description>
@@ -39,20 +47,28 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg"/>
         </item>
         <item>
-            <title><![CDATA[G20峰會：特朗普如何將邁阿密變成全球政治中心]]></title>
-            <description><![CDATA[特朗普（川普）重返白宮後，持續把邁阿密變成世界政治中心：G20將在他的私人度假村舉行，但利益衝突爭議再起。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad#0</guid>
-            <pubDate>Mon, 14 Dec 2026 04:34:53 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a54b/live/4c3783d0-f5ad-11f1-a91f-914b36730f79.jpg"/>
+            <title><![CDATA[「開口談錢不丟臉」：如何分攤聖誕大餐費用，又不傷感情]]></title>
+            <description><![CDATA[分攤費用雖能減輕經濟負擔，但請賓客共同分攤可能會讓人感到有些尷尬。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/c5gm3rnjkv7no/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c5gm3rnjkv7no/trad#0</guid>
+            <pubDate>Tue, 15 Dec 2026 00:52:12 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg"/>
         </item>
         <item>
             <title><![CDATA[遭丈夫下藥、陌生人性侵，英國女子：「這種事可能發生在任何人身上」]]></title>
             <description><![CDATA[在接受 BBC《新聞之夜》（Newsnight）節目獨家專訪時，喬安妮表示，她原本以為自己長達20年的婚姻一直很「快樂」。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/c8x2rzp9k1kwo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c8x2rzp9k1kwo/trad#0</guid>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c8x2rzp9k1kwo/trad#1</guid>
             <pubDate>Mon, 14 Dec 2026 06:22:41 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a61f/live/f17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[G20峰會：特朗普如何將邁阿密變成全球政治中心]]></title>
+            <description><![CDATA[特朗普（川普）重返白宮後，持續把邁阿密變成世界政治中心：G20將在他的私人度假村舉行，但利益衝突爭議再起。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad#1</guid>
+            <pubDate>Mon, 14 Dec 2026 04:34:53 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a54b/live/4c3783d0-f5ad-11f1-a91f-914b36730f79.jpg"/>
         </item>
         <item>
             <title><![CDATA[白金漢宮曾就安德魯銀行家與朝鮮聯繫發警告 香港商人牽涉其中]]></title>
@@ -103,28 +119,20 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg"/>
         </item>
         <item>
-            <title><![CDATA[中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代]]></title>
-            <description><![CDATA[中國車的全球化，看似在重複四十多年前日本車的劇本，但面對的已是另一個時代。12月9日，美國眾議院通過法案，擬禁止中國汽車在美國進口、銷售甚至生產，禁令至少持續至2042年。一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad#1</guid>
-            <pubDate>Sun, 13 Dec 2026 05:02:29 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/06a1/live/d4de3760-f5fd-11f1-9cb5-3146922d28f1.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[失蹤馬航MH370搜尋重啟，但找到它就能解開謎團嗎？]]></title>
-            <description><![CDATA[馬航的客機於2014年失蹤，12月6日重啟搜尋行動。即便今天能夠找到殘骸，它能告訴我們當時究竟發生了什麼事嗎？]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cjvg2770xrxro/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cjvg2770xrxro/trad#1</guid>
-            <pubDate>Mon, 14 Dec 2026 02:46:11 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局]]></title>
             <description><![CDATA[在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，加上經濟增長放緩，城鎮青年失業率升至近19%。BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生，並調查央國企招聘陷阱的幕後操盤人。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/trad?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/trad#2</guid>
             <pubDate>Thu, 10 Dec 2026 15:02:01 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/637a/live/f9cfaa30-f4aa-11f1-a11e-7d1d67700488.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[G20邁亞密峰會登場 習特今年四度碰面 貝安德首亮相]]></title>
+            <description><![CDATA[中國國家主席習近平與美國總統特朗普（Donald Trump）在G20邁亞密峰會上實現今年第四度碰面。與此同時，英國首相貝安德（Andy Burnham）也首次亮相G20會議。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/c6grev7jgpdko/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c6grev7jgpdko/trad#2</guid>
+            <pubDate>Mon, 14 Dec 2026 18:17:17 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c23b/live/87c15b80-f7ea-11f1-a177-cdd300155b36.jpg"/>
         </item>
         <item>
             <title><![CDATA[中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」]]></title>
@@ -149,14 +157,6 @@
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/trad#2</guid>
             <pubDate>Wed, 09 Dec 2026 11:44:27 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/117d/live/3d158fb0-f381-11f1-a094-5fdc692f3e33.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[朝鮮統治家族不為人知的秘密]]></title>
-            <description><![CDATA[韓國情報部門相信，朝鮮領導人金正恩已選定13歲女兒金主愛作為接班人。但金氏家族數十年來經歷過謀殺、背叛和權力鬥爭。有朝鮮專家認為，除了金主愛，還有其他人可能成為下一任領導人的人選。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cm5y19lv475ko/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cm5y19lv475ko/trad#2</guid>
-            <pubDate>Tue, 08 Dec 2026 06:58:32 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f486/live/90e5e4d0-f2d4-11f1-a094-5fdc692f3e33.jpg"/>
         </item>
         <item>
             <title><![CDATA[為何兩名被控謀殺梁傑財的紐約青少年，命運可能截然不同？]]></title>
@@ -279,6 +279,14 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg"/>
         </item>
         <item>
+            <title><![CDATA[BBC記者嘗試在10週內將生理年齡降低10歲，身體發生了什麼變化？]]></title>
+            <description><![CDATA[跟隨BBC健康記者克洛伊·海沃德（Chloe Hayward）十週的生活，看她能否設法應對老化過程。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/c50md3xp88m8o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c50md3xp88m8o/trad#6</guid>
+            <pubDate>Tue, 15 Dec 2026 00:51:55 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[你常吃的解酒食品可能讓宿醉更糟糕 不妨試試這四種替代品]]></title>
             <description><![CDATA[國際科學家團體「酒精宿醉研究小組」成員安德魯·斯科利博士就一夜豪飲後的早晨應該吃甚麼提供建議。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad?at_medium=RSS&amp;at_campaign=rss</link>
@@ -301,14 +309,6 @@
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c8r4g7642v1no/trad#6</guid>
             <pubDate>Thu, 10 Dec 2026 10:09:52 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b782/live/c2204310-ecc6-11f1-99a1-253766e7ad8b.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[美國 NASA 新太空望遠鏡首批圖像曝光]]></title>
-            <description><![CDATA[來看NASA超強大的南希·格雷斯·羅曼太空望遠鏡拍攝的首批宇宙影像。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad#6</guid>
-            <pubDate>Wed, 09 Dec 2026 00:20:18 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png"/>
         </item>
         <item>
             <title><![CDATA[AI告訴BBC如何製造並引爆炸彈]]></title>

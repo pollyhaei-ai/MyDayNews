@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<script id="theme-boot">
+/* 喺畫面繪製前先套用上次揀嘅主題，避免閃白 */
+(function(){var t="light";try{var s=localStorage.getItem("mydaynews-theme");if(s==="dark"||s==="light"){t=s;}}catch(e){}document.documentElement.setAttribute("data-theme",t);})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日新聞導航 2026-12-15</title>
+<style>
+body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;margin:0;background:#f5f6f8;color:#1f2328;line-height:1.55}
+header{background:#1f3a5f;color:#fff;padding:20px 16px}
+header h1{margin:0 0 6px;font-size:24px}
+header p{margin:2px 0;font-size:14px;opacity:.9}
+nav{margin-top:10px}
+.topbtns{margin:12px 0 4px!important}
+.btn-leaks{display:inline-block;background:#ffb703;color:#1f2328;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.btn-leaks:hover{background:#ffc933}
+.btn-archive{display:inline-block;background:#fff;color:#1f3a5f;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25);margin-left:8px}
+.btn-archive:hover{background:#e8eef6}
+nav a{color:#fff;margin-right:14px;text-decoration:underline}
+main{max-width:980px;margin:0 auto;padding:16px}
+section{background:#fff;border-radius:10px;padding:14px 18px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h2{font-size:20px;margin:4px 0 12px;border-left:5px solid #1f3a5f;padding-left:10px}
+.badge{font-size:13px;background:#e8eef6;color:#1f3a5f;border-radius:10px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+ol.list{list-style:none;padding:0;margin:0}
+.item{display:flex;gap:12px;padding:12px 0;border-top:1px solid #eee}
+.num{flex:0 0 28px;height:28px;border-radius:50%;background:#1f3a5f;color:#fff;text-align:center;line-height:28px;font-size:14px}
+h3{margin:0 0 4px;font-size:17px}
+h3 a{color:#0b3d91;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.bg{margin:2px 0 6px;color:#444;font-size:15px}
+.links{font-size:13px;color:#666}
+.links a{display:inline-block;margin:2px 6px 2px 0;padding:1px 8px;border:1px solid #c9d4e5;border-radius:12px;color:#1f3a5f;text-decoration:none;background:#f7f9fc}
+.links a:hover{background:#e8eef6}
+.cnt{margin-left:4px;color:#888}
+.warn{color:#a15c00}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{border-bottom:1px solid #eee;padding:5px 6px;text-align:left}
+.ok{color:#1a7f37} .fail{color:#b42318}
+footer{max-width:980px;margin:0 auto;padding:8px 16px 30px;color:#666;font-size:13px}
+
+/* ===== 共用介面：主題切換＋返回頂部（page_ui.py） ===== */
+html{scroll-behavior:smooth}
+header{position:relative}
+.theme-toggle{position:absolute;top:14px;right:14px;z-index:6;cursor:pointer;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:6px 14px;font-size:14px;font-family:inherit;line-height:1.3}
+.theme-toggle:hover{background:rgba(255,255,255,.3)}
+header h1{padding-right:110px}
+#backTop{position:fixed;right:18px;bottom:22px;z-index:50;width:48px;height:48px;border-radius:50%;border:none;cursor:pointer;background:#1f3a5f;color:#fff;font-size:24px;line-height:48px;text-align:center;padding:0;box-shadow:0 3px 10px rgba(0,0,0,.3);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s}
+#backTop.show{opacity:1;visibility:visible;transform:none}
+#backTop:hover{filter:brightness(1.15)}
+#backTop:focus-visible,.theme-toggle:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#backTop{transition:none}}
+.topbtns a{margin-bottom:6px}
+@media (max-width:520px){#backTop{right:12px;bottom:14px;width:44px;height:44px;line-height:44px}.theme-toggle{top:10px;right:10px;padding:5px 10px;font-size:13px}}
+/* ---- 深色主題 ---- */
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] body{background:#12151a;color:#e4e7eb}
+html[data-theme="dark"] header{background:#16283f}
+html[data-theme="dark"] section,html[data-theme="dark"] .card,html[data-theme="dark"] .controls{background:#1c2129;box-shadow:0 1px 3px rgba(0,0,0,.5)}
+html[data-theme="dark"] h2{border-left-color:#6ea8fe}
+html[data-theme="dark"] .badge{background:#243247;color:#bcd4ff}
+html[data-theme="dark"] .num{background:#2f5590}
+html[data-theme="dark"] .item{border-top-color:#2c333d}
+html[data-theme="dark"] h3 a{color:#8cb4ff}
+html[data-theme="dark"] .bg{color:#c3c8cf}
+html[data-theme="dark"] .links{color:#aab1ba}
+html[data-theme="dark"] .links a{border-color:#3a4554;color:#bcd4ff;background:#232b36}
+html[data-theme="dark"] .links a:hover{background:#2c3848}
+html[data-theme="dark"] .cnt{color:#9aa3ad}
+html[data-theme="dark"] .warn{color:#f0b35a}
+html[data-theme="dark"] td,html[data-theme="dark"] th{border-bottom-color:#2c333d}
+html[data-theme="dark"] .ok{color:#56d364}
+html[data-theme="dark"] .fail{color:#ff7b72}
+html[data-theme="dark"] footer{color:#aab1ba}
+html[data-theme="dark"] a{color:#8cb4ff}
+html[data-theme="dark"] nav a,html[data-theme="dark"] header a{color:#fff}
+html[data-theme="dark"] .btn-leaks{background:#e0a400;color:#1a1a1a}
+html[data-theme="dark"] .btn-leaks:hover{background:#f0b820}
+html[data-theme="dark"] .btn-archive{background:#dbe4f0;color:#16283f}
+html[data-theme="dark"] .btn-archive:hover{background:#eef3fa}
+/* 外洩專題庫 */
+html[data-theme="dark"] .controls input[type=search],html[data-theme="dark"] .controls select,html[data-theme="dark"] .controls button{background:#12161c;color:#e4e7eb;border-color:#3a4554}
+html[data-theme="dark"] .controls button.active{background:#8d3d52;color:#fff;border-color:#8d3d52}
+html[data-theme="dark"] #stat{color:#b8bec6}
+html[data-theme="dark"] .meta,html[data-theme="dark"] .group .gcount,html[data-theme="dark"] details{color:#aab1ba}
+html[data-theme="dark"] .tag{background:#2a313b;color:#d5dae0}
+html[data-theme="dark"] .tag.type{background:#3a2730;color:#f0b8c6}
+html[data-theme="dark"] .tag.sus{background:#3d3118;color:#f0c36d;border-color:#7a6230}
+html[data-theme="dark"] .group>h2{border-left-color:#d98aa0}
+html[data-theme="dark"] .empty{color:#aab1ba}
+html[data-theme="dark"] mark{background:#8a6d00;color:#fff}
+html[data-theme="dark"] #backTop{background:#3b6cb5}
+</style>
+</head>
+<body>
+<header>
+<button type="button" id="themeToggle" class="theme-toggle" aria-pressed="false" title="切換深色／淺色">🌙 深色</button>
+  <h1>每日新聞導航</h1>
+  <p>日期：2026-12-15　｜　整理時間：2026-12-15 09:05（Asia/Taipei）　｜　RSS 抓取時間：2026-12-15 09:04（Asia/Taipei）　｜　純文字來源抓取時間：2026-12-15 09:05（Asia/Taipei）</p>
+  <p>標題、一句背景同連結取自各媒體 RSS，以及東方日報／東網、香港01 嘅公開新聞 sitemap 同列表頁（純文字抓取）；同一單新聞已合併，並列唔同媒體原文連結。</p>
+  <p class="topbtns"><a class="btn-leaks" href="leaks.html">🔒 香港個人資料外洩專題庫 →</a> <a class="btn-archive" href="archive.html">🗂️ 往日新聞存檔 →</a></p>
+  <nav><a href="#hk">香港焦點</a><a href="#intl">國際大事</a><a href="leaks.html">個人資料外洩專題庫</a><a href="#src">來源狀態</a></nav>
+</header>
+<main>
+<section id="hk">
+  <h2>香港焦點<span class="badge">10 條</span></h2>
+  
+  <ol class="list">
+<li class="item">
+  <div class="num">1</div>
+  <div class="body">
+    <h3><a href="https://www.stheadline.com/society/3648002/深水埗運動場男子猝死康文署長陳詠雯認責不會推卸外判商-若公僕疏忽會嚴肅處理" target="_blank" rel="noopener">深水埗運動場男子猝死︱康文署長陳詠雯認責：不會推卸外判商 若公僕疏忽會嚴肅處理</a></h3>
+    <p class="bg">45歲男子歐陽兆濠倒斃深水埗運動場廁格內，3日後始被發現。康文署署長陳詠雯今晚（14日）出席活動時再被問及事件，她再次向死者家屬致以深切慰問，強調署方對場地管理責無旁貸，承諾承擔責任。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.scmp.com/news/hong-kong/article/3378055/cleaner-not-solely-blame-toilet-death-hong-kong-unionist-and-lawmaker-say" target="_blank" rel="noopener" title="Cleaner not solely to blame in toilet death, Hong Kong unionist and lawmaker say">SCMP 南華早報</a><a href="https://www.stheadline.com/society/3648002/深水埗運動場男子猝死康文署長陳詠雯認責不會推卸外判商-若公僕疏忽會嚴肅處理" target="_blank" rel="noopener" title="深水埗運動場男子猝死︱康文署長陳詠雯認責：不會推卸外判商 若公僕疏忽會嚴肅處理">星島頭條</a><a href="https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214094853101-1214_00822_001.html" target="_blank" rel="noopener" title="男子倒斃運動場廁格3日 議員指不可接受 促康文署檢視管理流程">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60421799/深水埗運動場猝死-康文署長陳詠雯開腔認責-不會將責任全推外判" target="_blank" rel="noopener" title="深水埗運動場猝死｜康文署長陳詠雯開腔認責 不會將責任全推外判">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881494-20261214.htm" target="_blank" rel="noopener" title="陳詠雯回應男子倒斃運動場廁格事件 稱康文署對場地管理責無旁貸">香港電台</a><a href="https://www.info.gov.hk/gia/general/202612/13/P2026121300757.htm" target="_blank" rel="noopener" title="康文署就深水埗運動場事件的回應">政府新聞公報（官方）</a><span class="cnt">6 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">2</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1881499-20261214.htm" target="_blank" rel="noopener">11個月大女嬰感染甲流併發急性壞死性腦病變 情況危殆</a></h3>
+    <p class="bg">一名11個月大的女嬰，感染甲型流感，情況危殆。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.stheadline.com/society/3647977/甲流11個月大女嬰併發急性壞死性腦病變-留醫PICU情況危殆" target="_blank" rel="noopener" title="甲流︱11個月大女嬰併發急性壞死性腦病變 留醫PICU情況危殆">星島頭條</a><a href="https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214210712610-1214_00822_001.html" target="_blank" rel="noopener" title="11個月大女嬰染甲流併發腦病變 留院PICU情況危殆">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60421812/流感-11個月大女嬰染甲流併發腦病變-情況危殆留醫picu" target="_blank" rel="noopener" title="流感｜11個月大女嬰染甲流併發腦病變 情況危殆留醫PICU">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881499-20261214.htm" target="_blank" rel="noopener" title="11個月大女嬰感染甲流併發急性壞死性腦病變 情況危殆">香港電台</a><span class="cnt">4 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">3</div>
+  <div class="body">
+    <h3><a href="https://www.stheadline.com/breaking-news/3648090/警聯同入境處打擊黑工及掃黃-油尖區內拘34人-年齡最小僅17歲" target="_blank" rel="noopener">警聯同入境處打擊黑工及掃黃 油尖區內拘34人 年齡最小僅17歲</a></h3>
+    <p class="bg">油尖警區聯同入境事務處人員昨日（14日）在區內展開代號「冠軍」（CHAMPION）的打擊非法勞工及掃黃行動，突擊搜查區內多個地點，共拘捕34人。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.stheadline.com/breaking-news/3648090/警聯同入境處打擊黑工及掃黃-油尖區內拘34人-年齡最小僅17歲" target="_blank" rel="noopener" title="警聯同入境處打擊黑工及掃黃 油尖區內拘34人 年齡最小僅17歲">星島頭條</a><a href="https://hk.on.cc/hk/bkn/cnt/news/20261215/bkn-20261215020025353-1215_00822_001.html" target="_blank" rel="noopener" title="跨部門油尖區反黑工及掃黃 共拘34男女">東方日報／東網</a><a href="https://www.hk01.com/突發/60421837/警聯入境處油尖區掃黃反黑工-拘34男女-最細17歲" target="_blank" rel="noopener" title="警聯入境處油尖區掃黃反黑工 拘34男女 最細17歲">香港01</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">4</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1881523-20261215.htm" target="_blank" rel="noopener">馬會網絡連接較早時出現短暫問題 足智彩服務已恢復正常</a></h3>
+    <p class="bg">馬會確認，網絡連接較早時出現短暫問題，導致足智彩服務暫停，現時已經恢復正常。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261215/bkn-20261215002313920-1215_00822_001.html" target="_blank" rel="noopener" title="足智彩投注一度「死機」 馬會：網絡連接曾出現短暫問題">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60421832/足智彩投注一度-死機-馬會-網絡連接曾出現短暫問題" target="_blank" rel="noopener" title="足智彩投注一度「死機」 馬會：網絡連接曾出現短暫問題">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881523-20261215.htm" target="_blank" rel="noopener" title="馬會網絡連接較早時出現短暫問題 足智彩服務已恢復正常">香港電台</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">5</div>
+  <div class="body">
+    <h3><a href="https://www.stheadline.com/breaking-news/3647962/葵涌工廈爆炸工程師商用電磁爐功率極大-故障會釋放巨大爆炸威力-促機電署徹查" target="_blank" rel="noopener">葵涌工廈爆炸｜工程師：商用電磁爐功率極大 故障會釋放巨大爆炸威力 促機電署徹查</a></h3>
+    <p class="bg">葵涌新豐中心8樓一間食品製作工場今日（14日）發生爆炸，導致3名女子受傷，其中2人身體多處燒傷，昏迷送院。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.stheadline.com/breaking-news/3647962/葵涌工廈爆炸工程師商用電磁爐功率極大-故障會釋放巨大爆炸威力-促機電署徹查" target="_blank" rel="noopener" title="葵涌工廈爆炸｜工程師：商用電磁爐功率極大 故障會釋放巨大爆炸威力 促機電署徹查">星島頭條</a><a href="https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214184806150-1214_00822_001.html" target="_blank" rel="noopener" title="葵涌工廈爆炸商用電磁爐功率大 積聚粉塵油煙爆炸威力巨大">東方日報／東網</a><a href="https://www.hk01.com/突發/60421787/葵涌爆炸-工程師-商用爐具功率大-如積聚粉塵油煙爆炸威力倍增" target="_blank" rel="noopener" title="葵涌爆炸｜工程師：商用爐具功率大 如積聚粉塵油煙爆炸威力倍增">香港01</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">6</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214120935809-1214_00822_001.html" target="_blank" rel="noopener">首11個月訪港旅客破5000萬人次 超去年全年 內地客佔3900萬</a></h3>
+    <p class="bg">Hong Kong has recorded more than 50 million visitor arrivals in the first 11 months of this year, a 12 per…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377962/hong-kong-records-over-50-million-arrivals-first-11-months-topping-2025-total" target="_blank" rel="noopener" title="Hong Kong records more than 50m arrivals in first 11 months, topping 2025 total">SCMP 南華早報</a><a href="https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214120935809-1214_00822_001.html" target="_blank" rel="noopener" title="首11個月訪港旅客破5000萬人次 超去年全年 內地客佔3900萬">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60421562/旅發局-今年首11個月訪港旅客突破5000萬人次-超越去年全年數字" target="_blank" rel="noopener" title="旅發局：今年首11個月訪港旅客突破5000萬人次 超越去年全年數字">香港01</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">7</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214103239931-1214_00822_001.html" target="_blank" rel="noopener">科大校長葉玉如獲續任5年 新任期至2032年10月</a></h3>
+    <p class="bg">The Hong Kong University of Science and Technology (HKUST) has reappointed neuroscientist Nancy Ip Yuk-yu as…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.scmp.com/news/hong-kong/education/article/3377952/hkust-reappoints-nancy-ip-president-second-5-year-term" target="_blank" rel="noopener" title="HKUST reappoints Nancy Ip as president for second 5-year term">SCMP 南華早報</a><a href="https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214103239931-1214_00822_001.html" target="_blank" rel="noopener" title="科大校長葉玉如獲續任5年 新任期至2032年10月">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60421517/葉玉如獲續任為香港科技大學校長-任期五年-至2032年10月18日" target="_blank" rel="noopener" title="葉玉如獲續任為香港科技大學校長 任期五年 至2032年10月18日">香港01</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">8</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/社會新聞/60421483/長沙灣道地盤工傷-周思傑指現場環境堪憂-疑死者無間斷工作過勞" target="_blank" rel="noopener">長沙灣道地盤工傷｜周思傑指現場環境堪憂 疑死者無間斷工作過勞</a></h3>
+    <p class="bg">警方正調查昨日（十二月十四日）在長沙灣發生的致命交通意外，意外中一名男子死亡。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214033506633-1214_00822_001.html" target="_blank" rel="noopener" title="遺屬曝年中無休被拖糧 工傷冇賠償">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60421483/長沙灣道地盤工傷-周思傑指現場環境堪憂-疑死者無間斷工作過勞" target="_blank" rel="noopener" title="長沙灣道地盤工傷｜周思傑指現場環境堪憂 疑死者無間斷工作過勞">香港01</a><a href="https://www.info.gov.hk/gia/general/202612/15/P2026121500162.htm" target="_blank" rel="noopener" title="長沙灣致命交通意外">政府新聞公報（官方）</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">9</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1881519-20261215.htm" target="_blank" rel="noopener">俄羅斯宣布本月24日起先後停火三次 至明年1月8日</a></h3>
+    <p class="bg">俄羅斯國防部宣布，從12月24日至明年1月8日，在特別軍事行動的整條交火線上，停火3次，每次2天。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bastillepost.com/hongkong/article/17395519-%e4%bf%84%e7%be%85%e6%96%af%e5%ae%a3%e5%b8%8312%e6%9c%8824%e6%97%a5%e8%b5%b7%e5%88%86%e4%b8%89%e6%ac%a1%e5%81%9c%e7%81%ab-%e8%87%b32027%e5%b9%b41%e6%9c%888%e6%97%a5%e6%af%8f%e6%ac%a1%e5%85%a9%e5%a4%a9" target="_blank" rel="noopener" title="俄羅斯宣布12月24日起分三次停火 至2027年1月8日每次兩天">巴士的報</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881519-20261215.htm" target="_blank" rel="noopener" title="俄羅斯宣布本月24日起先後停火三次 至明年1月8日">香港電台</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">10</div>
+  <div class="body">
+    <h3><a href="https://www.stheadline.com/breaking-news/3648110/大埔道奪命車禍保時捷20歲男乘客困車廂燒死-同齡司機涉危駕被捕" target="_blank" rel="noopener">大埔道奪命車禍｜保時捷20歲男乘客困車廂燒死 同齡司機涉危駕被捕</a></h3>
+    <p class="bg">大埔道周一（14日）晚上10時許發生致命車禍，一輛保時捷沿大埔道南行，當駛至九龍水塘附近時越過對面線，與一輛行駛中的工程車相撞。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.stheadline.com/breaking-news/3648110/大埔道奪命車禍保時捷20歲男乘客困車廂燒死-同齡司機涉危駕被捕" target="_blank" rel="noopener" title="大埔道奪命車禍｜保時捷20歲男乘客困車廂燒死 同齡司機涉危駕被捕">星島頭條</a><a href="https://www.hk01.com/突發/60421857/大埔公路致命車禍-保時捷20歲乘客喪命-同齡司機涉危險駕駛被捕" target="_blank" rel="noopener" title="大埔公路致命車禍︱保時捷20歲乘客喪命 同齡司機涉危險駕駛被捕">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+  </ol>
+</section>
+<section id="intl">
+  <h2>國際大事<span class="badge">10 條</span></h2>
+  
+  <ol class="list">
+<li class="item">
+  <div class="num">1</div>
+  <div class="body">
+    <h3><a href="https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad" target="_blank" rel="noopener">中國甘肅地震致61人死亡 應急人員在嚴寒下搜救</a></h3>
+    <p class="bg">中國西北部甘肅省發生5.8級地震，另有上百人受傷。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.co.uk/news/articles/c6p9d30727jro" target="_blank" rel="noopener" title="China earthquake kills 61 as rescuers search for survivors in freezing weather">BBC</a><a href="https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad" target="_blank" rel="noopener" title="中國甘肅地震致61人死亡 應急人員在嚴寒下搜救">BBC 中文</a><a href="https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores" target="_blank" rel="noopener" title="Earthquake in northwestern China kills scores">France 24</a><a href="https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html" target="_blank" rel="noopener" title="Earthquake in Northwest China Kills at Least 62">New York Times</a><a href="https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures" target="_blank" rel="noopener" title="China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures">The Guardian</a><a href="https://www.stheadline.com/realtime-china/3648108/甘肅會寧58級地震副總理劉國中代替張國清赴災區" target="_blank" rel="noopener" title="甘肅會寧5.8級地震︱副總理劉國中代替張國清赴災區">星島頭條</a><a href="https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214091107864-1214_00822_001.html" target="_blank" rel="noopener" title="甘肅地震引發道路塌方滑坡 中央調撥逾1.4萬件救災物資">東方日報／東網</a><a href="https://www.hk01.com/即時中國/60421808/甘肅5-8級地震致62人遇難-搜救基本結束-未來恐有4至5級餘震" target="_blank" rel="noopener" title="甘肅5.8級地震致62人遇難 搜救基本結束 未來恐有4至5級餘震">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881492-20261214.htm" target="_blank" rel="noopener" title="李家超對甘肅地震遇難同胞表示沉痛哀悼 祝願傷者早日康復">香港電台</a><span class="cnt">9 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">2</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1881473-20261214.htm" target="_blank" rel="noopener">Meta產品狀態網顯示已復常 報道指服務中斷或為企業帶來損失</a></h3>
+    <p class="bg">科企Meta的產品狀態網頁顯示，早前出現嚴重服務中斷的地區，現已恢復正常。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users" target="_blank" rel="noopener" title="Instagram, Facebook, WhatsApp restored after a widespread outage hit users">Al Jazeera</a><a href="https://www.channelnewsasia.com/world/meta-facebook-instagram-whatsapp-service-outage-6714266" target="_blank" rel="noopener" title="Meta&#x27;s Instagram, Facebook, WhatsApp recover after outage hits thousands of users">CNA</a><a href="https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html" target="_blank" rel="noopener" title="Microsoft Outage Affects Cloud Services, a Month After Major Disruption">New York Times</a><a href="https://www.scmp.com/news/hong-kong/society/article/3377964/global-meta-outage-hits-whatsapp-facebook-and-muse-disrupting-users-hong-kong" target="_blank" rel="noopener" title="Meta services restored after outage hits WhatsApp, Facebook users in Hong Kong">SCMP 南華早報</a><a href="https://hk.on.cc/hk/bkn/cnt/news/20261214/bkn-20261214121932267-1214_00822_001.html" target="_blank" rel="noopener" title="Meta旗下平台Fb、IG及WhatsApp等 一度集體故障">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60421589/meta大死機-專家稱毋須急做兩件事-籲市民企業不應依賴單一平台" target="_blank" rel="noopener" title="Meta大死機 專家稱毋須急做兩件事 籲市民企業不應依賴單一平台">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881473-20261214.htm" target="_blank" rel="noopener" title="Meta產品狀態網顯示已復常 報道指服務中斷或為企業帶來損失">香港電台</a><span class="cnt">7 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">3</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/即時國際/60421469/塞爾維亞軍工廠爆炸增至14死-關鍵國防設施提升安全措施" target="_blank" rel="noopener">塞爾維亞軍工廠爆炸增至14死 關鍵國防設施提升安全措施</a></h3>
+    <p class="bg">The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o" target="_blank" rel="noopener" title="Serbia explosion death toll rises to 14 as thousands still displaced">BBC</a><a href="https://www.channelnewsasia.com/world/serbia-blast-investigation-factory-killed-14-6715626" target="_blank" rel="noopener" title="Deliberate or accidental? Serbian officials probe devastating munitions factory blast">CNA</a><a href="https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions" target="_blank" rel="noopener" title="Serbia: Barić residents return to homes devastated by factory explosions">France 24</a><a href="https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html" target="_blank" rel="noopener" title="Death Toll Rises to 13 in Serbia Explosions">New York Times</a><a href="https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return" target="_blank" rel="noopener" title="Serbians return to devastated homes to collect belongings after deadly factory blasts">The Guardian</a><a href="https://news.un.org/feed/view/en/story/2026/12/1168995" target="_blank" rel="noopener" title="Serbia: UN official calls for investigation after deadly blast">UN News</a><a href="https://www.hk01.com/即時國際/60421469/塞爾維亞軍工廠爆炸增至14死-關鍵國防設施提升安全措施" target="_blank" rel="noopener" title="塞爾維亞軍工廠爆炸增至14死 關鍵國防設施提升安全措施">香港01</a><span class="cnt">7 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">4</div>
+  <div class="body">
+    <h3><a href="https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad" target="_blank" rel="noopener">白金漢宮曾就安德魯銀行家與朝鮮聯繫發警告 香港商人牽涉其中</a></h3>
+    <p class="bg">白金漢宮曾私下警告，安德魯信賴的理財人曾赴平壤討論金氏家族財富，引發王室尷尬疑慮。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad" target="_blank" rel="noopener" title="白金漢宮曾就安德魯銀行家與朝鮮聯繫發警告 香港商人牽涉其中">BBC 中文</a><a href="https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan" target="_blank" rel="noopener" title="North Korea to revise nuclear posture over threats from South Korea and Japan">France 24</a><a href="https://www.scmp.com/news/asia/east-asia/article/3378075/north-korea-blames-us-south-korea-japan-nuclear-posture-reset" target="_blank" rel="noopener" title="North Korea blames US, South Korea, Japan for nuclear posture reset">SCMP 南華早報</a><a href="https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime" target="_blank" rel="noopener" title="Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime">The Guardian</a><span class="cnt">4 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">5</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission" target="_blank" rel="noopener">What are the powers of Israel’s new October 7 commission?</a></h3>
+    <p class="bg">The inquiry announced by Prime Minister Gadi Eisenkot&#x27;s government is due to have a broad scope and consequences.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission" target="_blank" rel="noopener" title="What are the powers of Israel’s new October 7 commission?">Al Jazeera</a><a href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o" target="_blank" rel="noopener" title="Israel&#x27;s new cabinet approves inquiry into 7 October 2023 attack">BBC</a><a href="https://www.channelnewsasia.com/world/israel-hamas-attack-oct-7-inquiry-eisenkot-netanyahu-6715096" target="_blank" rel="noopener" title="New Israel government approves state inquiry into Oct 7 failures">CNA</a><a href="https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html" target="_blank" rel="noopener" title="Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before">New York Times</a><a href="https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks" target="_blank" rel="noopener" title="Israel’s new government approves inquiry into 7 October 2023 attacks">The Guardian</a><span class="cnt">5 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">6</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1881495-20261214.htm" target="_blank" rel="noopener">以色列新政府批准設委員會查哈馬斯突襲事件所暴露安全疏漏</a></h3>
+    <p class="bg">以色列新政府批准成立國家調查委員會，徹查2023年10月7日巴勒斯坦組織哈馬斯突襲以色列事件暴露的安全疏漏。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.stheadline.com/realtime-world/3648001/以色列新政府成立調查委員會-查2023年哈馬斯突襲事件責任誰屬" target="_blank" rel="noopener" title="以色列新政府成立調查委員會 查2023年哈馬斯突襲事件責任誰屬">星島頭條</a><a href="https://www.hk01.com/即時國際/60421827/以色列新政府批准設委員會-調查10-7哈馬斯突襲相關安全漏洞" target="_blank" rel="noopener" title="以色列新政府批准設委員會 調查10.7哈馬斯突襲相關安全漏洞">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881495-20261214.htm" target="_blank" rel="noopener" title="以色列新政府批准設委員會查哈馬斯突襲事件所暴露安全疏漏">香港電台</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">7</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/即時國際/60421851/澳洲邦迪海灘槍擊案一周年當地辦悼念儀式-最終調查報告18日出爐" target="_blank" rel="noopener">澳洲邦迪海灘槍擊案一周年當地辦悼念儀式 最終調查報告18日出爐</a></h3>
+    <p class="bg">The attack on 14 December 2025, which was Australia&#x27;s worst mass shooting in almost three decades, killed 15 people.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.co.uk/news/videos/cmq5vx3195lyo" target="_blank" rel="noopener" title="Bondi surf lifesavers reflect on first anniversary of shooting">BBC</a><a href="https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism" target="_blank" rel="noopener" title="Australia remembers Bondi attack, promises to curb antisemitism">SCMP 南華早報</a><a href="https://www.hk01.com/即時國際/60421851/澳洲邦迪海灘槍擊案一周年當地辦悼念儀式-最終調查報告18日出爐" target="_blank" rel="noopener" title="澳洲邦迪海灘槍擊案一周年當地辦悼念儀式 最終調查報告18日出爐">香港01</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">8</div>
+  <div class="body">
+    <h3><a href="https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador" target="_blank" rel="noopener">Morocco appoints first ambassador to Israel to deepen ties</a></h3>
+    <p class="bg">Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.co.uk/news/articles/c820q7g14q55o" target="_blank" rel="noopener" title="Morocco appoints first ambassador to Israel after Eisenkot becomes PM">BBC</a><a href="https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel" target="_blank" rel="noopener" title="🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel">France 24</a><a href="https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador" target="_blank" rel="noopener" title="Morocco appoints first ambassador to Israel to deepen ties">The Guardian</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">9</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1881530-20261215.htm" target="_blank" rel="noopener">梁傑財案17歲疑犯否認謀殺罪 法官駁回移交案件予家庭法院</a></h3>
+    <p class="bg">華裔廚師梁傑財在美國紐約遇襲身亡案，被控謀殺的17歲少年加迪斯特出庭應訊，他否認謀殺罪。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.stheadline.com/realtime-china/3648095/梁傑財案17歲疑犯否認謀殺等罪-檢方揭新細節在施襲中扮演核心角色" target="_blank" rel="noopener" title="梁傑財案｜17歲疑犯否認謀殺等罪 檢方揭新細節：在施襲中扮演核心角色">星島頭條</a><a href="https://www.hk01.com/即時國際/60421838/梁傑財案-17歲疑犯否認謀殺等罪-檢方曝新細節-他率先追打死者" target="_blank" rel="noopener" title="梁傑財案｜17歲疑犯否認謀殺等罪 檢方曝新細節：他率先追打死者">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881530-20261215.htm" target="_blank" rel="noopener" title="梁傑財案17歲疑犯否認謀殺罪 法官駁回移交案件予家庭法院">香港電台</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">10</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1881527-20261215.htm" target="_blank" rel="noopener">沙特利雅得傳出爆炸聲 費薩利亞塔附近冒煙 聯軍稱挫敗胡塞襲擊</a></h3>
+    <p class="bg">沙特阿拉伯首都利雅得，當地時間星期一下午傳出爆炸聲，目擊者表示，位於市中心的費薩利亞塔附近冒出濃煙，有警車、消防車和救護車駛往事發區域。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia" target="_blank" rel="noopener" title="How do the Houthis keep attacking Saudi Arabia?">Al Jazeera</a><a href="https://www.scmp.com/news/world/middle-east/article/3378066/saudi-led-coalition-thwarts-houthi-drone-attack-riyadh-tower" target="_blank" rel="noopener" title="Saudi-led coalition ‘thwarts Houthi drone attack on Riyadh tower’">SCMP 南華早報</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881527-20261215.htm" target="_blank" rel="noopener" title="沙特利雅得傳出爆炸聲 費薩利亞塔附近冒煙 聯軍稱挫敗胡塞襲擊">香港電台</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+  </ol>
+</section>
+<section id="src">
+  <h2>來源狀態（RSS ＋ 純文字）</h2>
+  <table><tr><th>來源</th><th>狀態</th><th>HTTP</th><th>條目</th><th>說明</th></tr>
+  <tr><td>香港電台（港聞）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>香港電台（國際）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>政府新聞網</td><td class="ok">成功</td><td>200</td><td>15</td><td></td></tr><tr><td>政府新聞公報</td><td class="ok">成功</td><td>200</td><td>100</td><td></td></tr><tr><td>南華早報 SCMP（Hong Kong）</td><td class="ok">成功</td><td>200</td><td>50</td><td></td></tr><tr><td>南華早報 SCMP（News）</td><td class="ok">成功</td><td>200</td><td>50</td><td></td></tr><tr><td>星島頭條</td><td class="ok">成功</td><td>200</td><td>100</td><td></td></tr><tr><td>巴士的報</td><td class="ok">成功</td><td>200</td><td>10</td><td></td></tr><tr><td>東方日報</td><td class="fail">失敗</td><td>200</td><td>20</td><td>RSS 已停止更新（最新條目 2020-07-11）</td></tr><tr><td>明報</td><td class="fail">失敗</td><td>403</td><td>0</td><td>HTTP 403；urllib 亦失敗（403）</td></tr><tr><td>香港01</td><td class="fail">失敗</td><td>404</td><td>0</td><td>HTTP 404；urllib 亦失敗（404）</td></tr><tr><td>BBC News（World）</td><td class="ok">成功</td><td>200</td><td>27</td><td></td></tr><tr><td>BBC 中文（繁體）</td><td class="ok">成功</td><td>200</td><td>38</td><td></td></tr><tr><td>The Guardian（World）</td><td class="ok">成功</td><td>200</td><td>45</td><td></td></tr><tr><td>Al Jazeera</td><td class="ok">成功</td><td>200</td><td>25</td><td></td></tr><tr><td>The New York Times（World）</td><td class="ok">成功</td><td>200</td><td>55</td><td></td></tr><tr><td>CNA（World）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>France 24</td><td class="ok">成功</td><td>200</td><td>24</td><td></td></tr><tr><td>UN News</td><td class="ok">成功</td><td>200</td><td>30</td><td></td></tr><tr><td>Reuters</td><td class="fail">失敗</td><td>404</td><td>0</td><td>HTTP 404；urllib 亦失敗（404）</td></tr><tr><td>AP</td><td class="fail">失敗</td><td>403</td><td>0</td><td>HTTP 403；urllib 亦失敗（403）</td></tr><tr><td>東方日報／東網（純文字：新聞 sitemap＋列表頁）</td><td class="ok">成功</td><td>200; 200; 200; 200</td><td>154</td><td>港聞 sitemap 106 條、國際 sitemap 65 條；列表頁補地區同摘要 16 條</td></tr><tr><td>香港01（純文字：新聞 sitemap＋首頁）</td><td class="ok">成功</td><td>200; 200</td><td>899</td><td>新聞 sitemap 899 條（只保留港聞／國際新聞版）；首頁內嵌摘要 18 條</td></tr><tr><td>明報（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://news.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://www.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://ol.mingpao.com/ldy/main.php → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/htm/News/20261214/index.htm → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/robots.txt → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容</td></tr><tr><td>Reuters（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://www.reuters.com/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/world/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/arc/outboundfeeds/news-sitemap/?outputType=xml → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；另外 https://www.reuters.com/robots.txt 寫明未經 Reuters 事先書面同意，禁止以自動方式收集 reuters.com 內容，而且 User-agent: * 係 Disallow: /</td></tr><tr><td>AP（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://apnews.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/hub/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/news-sitemap-content.xml → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容</td></tr>
+  </table>
+</section>
+</main>
+<footer>由 Python 腳本抓取 RSS 及公開網頁／新聞 sitemap 純文字並生成。背景句子摘自來源摘要，未經改寫內容；英文來源保留原文。</footer>
+<button type="button" id="backTop" aria-label="返回頂部" title="返回頂部">↑</button>
+<script id="ui-controls">
+(function(){
+  var KEY="mydaynews-theme";
+  var root=document.documentElement;
+  var btn=document.getElementById("themeToggle");
+  function cur(){return root.getAttribute("data-theme")==="dark"?"dark":"light";}
+  function label(){if(!btn)return;var d=cur()==="dark";btn.textContent=d?"☀️ 淺色":"🌙 深色";btn.setAttribute("aria-pressed",d?"true":"false");btn.title=d?"切換為淺色":"切換為深色";}
+  function setTheme(t,save){root.setAttribute("data-theme",t);if(save){try{localStorage.setItem(KEY,t);}catch(e){}}label();}
+  if(btn){btn.addEventListener("click",function(){setTheme(cur()==="dark"?"light":"dark",true);});}
+  window.addEventListener("storage",function(e){if(e.key===KEY&&(e.newValue==="dark"||e.newValue==="light")){setTheme(e.newValue,false);}});
+  label();
+  var top=document.getElementById("backTop");
+  function onScroll(){var y=window.pageYOffset||root.scrollTop||0;top.classList.toggle("show",y>300);}
+  top.addEventListener("click",function(){
+    var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    try{window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});}catch(e){window.scrollTo(0,0);}
+    var h=document.querySelector("header h1");if(h){h.setAttribute("tabindex","-1");try{h.focus({preventScroll:true});}catch(e){}}
+  });
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
