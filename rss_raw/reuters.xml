@@ -284,18 +284,18 @@
 a.cta_button{-moz-box-sizing:content-box !important;-webkit-box-sizing:content-box !important;box-sizing:content-box !important;vertical-align:middle}.hs-breadcrumb-menu{list-style-type:none;margin:0px 0px 0px 0px;padding:0px 0px 0px 0px}.hs-breadcrumb-menu-item{float:left;padding:10px 0px 10px 10px}.hs-breadcrumb-menu-divider:before{content:'›';padding-left:10px}.hs-featured-image-link{border:0}.hs-featured-image{float:right;margin:0 0 20px 20px;max-width:50%}@media (max-width: 568px){.hs-featured-image{float:none;margin:0;width:100%;max-width:100%}}.hs-screen-reader-text{clip:rect(1px, 1px, 1px, 1px);height:1px;overflow:hidden;position:absolute !important;width:1px}
 </style>
 
-<link class="hs-async-css" rel="preload" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/118481670706/1797007183451/template_bootstrap.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/118481670706/1797007183451/template_bootstrap.min.css"></noscript>
-<link class="hs-async-css" rel="preload" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/118481670729/1797007190026/template_sr-base.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/118481670729/1797007190026/template_sr-base.min.css"></noscript>
-<link class="hs-async-css" rel="preload" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/191351337853/1797007177388/template_slick.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/191351337853/1797007177388/template_slick.min.css"></noscript>
-<link class="hs-async-css" rel="preload" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/191351367231/1797007174986/template_slick-theme.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/191351367231/1797007174986/template_slick-theme.min.css"></noscript>
-<link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/217569671496/1797007179563/template_forms-aoda.min.css">
-<link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/214773931316/1797007179420/template_video-consent.min.css">
-<link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/223233115459/1797007182727/template_shared.min.css">
-<link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/181341344621/1797007173876/template_child.min.css">
+<link class="hs-async-css" rel="preload" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/118481670706/1797336474681/template_bootstrap.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/118481670706/1797336474681/template_bootstrap.min.css"></noscript>
+<link class="hs-async-css" rel="preload" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/118481670729/1797336479707/template_sr-base.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/118481670729/1797336479707/template_sr-base.min.css"></noscript>
+<link class="hs-async-css" rel="preload" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/191351337853/1797336477947/template_slick.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/191351337853/1797336477947/template_slick.min.css"></noscript>
+<link class="hs-async-css" rel="preload" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/191351367231/1797336480757/template_slick-theme.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/191351367231/1797336480757/template_slick-theme.min.css"></noscript>
+<link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/217569671496/1797336474498/template_forms-aoda.min.css">
+<link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/214773931316/1797336477237/template_video-consent.min.css">
+<link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/223233115459/1797336471769/template_shared.min.css">
+<link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/181341344621/1797336470431/template_child.min.css">
 <link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/module_assets/1/181803742842/1780325482677/module_RA_Nav_Dropdown_01.min.css">
 
 <style>
@@ -1161,8 +1161,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-    <link rel="preload" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/181803746710/1797007184789/template_custom-styles.min.css?v=1.0.1" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/181803746710/1797007184789/template_custom-styles.min.css?v=1.0.1"></noscript>		
+    <link rel="preload" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/181803746710/1797336471892/template_custom-styles.min.css?v=1.0.1" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/181803746710/1797336471892/template_custom-styles.min.css?v=1.0.1"></noscript>		
 		
 		
 		
@@ -3072,14 +3072,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   
 
   
-<script src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/118481670717/1797007178408/template_jquery.min.js" crossorigin="anonymous"></script>
+<script src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/118481670717/1797336478448/template_jquery.min.js" crossorigin="anonymous"></script>
 
 <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.min.js" integrity="sha384-+YQ4JLhjyBLPDQt//I+STsc9iw4uQqACwlvpslubQzn4u2UU2UFM80nGisd026JF" crossorigin="anonymous"></script>
 
 <!-- HubSpot performance collection script -->
 <script defer src="/hs/hsstatic/content-cwv-embed/static-1.1293/embed.js"></script>
-<script src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/181331297673/1797007182048/template_child.min.js"></script>
-<script defer src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/217565124408/1797007173863/template_forms-aoda.min.js"></script>
+<script src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/181331297673/1797336472841/template_child.min.js"></script>
+<script defer src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/217565124408/1797336470963/template_forms-aoda.min.js"></script>
 <script>
 var hsVars = hsVars || {}; hsVars['language'] = 'en';
 </script>
@@ -3087,7 +3087,7 @@ var hsVars = hsVars || {}; hsVars['language'] = 'en';
 <script src="/hs/hsstatic/cos-i18n/static-1.53/bundles/project.js"></script>
 <script src="https://reutersagency.com/hubfs/jquery.marquee.min.js"></script>
 <script src="https://reutersagency.com/hubfs/hub_generated/module_assets/1/181803742842/1780325482677/module_RA_Nav_Dropdown_01.min.js"></script>
-<script defer src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/119341055082/1797007177055/template_headroom.min.js"></script>
+<script defer src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/119341055082/1797336478277/template_headroom.min.js"></script>
 
 <script>
   var w = getViewport();
@@ -3272,8 +3272,8 @@ _hsq.push(["setContentMetadata", {
 
 <script type="text/javascript">
 var hsVars = {
-    render_id: "dd3b4629-39fe-498f-a05a-c85a85708b86",
-    ticks: 1797296715239,
+    render_id: "5f96d6ea-4b37-4367-9a1c-9e6cd7727c9c",
+    ticks: 1797340503605,
     page_id: 0,
     
     content_group_id: 0,
@@ -3297,20 +3297,20 @@ var hsVars = {
 
 
 
-<script defer src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/118481670716/1797007178209/template_interaction.min.js"></script>
+<script defer src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/118481670716/1797336481812/template_interaction.min.js"></script>
 
 
-<script>window.SR_PLYR_JS = "//19565931.fs1.hubspotusercontent-na1.net/hubfs/19565931/hub_generated/template_assets/1/223313565082/1797007179984/template_plyr.min.js"; window.SR_PLYR_CSS = "//19565931.fs1.hubspotusercontent-na1.net/hubfs/19565931/hub_generated/template_assets/1/223313925207/1797007176195/template_plyr.min.css";</script>
-<link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/223313925209/1797007179015/template_video-player.min.css">
+<script>window.SR_PLYR_JS = "//19565931.fs1.hubspotusercontent-na1.net/hubfs/19565931/hub_generated/template_assets/1/223313565082/1797336471485/template_plyr.min.js"; window.SR_PLYR_CSS = "//19565931.fs1.hubspotusercontent-na1.net/hubfs/19565931/hub_generated/template_assets/1/223313925207/1797336469267/template_plyr.min.css";</script>
+<link rel="stylesheet" href="https://reutersagency.com/hubfs/hub_generated/template_assets/1/223313925209/1797336475680/template_video-player.min.css">
 
-<script>window.SR_VIDEO_PLAYER_IMAGEN_CSS = "//19565931.fs1.hubspotusercontent-na1.net/hubfs/19565931/hub_generated/template_assets/1/228714161961/1797007176113/template_video-player-imagen.min.css";</script>
-<script defer src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/228714164269/1797007178654/template_video-player-imagen.min.js"></script>
-<script defer src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/223313925205/1797007181332/template_video-player.min.js"></script>
+<script>window.SR_VIDEO_PLAYER_IMAGEN_CSS = "//19565931.fs1.hubspotusercontent-na1.net/hubfs/19565931/hub_generated/template_assets/1/228714161961/1797336473434/template_video-player-imagen.min.css";</script>
+<script defer src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/228714164269/1797336470147/template_video-player-imagen.min.js"></script>
+<script defer src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/223313925205/1797336480385/template_video-player.min.js"></script>
 
 
 
 <!-- Global include of Slick JS -->
-<script src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/191351367235/1797007184829/template_slick.min.js"></script>
+<script src="https://reutersagency.com/hubfs/hub_generated/template_assets/1/191351367235/1797336479725/template_slick.min.js"></script>
 
 <script>
 	document.addEventListener('focusin', function(event) {

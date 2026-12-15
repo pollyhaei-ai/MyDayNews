@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-15T09:05:36+08:00",
+ "scanned_at": "2026-12-15T21:15:25+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-15T09:04:35+08:00",
+ "rss_fetched_at": "2026-12-15T21:14:26+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,14 +52,125 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 7,
+ "candidate_count": 16,
  "candidates": [
   {
-   "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered",
-   "link": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+   "title": "CASH香港作曲家及作詞家協會遭黑客勒索 涉2024年3月會員數據庫",
+   "link": "https://www.hk01.com/社會新聞/60422253/cash香港作曲家及作詞家協會遭黑客勒索-涉2024年3月會員數據庫",
+   "source": "香港01",
+   "published": "2026-12-15T20:56:41+08:00",
+   "summary": "近月本港資料外泄事故停不了，不同企業及機構紛紛中招。CASH（香港作曲家及作詞家協會）今日（15日）向會員發電郵指，今年12月10日收到一名身份不",
+   "keywords": [
+    "資料外泄",
+    "遭黑客"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "立法會資訊科技及廣播事務委員會主席和保安事務委員會主席會見傳媒的發言（只有中文）",
+   "link": "https://www.info.gov.hk/gia/general/202612/15/P2026121500586.htm",
+   "source": "政府新聞公報",
+   "published": "2026-12-15T19:05:00+08:00",
+   "summary": "下稿代立法會秘書處發出： 以下是立法會資訊科技及廣播事務委員會主席邱達根和保安事務委員會主席邵家輝今日（十二月十五日）於立法會綜合大樓會見傳媒的發言： 資訊科技及廣播事務委員會主席： 多謝各位傳媒朋友，資訊科技及廣播事務委員會與保安事務委員會剛才舉行聯席會議，有29位議員作出發言，聽取政府就十一月三十日公布的18‍項有關強化網絡安全和加強維護市民個人資料措施作出的簡介，以及警方就近期資料外洩事件在執法和防騙方面的工作。感謝政務司副司長聯同創新科技及工業局、政制及內地事務局、數字政策辦公室（數字辦）、香港警務處、個人資料私隱專員公署的代表出席。現在我分享幾個重點。 過去兩個多月，香港和全球一樣，",
+   "keywords": [
+    "資料外洩",
+    "黑客入侵",
+    "勒索軟件",
+    "暗網",
+    "私隱專員",
+    "個人資料私隱"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2009-12-06-police-foxy",
+     "organization": "香港警務處（多個分區／投訴警察課等文件）",
+     "date": "2009-12-06"
+    }
+   ],
+   "note": "提及已收錄機構：香港警務處；報道日期遲過專題庫已知最新日期 2009-12-06，請人手核實係咪新進展。"
+  },
+  {
+   "title": "資料外洩事件頻生 當局將設網絡安全認證制度",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261215/bkn-20261215181956415-1215_00822_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-15T18:19:56+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "立會聯席會議討論網絡安全 議員促立例規管機構保障資料 鍾麗玲：企業有法定責任",
+   "link": "https://www.stheadline.com/politics/3648314/立會聯席會議討論網絡安全-議員促立例規管機構保障資料-鍾麗玲企業有法定責任",
+   "source": "星島頭條",
+   "published": "2026-12-15T17:29:13+08:00",
+   "summary": "近月本港頻有資料外洩事件，立法會資訊科技及廣播事務委員會及保安事務委員會今午（15日）召開聯席會議，討論有關強化網絡安全和加強維護市民個人資料的措施。 警方聯同電訊商即時攔截詐騙 民建聯陳克勤發現由10月開始至上星期，本港共有43宗資料外洩事故，涉及624萬人次，認為要在加強執法及防範二次詐騙上做更多功夫。他指騙徒已掌握受害人的姓名、證件號碼、消費習慣等，可針對他們度身訂造騙局，關注警方如何做到精",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "朗廷酒店集團技術服務供應商涉有訂房資料外泄 籲提防可疑訊息",
+   "link": "https://www.hk01.com/社會新聞/60422169/朗廷酒店集團技術服務供應商涉有訂房資料外泄-籲提防可疑訊息",
+   "source": "香港01",
+   "published": "2026-12-15T17:24:28+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外泄"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "多名議員憂eClass系統保安問題 冀政府為學校提供支援",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1881628-20261215.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-15T17:20:47+08:00",
+   "summary": "立法會多個委員會舉行聯席會議，討論有關強化網絡安全和加強維護市民個人資料的措施。多名議員關注eClass系統出現保安問題，擔心家長、教師及學生資料外洩，希望政府為學校提供支援及資源，應對網絡安全問題。 創新科技及工業局副局長張曼莉表示，不論學校或公營機構，電腦系統很多時都牽涉第三方供應商。而在近期政府推出的18項應對措施中，當中包括要求承辦商參與攻防演練，以提升網絡防禦能力，並協助他們了解在系統建設方面的整體能力。另一方面，當局即將會推出網絡防禦認證計劃，將邀請承辦商參與，以強化培訓，以及了解他們的網絡保安管控能力、事故處理能力，是否能夠通過審核。她說學校將來亦可以參考這個認證制度。 選委界議",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "資料外泄飆53%黑客入侵翻倍 議員憂現度身訂造騙局 促發警示",
+   "link": "https://www.hk01.com/政情/60422086/資料外泄飆53-黑客入侵翻倍-議員憂現度身訂造騙局-促發警示",
+   "source": "香港01",
+   "published": "2026-12-15T17:00:49+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外泄",
+    "黑客入侵"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues",
+   "link": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
    "source": "The Guardian（World）",
-   "published": "2026-12-15T06:52:44+08:00",
-   "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answer your questions to",
+   "published": "2026-12-15T16:12:43+08:00",
+   "summary": "Hacks continue more than 10 days after Woolworths first revealed the data of millions of Australians had been exposed Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast NIB travel – as well as",
    "keywords": [
     "data breach",
     "cyber-attack"
@@ -70,44 +181,115 @@
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   },
   {
-   "title": "國泰CEO林紹波冀油價明年趨穩 助票價下調 加強AI投入網絡攻防戰：唔可以企定",
-   "link": "https://www.stheadline.com/realtime-finance/3647926/國泰CEO林紹波冀油價明年趨穩-助票價下調-加強AI投入網絡攻防戰唔可以企定",
-   "source": "星島頭條",
-   "published": "2026-12-15T06:00:32+08:00",
-   "summary": "不少機構近期出現資料外洩事件，引起市場廣泛關注，國泰（293）行政總裁林紹波表示，該集團已加大對網絡安全及個人資料私隱的投資，包括反過來利用AI增強防禦，預期未來仍是一場持續的「攻防戰（battle）」，他本人亦會親自參與訂定多個應變方案及演習。對於機票價格前景，林紹波指，現時航空燃油價格仍高於正常水平，期望2027年隨中東局勢趨於穩定令油價回落，帶動燃油附加費與整體票價下調。 親自參與風險應對方",
+   "title": "政務司副司長出席立法會資訊科技及廣播事務委員會和保安事務委員會聯席會議開場發言（只有中文）",
+   "link": "https://www.info.gov.hk/gia/general/202612/15/P2026121500321.htm",
+   "source": "政府新聞公報",
+   "published": "2026-12-15T14:52:00+08:00",
+   "summary": "以下是政務司副司長卓永興今日（十二月十五日）出席立法會資訊科技及廣播事務委員會和保安事務委員會聯席會議就有關強化網絡安全和加強維護市民個人資料的措施的開場發言： 主席： 今日我聯同創新科技及工業局、政制及內地事務局（政制局）、數字政策辦公室（數字辦）、警務處及私隱專員公署的同事，向各位介紹政府推出強化網絡安全和加強維護市民個人資料的措施，以及警務處就近期資料外洩事件的執法工作。 過去兩個月，黑客利用代理式AI技術，全天候批量掃描企業和機構的網絡漏洞，竊取其客戶的個人資料數據，令全球網絡安全的形勢急劇惡化。單在二○二六年十一月，美國、英國、日本均有不同類型機構受網絡攻擊，受影響機構範圍包括政府部",
    "keywords": [
     "資料外洩",
-    "個人資料私隱"
+    "黑客入侵",
+    "私隱專員"
    ],
-   "hong_kong_related": false,
-   "status": "已收錄機構，可能有新進展",
-   "matched_records": [
-    {
-     "id": "2026-10-cathay-amadeus",
-     "organization": "國泰航空（第三方旅遊科技供應商 Amadeus 訂位系統）",
-     "date": "2026-10-30"
-    },
-    {
-     "id": "2018-10-cathay",
-     "organization": "國泰航空／國泰港龍航空",
-     "date": "2018-10-24"
-    }
-   ],
-   "note": "提及已收錄機構：國泰航空；報道日期遲過專題庫已知最新日期 2026-10-30，請人手核實係咪新進展。"
+   "hong_kong_related": true,
+   "status": "一般評論／趨勢，非個別事件",
+   "matched_records": [],
+   "note": "講資料外洩趨勢或工具風險，冇指明個別香港機構，一般唔需要加入專題庫。"
   },
   {
-   "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
-   "link": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
-   "source": "The Guardian（World）",
-   "published": "2026-12-14T22:12:53+08:00",
-   "summary": "Cattle farmers ‘are the ones that are going to be bearing the brunt’ of the backlog in meat supply chain, NSW online meat retailer says Get our breaking news email , free app or daily news podcast Independent greengrocers and produce retailers have seen a surge in customers as shoppers seek alternat",
+   "title": "eClass遭惡意攻擊全日停用 有家長收到可疑來電憂個人資料外洩",
+   "link": "https://www.hk01.com/親子/60421989/eclass遭惡意攻擊全日停用-有家長收到可疑來電憂個人資料外洩",
+   "source": "香港01",
+   "published": "2026-12-15T13:26:50+08:00",
+   "summary": "",
    "keywords": [
-    "cyber-attack"
+    "資料外洩",
+    "個人資料外"
    ],
    "hong_kong_related": false,
    "status": "非香港事件",
    "matched_records": [],
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "01觀點｜黑客圍城太猖狂 網安不能靠補鑊",
+   "link": "https://www.hk01.com/01觀點/60417017/01觀點-黑客圍城太猖狂-網安不能靠補鑊",
+   "source": "香港01",
+   "published": "2026-12-15T13:00:30+08:00",
+   "summary": "香港近月接連爆發網絡安全事故，直至今天（12月15日），累計已有59宗資料外洩及惡意攻擊事件、影響近660萬人次，最新包括全港有逾1,000間幼稚園、",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "Hong Kong urges intranet operator to fix loopholes after breach hits over 800 schools",
+   "link": "https://www.scmp.com/news/hong-kong/education/article/3378098/hong-kong-school-intranet-city-electronic-recycling-system-hit-new-cyberattacks",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-15T12:20:38+08:00",
+   "summary": "Hong Kong education authorities have urged the city’s dominant cloud-based school intranet eClass to fix its cybersecurity loopholes after the system used by more than 800 local institutions was hacked, forcing it to suspend operations throughout the day. On the same day, the Environmental Protectio",
+   "keywords": [
+    "hacked"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "環保署公布資訊保安事故",
+   "link": "https://www.info.gov.hk/gia/general/202612/15/P2026121500206.htm",
+   "source": "政府新聞公報",
+   "published": "2026-12-15T10:24:00+08:00",
+   "summary": "環境保護署（環保署）今日（十二月十五日）公布，於昨日接獲廢電器電子產品處理及回收設施WEEE·PARK承辦商通報，發現其電器捐贈申請系統被黑客非法進入。發現事件後，承辦商已即時採取措施中斷相關系統的運作及相關電腦伺服器的對外連接，防止黑客進一步入侵，並已向警方報案及通知個人資料私隱專員公署。 WEEE·PARK的電器捐贈申請系統主要用作收集及處理捐贈申請，將收集到而仍可運作的舊電器修復後，再轉贈給有需要人士或家庭。該系統由承辦商自資開發及擁有，現正進行內部測試，尚未推出使用。初步調查顯示，事件涉及約5 400名申請人的個人資料（包括姓名、電話號碼、地址及部分身份證明文件號碼），以及約1 300",
+   "keywords": [
+    "私隱專員",
+    "個人資料私隱"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "蘇黎世保險500萬項客戶資料疑暗網遭兜售 索價4680元｜資料外洩",
+   "link": "https://www.hk01.com/財經快訊/60421893/蘇黎世保險500萬項客戶資料疑暗網遭兜售-索價4680元-資料外洩",
+   "source": "香港01",
+   "published": "2026-12-15T10:12:17+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外洩",
+    "暗網"
+   ],
+   "hong_kong_related": false,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-11-zurich-hk",
+     "organization": "蘇黎世保險（香港）（蘇黎世人壽保險（香港）有限公司、Zurich Insurance Company Limited、Zurich Assurance Ltd）",
+     "date": "2026-11-19"
+    }
+   ],
+   "note": "提及已收錄機構：蘇黎世保險；報道日期遲過專題庫已知最新日期 2026-12-14，請人手核實係咪新進展。"
+  },
+  {
+   "title": "WEEE．PARK電器捐贈系統被入侵",
+   "link": "https://www.news.gov.hk/chi/2026/12/20261215/20261215_112438_838.html",
+   "source": "政府新聞網",
+   "published": "2026-12-15T00:00:00+08:00",
+   "summary": "環境保護署公布，昨日接獲廢電器電子產品處理及回收設施WEEE．PARK承辦商通報，指其電器捐贈申請系統被黑客入侵。初步調查顯示，事件涉及約5,400名申請人的個人資料，包括姓名、電話號碼、地址和部分身分證明文件號碼，以及約1,300名協助申請的社工或非政府機構人員的聯絡資料。 承辦商發現事件後，已即時採取措施中斷相關系統的運作和相關電腦伺服器的對外連接，防止黑客進一步入侵，並向警方報案和通知個人資料私隱專員公署。 WEEE．PARK的電器捐贈申請系統主要用作收集和處理捐贈申請，將收集到而仍可運作的舊電器修復後，再轉贈給有需要人士或家庭。該系統由承辦商自資開發和擁有，現正進行內部測試，尚未推出使",
+   "keywords": [
+    "黑客入侵",
+    "私隱專員",
+    "個人資料私隱"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
    "title": "香港量子安全聯絡小組舉行首次會議（附圖）",
@@ -129,62 +311,6 @@
     }
    ],
    "note": "提及已收錄機構：香港警務處；報道日期遲過專題庫已知最新日期 2009-12-06，請人手核實係咪新進展。"
-  },
-  {
-   "title": "CNA Explains: What's behind the recent wave of cyberattacks?",
-   "link": "https://www.channelnewsasia.com/world/cna-explains-cybersecurity-breach-ai-australia-singapore-6709271",
-   "source": "CNA（World）",
-   "published": "2026-12-14T18:03:20+08:00",
-   "summary": "From supermarkets to banks and government agencies, a wave of cyberattacks has disrupted everyday services and exposed the personal data of millions of people. CNA looks at why so many organisations are falling victim.",
-   "keywords": [
-    "personal data",
-    "cyberattack"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "38,000 Zurich Insurance customers in Hong Kong hit by hack amid dark web sale fears",
-   "link": "https://www.scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-14T09:05:38+08:00",
-   "summary": "Personal data belonging to more than 38,000 Zurich Insurance customers in Hong Kong has been leaked, with related information later offered for sale on the dark web for US$600, according to the city’s privacy watchdog and a cybersecurity expert. The case followed other similar sales on the dark web ",
-   "keywords": [
-    "personal data",
-    "dark web",
-    "privacy watchdog"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-hkicpa",
-     "organization": "香港會計師公會",
-     "date": "2026-12-05"
-    },
-    {
-     "id": "2026-11-zurich-hk",
-     "organization": "蘇黎世保險（香港）（蘇黎世人壽保險（香港）有限公司、Zurich Insurance Company Limited、Zurich Assurance Ltd）",
-     "date": "2026-11-19"
-    }
-   ],
-   "note": "提及已收錄機構：蘇黎世保險、香港會計師公會；專題庫已記錄到 2026-12-14 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "01觀點｜黑客圍城不勝防 資料外洩何時了？",
-   "link": "https://www.hk01.com/01觀點/60417017/01觀點-黑客圍城不勝防-資料外洩何時了",
-   "source": "香港01",
-   "published": "2026-12-14T08:00:02+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外洩"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"
