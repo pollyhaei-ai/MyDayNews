@@ -1,99 +1,71 @@
 {
- "date": "2026-12-14",
- "note": "當日精選：match 用 RSS 原標題片段搵候選群組；merge 將同一單新聞但未自動合併嘅群組併埋；title 只可以用 RSS 出現過嘅原標題。日期唔係當日就會改用自動精選。 prefer_links 指定同一媒體多篇時用邊一篇（來源原標題片段）。",
+ "date": "2026-12-16",
+ "note": "朝早自動精選結果，另將同一單俄烏交換戰俘新聞合併，並補回下一條候選。",
  "hk": [
   {
-   "match": "Meta旗下多個平台疑故障",
-   "title": "Meta旗下多個平台疑故障 WhatsApp等無法傳送媒體檔"
+   "match": "深水埗運動場猝死｜追問康文署職員有否巡查簽名 署方：正調查"
   },
   {
-   "match": "鄭泳舜指男子倒斃場地廁格",
-   "title": "鄭泳舜指男子倒斃場地廁格三日始發現不能接受 促康文署檢視流程"
+   "match": "珍惜生命｜沙田乙明邨財困男墮樓 當場不治"
   },
   {
-   "match": "上月訪港旅客按年增11%"
+   "match": "九龍城廣場附近驚現鼠群 巨鼠爬垃圾袋通風口出入 拍攝者：旁若無人"
   },
   {
-   "match": "李家超：必須將從嚴要求貫穿特區治理過程"
+   "match": "兩名中央宣講團成員到深水埗東社區客廳調研交流"
   },
   {
-   "match": "葉玉如續任科大校長五年"
+   "match": "警竹園南停車場掃毒 檢值89萬元可卡因及K仔 55歲男被捕"
   },
   {
-   "match": "Data of Zurich Insurance customers"
+   "match": "珍惜生命｜香港仔田灣邨六旬婦膠袋笠頭輕生 胞妹揭發惜太遲"
   },
   {
-   "match": "財政預算案明年2月24日發表",
-   "title": "財政預算案明年2月24日發表"
+   "match": "跨部門荃灣掃黃拘捕6內地女 年齡介乎22至59歲"
   },
   {
-   "match": "兩周逾30宗網上情緣騙案"
+   "match": "eClass暫定本周五恢復服務 事故涉及約50間學校"
   },
   {
-   "match": "長沙灣道奪命工傷",
-   "prefer_links": [
-    "遺屬曝年中無休被拖糧"
-   ]
+   "match": "九巴及龍運宣布全體員工本年度加薪1.5%"
   },
   {
-   "match": "陳國基下午赴北京"
+   "match": "54歲男子劉偉民荃灣失蹤 西樓角路最後露面"
   }
  ],
  "intl": [
   {
-   "match": "中國甘肅地震致61人死亡"
+   "match": "塞爾維亞炸藥廠爆炸事故據報一名傷者留院多日後不治"
   },
   {
-   "match": "塞爾維亞炸藥廠爆炸增至最少13死",
-   "title": "塞爾維亞不排除導致軍工廠爆炸任何可能 將加強保護關鍵國防設施"
+   "match": "甘肅5.8級地震｜災區所有道路全部搶通 電力及通信基本恢復"
   },
   {
-   "match": "Trump to host G20 in Florida on Monday",
-   "title": "習近平抵達邁阿密 將出席G20領導人峰會",
+   "match": "US Border Patrol agent charged with murder in Alex Pretti killing"
+  },
+  {
+   "match": "Russia and Ukraine Swap Record Number of POWs",
    "merge": [
-    "習近平抵達邁阿密 將出席G20領導人峰會",
-    "G20 Miami summit: Who’s attending",
-    "World leaders arrive for Trump-hosted G20 summit",
-    "G20 risks first summit without joint declaration",
-    "高市早苗赴美出席G20峰會"
+    "Russia and Ukraine free 1,000 prisoners of war"
    ]
   },
   {
-   "match": "習近平：歐盟「去風險」不應減合作",
-   "merge": [
-    "G20︱習近平晤歐盟領導人",
-    "China commits to ‘dynamic balance’ in trade",
-    "EU leaders press Xi for ‘tangible and lasting’ trade results",
-    "G20｜習近平會見科斯塔和馮德萊恩"
-   ]
+   "match": "紐約甘迺迪機場兩客機尾輕微碰撞 3人傷毋須送院"
   },
   {
-   "match": "Burnham will call out Putin",
-   "title": "貝安德稱若普京透過影片參加G20峰會 他將提出公開譴責",
-   "merge": [
-    "貝安德稱若普京透過影片參加G20峰會",
-    "Burnham hopes to confront Putin over Ukraine",
-    "UK’s Burnham brings AI safety push to G20",
-    "Trump urges ‘respect’ for Putin as UK vows"
-   ]
+   "match": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners"
   },
   {
-   "match": "A Year After Bondi Massacre"
+   "match": "Trump tells G20 US 'totally rejects' global AI oversight"
   },
   {
-   "match": "About 40 Indian miners trapped",
-   "merge": [
-    "Indian Air Force joins rescue after West Bengal coal mine blast"
-   ]
+   "match": "梁傑財案｜捐款破9800萬創GoFundMe年度最高 內地作家籲「適可而止」掀論戰"
   },
   {
-   "match": "伊朗稱3艘油輪於霍峽觸雷起火"
+   "match": "古巴譴責哥倫比亞斷交決定 指屈從於美國孤立古巴政策"
   },
   {
-   "match": "也門胡塞武裝稱襲擊沙特境內設施"
-  },
-  {
-   "match": "北韓揚言鎖定日本長程導彈基地"
+   "match": "G20峰會結束 習近平與特朗普舉行會晤"
   }
  ]
 }

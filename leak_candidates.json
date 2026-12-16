@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-15T21:15:25+08:00",
+ "scanned_at": "2026-12-16T09:13:54+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-15T21:14:26+08:00",
+ "rss_fetched_at": "2026-12-16T09:12:59+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,22 +52,106 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 16,
+ "candidate_count": 15,
  "candidates": [
+  {
+   "title": "CASH前會員網站涉資料外洩 已報警及通報私隱專員公署",
+   "link": "https://www.stheadline.com/society/3648440/CASH前會員網站涉資料外洩-已報警及通報私隱專員公署",
+   "source": "星島頭條",
+   "published": "2026-12-16T00:57:15+08:00",
+   "summary": "香港作曲家及作詞家協會（CASH）周二（15日）公布，近日發現一個已於2024年停用的前會員網站，部分儲存的會員個人資料可能涉及資料保安事故。 會方表示已向警方報案，並通知個人資料私隱專員公署，同時委聘獨立網絡安全專家調查。協會表示，現階段未有跡象顯示現有網站及系統受到影響，已向會員發出通知，提醒提高警覺，慎防可疑訊息及詐騙活動。 會方強烈譴責非法網絡活動，並會全力配合警方的調查工作。對事件可能為",
+   "keywords": [
+    "資料外洩",
+    "資料保安事故",
+    "私隱專員",
+    "個人資料私隱"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-cash",
+     "organization": "CASH 香港作曲家及作詞家協會",
+     "date": "2026-12-15"
+    }
+   ],
+   "note": "提及已收錄機構：CASH；報道日期遲過專題庫已知最新日期 2026-12-15，請人手核實係咪新進展。"
+  },
+  {
+   "title": "香港作曲家及作詞家協會稱部分停用會員個人資料或涉資料保安事故",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1881671-20261215.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-15T23:18:20+08:00",
+   "summary": "香港作曲家及作詞家協會（CASH）表示，近日發現已於2024年停用的前會員網站所儲存的部分會員個人資料，可能涉及一宗資料保安事故。協會已向警方報案，及通知個人資料私隱專員公署，並委聘獨立網絡安全專家調查，無跡象顯示協會現有網站及系統受到影響。 協會指，已向會員發出重要通知，提醒會員提高警覺，慎防可疑訊息及詐騙活動，並採取適當措施保障個人資料安全。 協會強烈譴責非法網絡活動，並會全力配合警方調查工作。協會對事件可能為會員及公眾帶來憂慮及不便，深表歉意。 編輯：李俊傑",
+   "keywords": [
+    "資料保安事故",
+    "私隱專員",
+    "個人資料私隱"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-cash",
+     "organization": "CASH 香港作曲家及作詞家協會",
+     "date": "2026-12-15"
+    }
+   ],
+   "note": "提及已收錄機構：CASH；專題庫已記錄到 2026-12-15 的報道，呢篇唔遲過該日期。"
+  },
+  {
+   "title": "eClass死機｜致歉信證實資料外泄涉及約50校 暫定12.18恢復服務",
+   "link": "https://www.hk01.com/社會新聞/60422266/eclass死機-致歉信證實資料外泄涉及約50校-暫定12-18恢復服務",
+   "source": "香港01",
+   "published": "2026-12-15T23:03:31+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外泄"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-eclass",
+     "organization": "eClass 校園綜合平台（學校內聯網供應商）",
+     "date": "2026-12-15"
+    }
+   ],
+   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-15 的報道，呢篇唔遲過該日期。"
+  },
+  {
+   "title": "證監會發通函促持牌機構加強客戶資料保護 資料外洩須盡快報告及通知客戶",
+   "link": "https://www.stheadline.com/realtime-finance/3648389/證監會發通函促持牌機構加強客戶資料保護-資料外洩須盡快報告及通知客戶",
+   "source": "星島頭條",
+   "published": "2026-12-15T21:47:01+08:00",
+   "summary": "過去數月資料外洩個案數目急劇上升，證監會向持牌法團、虛擬資產服務提供者及有聯繫實體發出通函，提醒業界檢視並加強系統及管控措施，以保護客戶資料。通函詳細列出當資料洩漏時，各持牌機構須在切實可行的範圍內盡快向證監會及相關監管機構報告資料外洩事故，並通知受影響客戶的規定，以及應考慮的實務措施。 知悉實際或懷疑外洩應立即向證監會報告 根據通函，持牌機構如知悉任何涉及客戶資料的實際或懷疑資料外洩事故，應按相",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
   {
    "title": "CASH香港作曲家及作詞家協會遭黑客勒索 涉2024年3月會員數據庫",
    "link": "https://www.hk01.com/社會新聞/60422253/cash香港作曲家及作詞家協會遭黑客勒索-涉2024年3月會員數據庫",
    "source": "香港01",
    "published": "2026-12-15T20:56:41+08:00",
-   "summary": "近月本港資料外泄事故停不了，不同企業及機構紛紛中招。CASH（香港作曲家及作詞家協會）今日（15日）向會員發電郵指，今年12月10日收到一名身份不",
+   "summary": "",
    "keywords": [
-    "資料外泄",
     "遭黑客"
    ],
    "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-cash",
+     "organization": "CASH 香港作曲家及作詞家協會",
+     "date": "2026-12-15"
+    }
+   ],
+   "note": "提及已收錄機構：CASH；專題庫已記錄到 2026-12-15 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "立法會資訊科技及廣播事務委員會主席和保安事務委員會主席會見傳媒的發言（只有中文）",
@@ -109,20 +193,6 @@
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
-   "title": "立會聯席會議討論網絡安全 議員促立例規管機構保障資料 鍾麗玲：企業有法定責任",
-   "link": "https://www.stheadline.com/politics/3648314/立會聯席會議討論網絡安全-議員促立例規管機構保障資料-鍾麗玲企業有法定責任",
-   "source": "星島頭條",
-   "published": "2026-12-15T17:29:13+08:00",
-   "summary": "近月本港頻有資料外洩事件，立法會資訊科技及廣播事務委員會及保安事務委員會今午（15日）召開聯席會議，討論有關強化網絡安全和加強維護市民個人資料的措施。 警方聯同電訊商即時攔截詐騙 民建聯陳克勤發現由10月開始至上星期，本港共有43宗資料外洩事故，涉及624萬人次，認為要在加強執法及防範二次詐騙上做更多功夫。他指騙徒已掌握受害人的姓名、證件號碼、消費習慣等，可針對他們度身訂造騙局，關注警方如何做到精",
-   "keywords": [
-    "資料外洩"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
    "title": "朗廷酒店集團技術服務供應商涉有訂房資料外泄 籲提防可疑訊息",
    "link": "https://www.hk01.com/社會新聞/60422169/朗廷酒店集團技術服務供應商涉有訂房資料外泄-籲提防可疑訊息",
    "source": "香港01",
@@ -132,23 +202,15 @@
     "資料外泄"
    ],
    "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "多名議員憂eClass系統保安問題 冀政府為學校提供支援",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1881628-20261215.htm",
-   "source": "香港電台（港聞）",
-   "published": "2026-12-15T17:20:47+08:00",
-   "summary": "立法會多個委員會舉行聯席會議，討論有關強化網絡安全和加強維護市民個人資料的措施。多名議員關注eClass系統出現保安問題，擔心家長、教師及學生資料外洩，希望政府為學校提供支援及資源，應對網絡安全問題。 創新科技及工業局副局長張曼莉表示，不論學校或公營機構，電腦系統很多時都牽涉第三方供應商。而在近期政府推出的18項應對措施中，當中包括要求承辦商參與攻防演練，以提升網絡防禦能力，並協助他們了解在系統建設方面的整體能力。另一方面，當局即將會推出網絡防禦認證計劃，將邀請承辦商參與，以強化培訓，以及了解他們的網絡保安管控能力、事故處理能力，是否能夠通過審核。她說學校將來亦可以參考這個認證制度。 選委界議",
-   "keywords": [
-    "資料外洩"
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-langham-shiji",
+     "organization": "朗廷酒店集團（第三方技術服務供應商石基 Shiji 的 ReviewPro 系統）",
+     "date": "2026-12-15"
+    }
    ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+   "note": "提及已收錄機構：朗廷酒店集團；專題庫已記錄到 2026-12-15 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "資料外泄飆53%黑客入侵翻倍 議員憂現度身訂造騙局 促發警示",
@@ -164,21 +226,6 @@
    "status": "可能新事件",
    "matched_records": [],
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues",
-   "link": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
-   "source": "The Guardian（World）",
-   "published": "2026-12-15T16:12:43+08:00",
-   "summary": "Hacks continue more than 10 days after Woolworths first revealed the data of millions of Australians had been exposed Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast NIB travel – as well as",
-   "keywords": [
-    "data breach",
-    "cyber-attack"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   },
   {
    "title": "政務司副司長出席立法會資訊科技及廣播事務委員會和保安事務委員會聯席會議開場發言（只有中文）",
@@ -207,9 +254,15 @@
     "個人資料外"
    ],
    "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-eclass",
+     "organization": "eClass 校園綜合平台（學校內聯網供應商）",
+     "date": "2026-12-15"
+    }
+   ],
+   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-15 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "01觀點｜黑客圍城太猖狂 網安不能靠補鑊",
@@ -219,20 +272,6 @@
    "summary": "香港近月接連爆發網絡安全事故，直至今天（12月15日），累計已有59宗資料外洩及惡意攻擊事件、影響近660萬人次，最新包括全港有逾1,000間幼稚園、",
    "keywords": [
     "資料外洩"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "Hong Kong urges intranet operator to fix loopholes after breach hits over 800 schools",
-   "link": "https://www.scmp.com/news/hong-kong/education/article/3378098/hong-kong-school-intranet-city-electronic-recycling-system-hit-new-cyberattacks",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-15T12:20:38+08:00",
-   "summary": "Hong Kong education authorities have urged the city’s dominant cloud-based school intranet eClass to fix its cybersecurity loopholes after the system used by more than 800 local institutions was hacked, forcing it to suspend operations throughout the day. On the same day, the Environmental Protectio",
-   "keywords": [
-    "hacked"
    ],
    "hong_kong_related": true,
    "status": "可能新事件",
@@ -250,9 +289,15 @@
     "個人資料私隱"
    ],
    "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-weee-park",
+     "organization": "WEEE·PARK 廢電器電子產品處理及回收設施（環保署；電器捐贈申請系統由承辦商開發及擁有）",
+     "date": "2026-12-15"
+    }
+   ],
+   "note": "提及已收錄機構：WEEE·PARK（環保署）；專題庫已記錄到 2026-12-15 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "蘇黎世保險500萬項客戶資料疑暗網遭兜售 索價4680元｜資料外洩",
@@ -287,30 +332,15 @@
     "個人資料私隱"
    ],
    "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "香港量子安全聯絡小組舉行首次會議（附圖）",
-   "link": "https://www.info.gov.hk/gia/general/202612/14/P2026121400586.htm",
-   "source": "政府新聞公報",
-   "published": "2026-12-14T19:06:00+08:00",
-   "summary": "香港量子安全聯絡小組今日（十二月十四日）舉行首次會議，就應對社會各界的量子安全挑戰、提升供應鏈的準備度及透明度，以及推動社會層面的後量子密碼學過渡準備交換意見。聯絡小組亦建立成員之間的資訊共享與協作機制，以及共同推行跨界別推廣和技術交流活動等安排。 量子計算發展迅速，在帶來機遇的同時，亦對網絡安全帶來挑戰。隨着相關技術日趨成熟，未來的量子電腦將有潛力快速破解現時廣泛使用的加密技術。後量子密碼學（post-quantum cryptography, PQC）屬新一代加密技術，其設計即使面對量子電腦的威脅，仍能維持保安強度。量子安全涵蓋的範圍較廣，而後量子密碼學是達致量子安全的核心技術手段；及早有",
-   "keywords": [
-    "私隱專員",
-    "個人資料私隱"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
+   "status": "已收錄事件，未見新進展",
    "matched_records": [
     {
-     "id": "2009-12-06-police-foxy",
-     "organization": "香港警務處（多個分區／投訴警察課等文件）",
-     "date": "2009-12-06"
+     "id": "2026-12-weee-park",
+     "organization": "WEEE·PARK 廢電器電子產品處理及回收設施（環保署；電器捐贈申請系統由承辦商開發及擁有）",
+     "date": "2026-12-15"
     }
    ],
-   "note": "提及已收錄機構：香港警務處；報道日期遲過專題庫已知最新日期 2009-12-06，請人手核實係咪新進展。"
+   "note": "提及已收錄機構：WEEE·PARK（環保署）；專題庫已記錄到 2026-12-15 的報道，呢篇唔遲過該日期。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"
