@@ -34,6 +34,7 @@ PLACE_CONCEPTS = {"shamshuipo", "cheungsha"}
 
 # 中英對照概念（只用嚟判斷係咪同一單新聞，唔會顯示）
 CONCEPTS = {
+    "epstein": ["epstein", "愛潑斯坦", "愛潑斯坦案"],
     "meta": ["meta", "whatsapp", "instagram", "facebook", "threads"],
     "outage": ["outage", "down", "故障", "死機", "失靈", "異常", "受阻"],
     "gansu": ["gansu", "甘肅", "會寧", "huining", "northwest china", "north-western china", "northwestern china", "中國西北"],

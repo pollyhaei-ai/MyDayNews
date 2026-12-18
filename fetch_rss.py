@@ -136,7 +136,7 @@ def classify(feed, link, title, cats):
     if fid == "bastille":
         if any(c in BASTILLE_DROP_CATS for c in cats) or any(c.startswith("Media OutReach") for c in cats):
             return "", False, "博客／娛樂／新聞稿"
-        if "國際事" in cats or "兩岸事" in cats:
+        if "國際事" in cats or "兩岸事" in cats or "大視野" in cats:
             return "intl", True, ""
         return "hk", True, ""
     if fid in ("scmp_hk", "scmp_news"):
