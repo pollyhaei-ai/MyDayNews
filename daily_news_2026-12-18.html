@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<script id="theme-boot">
+/* 喺畫面繪製前先套用上次揀嘅主題，避免閃白 */
+(function(){var t="light";try{var s=localStorage.getItem("mydaynews-theme");if(s==="dark"||s==="light"){t=s;}}catch(e){}document.documentElement.setAttribute("data-theme",t);})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日新聞導航 2026-12-18</title>
+<style>
+body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;margin:0;background:#f5f6f8;color:#1f2328;line-height:1.55}
+header{background:#1f3a5f;color:#fff;padding:20px 16px}
+header h1{margin:0 0 6px;font-size:24px}
+header p{margin:2px 0;font-size:14px;opacity:.9}
+nav{margin-top:10px}
+.topbtns{margin:12px 0 4px!important}
+.btn-leaks{display:inline-block;background:#ffb703;color:#1f2328;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.btn-leaks:hover{background:#ffc933}
+.btn-archive{display:inline-block;background:#fff;color:#1f3a5f;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25);margin-left:8px}
+.btn-archive:hover{background:#e8eef6}
+nav a{color:#fff;margin-right:14px;text-decoration:underline}
+main{max-width:980px;margin:0 auto;padding:16px}
+section{background:#fff;border-radius:10px;padding:14px 18px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h2{font-size:20px;margin:4px 0 12px;border-left:5px solid #1f3a5f;padding-left:10px}
+.badge{font-size:13px;background:#e8eef6;color:#1f3a5f;border-radius:10px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+ol.list{list-style:none;padding:0;margin:0}
+.item{display:flex;gap:12px;padding:12px 0;border-top:1px solid #eee}
+.num{flex:0 0 28px;height:28px;border-radius:50%;background:#1f3a5f;color:#fff;text-align:center;line-height:28px;font-size:14px}
+h3{margin:0 0 4px;font-size:17px}
+h3 a{color:#0b3d91;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.bg{margin:2px 0 6px;color:#444;font-size:15px}
+.links{font-size:13px;color:#666}
+.links a{display:inline-block;margin:2px 6px 2px 0;padding:1px 8px;border:1px solid #c9d4e5;border-radius:12px;color:#1f3a5f;text-decoration:none;background:#f7f9fc}
+.links a:hover{background:#e8eef6}
+.cnt{margin-left:4px;color:#888}
+.warn{color:#a15c00}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{border-bottom:1px solid #eee;padding:5px 6px;text-align:left}
+.ok{color:#1a7f37} .fail{color:#b42318}
+footer{max-width:980px;margin:0 auto;padding:8px 16px 30px;color:#666;font-size:13px}
+
+/* ===== 共用介面：主題切換＋返回頂部（page_ui.py） ===== */
+html{scroll-behavior:smooth}
+header{position:relative}
+.theme-toggle{position:absolute;top:14px;right:14px;z-index:6;cursor:pointer;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:6px 14px;font-size:14px;font-family:inherit;line-height:1.3}
+.theme-toggle:hover{background:rgba(255,255,255,.3)}
+header h1{padding-right:110px}
+#backTop{position:fixed;right:18px;bottom:22px;z-index:50;width:48px;height:48px;border-radius:50%;border:none;cursor:pointer;background:#1f3a5f;color:#fff;font-size:24px;line-height:48px;text-align:center;padding:0;box-shadow:0 3px 10px rgba(0,0,0,.3);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s}
+#backTop.show{opacity:1;visibility:visible;transform:none}
+#backTop:hover{filter:brightness(1.15)}
+#backTop:focus-visible,.theme-toggle:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#backTop{transition:none}}
+.topbtns a{margin-bottom:6px}
+@media (max-width:520px){#backTop{right:12px;bottom:14px;width:44px;height:44px;line-height:44px}.theme-toggle{top:10px;right:10px;padding:5px 10px;font-size:13px}}
+/* ---- 深色主題 ---- */
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] body{background:#12151a;color:#e4e7eb}
+html[data-theme="dark"] header{background:#16283f}
+html[data-theme="dark"] section,html[data-theme="dark"] .card,html[data-theme="dark"] .controls{background:#1c2129;box-shadow:0 1px 3px rgba(0,0,0,.5)}
+html[data-theme="dark"] h2{border-left-color:#6ea8fe}
+html[data-theme="dark"] .badge{background:#243247;color:#bcd4ff}
+html[data-theme="dark"] .num{background:#2f5590}
+html[data-theme="dark"] .item{border-top-color:#2c333d}
+html[data-theme="dark"] h3 a{color:#8cb4ff}
+html[data-theme="dark"] .bg{color:#c3c8cf}
+html[data-theme="dark"] .links{color:#aab1ba}
+html[data-theme="dark"] .links a{border-color:#3a4554;color:#bcd4ff;background:#232b36}
+html[data-theme="dark"] .links a:hover{background:#2c3848}
+html[data-theme="dark"] .cnt{color:#9aa3ad}
+html[data-theme="dark"] .warn{color:#f0b35a}
+html[data-theme="dark"] td,html[data-theme="dark"] th{border-bottom-color:#2c333d}
+html[data-theme="dark"] .ok{color:#56d364}
+html[data-theme="dark"] .fail{color:#ff7b72}
+html[data-theme="dark"] footer{color:#aab1ba}
+html[data-theme="dark"] a{color:#8cb4ff}
+html[data-theme="dark"] nav a,html[data-theme="dark"] header a{color:#fff}
+html[data-theme="dark"] .btn-leaks{background:#e0a400;color:#1a1a1a}
+html[data-theme="dark"] .btn-leaks:hover{background:#f0b820}
+html[data-theme="dark"] .btn-archive{background:#dbe4f0;color:#16283f}
+html[data-theme="dark"] .btn-archive:hover{background:#eef3fa}
+/* 外洩專題庫 */
+html[data-theme="dark"] .controls input[type=search],html[data-theme="dark"] .controls select,html[data-theme="dark"] .controls button{background:#12161c;color:#e4e7eb;border-color:#3a4554}
+html[data-theme="dark"] .controls button.active{background:#8d3d52;color:#fff;border-color:#8d3d52}
+html[data-theme="dark"] #stat{color:#b8bec6}
+html[data-theme="dark"] .meta,html[data-theme="dark"] .group .gcount,html[data-theme="dark"] details{color:#aab1ba}
+html[data-theme="dark"] .tag{background:#2a313b;color:#d5dae0}
+html[data-theme="dark"] .tag.type{background:#3a2730;color:#f0b8c6}
+html[data-theme="dark"] .tag.sus{background:#3d3118;color:#f0c36d;border-color:#7a6230}
+html[data-theme="dark"] .group>h2{border-left-color:#d98aa0}
+html[data-theme="dark"] .empty{color:#aab1ba}
+html[data-theme="dark"] mark{background:#8a6d00;color:#fff}
+html[data-theme="dark"] #backTop{background:#3b6cb5}
+</style>
+</head>
+<body>
+<header>
+<button type="button" id="themeToggle" class="theme-toggle" aria-pressed="false" title="切換深色／淺色">🌙 深色</button>
+  <h1>每日新聞導航</h1>
+  <p>日期：2026-12-18　｜　整理時間：2026-12-18 09:11（Asia/Taipei）　｜　RSS 抓取時間：2026-12-18 09:10（Asia/Taipei）　｜　純文字來源抓取時間：2026-12-18 09:11（Asia/Taipei）</p>
+  <p>標題、一句背景同連結取自各媒體 RSS，以及東方日報／東網、香港01 嘅公開新聞 sitemap 同列表頁（純文字抓取）；同一單新聞已合併，並列唔同媒體原文連結。</p>
+  <p class="topbtns"><a class="btn-leaks" href="leaks.html">🔒 香港個人資料外洩專題庫 →</a> <a class="btn-archive" href="archive.html">🗂️ 往日新聞存檔 →</a></p>
+  <nav><a href="#hk">香港焦點</a><a href="#intl">國際大事</a><a href="leaks.html">個人資料外洩專題庫</a><a href="#src">來源狀態</a></nav>
+</header>
+<main>
+<section id="hk">
+  <h2>香港焦點<span class="badge">10 條</span></h2>
+  
+  <ol class="list">
+<li class="item">
+  <div class="num">1</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/突發/60423195/油塘油美苑梯間紙皮起火-消防認為有可疑-案件暫列縱火跟進" target="_blank" rel="noopener">油塘油美苑梯間紙皮起火 消防認為有可疑 案件暫列縱火跟進</a></h3>
+    <p class="bg">油塘發生縱火事件。今日(18日)凌晨零時許，鯉魚門道80號油美苑潤美閣保安報案，指發現上址一梯間有紙皮起火。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218025405435-1218_00822_001.html" target="_blank" rel="noopener" title="油美苑梯間紙皮起火 暫列縱火跟進">東方日報／東網</a><a href="https://www.hk01.com/突發/60423195/油塘油美苑梯間紙皮起火-消防認為有可疑-案件暫列縱火跟進" target="_blank" rel="noopener" title="油塘油美苑梯間紙皮起火 消防認為有可疑 案件暫列縱火跟進">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">2</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1881954-20261218.htm" target="_blank" rel="noopener">藍十字保險稱電腦系統遭受網絡攻擊 電子平台及應用程式暫停服務</a></h3>
+    <p class="bg">藍十字保險表示，星期三發現電腦系統遭受網絡攻擊，目前所有電子平台及應用程式都暫停服務，在確認安全後，盡快恢復正常服務。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218000003367-1218_00822_001.html" target="_blank" rel="noopener" title="藍十字保險遭網絡攻擊 所有電子平台及應用程式暫停服務">東方日報／東網</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881954-20261218.htm" target="_blank" rel="noopener" title="藍十字保險稱電腦系統遭受網絡攻擊 電子平台及應用程式暫停服務">香港電台</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">3</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1881931-20261217.htm" target="_blank" rel="noopener">霍啟剛當選港協暨奧委會會長 父親霍震霆退任為永遠名譽會長</a></h3>
+    <p class="bg">港協暨奧委會舉行周年大會，擔任會長28年的霍震霆卸任，成為永遠名譽會長。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.hk01.com/社會新聞/60423074/港協暨奧委會-霍震霆擔任會長逾28年後卸任-長子霍啟剛當選接棒" target="_blank" rel="noopener" title="港協暨奧委會｜霍震霆擔任會長逾28年後卸任 長子霍啟剛當選接棒">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881931-20261217.htm" target="_blank" rel="noopener" title="霍啟剛當選港協暨奧委會會長 父親霍震霆退任為永遠名譽會長">香港電台</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">4</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/社會新聞/60422692/深水埗運動場猝死-清潔外判尊尚接手不足兩月-事後口頭提醒前線" target="_blank" rel="noopener">深水埗運動場猝死｜清潔外判尊尚接手不足兩月 事後口頭提醒前線</a></h3>
+    <p class="bg">深水埗元州街新高登電腦廣場一間二手相機店，先後兩度報稱遭同一名女子偷去共值3,500元的相機，警方今日（17日）接報後，在場以涉嫌「店舖盜竊」拘</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217143619577-1217_00822_001.html" target="_blank" rel="noopener" title="深水埗相機店2度失竊貨物 女賊疑第3次犯案被捕">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60422692/深水埗運動場猝死-清潔外判尊尚接手不足兩月-事後口頭提醒前線" target="_blank" rel="noopener" title="深水埗運動場猝死｜清潔外判尊尚接手不足兩月 事後口頭提醒前線">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">5</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/社會新聞/60423142/eclass死機-周五早上9時起陸續恢復服務-遇異常或惡意攻擊即停" target="_blank" rel="noopener">eClass死機｜周五早上9時起陸續恢復服務 遇異常或惡意攻擊即停</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217174233046-1217_00822_001.html" target="_blank" rel="noopener" title="遭黑客攻擊波及50校資料 據悉eClass明早9時起陸續恢復服務">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60423142/eclass死機-周五早上9時起陸續恢復服務-遇異常或惡意攻擊即停" target="_blank" rel="noopener" title="eClass死機｜周五早上9時起陸續恢復服務 遇異常或惡意攻擊即停">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">6</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/突發/60423051/有片-灣仔七人車剷安全島u-turn調頭-駛前近百米疑切線撞的士" target="_blank" rel="noopener">灣仔七人車剷安全島U-turn調頭 駛前近百米疑切線撞的士</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217191526774-1217_00822_001.html" target="_blank" rel="noopener" title="灣仔七人車剷安全島掉頭 數分鐘後即撞的士">東方日報／東網</a><a href="https://www.hk01.com/突發/60423051/有片-灣仔七人車剷安全島u-turn調頭-駛前近百米疑切線撞的士" target="_blank" rel="noopener" title="灣仔七人車剷安全島U-turn調頭 駛前近百米疑切線撞的士">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">7</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217183414067-1217_00822_001.html" target="_blank" rel="noopener">瑪麗醫院服務明年陸續遷至新大樓 冀1.20啟用急症室</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217183414067-1217_00822_001.html" target="_blank" rel="noopener" title="瑪麗醫院服務明年陸續遷至新大樓 冀1.20啟用急症室">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60423100/瑪麗醫院新大樓明年1-11陸續遷入服務-1-20開急症-曾有壞𨋢風波" target="_blank" rel="noopener" title="瑪麗醫院新大樓明年1.11陸續遷入服務 1.20開急症 曾有壞𨋢風波">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">8</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217172202347-1217_00822_001.html" target="_blank" rel="noopener">貨車司機認撞斃老婦 官指案情嚴重押後至12.31判刑</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217172202347-1217_00822_001.html" target="_blank" rel="noopener" title="貨車司機認撞斃老婦 官指案情嚴重押後至12.31判刑">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60422964/貨車撞斃衝燈老婦-司機認不小心駕駛等罪-官指案情嚴重考慮判囚" target="_blank" rel="noopener" title="貨車撞斃衝燈老婦 司機認不小心駕駛等罪 官指案情嚴重考慮判囚">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">9</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/社會新聞/60422857/蔡天鳳案-繼鄺球和鄺港智後-鄺港傑亦提出上訴" target="_blank" rel="noopener">蔡天鳳案｜繼鄺球和鄺港智後 鄺港傑亦提出上訴</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217120017255-1217_00822_001.html" target="_blank" rel="noopener" title="謀殺蔡天鳳罪成囚終身 鄺港傑亦提出上訴">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60422857/蔡天鳳案-繼鄺球和鄺港智後-鄺港傑亦提出上訴" target="_blank" rel="noopener" title="蔡天鳳案｜繼鄺球和鄺港智後 鄺港傑亦提出上訴">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">10</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217093012780-1217_00822_001.html" target="_blank" rel="noopener">葵涌商廈搗偽造文件及毒品儲存中心 拘兩男檢毒品私煙假文件</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217093012780-1217_00822_001.html" target="_blank" rel="noopener" title="葵涌商廈搗偽造文件及毒品儲存中心 拘兩男檢毒品私煙假文件">東方日報／東網</a><a href="https://www.hk01.com/突發/60422762/警搗葵涌偽造文件及毒品儲存中心-檢假水電單-私煙及毒品拘兩漢" target="_blank" rel="noopener" title="警搗葵涌偽造文件及毒品儲存中心 檢假水電單、私煙及毒品拘兩漢">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+  </ol>
+</section>
+<section id="intl">
+  <h2>國際大事<span class="badge">10 條</span></h2>
+  
+  <ol class="list">
+<li class="item">
+  <div class="num">1</div>
+  <div class="body">
+    <h3><a href="https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill" target="_blank" rel="noopener">US Congress override veto of Epstein bill</a></h3>
+    <p class="bg">It&#x27;s a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto" target="_blank" rel="noopener" title="Trump blasts Congress for overriding his Epstein files bill">Al Jazeera</a><a href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo" target="_blank" rel="noopener" title="New Epstein files bill becomes law after US Congress overrides Trump veto">BBC</a><a href="https://www.channelnewsasia.com/world/donald-trump-veto-jeffrey-epstein-files-release-bill-6722316" target="_blank" rel="noopener" title="Trump vetoes new Bill requiring release of Epstein files">CNA</a><a href="https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill" target="_blank" rel="noopener" title="US Congress override veto of Epstein bill">France 24</a><a href="https://www.scmp.com/news/world/united-states-canada/article/3378527/us-congress-overrides-epstein-bill-veto-rebuke-trump" target="_blank" rel="noopener" title="US Congress overrides Trump’s Epstein veto in show of bipartisan defiance">SCMP 南華早報</a><span class="cnt">5 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">2</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training" target="_blank" rel="noopener">Egypt signs agreement with Board of Peace, Gaza body for police training</a></h3>
+    <p class="bg">Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training" target="_blank" rel="noopener" title="Egypt signs agreement with Board of Peace, Gaza body for police training">Al Jazeera</a><a href="https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html" target="_blank" rel="noopener" title="Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force">New York Times</a><a href="https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump" target="_blank" rel="noopener" title="Egypt to train new police force in Gaza after deal with Trump’s Board of Peace">The Guardian</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">3</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1881900-20261217.htm" target="_blank" rel="noopener">特朗普否決要求強制公開更多愛潑斯坦案文件的法案</a></h3>
+    <p class="bg">美國總統特朗普否決一項要求強制公開更多與已故富商愛潑斯坦案相關文件的法案。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/intnews/20261217/bkn-20261217193100859-1217_00992_001.html" target="_blank" rel="noopener" title="特朗普否決公開愛潑斯坦文件 國會擬推翻">東方日報／東網</a><a href="https://www.hk01.com/即時國際/60423183/特朗普否決公開愛潑斯坦案文件法案-國會兩院壓倒性推翻總統否決" target="_blank" rel="noopener" title="特朗普否決公開愛潑斯坦案文件法案 國會兩院壓倒性推翻總統否決">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881900-20261217.htm" target="_blank" rel="noopener" title="特朗普否決要求強制公開更多愛潑斯坦案文件的法案">香港電台</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">4</div>
+  <div class="body">
+    <h3><a href="https://www.scmp.com/news/asia/australasia/article/3378538/australias-bondi-shooting-inquiry-clears-spy-agencies-flags-flawed-gun-licensing" target="_blank" rel="noopener">Australia’s Bondi shooting inquiry clears spy agencies but flags flawed gun licensing</a></h3>
+    <p class="bg">An Australian inquiry into last year’s Bondi shootings said on Friday there was “no reasonable basis” to say…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.scmp.com/news/asia/australasia/article/3378538/australias-bondi-shooting-inquiry-clears-spy-agencies-flags-flawed-gun-licensing" target="_blank" rel="noopener" title="Australia’s Bondi shooting inquiry clears spy agencies but flags flawed gun licensing">SCMP 南華早報</a><a href="https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb" target="_blank" rel="noopener" title="Flawed processes led to firearms licence being granted to Bondi beach shooter, royal commission finds">The Guardian</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">5</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files" target="_blank" rel="noopener">Republicans defy Trump and override veto to release Epstein files</a></h3>
+    <p class="bg">Republican lawmakers have joined Democrats to override Trump&#x27;s veto of a law forcing the release of more Epstein files.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files" target="_blank" rel="noopener" title="Republicans defy Trump and override veto to release Epstein files">Al Jazeera</a><a href="https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill" target="_blank" rel="noopener" title="🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill">France 24</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">6</div>
+  <div class="body">
+    <h3><a href="https://www.channelnewsasia.com/world/us-senate-passes-china-car-ban-through-2042-6721686" target="_blank" rel="noopener">US Senate passes Chinese car ban through at least 2042</a></h3>
+    <p class="bg">The legislation will allow the Commerce Department to extend the ban indefinitely on national security…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.channelnewsasia.com/world/us-senate-passes-china-car-ban-through-2042-6721686" target="_blank" rel="noopener" title="US Senate passes Chinese car ban through at least 2042">CNA</a><a href="https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act" target="_blank" rel="noopener" title="US to ban Chinese car sales until at least 2042 if Trump signs bill into law">The Guardian</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">7</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries" target="_blank" rel="noopener">New climate fund approves first tranche of $84m for five countries</a></h3>
+    <p class="bg">Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries" target="_blank" rel="noopener" title="New climate fund approves first tranche of $84m for five countries">Al Jazeera</a><a href="https://www.bbc.co.uk/news/articles/c699eeg377vgo" target="_blank" rel="noopener" title="Five countries first to receive cash from UN loss and damage climate fund">BBC</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">8</div>
+  <div class="body">
+    <h3><a href="https://www.bbc.co.uk/news/articles/cqlykk99401eo" target="_blank" rel="noopener">Former fighter pilot extradited from Australia to face charges in US</a></h3>
+    <p class="bg">The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.co.uk/news/articles/cqlykk99401eo" target="_blank" rel="noopener" title="Former fighter pilot extradited from Australia to face charges in US">BBC</a><a href="https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb" target="_blank" rel="noopener" title="Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia">The Guardian</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">9</div>
+  <div class="body">
+    <h3><a href="https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal" target="_blank" rel="noopener">Lutnick grilled in US Senate over Nvidia scandal</a></h3>
+    <p class="bg">US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal" target="_blank" rel="noopener" title="‘You’re hurting your country’: Lutnick grilled over Nvidia scandal">Al Jazeera</a><a href="https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal" target="_blank" rel="noopener" title="Lutnick grilled in US Senate over Nvidia scandal">France 24</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">10</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1881963-20261218.htm" target="_blank" rel="noopener">英國計劃推動立法以民選參議院取代國會上議院</a></h3>
+    <p class="bg">英國首相貝安德宣布，英國政府將推動立法，以一個由各地區民選代表組成的參議院，取代現有的主要由終身及世襲貴族組成的國會上議院，根據下一次英國大選的投票結果產生參議院成員。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.hk01.com/即時國際/60423179/貝安德公布英國十年發展計劃-倡以民選參議院取代上議院" target="_blank" rel="noopener" title="貝安德公布英國十年發展計劃 倡以民選參議院取代上議院">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1881963-20261218.htm" target="_blank" rel="noopener" title="英國計劃推動立法以民選參議院取代國會上議院">香港電台</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+  </ol>
+</section>
+<section id="src">
+  <h2>來源狀態（RSS ＋ 純文字）</h2>
+  <table><tr><th>來源</th><th>狀態</th><th>HTTP</th><th>條目</th><th>說明</th></tr>
+  <tr><td>香港電台（港聞）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>香港電台（國際）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>政府新聞網</td><td class="ok">成功</td><td>200</td><td>15</td><td></td></tr><tr><td>政府新聞公報</td><td class="ok">成功</td><td>200</td><td>100</td><td></td></tr><tr><td>南華早報 SCMP（Hong Kong）</td><td class="ok">成功</td><td>200</td><td>50</td><td></td></tr><tr><td>南華早報 SCMP（News）</td><td class="ok">成功</td><td>200</td><td>50</td><td></td></tr><tr><td>星島頭條</td><td class="ok">成功</td><td>200</td><td>100</td><td></td></tr><tr><td>巴士的報</td><td class="ok">成功</td><td>200</td><td>10</td><td></td></tr><tr><td>東方日報</td><td class="fail">失敗</td><td>200</td><td>20</td><td>RSS 已停止更新（最新條目 2020-07-11）</td></tr><tr><td>明報</td><td class="fail">失敗</td><td>403</td><td>0</td><td>HTTP 403；urllib 亦失敗（403）</td></tr><tr><td>香港01</td><td class="fail">失敗</td><td>404</td><td>0</td><td>HTTP 404；urllib 亦失敗（404）</td></tr><tr><td>BBC News（World）</td><td class="ok">成功</td><td>200</td><td>29</td><td></td></tr><tr><td>BBC 中文（繁體）</td><td class="ok">成功</td><td>200</td><td>38</td><td></td></tr><tr><td>The Guardian（World）</td><td class="ok">成功</td><td>200</td><td>45</td><td></td></tr><tr><td>Al Jazeera</td><td class="ok">成功</td><td>200</td><td>25</td><td></td></tr><tr><td>The New York Times（World）</td><td class="ok">成功</td><td>200</td><td>57</td><td></td></tr><tr><td>CNA（World）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>France 24</td><td class="ok">成功</td><td>200</td><td>24</td><td></td></tr><tr><td>UN News</td><td class="ok">成功</td><td>200</td><td>30</td><td></td></tr><tr><td>Reuters</td><td class="fail">失敗</td><td>404</td><td>0</td><td>HTTP 404；urllib 亦失敗（404）</td></tr><tr><td>AP</td><td class="fail">失敗</td><td>403</td><td>0</td><td>HTTP 403；urllib 亦失敗（403）</td></tr><tr><td>東方日報／東網（純文字：新聞 sitemap＋列表頁）</td><td class="ok">成功</td><td>200; 200; 200; 200</td><td>148</td><td>港聞 sitemap 105 條、國際 sitemap 52 條；列表頁補地區同摘要 9 條</td></tr><tr><td>香港01（純文字：新聞 sitemap＋首頁）</td><td class="ok">成功</td><td>200; 200</td><td>813</td><td>新聞 sitemap 813 條（只保留港聞／國際新聞版）；首頁內嵌摘要 18 條</td></tr><tr><td>明報（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://news.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://www.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://ol.mingpao.com/ldy/main.php → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/htm/News/20261214/index.htm → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/robots.txt → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容</td></tr><tr><td>Reuters（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://www.reuters.com/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/world/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/arc/outboundfeeds/news-sitemap/?outputType=xml → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；另外 https://www.reuters.com/robots.txt 寫明未經 Reuters 事先書面同意，禁止以自動方式收集 reuters.com 內容，而且 User-agent: * 係 Disallow: /</td></tr><tr><td>AP（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://apnews.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/hub/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/news-sitemap-content.xml → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容</td></tr>
+  </table>
+</section>
+</main>
+<footer>由 Python 腳本抓取 RSS 及公開網頁／新聞 sitemap 純文字並生成。背景句子摘自來源摘要，未經改寫內容；英文來源保留原文。</footer>
+<button type="button" id="backTop" aria-label="返回頂部" title="返回頂部">↑</button>
+<script id="ui-controls">
+(function(){
+  var KEY="mydaynews-theme";
+  var root=document.documentElement;
+  var btn=document.getElementById("themeToggle");
+  function cur(){return root.getAttribute("data-theme")==="dark"?"dark":"light";}
+  function label(){if(!btn)return;var d=cur()==="dark";btn.textContent=d?"☀️ 淺色":"🌙 深色";btn.setAttribute("aria-pressed",d?"true":"false");btn.title=d?"切換為淺色":"切換為深色";}
+  function setTheme(t,save){root.setAttribute("data-theme",t);if(save){try{localStorage.setItem(KEY,t);}catch(e){}}label();}
+  if(btn){btn.addEventListener("click",function(){setTheme(cur()==="dark"?"light":"dark",true);});}
+  window.addEventListener("storage",function(e){if(e.key===KEY&&(e.newValue==="dark"||e.newValue==="light")){setTheme(e.newValue,false);}});
+  label();
+  var top=document.getElementById("backTop");
+  function onScroll(){var y=window.pageYOffset||root.scrollTop||0;top.classList.toggle("show",y>300);}
+  top.addEventListener("click",function(){
+    var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    try{window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});}catch(e){window.scrollTo(0,0);}
+    var h=document.querySelector("header h1");if(h){h.setAttribute("tabindex","-1");try{h.focus({preventScroll:true});}catch(e){}}
+  });
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>

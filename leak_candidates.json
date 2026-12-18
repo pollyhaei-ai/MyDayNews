@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-17T21:19:14+08:00",
+ "scanned_at": "2026-12-18T09:11:56+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-17T21:18:19+08:00",
+ "rss_fetched_at": "2026-12-18T09:10:56+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,8 +52,124 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 19,
+ "candidate_count": 15,
  "candidates": [
+  {
+   "title": "Keep calm and verify: how to guard against scammers after wave of data leaks",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378528/keep-calm-and-verify-how-guard-against-scammers-after-wave-data-leaks",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-18T08:30:08+08:00",
+   "summary": "Scammers are already using freshly stolen personal data to craft more convincing, targeted swindles, experts have warned after a spate of cyberattacks, urging Hong Kong residents to pause and verify callers’ identities before responding. Their warnings follow a fresh wave of online complaints from I",
+   "keywords": [
+    "data leak",
+    "personal data",
+    "cyberattack"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-turnitin",
+     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
+     "date": "2026-12-09"
+    }
+   ],
+   "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
+  },
+  {
+   "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+   "link": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+   "source": "The Guardian（World）",
+   "published": "2026-12-18T08:18:36+08:00",
+   "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and o",
+   "keywords": [
+    "cyber-attack"
+   ],
+   "hong_kong_related": false,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-turnitin",
+     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
+     "date": "2026-12-09"
+    }
+   ],
+   "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
+  },
+  {
+   "title": "藍十字保險稱電腦系統遭受網絡攻擊 電子平台及應用程式暫停服務",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1881954-20261218.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-18T00:13:33+08:00",
+   "summary": "藍十字保險表示，星期三發現電腦系統遭受網絡攻擊，目前所有電子平台及應用程式都暫停服務，在確認安全後，盡快恢復正常服務。 公司表示，目前未有發現客戶資料遭到未經授權存取，公司已即時採取應對措施，進一步強化網絡安全防護，就事件為客戶帶來不便致歉。 編輯︰張萬燕",
+   "keywords": [
+    "資料遭",
+    "未經授權存取"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "藍十字保險遭網絡攻擊 所有電子平台及應用程式暫停服務",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218000003367-1218_00822_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-18T00:00:03+08:00",
+   "summary": "藍十字（亞太）保險本周四(17日)公布，於本周三（16日）電腦系統遭受網絡攻擊，已暫停所有電子平台及應用程式服務，目前未有發現客戶資料遭到未經授權存取，技術團隊正推行相關安全強化措施，將在確認安全後，盡快恢復正常服務。",
+   "keywords": [
+    "資料遭",
+    "未經授權存取"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "TVB男團成員宋懿芳宣告離巢 曾被內地劇組拖糧捲盜用資料遭追數",
+   "link": "https://www.hk01.com/即時娛樂/60422796/tvb男團成員宋懿芳宣告離巢-曾被內地劇組拖糧捲盜用資料遭追數",
+   "source": "香港01",
+   "published": "2026-12-17T22:30:47+08:00",
+   "summary": "",
+   "keywords": [
+    "資料遭"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "藍十字保險系統周三遭網絡攻擊 暫無資料外泄 停服務至確認安全",
+   "link": "https://www.hk01.com/社會新聞/60423156/藍十字保險系統周三遭網絡攻擊-暫無資料外泄-停服務至確認安全",
+   "source": "香港01",
+   "published": "2026-12-17T22:14:34+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外泄"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "Hong Kong urges stronger collaboration as cyberattacks surge, breaches rise 76%",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378521/hong-kong-urges-stronger-collaboration-cyberattacks-surge-breaches-rise-76",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-17T22:04:48+08:00",
+   "summary": "Hong Kong’s innovation minister has called for stronger collaboration to fight off an unprecedented wave of cyberattacks heavily targeting the financial hub, with the privacy watchdog revealing a 76 per cent year-on-year rise in data breaches. Amid those rising figures, Ikea said on Thursday it was ",
+   "keywords": [
+    "data breach",
+    "cyberattack",
+    "privacy watchdog"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
   {
    "title": "政府明年上半年推「網絡安全防禦計劃」 建立威脅情報共享機制",
    "link": "https://news.rthk.hk/rthk/ch/component/k2/1881921-20261217.htm",
@@ -94,12 +210,12 @@
    "link": "https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217174233046-1217_00822_001.html",
    "source": "東方日報／東網",
    "published": "2026-12-17T17:42:33+08:00",
-   "summary": "據悉，網上教育平台eClass表示，經修復及保安檢查後，將於明日(18日)上午9時起，在確保安全下陸續為各學校恢復服務。恢復期間，平台團隊會與第三方獨立網絡保安專家密切監察，如偵測到異常或惡意攻擊，會即時暫停，待處理妥當後繼續，實際恢復時間視乎系統進度及保安評估，並表明平台會與學校",
+   "summary": "",
    "keywords": [
     "遭黑客"
    ],
    "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
+   "status": "已收錄事件，未見新進展",
    "matched_records": [
     {
      "id": "2026-12-eclass",
@@ -107,7 +223,7 @@
      "date": "2026-12-15"
     }
    ],
-   "note": "提及已收錄機構：eClass；報道日期遲過專題庫已知最新日期 2026-12-16，請人手核實係咪新進展。"
+   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-17 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "‘It felt like genuine customer service’: Ikea scam calls spark data leak fears",
@@ -145,7 +261,7 @@
     "資料外泄"
    ],
    "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
+   "status": "已收錄事件，未見新進展",
    "matched_records": [
     {
      "id": "2026-12-eclass",
@@ -153,23 +269,7 @@
      "date": "2026-12-15"
     }
    ],
-   "note": "提及已收錄機構：eClass；報道日期遲過專題庫已知最新日期 2026-12-16，請人手核實係咪新進展。"
-  },
-  {
-   "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-   "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-   "source": "The Guardian（World）",
-   "published": "2026-12-17T13:43:29+08:00",
-   "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies LIVE: Australia cyber-attack –latest news and updates Reader callout: tell us your experience with the ",
-   "keywords": [
-    "data breach",
-    "hacked",
-    "cyber-attack"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-17 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "樹仁大學網上表格系統資料外泄 涉逾7700帳戶姓名地址電話等資料",
@@ -186,20 +286,6 @@
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
-   "title": "AI保安掃描錄逾700宗申請 明年推網絡安全防禦計劃",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217110333973-1217_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-17T11:03:33+08:00",
-   "summary": "近期網絡安全事故頻生，為防範資料外洩風險持續，港府本月起推出「社區AI保安掃描計劃」，向合資格機構的高風險系統免費提供一次人工智能(AI)保安掃描。創新科技及工業局局長孫東今日(17日)在一個論壇上表示，計劃目前已收到超過700宗申請，並陸續為有關機構安排掃描。",
-   "keywords": [
-    "資料外洩"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
    "title": "eClass死機｜聖保羅男女中學資料遭非法存取 籲家長提高警覺",
    "link": "https://www.hk01.com/社會新聞/60422757/eclass死機-聖保羅男女中學資料遭非法存取-籲家長提高警覺",
    "source": "香港01",
@@ -209,7 +295,7 @@
     "資料遭"
    ],
    "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
+   "status": "已收錄事件，未見新進展",
    "matched_records": [
     {
      "id": "2026-12-eclass",
@@ -217,28 +303,7 @@
      "date": "2026-12-15"
     }
    ],
-   "note": "提及已收錄機構：eClass；報道日期遲過專題庫已知最新日期 2026-12-16，請人手核實係咪新進展。"
-  },
-  {
-   "title": "樹仁大學再陷網絡安全事故 eForm逾7700帳戶資料疑外洩",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217093106622-1217_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-17T09:31:06+08:00",
-   "summary": "網絡安全風險持續蔓延。香港樹仁大學繼上月30日發現「學生資訊系統」(WebSIMS)及「研究院課程入學申請系統」遭黑客入侵後，時隔約半個月，校方今日(17日)表示，日前再發現其「網上表格系統」(eForm)發生網絡安全事故，導致逾7,700個帳戶受影響，校方已即時按既定機制通報個人",
-   "keywords": [
-    "黑客入侵",
-    "遭黑客"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-shue-yan",
-     "organization": "香港樹仁大學",
-     "date": "2026-12-01"
-    }
-   ],
-   "note": "提及已收錄機構：香港樹仁大學；報道日期遲過專題庫已知最新日期 2026-12-01，請人手核實係咪新進展。"
+   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-17 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "Can Hong Kong firms flag data breaches within 48 hours and avoid HK$8m penalties?",
@@ -253,159 +318,6 @@
    "status": "可能新事件",
    "matched_records": [],
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "政府擬設資料外泄48小時通報機制 違者最高罰800萬或10%營業額",
-   "link": "https://www.hk01.com/社會新聞/60422541/政府擬設資料外泄48小時通報機制-違者最高罰800萬或10-營業額",
-   "source": "香港01",
-   "published": "2026-12-16T16:36:22+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外泄"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "eClass死機｜聖保羅男女中學證為被竊取資料50校之一 已向私隱公署通報 籲家長提高警覺",
-   "link": "https://www.stheadline.com/edu-insights/3648669/eClass死機聖保羅男女中學證為被竊取資料50校之一-已向私隱公署通報-籲家長提高警覺",
-   "source": "星島頭條",
-   "published": "2026-12-16T16:07:29+08:00",
-   "summary": "全港多間學校常用的一站式校園綜合平台「eClass」近日遭惡意網絡攻擊並一度暫停服務，系統供應商其後證實有50間學校的資料遭到非法取用。傳統名校聖保羅男女中學發出公開信，證實該校為受影響的50間學校之一，強調會以最嚴肅的態度處理資訊安全問題，並將正式向個人資料私隱專員公署通報事件，同時呼籲家長提高警覺，慎防不法分子乘機進行釣魚詐騙。 相關文章｜eClass死機 | 伺服商證實50間學校遭竊取資料",
-   "keywords": [
-    "資料遭",
-    "私隱專員",
-    "私隱公署",
-    "個人資料私隱"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-eclass",
-     "organization": "eClass 校園綜合平台（學校內聯網供應商）",
-     "date": "2026-12-15"
-    }
-   ],
-   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-16 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "數字辦：市民可經「智方便」啟動信貸凍結 阻截不法分子冒名申請信用卡或貸款",
-   "link": "https://www.stheadline.com/society/3648628/數字辦市民可經智方便啟動信貸凍結-阻截不法分子冒名申請信用卡或貸款",
-   "source": "星島頭條",
-   "published": "2026-12-16T14:54:37+08:00",
-   "summary": "近日不少機構系統均遭黑客非法入侵，不少市民都擔心個人資料外洩後，會被不法之徒盜用作借貸等非法用途。數字政策辦公室今日（16日）透過社交平台發文表示，市民現可透過「智方便」流動應用程式登入「環聯信貸報告」及「平安壹賬通征信」應用程式，啟動「信貸凍結」服務，以減低個人資料外洩後被他人冒名借貸的風險。 數字辦指出，市民一旦啟動「信貸凍結」，即可限制信貸機構查閱其個人信貸報告。由於相關機構無法查閱報告，因",
-   "keywords": [
-    "資料外洩",
-    "個人資料外",
-    "遭黑客"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "政府擬設個人資料外洩事故48小時強制通報機制 違者最高罰800萬或10%營業額",
-   "link": "https://www.stheadline.com/politics/3648622/政府擬設個人資料外洩事故48小時強制通報機制-違者最高罰800萬或10營業額",
-   "source": "星島頭條",
-   "published": "2026-12-16T14:37:15+08:00",
-   "summary": "近月香港接連發生多宗資料外洩事故，除令市民的私隱被侵犯外，部分個案更導致市民蒙受實質金錢損失。政制及內地事務局、個人資料私隱專員公署今日（16日）向立法會提交文件，建議在《私隱條例》引入行政罰款機制，令私隱專員可直接向違規的資料使用者及資料處理者施加行政罰款並同時檢討現行刑事罰款額，加強私隱專員公署的執法力度，當中違反強制性個人資料外洩通報要求最高可罰款800萬港元；如相關資料使用者/資料處理者上",
-   "keywords": [
-    "資料外洩",
-    "個人資料外",
-    "私隱專員",
-    "個人資料私隱"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "政務司司長在延安市出席設立港澳青少年愛國主義教育基地儀式後會見傳媒談話內容（只有中文）（附圖／短片）",
-   "link": "https://www.info.gov.hk/gia/general/202612/16/P2026121600314.htm",
-   "source": "政府新聞公報",
-   "published": "2026-12-16T12:58:00+08:00",
-   "summary": "政務司司長陳國基今日（十月十六日）在延安市出席設立港澳青少年愛國主義教育基地儀式後，聯同教育局局長蔡若蓮博士、政制及內地事務局局長謝小華和「愛國主義教育工作小組」組長陳清霞博士會見傳媒。以下是他們的談話內容： 政務司司長：各位傳媒朋友，大家好。 我剛剛出席了第二個港澳青少年愛國主義教育基地的掛牌儀式，並與一些香港同學一起參觀了延安革命紀念館。在紅軍長征勝利90周年的時刻，我們在延安這個中國革命勝地參觀革命紀念館，我的感受特別深刻。 愛國主義教育，我們一直說是細水長流、打動人心的工作。特區政府很重視豐富香港的愛國主義教育資源，希望全方位培育青年學生和市民大眾的愛國情懷，增強民族自信和自豪感。當然",
-   "keywords": [
-    "資料外洩"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-eclass",
-     "organization": "eClass 校園綜合平台（學校內聯網供應商）",
-     "date": "2026-12-15"
-    }
-   ],
-   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-16 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "Hong Kong firms must report data breaches within 48 hours or face hefty fines",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378262/hong-kong-proposes-48-hour-data-breach-notification-rule-fines-hk8m",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-16T12:55:12+08:00",
-   "summary": "Hong Kong organisations will be required to notify the privacy watchdog and affected parties within 48 hours of detecting a personal data breach or face fines of up to HK$8 million (US$1 million), or 10 per cent of their annual local turnover if it exceeds HK$80 million, under a government proposal ",
-   "keywords": [
-    "data breach",
-    "personal data",
-    "cyberattack",
-    "privacy watchdog"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-turnitin",
-     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
-     "date": "2026-12-09"
-    }
-   ],
-   "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
-  },
-  {
-   "title": "eClass資料外洩 校長：有家長接獲懷疑詐騙電話",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216104550590-1216_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-16T10:45:50+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外洩"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-eclass",
-     "organization": "eClass 校園綜合平台（學校內聯網供應商）",
-     "date": "2026-12-15"
-    }
-   ],
-   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-16 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "eClass死機｜50校被未經授權存取資料 有校長料大多用校內伺服器",
-   "link": "https://www.hk01.com/社會新聞/60422332/eclass死機-50校被未經授權存取資料-有校長料大多用校內伺服器",
-   "source": "香港01",
-   "published": "2026-12-16T10:13:07+08:00",
-   "summary": "",
-   "keywords": [
-    "未經授權存取"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-eclass",
-     "organization": "eClass 校園綜合平台（學校內聯網供應商）",
-     "date": "2026-12-15"
-    }
-   ],
-   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-16 的報道，呢篇唔遲過該日期。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"
