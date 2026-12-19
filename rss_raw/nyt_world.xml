@@ -7,13 +7,55 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 01:06:07 +0000</lastBuildDate>
-    <pubDate>Sat, 19 Dec 2026 00:40:33 +0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:12:09 +0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 12:42:07 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com/section/world</link>
     </image>
+    <item>
+      <title>Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time</title>
+      <link>https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html" rel="standout"></atom:link>
+      <description>India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.</description>
+      <dc:creator>Pragati K.B. and Anindito Mukherjee</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 05:01:13 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Museums</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Funerals and Memorials</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Archaeology and Anthropology</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Skull (Body Part)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kohima (India)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Nagaland (India)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Oxford University</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Pitt Rivers Museum</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Anindito Mukherjee for The New York Times</media:credit>
+    </item>
+    <item>
+      <title>France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget</title>
+      <link>https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html" rel="standout"></atom:link>
+      <description>Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.</description>
+      <dc:creator>Mark Landler</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 05:01:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Le Pen, Marine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lecornu, Sebastien</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Rally (France)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Macron, Emmanuel (1977- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Budgets and Budgeting</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
+      <media:credit>Lou Benoist/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Prime Minister Sébastien Lecornu answered questions on Wednesday in Paris in France’s Senate after right-wing lawmakers left the room to protest the government’s proposed budget.</media:description>
+    </item>
     <item>
       <title>Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots</title>
       <link>https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html</link>
@@ -45,7 +87,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html" rel="standout"></atom:link>
       <description>A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.</description>
       <dc:creator>Emma Bubola, Muriel Alarcón and Cristóbal Olivares</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 19:23:25 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 03:25:47 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Fires and Firefighters</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Wildfires</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Arson</category>
@@ -87,7 +129,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html" rel="standout"></atom:link>
       <description>The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.</description>
       <dc:creator>Michael D. Shear</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 16:34:16 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 16:34:17 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Royal Families</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
@@ -169,7 +211,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html" rel="standout"></atom:link>
       <description>It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.</description>
       <dc:creator>Christopher F. Schuetze</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 18:49:14 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 18:49:15 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Germany</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Alternative for Germany</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Siegmund, Ulrich (1990- )</category>
@@ -270,77 +312,49 @@
       <media:description>Workers at the site where Air India Flight 171 crashed in Ahmedabad, India, in June 2025.</media:description>
     </item>
     <item>
-      <title>Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms</title>
-      <link>https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html" rel="standout"></atom:link>
-      <description>The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.</description>
-      <dc:creator>Victoria Kim</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 20:46:49 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sydney, Australia, Hanukkah Attack (Dec 14, 2025)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Anti-Semitism</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Jews and Judaism</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of Speech and Expression</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hate Crimes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Terrorism</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mass Shootings</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Security and Warning Systems</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Islamic State in Iraq and Syria (ISIS)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Akram, Naveed</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Akram, Sajid (d 2025)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Albanese, Anthony (1963- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Australia</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-OZ-Royalcommission-jkcv/18int-OZ-Royalcommission-jkcv-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>David Gray/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Dignitaries lay flowers at a tribute at the Bondi Pavilion on the one-year anniversary of the Bondi terror attack on Monday.</media:description>
+      <title>Short Story</title>
+      <link>https://www.nytimes.com/2026/12/19/briefing/short-story.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/briefing/short-story.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/briefing/short-story.html" rel="standout"></atom:link>
+      <description>The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.</description>
+      <dc:creator>Melissa Kirsch</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 11:23:10 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Winter (Season)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sunlight</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Seasons and Months</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/21/multimedia/19themorning-nl/19themorning-nl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>María Jesús Contreras</media:credit>
     </item>
     <item>
-      <title>Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset</title>
-      <link>https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html" rel="standout"></atom:link>
-      <description>Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.</description>
-      <dc:creator>Michael D. Shear and Adam Rasgon</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 05:01:12 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Diplomatic Service, Embassies and Consulates</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">East Jerusalem</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Palestinians</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">West Bank</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-israel-tmbj/18int-uk-israel-tmbj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ammar Awad/Reuters</media:credit>
-      <media:description>The exterior of the British Consulate in East Jerusalem, in October.</media:description>
-    </item>
-    <item>
-      <title>UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate</title>
-      <link>https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html" rel="standout"></atom:link>
-      <description>Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.</description>
-      <dc:creator>Michael D. Shear and Stephen Castle</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 22:44:53 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burnham, Andrew M (1970- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Lords (Great Britain)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Commons (Great Britain)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Labour Party (Great Britain)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Polls and Public Opinion</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Pool photo by Thomas Krych</media:credit>
-      <media:description>Prime Minister Andy Burnham in London on Thursday. He said that the House of Commons would remain the primary legislative body in Britain after the proposed change.</media:description>
+      <title>The Canadian Books We Loved in 2026</title>
+      <link>https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html" rel="standout"></atom:link>
+      <description>From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.</description>
+      <dc:creator>Shawna Richer</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 11:00:08 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Books and Literature</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Carney, Mark J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Awards, Decorations and Honors</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Writing and Writers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Service</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Boyagoda, Randy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Freeland, Chrystia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gillmor, Don</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lapena, Shari</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lawson, Mary</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Martin, Paul (1938- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pare-Poupart, Simon</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Theroux, Paul</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">True North: On the Road in Canada (Book)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19int-canada-letter-wtgp/19int-canada-letter-wtgp-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Cole Burston/The Canadian Press</media:credit>
+      <media:description>Nicholas Herring, author of “Your Breath in Charcoal” and the 2026 Giller Prize winner, dances with the author Margaret Atwood at the Giller Prize gala in Toronto on Nov. 16.</media:description>
     </item>
     <item>
       <title>U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes</title>
@@ -369,7 +383,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html" rel="standout"></atom:link>
       <description>A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.</description>
       <dc:creator>Francesca Regalado</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 22:33:12 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 08:25:08 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Accidents and Safety</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Shutdowns (Institutional)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Evacuations and Evacuees</category>
@@ -389,7 +403,7 @@
       <atom:link href="https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html" rel="standout"></atom:link>
       <description>New York Times photographers showcase some of their most powerful images of 2026.</description>
       <dc:creator>David Seekamp, Coleman Lowndes, Aaron Byrd, Laura Bult, Karen Hanley and Jordan Winters</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 22:04:04 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 01:51:33 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Photography</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">New York Times</category>
@@ -469,6 +483,58 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lamm, Ben (1981- )</category>
       <media:content height="1600" medium="image" url="https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg" width="1600"></media:content>
       <media:credit>Photo illustration by Rebecca Lieberman/The New York Times; photographs by Colossal Biosciences, via Cover Images, via Associated Press.</media:credit>
+    </item>
+    <item>
+      <title>Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms</title>
+      <link>https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html" rel="standout"></atom:link>
+      <description>The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.</description>
+      <dc:creator>Victoria Kim</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 20:46:49 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sydney, Australia, Hanukkah Attack (Dec 14, 2025)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Anti-Semitism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Jews and Judaism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of Speech and Expression</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hate Crimes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Terrorism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mass Shootings</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Security and Warning Systems</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Islamic State in Iraq and Syria (ISIS)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Akram, Naveed</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Akram, Sajid (d 2025)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Albanese, Anthony (1963- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Australia</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-OZ-Royalcommission-jkcv/18int-OZ-Royalcommission-jkcv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>David Gray/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Dignitaries lay flowers at a tribute at the Bondi Pavilion on the one-year anniversary of the Bondi terror attack on Monday.</media:description>
+    </item>
+    <item>
+      <title>Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset</title>
+      <link>https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html" rel="standout"></atom:link>
+      <description>Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.</description>
+      <dc:creator>Michael D. Shear and Adam Rasgon</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 05:01:12 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Diplomatic Service, Embassies and Consulates</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">East Jerusalem</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Palestinians</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">West Bank</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-israel-tmbj/18int-uk-israel-tmbj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ammar Awad/Reuters</media:credit>
+      <media:description>The exterior of the British Consulate in East Jerusalem, in October.</media:description>
     </item>
     <item>
       <title>Nigeria Faces Second Widespread Blackout in 24 Hours</title>
@@ -825,13 +891,34 @@
       <media:description>A photograph released by state media showing the Iranian Central Bank in Tehran in 2023. The bank, which is on Washington’s financial blacklists, has taken in more than $1 billion in gold.</media:description>
     </item>
     <item>
+      <title>UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate</title>
+      <link>https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html" rel="standout"></atom:link>
+      <description>Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.</description>
+      <dc:creator>Michael D. Shear and Stephen Castle</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 22:44:53 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burnham, Andrew M (1970- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Lords (Great Britain)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Commons (Great Britain)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Labour Party (Great Britain)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Polls and Public Opinion</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Pool photo by Thomas Krych</media:credit>
+      <media:description>Prime Minister Andy Burnham in London on Thursday. He said that the House of Commons would remain the primary legislative body in Britain after the proposed change.</media:description>
+    </item>
+    <item>
       <title>Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote</title>
       <link>https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html" rel="standout"></atom:link>
       <description>Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.</description>
       <dc:creator>Verena Hölzl and Jason Gutierrez</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 02:06:54 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 07:46:10 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Vice Presidents and Vice Presidency (US)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Impeachment</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
@@ -1168,127 +1255,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/world/16int-brazil-court/16int-brazil-court-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Jorge Silva/Reuters</media:credit>
       <media:description>Brazil’s Supreme Court Judge Alexandre de Moraes during the trial of Jair Bolsonaro, the country’s former president, last year in Brasília.</media:description>
-    </item>
-    <item>
-      <title>Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial</title>
-      <link>https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html" rel="standout"></atom:link>
-      <description>Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.</description>
-      <dc:creator>Verena Hölzl</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 05:01:57 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Impeachment</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Vice Presidents and Vice Presidency (US)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Criminal Court</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Duterte, Rodrigo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Duterte, Sara</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Marcos, Ferdinand Jr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Philippines</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Manila (Philippines)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-philippines-impeachment-01-htmb/16int-philippines-impeachment-01-htmb-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Aaron Favila/Associated Press</media:credit>
-      <media:description>Protesters calling for a guilty verdict in Vice President Sara Duterte’s impeachment trial during a rally in Quezon City, Philippines on Wednesday.</media:description>
-    </item>
-    <item>
-      <title>Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap</title>
-      <link>https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html" rel="standout"></atom:link>
-      <description>The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.</description>
-      <dc:creator>Anton Troianovski</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 23:18:04 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Political Prisoners</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kushner, Jared</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Witkoff, Steven</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Belarus</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
-      <media:credit>James Hill for The New York Times</media:credit>
-      <media:description>Jared Kushner and Steven Witkoff arrived in Gomel, Belarus, on Wednesday for a prisoner exchange between Ukraine and Russia.</media:description>
-    </item>
-    <item>
-      <title>Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel</title>
-      <link>https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html" rel="standout"></atom:link>
-      <description>Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.</description>
-      <dc:creator>Isabel Kershner</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 03:24:27 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Likud Party (Israel)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Jerusalem (Israel)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ben-Gvir, Itamar</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Palestinians</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ohad Zwigenberg/Associated Press</media:credit>
-      <media:description>Prime Minister Gadi Eisenkot said the violence on Tuesday was the result of “deep polarization” in Israel.</media:description>
-    </item>
-    <item>
-      <title>Italy Joins the List of Countries Trying to Keep Children Off Social Media</title>
-      <link>https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html" rel="standout"></atom:link>
-      <description>Italy has barred anyone under 13 from using social media as other nations make similar efforts. Whether the bans will work is not yet clear.</description>
-      <dc:creator>Elisabetta Povoledo and Amelia Nierenberg</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 11:21:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Italy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Australia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Denmark</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Indonesia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Malaysia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Children and Childhood</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of Speech and Expression</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Privacy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Censorship</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/06/15/multimedia/15int-social-media-bans-wtk-HFO-top-qzwg/15int-social-media-bans-wtk-HFO-top-qzwg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Katie Collins/Reuters</media:credit>
-      <media:description>Students in Wimbledon, London, during an interview this year about social media. Public opinion in many countries has coalesced around the idea that more must be done to protect children online.</media:description>
-    </item>
-    <item>
-      <title>On Trump’s G20 Stage, Europe Remained in the Wings</title>
-      <link>https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html" rel="standout"></atom:link>
-      <description>The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.</description>
-      <dc:creator>Mark Landler</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 10:11:10 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burnham, Andrew M (1970- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bush, George W</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Johnson, Simon H</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sarkozy, Nicolas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Group of Twenty</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Monetary Fund</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mar-a-Lago (Palm Beach, Fla)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Trump National Doral Miami (Doral, Fla)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-G20-Europe-01-bwkf/16int-G20-Europe-01-bwkf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Kenny Holston/The New York Times</media:credit>
-      <media:description>President Emmanuel Macron of France at the G20 summit. The meeting highlighted Europe’s dwindling influence.</media:description>
     </item>
   </channel>
 </rss>

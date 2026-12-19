@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-19T09:07:16+08:00",
+ "scanned_at": "2026-12-19T21:17:00+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-19T09:06:21+08:00",
+ "rss_fetched_at": "2026-12-19T21:16:07+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,8 +52,22 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 11,
+ "candidate_count": 4,
  "candidates": [
+  {
+   "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
+   "link": "https://www.channelnewsasia.com/business/australia-kmart-apologises-cyberattack-yotpo-6726686",
+   "source": "CNA（World）",
+   "published": "2026-12-19T11:06:00+08:00",
+   "summary": "Customer information \"being names, email addresses, order numbers and products ordered\" was affected, a Kmart spokesperson said.",
+   "keywords": [
+    "cyberattack"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
   {
    "title": "醫衞局研究基金秘書處系統約5000帳戶疑資料外泄 涉銀行帳戶號碼",
    "link": "https://www.hk01.com/社會新聞/60423566/醫衞局研究基金秘書處系統約5000帳戶疑資料外泄-涉銀行帳戶號碼",
@@ -73,35 +87,6 @@
     }
    ],
    "note": "提及已收錄機構：醫衞局研究基金秘書處；專題庫已記錄到 2026-12-18 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "醫衞局轄下研究基金系統本月初疑遭入侵 約5千個帳戶受影響",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882086-20261218.htm",
-   "source": "香港電台（港聞）",
-   "published": "2026-12-18T21:08:56+08:00",
-   "summary": "醫務衞生局公布，該局轄下研究基金秘書處的研究項目管理電腦系統，本月2日發生系統保安事件，系統帳戶及資料懷疑遭到未經授權取用，受影響帳戶約5000個，涉及姓名、辦公室地址、電郵、電話號碼等。另外大約2600名為基金評審申請或項目報告的非本地評審員收款資料，亦遭到未經授權查閱，其中約1000項紀錄載有銀行帳戶號碼。醫衞局已通知受影響人士，並即時採取應對措施，包括聘用外部顧問為系統進行全面掃描、修復及驗證，在安全威脅解除後已於本月14日恢復系統對外服務。 局方表示，事件發生初期，系統的應用程式顯示只有5個帳戶遭未經授權登入。有關系統是用以處理研究基金資助項目的文書往來，包括撥款申請、評審及報告提交事",
-   "keywords": [
-    "未經授權查閱",
-    "私隱專員"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "Spain hit by series of cyberattacks",
-   "link": "https://www.channelnewsasia.com/world/spain-cyberattacks-security-redsys-6725656",
-   "source": "CNA（World）",
-   "published": "2026-12-18T20:42:00+08:00",
-   "summary": "Spanish tax authorities said the incident involving a “massive number of unauthorised queries” from Dec 4 to 9 had potentially given hackers access to limited user identity information, but no financial data.",
-   "keywords": [
-    "cyberattack"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   },
   {
    "title": "醫務衞生局通報及跟進轄下研究基金秘書處系統保安事件",
@@ -136,112 +121,6 @@
    "keywords": [
     "黑客入侵",
     "遭黑客"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "Hong Kong insurer Blue Cross halts online, app services after detecting cyberattack",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378539/hong-kong-insurer-blue-cross-halts-online-app-services-after-detecting-cyberattack",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-18T09:13:59+08:00",
-   "summary": "A popular Hong Kong insurer has suspended all online and app services as a precautionary measure after discovering a cyberattack on its computer systems, while noting that no unauthorised access to client information has been detected. “We take this incident very seriously and have taken immediate a",
-   "keywords": [
-    "customer data",
-    "cyberattack",
-    "unauthorised access"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "Keep calm and verify: how to guard against scammers after wave of data leaks",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378528/keep-calm-and-verify-how-guard-against-scammers-after-wave-data-leaks",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-18T08:30:08+08:00",
-   "summary": "Scammers are already using freshly stolen personal data to craft more convincing, targeted swindles, experts have warned after a spate of cyberattacks, urging Hong Kong residents to pause and verify callers’ identities before responding. Their warnings follow a fresh wave of online complaints from I",
-   "keywords": [
-    "data leak",
-    "personal data",
-    "cyberattack"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-turnitin",
-     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
-     "date": "2026-12-09"
-    }
-   ],
-   "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
-  },
-  {
-   "title": "醫衞局研究基金秘書處系統被入侵",
-   "link": "https://www.news.gov.hk/chi/2026/12/20261218/20261218_215102_774.html",
-   "source": "政府新聞網",
-   "published": "2026-12-18T00:00:00+08:00",
-   "summary": "醫務衞生局今日公布，該局轄下研究基金秘書處的研究項目管理電腦系統早前發生系統保安事件，涉及約5,000個系統帳戶的個人資料和約2,600名非本地評審員的收款資料遭未經授權查閱。 該局已即時採取應對措施，包括聘用外部獨立事件應變顧問為系統進行全面掃描、修復及驗證，並在把安全威脅解除後於本月14日恢復系統對外服務，其後未有再錄得系統保安事件。 涉事系統用以處理醫療衞生研究基金資助項目的文書往來，包括撥款申請、評審和報告提交事宜，並由外判承辦商負責維護。系統用戶主要為基金申請人和評審人員，大多為大學的研究人員。 外部顧問昨日向醫衞局提交報告，確定受影響帳戶約5,000個，涉及儲存於系統內的個人資料主",
-   "keywords": [
-    "資料外洩",
-    "資料遭",
-    "未經授權查閱",
-    "私隱專員",
-    "個人資料私隱"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-health-research-fund",
-     "organization": "醫務衞生局研究基金秘書處（研究項目管理電腦系統，外判承辦商維護）",
-     "date": "2026-12-18"
-    }
-   ],
-   "note": "提及已收錄機構：醫衞局研究基金秘書處；專題庫已記錄到 2026-12-18 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "TVB男團成員宋懿芳宣告離巢 曾被內地劇組拖糧捲盜用資料遭追數",
-   "link": "https://www.hk01.com/即時娛樂/60422796/tvb男團成員宋懿芳宣告離巢-曾被內地劇組拖糧捲盜用資料遭追數",
-   "source": "香港01",
-   "published": "2026-12-17T22:30:47+08:00",
-   "summary": "",
-   "keywords": [
-    "資料遭"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "藍十字保險系統周三遭網絡攻擊 暫無資料外泄 停服務至確認安全",
-   "link": "https://www.hk01.com/社會新聞/60423156/藍十字保險系統周三遭網絡攻擊-暫無資料外泄-停服務至確認安全",
-   "source": "香港01",
-   "published": "2026-12-17T22:14:34+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外泄"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "Hong Kong urges stronger collaboration as cyberattacks surge, breaches rise 76%",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378521/hong-kong-urges-stronger-collaboration-cyberattacks-surge-breaches-rise-76",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-17T22:04:48+08:00",
-   "summary": "Hong Kong’s innovation minister has called for stronger collaboration to fight off an unprecedented wave of cyberattacks heavily targeting the financial hub, with the privacy watchdog revealing a 76 per cent year-on-year rise in data breaches. Amid those rising figures, Ikea said on Thursday it was ",
-   "keywords": [
-    "data breach",
-    "cyberattack",
-    "privacy watchdog"
    ],
    "hong_kong_related": true,
    "status": "可能新事件",

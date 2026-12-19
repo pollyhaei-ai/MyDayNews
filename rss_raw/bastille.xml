@@ -12,293 +12,275 @@
 	<atom:link href="https://www.bastillepost.com/hongkong/feed" rel="self" type="application/rss+xml" />
 	<link>https://www.bastillepost.com/hongkong</link>
 	<description></description>
-	<lastBuildDate>Sat, 19 Dec 2026 01:04:19 +0800</lastBuildDate>
+	<lastBuildDate>Sat, 19 Dec 2026 13:16:11 +0800</lastBuildDate>
 	<language>zh-tw</language>
 	<sy:updatePeriod>hourly</sy:updatePeriod>
 	<sy:updateFrequency>1</sy:updateFrequency>
 	
 	<item>
-		<title>MiniMax 首推美國節點 同款模型每Token貴五成  「數據留美」合規成本升</title>
-		<link>https://www.bastillepost.com/hongkong/article/17423768-minimax-%e9%a6%96%e6%8e%a8%e7%be%8e%e5%9c%8b%e7%af%80%e9%bb%9e-%e5%90%8c%e6%ac%be%e6%a8%a1%e5%9e%8b%e6%af%8ftoken%e8%b2%b4%e4%ba%94%e6%88%90-%e3%80%8c%e6%95%b8%e6%93%9a%e7%95%99%e7%be%8e%e3%80%8d</link>
-		<pubDate>Sat, 19 Dec 2026 01:00:47 +0000</pubDate>
-		<dc:creator><![CDATA[Ng Caroline]]></dc:creator>
-				<category><![CDATA[BPF Feature]]></category>
-		<category><![CDATA[錢財事]]></category>
-		<category><![CDATA[00100]]></category>
-		<category><![CDATA[MiniMax]]></category>
+		<title>傅嘉莉憑《玫瑰戰爭》梁菲雅入圍最佳女配角十強 剪輯角色精華片段拉票</title>
+		<link>https://www.bastillepost.com/hongkong/article/17428345-%e5%82%85%e5%98%89%e8%8e%89%e6%86%91%e3%80%8a%e7%8e%ab%e7%91%b0%e6%88%b0%e7%88%ad%e3%80%8b%e6%a2%81%e8%8f%b2%e9%9b%85%e5%85%a5%e5%9c%8d%e6%9c%80%e4%bd%b3%e5%a5%b3%e9%85%8d%e8%a7%92%e5%8d%81%e5%bc%b7</link>
+		<pubDate>Sat, 19 Dec 2026 13:00:04 +0000</pubDate>
+		<dc:creator><![CDATA[shen chuangjin]]></dc:creator>
+				<category><![CDATA[娛圈事]]></category>
+		<category><![CDATA[傅嘉莉]]></category>
+		<category><![CDATA[玫瑰戰爭]]></category>
+		<category><![CDATA[萬千星輝頒獎典禮2026]]></category>
 
-		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17423768</guid>
-		<description><![CDATA[MiniMax （00100）近日宣布，旗下旗艦模型 M4 及 M4 Highspeed 正式透過合作夥伴的美國基建設施上線。這是 MiniMax 首次在官方平台提供美國專屬接口，惟相同模型，這個「美國版」收費較標準全球版高出五成。市場亦開始關注，加價後的 MiniMax 在當地是否仍具競爭力。 據官方定價資料顯示，MiniMax-M4 標準全球版每百萬 Tokens 收費為輸入 0.8 美元、輸出 3.1 美元及緩存讀取 0.05 美元；美國節點三項收費均全面上調至標準版的 1.5 倍，分別為 1.2 美元、4.65 美元及 0.075 美元。 若進一步選用輸出速度約為標準版兩至三倍的 M4 Highspeed，由於速度與地區附加費相乘疊加，美國節點收費更會升至基礎標準版的 3 倍，每百萬 Tokens 分別為輸入 2.4 美元、輸出 9.3 美元及緩存讀取 0.15 美元。 不過，這兩地版本的模型規格其實並無分別，無論參數權重、100 萬 Token 上下文視窗，以至 52.4 萬 Token 輸出上限均完全一致。市場推測，客戶多付的五成費用，並非為了更強的 AI 能力，而是為合規門檻及第三方託管成本付費。 由於運算伺服器設於美國，企業輸入的指令、公司資料及 AI 生成結果均會留在當地處理，毋須跨境傳送，藉此滿足因監管、合約或客戶要求而設的「數據駐留」規定。市場估計，借道當地合作夥伴提供運算服務，雖然有助避開硬件出口限制並加快海外商業化，但第三方託管、當地營運及合規開支，亦直接反映在接口定價之中。 至於加價後是否仍具競爭力，主要視乎客戶需求。對於純粹講求成本效益、對數據所在地無特別要求的一般開發或測試，美國節點自然欠缺吸引力，着重成本的開發者大可繼續使用標準全球版。但對美國企業、金融機構及受監管行業而言，數據是否在美國境內處理，往往是內部安全審查的第一道關卡；能滿足當地合規要求，才是決定是否採用的關鍵。 [&#8230;]]]></description>
-				<content:encoded><![CDATA[<p>MiniMax （00100）近日宣布，旗下旗艦模型 M4 及 M4 Highspeed 正式透過合作夥伴的美國基建設施上線。這是 MiniMax 首次在官方平台提供美國專屬接口，惟相同模型，這個「美國版」收費較標準全球版高出五成。市場亦開始關注，加價後的 MiniMax 在當地是否仍具競爭力。</p>
-<div id="attachment_17423779" class="wp-caption alignnone" style="width: 800px;"><a data-lightbox="image-set-single" data-title="官網圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/6db96a1dc6a149f585769f4ee0bc65ba.jpg"><img class="wp-image-17423779 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/6db96a1dc6a149f585769f4ee0bc65ba.jpg" alt="" width="800" height="421" /></a><p class="wp-caption-text">官網圖片</p></div>
-<p>據官方定價資料顯示，MiniMax-M4 標準全球版每百萬 Tokens 收費為輸入 0.8 美元、輸出 3.1 美元及緩存讀取 0.05 美元；美國節點三項收費均全面上調至標準版的 1.5 倍，分別為 1.2 美元、4.65 美元及 0.075 美元。</p>
-<p>若進一步選用輸出速度約為標準版兩至三倍的 M4 Highspeed，由於速度與地區附加費相乘疊加，美國節點收費更會升至基礎標準版的 3 倍，每百萬 Tokens 分別為輸入 2.4 美元、輸出 9.3 美元及緩存讀取 0.15 美元。</p>
-<div id="attachment_17349053" class="wp-caption alignnone" style="width: 704px;"><a data-lightbox="image-set-single" data-title="官網圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261208_FI_source-web_00100.jpg"><img class="wp-image-17349053 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261208_FI_source-web_00100.jpg" alt="" width="704" height="369" /></a><p class="wp-caption-text">官網圖片</p></div>
-<p>不過，這兩地版本的模型規格其實並無分別，無論參數權重、100 萬 Token 上下文視窗，以至 52.4 萬 Token 輸出上限均完全一致。市場推測，客戶多付的五成費用，並非為了更強的 AI 能力，而是為合規門檻及第三方託管成本付費。</p>
-<p>由於運算伺服器設於美國，企業輸入的指令、公司資料及 AI 生成結果均會留在當地處理，毋須跨境傳送，藉此滿足因監管、合約或客戶要求而設的「數據駐留」規定。市場估計，借道當地合作夥伴提供運算服務，雖然有助避開硬件出口限制並加快海外商業化，但第三方託管、當地營運及合規開支，亦直接反映在接口定價之中。</p>
-<div id="attachment_16840322" class="wp-caption alignnone" style="width: 1024px;"><a data-lightbox="image-set-single" data-title="MRDI官網圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/09/20260924_CR_MRDI04_source_web_.jpg"><img class="size-large wp-image-16840322" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/09/20260924_CR_MRDI04_source_web_-1024x585.jpg" alt="" width="1024" height="585" /></a><p class="wp-caption-text">MRDI官網圖片</p></div>
-<p>至於加價後是否仍具競爭力，主要視乎客戶需求。對於純粹講求成本效益、對數據所在地無特別要求的一般開發或測試，美國節點自然欠缺吸引力，着重成本的開發者大可繼續使用標準全球版。但對美國企業、金融機構及受監管行業而言，數據是否在美國境內處理，往往是內部安全審查的第一道關卡；能滿足當地合規要求，才是決定是否採用的關鍵。</p>
-<p>即使美國版定價較高，MiniMax M4 美國節點依然具價格優勢。若與美國主流模型比較，其收費仍較 OpenAI 的 GPT-6.2 Sol 及 Anthropic 的 Claude Sonnet 5.5 低約四成至五成多，與中階的 GPT-6.1 Terra 相若；至於兩間大廠的頂級旗艦型號，收費更是 MiniMax 的數倍。</p>
-<div id="attachment_16875796" class="wp-caption alignnone" style="width: 1024px;"><a data-lightbox="image-set-single" data-title="AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/09/AP26272792744902.jpg"><img class="wp-image-16875796 size-large" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/09/AP26272792744902-1024x682.jpg" alt="" width="1024" height="682" /></a><p class="wp-caption-text">AP圖片</p></div>
-<p>長遠而言，今次部署有助 MiniMax 打入美國企業市場，吸納既要合規又講求成本的客戶。不過，由於需與當地合作夥伴分成，加上敏感機構未必即時轉用，對毛利率的實際貢獻，仍有待觀察。</p>
-<div id="attachment_16329195" class="wp-caption alignnone" style="width: 704px;"><a data-lightbox="image-set-single" data-title="官網圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/07/20260709_FI_source-web_00100-1.jpg"><img class="size-full wp-image-16329195" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/07/20260709_FI_source-web_00100-1.jpg" alt="" width="704" height="369" /></a><p class="wp-caption-text">官網圖片</p></div>
+		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17428345</guid>
+		<description><![CDATA[《萬千星輝頒獎典禮2026》日前舉行記者會公布各個獎項十強名單，傅嘉莉（Kelly）憑《玫瑰戰爭》「梁菲雅」一角入圍「最佳女配角」，而她有份演唱的劇集片尾曲《大娛樂家》亦分別入圍「最佳劇集」與「最佳歌曲」，她近日就在社交平台分享一條「梁菲雅」的精華片段為自己拉票。           在 Instagram 查看这篇帖子                       Kelly Fu傅嘉莉 (@kelly.fuu) 分享的帖子 影片中有多個傅嘉莉在劇中的名場面，包括醉酒推倒馬國明、在病房內的崩潰爆喊、被逼打排卵針等，一幕一幕呈現角色多面情緒，層次豐富，演技感染力十足。傅嘉莉更感性寫下與角色間的奇妙緣分，「忽然發現一個有趣的緣份，由楊芷菲（去年曾憑《刑偵12》中「楊芷菲」入圍『最佳女主角』十強）到梁菲雅，原來『菲』字和我好有緣，角色會隨住劇終而落幕，但她們留給我卻是精彩難忘嘅一頁。」 最後，傅嘉莉亦落力呼籲觀眾及網民投票，「如果大家睇《玫瑰戰爭》時，曾經為梁菲雅心痛過，共情過，感動過，這就是我作為演員最珍貴的禮物。今年，希望大家投我一票，願我們都能在各自的人生裡，如鑽石般打磨出自己的光。」]]></description>
+				<content:encoded><![CDATA[<p>《萬千星輝頒獎典禮2026》日前舉行記者會公布各個獎項十強名單，傅嘉莉（Kelly）憑《玫瑰戰爭》「梁菲雅」一角入圍「最佳女配角」，而她有份演唱的劇集片尾曲《大娛樂家》亦分別入圍「最佳劇集」與「最佳歌曲」，她近日就在社交平台分享一條「梁菲雅」的精華片段為自己拉票。</p>
+<blockquote class="instagram-media" style="background: #FFF; border: 0; border-radius: 3px; box-shadow: 0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width: 540px; min-width: 326px; padding: 0; width: calc(100% - 2px);" data-instgrm-captioned="" data-instgrm-permalink="https://www.instagram.com/reel/DhEj3dpvfkn/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
+<div style="padding: 16px;">
+<div style="display: flex; flex-direction: row; align-items: center;">
+<div style="background-color: #f4f4f4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;"> </div>
+<div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;">
+<div style="background-color: #f4f4f4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;"> </div>
+<div style="background-color: #f4f4f4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;"> </div>
+</div>
+</div>
+<div style="padding: 19% 0;"> </div>
+<div style="display: block; height: 50px; margin: 0 auto 12px; width: 50px;"> </div>
+<div style="padding-top: 8px;">
+<div style="color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;">在 Instagram 查看这篇帖子</div>
+</div>
+<div style="padding: 12.5% 0;"> </div>
+<div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;">
+<div>
+<div style="background-color: #f4f4f4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);"> </div>
+<div style="background-color: #f4f4f4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;"> </div>
+<div style="background-color: #f4f4f4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);"> </div>
+</div>
+<div style="margin-left: 8px;">
+<div style="background-color: #f4f4f4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;"> </div>
+<div style="width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg);"> </div>
+</div>
+<div style="margin-left: auto;">
+<div style="width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);"> </div>
+<div style="background-color: #f4f4f4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);"> </div>
+<div style="width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);"> </div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;">
+<div style="background-color: #f4f4f4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;"> </div>
+<div style="background-color: #f4f4f4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;"> </div>
+</div>
+<p style="color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; text-overflow: ellipsis; white-space: nowrap;"><a style="color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;" href="https://www.instagram.com/reel/DhEj3dpvfkn/?utm_source=ig_embed&amp;utm_campaign=loading" target="_blank" rel="noopener">Kelly Fu傅嘉莉 (@kelly.fuu) 分享的帖子</a></p>
+</div>
+</blockquote>
+<p><script async="" src="//www.instagram.com/embed.js"></script></p>
+<p>影片中有多個傅嘉莉在劇中的名場面，包括醉酒推倒馬國明、在病房內的崩潰爆喊、被逼打排卵針等，一幕一幕呈現角色多面情緒，層次豐富，演技感染力十足。傅嘉莉更感性寫下與角色間的奇妙緣分，「忽然發現一個有趣的緣份，由楊芷菲（去年曾憑《刑偵12》中「楊芷菲」入圍『最佳女主角』十強）到梁菲雅，原來『菲』字和我好有緣，角色會隨住劇終而落幕，但她們留給我卻是精彩難忘嘅一頁。」</p>
+<p><div id="attachment_17429024" class="wp-caption alignnone" style="width: 625px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122154_091.png"><img class="wp-image-17429024 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122154_091.png" alt="" width="625" height="784" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429025" class="wp-caption alignnone" style="width: 620px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122214_051.png"><img class="wp-image-17429025 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122214_051.png" alt="" width="620" height="785" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429026" class="wp-caption alignnone" style="width: 630px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122242_584.png"><img class="wp-image-17429026 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122242_584.png" alt="" width="630" height="630" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429027" class="wp-caption alignnone" style="width: 630px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122256_303.png"><img class="wp-image-17429027 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122256_303.png" alt="" width="630" height="621" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429028" class="wp-caption alignnone" style="width: 629px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122307_619.png"><img class="wp-image-17429028 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122307_619.png" alt="" width="629" height="625" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429029" class="wp-caption alignnone" style="width: 625px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122319_289.png"><img class="wp-image-17429029 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122319_289.png" alt="" width="625" height="625" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429030" class="wp-caption alignnone" style="width: 634px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122331_155.png"><img class="wp-image-17429030 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122331_155.png" alt="" width="634" height="629" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429031" class="wp-caption alignnone" style="width: 634px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122343_380.png"><img class="wp-image-17429031 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122343_380.png" alt="" width="634" height="629" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429032" class="wp-caption alignnone" style="width: 629px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122355_739.png"><img class="wp-image-17429032 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122355_739.png" alt="" width="629" height="621" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429033" class="wp-caption alignnone" style="width: 629px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122409_669.png"><img class="wp-image-17429033 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122409_669.png" alt="" width="629" height="624" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429034" class="wp-caption alignnone" style="width: 625px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122420_355.png"><img class="wp-image-17429034 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122420_355.png" alt="" width="625" height="626" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429035" class="wp-caption alignnone" style="width: 625px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122431_302.png"><img class="wp-image-17429035 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122431_302.png" alt="" width="625" height="624" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429036" class="wp-caption alignnone" style="width: 629px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122438_350.png"><img class="wp-image-17429036 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122438_350.png" alt="" width="629" height="630" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429037" class="wp-caption alignnone" style="width: 635px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122447_022.png"><img class="wp-image-17429037 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122447_022.png" alt="" width="635" height="630" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429038" class="wp-caption alignnone" style="width: 626px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122455_546.png"><img class="wp-image-17429038 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122455_546.png" alt="" width="626" height="626" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429039" class="wp-caption alignnone" style="width: 628px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122506_241.png"><img class="wp-image-17429039 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122506_241.png" alt="" width="628" height="625" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429040" class="wp-caption alignnone" style="width: 626px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122514_465.png"><img class="wp-image-17429040 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122514_465.png" alt="" width="626" height="625" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429041" class="wp-caption alignnone" style="width: 629px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122522_127.png"><img class="wp-image-17429041 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122522_127.png" alt="" width="629" height="619" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div> <div id="attachment_17429042" class="wp-caption alignnone" style="width: 625px;"><a data-lightbox="image-set-single" data-title="傅嘉莉IG影片截圖" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122537_701.png"><img class="wp-image-17429042 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/ScreenShot_2026-12-19_122537_701.png" alt="" width="625" height="621" /></a><p class="wp-caption-text">傅嘉莉IG影片截圖</p></div></p>
+<p>最後，傅嘉莉亦落力呼籲觀眾及網民投票，「如果大家睇《玫瑰戰爭》時，曾經為梁菲雅心痛過，共情過，感動過，這就是我作為演員最珍貴的禮物。今年，希望大家投我一票，願我們都能在各自的人生裡，如鑽石般打磨出自己的光。」</p>
+<div id="attachment_17251511" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="《玫瑰戰爭》劇照" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/11/20261124_EN_TVB_Kelly15_source-licensed_.jpg"><img class="wp-image-17251511 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/11/20261124_EN_TVB_Kelly15_source-licensed_.jpg" alt="" width="1200" height="675" /></a><p class="wp-caption-text">《玫瑰戰爭》劇照</p></div>
 ]]></content:encoded>
 			</item>
 		<item>
-		<title>三藩市路怒槍擊案 揭休班探員開槍後才報警 丈夫擬控告</title>
-		<link>https://www.bastillepost.com/hongkong/article/17427134-%e4%b8%89%e8%97%a9%e5%b8%82%e8%b7%af%e6%80%92%e4%ba%8b%e4%bb%b6%e8%81%af%e9%82%a6%e4%ba%ba%e5%93%a1%e6%a7%8d%e6%ae%ba%e5%a5%b3%e5%ad%90-%e6%ad%bb%e8%80%85%e5%ae%b6%e5%b1%ac%e8%81%98%e6%b0%91%e6%ac%8a</link>
-		<pubDate>Sat, 19 Dec 2026 00:51:25 +0000</pubDate>
-		<dc:creator><![CDATA[AP翻譯]]></dc:creator>
-				<category><![CDATA[大視野]]></category>
-		<category><![CDATA[三藩市]]></category>
-		<category><![CDATA[槍擊案]]></category>
-		<category><![CDATA[民權訴訟]]></category>
-		<category><![CDATA[美國警方]]></category>
-		<category><![CDATA[路怒]]></category>
-
-		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17427134</guid>
-		<description><![CDATA[三藩市警方周五證實，一名休班聯邦海關及邊境保衛局（CBP）探員上周在路怒事件中，開槍擊斃一名用雨傘拍打其汽車的女子，該名探員是在開槍後才撥打911報警。 當局表示，正繼續調查發生於12月11日、導致奎因（Olivia Kim Quinn）喪生的槍擊案，目前尚未決定是否對涉事探員提出刑事檢控。警方周五公開的資訊，提供了案發前數分鐘的全新細節。 在周二的記者會上，警察局長劉（Derrick Lew）曾表示，警方於傍晚5時37分接獲一名男子來電，對方自稱為休班CBP探員，並稱自己被人跟蹤、感到生命受威脅，暗示他在槍擊前已經報警。然而，副局長馬丁（Luke Martin）周五改口稱，該名男子是在向拍打其汽車的女子開了一槍後才撥打911，他向警方供稱聽到「砰」的一聲，並看到疑似水管或棍棒的東西。 局長劉承認：「我們現在可以確切地說，涉案人員在這個事件中唯一的911通報，是在他槍擊奎因夫人之後才發出的。」 當局表示，目前仍在釐清涉事槍手是否屬於正當防衛。 馬丁指出，調查人員正在深入了解該名探員及奎因的背景。他們發現，涉事男子曾有一宗關於車輛堵塞其車道的報案紀錄；而針對奎因，警方則翻查到可追溯至2018年、多宗指控她駕駛行為 erratic（帶有狂亂）及對其他駕駛者表現具攻擊性的報告。 馬丁透露，至少有兩次，民眾親自前往警署報案，指奎因駕駛的休旅車尾隨他們多個街區或跟到其車道。他又指，在2023年，三藩市警員曾就奎因的駕駛行為通報車管所，其駕駛執照隨即被吊銷。 馬丁續指，今年2月，曾有人報警稱「一名50多歲的亞裔女子駕駛相同車牌及車輛尾隨他們，並向他們的車輛扔瓶子」。 奎因的丈夫已聘請民權律師伯里斯（John Burris）。伯里斯以揭發警方暴力聞名，他表示計劃對涉事探員提出不當致死訴訟。伯里斯指出，他同意代表奎因家屬，是由於她的死是「致命武力使用上駭人聽聞的嚴重失誤」。 三藩市警方本周公開了奎因車上的行車紀錄儀片段，顯示她在超越另一輛車時，滿口髒話並威脅要殺死對方司機。當地新聞媒體亦從另一輛車取得片段，顯示奎因落車並用雨傘擊打該名探員的汽車。數秒之內，探員開了一槍將其擊斃。警方發布的片段在槍手手持槍械下車後便結束。警方指，當時男子的7歲女兒亦在車上。 警方表示，開槍的CBP探員當時正值休班，並在事件中使用其配槍。 不過，伯里斯在周五的記者會上描繪了截然不同的情況。他指該名男子搖下車窗向奎因咒罵，並在她轉身背對汽車時開槍，擊中她的左側。他向美聯社表示，目擊者看到該男子隨後下車並將她上手銬，「扮成警員的樣子」。 伯里斯批評：「這是我見過最離譜的案件之一，因為你竟然開槍射擊一個情緒失控的女子。你不能因為別人情緒激動、行為失常就可以開槍殺死他們。」他補充指，該名探員當時本可以駕車離去。 伯里斯強調：「當時根本沒有動用致命武力的正當理由，因為他的生命並未處於迫在眉睫的危險之中，車上的兒童也沒有面臨迫在眉睫的危險。」 伯里斯表示，家屬要求地區檢察官及檢察總長展開透明的調查。 地區檢察官詹金斯（Brooke Jenkins）表示，她尚未收到警方仍在調查中的案件檔案。她澄清，檢察官必須證明殺人是否在法律上具備正當防衛理由，並達到無合理懷疑的標準。 她指出：「聲稱正當防衛並不等於正當防衛在法律上成立。對正當防衛的主張必須根據證據進行評估。」 涉事探員是一名三藩市退休警員的兒子，這引發了外界對警方能否公平調查此案的擔憂。不過，檢察總長邦塔（Rob Bonta）表示，其辦公室目前沒有計劃介入此案。 奎因的丈夫弗雷德（Fred Quinn）表示，槍擊發生時，他的妻子正前往為兩名 adolescentes（青少年）子女買食物。 他在周五與律師一同出席記者會時指出，三藩市警方發布2023年涉及其妻子的路怒事件片段，目的在於抹黑她的聲譽。 他說：「當我與三藩市警方會面時，我們提出了很多問題，但他們甚麼也答不上來，因為案件仍在調查中。然而，他們卻決定發布那個缺乏完整脈絡的片段。」 （美聯社）]]></description>
-				<content:encoded><![CDATA[<p>三藩市警方周五證實，一名休班聯邦海關及邊境保衛局（CBP）探員上周在路怒事件中，開槍擊斃一名用雨傘拍打其汽車的女子，該名探員是在開槍後才撥打911報警。</p>
-<p>當局表示，正繼續調查發生於12月11日、導致奎因（Olivia Kim Quinn）喪生的槍擊案，目前尚未決定是否對涉事探員提出刑事檢控。警方周五公開的資訊，提供了案發前數分鐘的全新細節。</p>
-<div id="attachment_17427137" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="這張由三藩市警察局發布的片段截圖顯示，12月11日周五，在三藩市發生的一宗路怒事件中，奎因（Olivia Kim Quinn）走近一名身份不明的美國海關及邊境保衛局休班人員的私家車，隨後被對方開槍擊斃。（三藩市警察局透過美聯社） AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/c96eeb3ab94b44649dadd3dcf3c8b303_US_Border_Patrol_Officer_Shooting_827_2.jpg"><img class="size-large wp-image-17427137" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/c96eeb3ab94b44649dadd3dcf3c8b303_US_Border_Patrol_Officer_Shooting_827_2.jpg" alt="這張由三藩市警察局發布的片段截圖顯示，12月11日周五，在三藩市發生的一宗路怒事件中，奎因（Olivia Kim Quinn）走近一名身份不明的美國海關及邊境保衛局休班人員的私家車，隨後被對方開槍擊斃。（三藩市警察局透過美聯社） AP圖片" /></a><p class="wp-caption-text">這張由三藩市警察局發布的片段截圖顯示，12月11日周五，在三藩市發生的一宗路怒事件中，奎因（Olivia Kim Quinn）走近一名身份不明的美國海關及邊境保衛局休班人員的私家車，隨後被對方開槍擊斃。（三藩市警察局透過美聯社） AP圖片</p></div>
-<p>在周二的記者會上，警察局長劉（Derrick Lew）曾表示，警方於傍晚5時37分接獲一名男子來電，對方自稱為休班CBP探員，並稱自己被人跟蹤、感到生命受威脅，暗示他在槍擊前已經報警。然而，副局長馬丁（Luke Martin）周五改口稱，該名男子是在向拍打其汽車的女子開了一槍後才撥打911，他向警方供稱聽到「砰」的一聲，並看到疑似水管或棍棒的東西。</p>
-<p>局長劉承認：「我們現在可以確切地說，涉案人員在這個事件中唯一的911通報，是在他槍擊奎因夫人之後才發出的。」</p>
-<div id="attachment_17427140" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="12月15日周二，在三藩市的一場集會上，一幅海報展示了於12月11日在一宗路怒事件中遭槍殺身亡的奎因（Olivia Kim Quinn）的相片。（美聯社圖片/Olga R. Rodriguez）相片以流動電話拍攝。 AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/c96eeb3ab94b44649dadd3dcf3c8b303_Border_Patrol_Officer_shooing_48_7_.jpg"><img class="size-large wp-image-17427140" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/c96eeb3ab94b44649dadd3dcf3c8b303_Border_Patrol_Officer_shooing_48_7_.jpg" alt="12月15日周二，在三藩市的一場集會上，一幅海報展示了於12月11日在一宗路怒事件中遭槍殺身亡的奎因（Olivia Kim Quinn）的相片。（美聯社圖片/Olga R. Rodriguez）相片以流動電話拍攝。 AP圖片" /></a><p class="wp-caption-text">12月15日周二，在三藩市的一場集會上，一幅海報展示了於12月11日在一宗路怒事件中遭槍殺身亡的奎因（Olivia Kim Quinn）的相片。（美聯社圖片/Olga R. Rodriguez）相片以流動電話拍攝。 AP圖片</p></div>
-<p>當局表示，目前仍在釐清涉事槍手是否屬於正當防衛。</p>
-<p>馬丁指出，調查人員正在深入了解該名探員及奎因的背景。他們發現，涉事男子曾有一宗關於車輛堵塞其車道的報案紀錄；而針對奎因，警方則翻查到可追溯至2018年、多宗指控她駕駛行為 erratic（帶有狂亂）及對其他駕駛者表現具攻擊性的報告。</p>
-<div id="attachment_17427141" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="12月15日周二，三藩市發生路怒事件導致奎因（Olivia Kim Quinn）中槍身亡，大批民眾聚集在市政廳外參加集會，要求還死者一個公道。（Stephen Lam/San Francisco Chronicle via AP） AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/c96eeb3ab94b44649dadd3dcf3c8b303_US_Border_Patrol_Officer_Shooting_335_8.jpg"><img class="size-large wp-image-17427141" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/c96eeb3ab94b44649dadd3dcf3c8b303_US_Border_Patrol_Officer_Shooting_335_8.jpg" alt="12月15日周二，三藩市發生路怒事件導致奎因（Olivia Kim Quinn）中槍身亡，大批民眾聚集在市政廳外參加集會，要求還死者一個公道。（Stephen Lam/San Francisco Chronicle via AP） AP圖片" /></a><p class="wp-caption-text">12月15日周二，三藩市發生路怒事件導致奎因（Olivia Kim Quinn）中槍身亡，大批民眾聚集在市政廳外參加集會，要求還死者一個公道。（Stephen Lam/San Francisco Chronicle via AP） AP圖片</p></div>
-<p>馬丁透露，至少有兩次，民眾親自前往警署報案，指奎因駕駛的休旅車尾隨他們多個街區或跟到其車道。他又指，在2023年，三藩市警員曾就奎因的駕駛行為通報車管所，其駕駛執照隨即被吊銷。</p>
-<p>馬丁續指，今年2月，曾有人報警稱「一名50多歲的亞裔女子駕駛相同車牌及車輛尾隨他們，並向他們的車輛扔瓶子」。</p>
-<p>奎因的丈夫已聘請民權律師伯里斯（John Burris）。伯里斯以揭發警方暴力聞名，他表示計劃對涉事探員提出不當致死訴訟。伯里斯指出，他同意代表奎因家屬，是由於她的死是「致命武力使用上駭人聽聞的嚴重失誤」。</p>
-<p>三藩市警方本周公開了奎因車上的行車紀錄儀片段，顯示她在超越另一輛車時，滿口髒話並威脅要殺死對方司機。當地新聞媒體亦從另一輛車取得片段，顯示奎因落車並用雨傘擊打該名探員的汽車。數秒之內，探員開了一槍將其擊斃。警方發布的片段在槍手手持槍械下車後便結束。警方指，當時男子的7歲女兒亦在車上。</p>
-<p>警方表示，開槍的CBP探員當時正值休班，並在事件中使用其配槍。</p>
-<p>不過，伯里斯在周五的記者會上描繪了截然不同的情況。他指該名男子搖下車窗向奎因咒罵，並在她轉身背對汽車時開槍，擊中她的左側。他向美聯社表示，目擊者看到該男子隨後下車並將她上手銬，「扮成警員的樣子」。</p>
-<p>伯里斯批評：「這是我見過最離譜的案件之一，因為你竟然開槍射擊一個情緒失控的女子。你不能因為別人情緒激動、行為失常就可以開槍殺死他們。」他補充指，該名探員當時本可以駕車離去。</p>
-<p>伯里斯強調：「當時根本沒有動用致命武力的正當理由，因為他的生命並未處於迫在眉睫的危險之中，車上的兒童也沒有面臨迫在眉睫的危險。」</p>
-<p>伯里斯表示，家屬要求地區檢察官及檢察總長展開透明的調查。</p>
-<p>地區檢察官詹金斯（Brooke Jenkins）表示，她尚未收到警方仍在調查中的案件檔案。她澄清，檢察官必須證明殺人是否在法律上具備正當防衛理由，並達到無合理懷疑的標準。</p>
-<p>她指出：「聲稱正當防衛並不等於正當防衛在法律上成立。對正當防衛的主張必須根據證據進行評估。」</p>
-<p>涉事探員是一名三藩市退休警員的兒子，這引發了外界對警方能否公平調查此案的擔憂。不過，檢察總長邦塔（Rob Bonta）表示，其辦公室目前沒有計劃介入此案。</p>
-<p>奎因的丈夫弗雷德（Fred Quinn）表示，槍擊發生時，他的妻子正前往為兩名 adolescentes（青少年）子女買食物。</p>
-<p>他在周五與律師一同出席記者會時指出，三藩市警方發布2023年涉及其妻子的路怒事件片段，目的在於抹黑她的聲譽。</p>
-<p>他說：「當我與三藩市警方會面時，我們提出了很多問題，但他們甚麼也答不上來，因為案件仍在調查中。然而，他們卻決定發布那個缺乏完整脈絡的片段。」</p>
-<p>（美聯社）</p>
-]]></content:encoded>
-			</item>
-		<item>
-		<title>岡比亞數百人紀念國際移民日 悼念海上遇難非洲人</title>
-		<link>https://www.bastillepost.com/hongkong/article/17427459-%e5%b2%a1%e6%af%94%e4%ba%9e%e6%95%b8%e7%99%be%e4%ba%ba%e7%b4%80%e5%bf%b5%e5%9c%8b%e9%9a%9b%e7%a7%bb%e6%b0%91%e6%97%a5-%e6%82%bc%e5%bf%b5%e6%b5%b7%e4%b8%8a%e9%81%87%e9%9b%a3%e9%9d%9e%e6%b4%b2%e4%ba%ba</link>
-		<pubDate>Sat, 19 Dec 2026 00:44:17 +0000</pubDate>
-		<dc:creator><![CDATA[AP翻譯]]></dc:creator>
-				<category><![CDATA[大視野]]></category>
-		<category><![CDATA[加那利群島]]></category>
-		<category><![CDATA[國際移民日]]></category>
-		<category><![CDATA[岡比亞]]></category>
-		<category><![CDATA[非法移民]]></category>
-		<category><![CDATA[非洲移民]]></category>
-
-		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17427459</guid>
-		<description><![CDATA[岡比亞周五舉行集會紀念國際移民日，數百人出席，向嘗試循海路前往歐洲尋求更好發展機會而不幸遇難的非洲移民致哀。 悼念者與同情者在岡比亞沿海村莊科圖的帕爾馬海灘點起蠟燭，這裏距離該個西非小國的首都班珠爾約16公里。 曼內向人群表示，她的兒子去年出發前往歐洲，最終未能生還。 她坦言：「我奉勸各位父母停止向子女施壓，我們正在失去這個國家的未來。」 這次集會正值大批主要來自西非和北非的移民，嘗試循海路非法前往西班牙加那利群島之際。 大西洋沿岸的非洲當局已攔截越來越多嘗試這條航線的船隻。岡比亞移民局表示，僅在10月就攔截了45艘載有近1800名移民的船隻。塞內加爾海軍周二在社交平台X發文稱，今年已救出超1萬名移民。 西班牙當局指出，今年已有超2.9萬人抵達加那利群島，大多來自塞內加爾和岡比亞。單在11月就有創紀錄的1.6萬人抵達，是今年上半年錄得人數的三倍。 抵達人數急升成為上月西班牙大選前的政治議題，保守派及極右翼政黨在選舉中擊敗了長期執政的西班牙社會黨首相桑切斯。 活動組織者、岡比亞移民倡導者兼「埃布里馬移民局勢基金會」義工德拉梅呼籲大眾審視前往西班牙航線的危險，警告新右翼政府可能會嚴厲打擊非法移民。 他強調：「西班牙不再是非洲移民的安全避風港。」並敦促岡比亞當局將移民問題置於議程首位，因爲死失蹤移民人數眾多，令「不少家庭陷入絕望」。 他形容：「受苦的不僅是移民，他們留在家鄉的父母也經歷了許多。」 這趟旅程充滿危險且致命。本月稍早，一艘載有移民的船隻在毛里塔尼亞沿海傾覆，造成數十人死亡。 透過基金會收集社區匯報的移民出發、攔截船隻、死失蹤數據的德拉梅向人群指出，過去兩個月有超420名岡比亞人在海上失蹤。 移民非牟利組織「未來希望」的創辦人羅莎蒙德·埃里卡·約翰遜與該基金會協調周五的活動，她受訪時透露，曾嘗試與摯友一同前往歐洲。她強忍淚水表示，自己能夠返回岡比亞，但其好友於2016年在利比亞遭受嚴刑毆打後死亡。 她坦言：「我相信他的家人每年都在悼念他。」 （美聯社）]]></description>
-				<content:encoded><![CDATA[<p>岡比亞周五舉行集會紀念國際移民日，數百人出席，向嘗試循海路前往歐洲尋求更好發展機會而不幸遇難的非洲移民致哀。</p>
-<p>悼念者與同情者在岡比亞沿海村莊科圖的帕爾馬海灘點起蠟燭，這裏距離該個西非小國的首都班珠爾約16公里。</p>
-<div id="attachment_17427464" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="伊瑪目阿布巴卡爾·特拉瓦利於2026年12月18日周五，在班珠爾帕爾馬海灘出席國際移民日守夜活動，悼念嘗試循海路前往歐洲而喪生的人士。(美聯社圖片/Muhammed Lamin Badjie) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/2ed6d1613f23b38b2bb9eed94dae3b4f_Gambia_Migrants_56351.jpg"><img class="size-large wp-image-17427464" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/2ed6d1613f23b38b2bb9eed94dae3b4f_Gambia_Migrants_56351.jpg" alt="伊瑪目阿布巴卡爾·特拉瓦利於2026年12月18日周五，在班珠爾帕爾馬海灘出席國際移民日守夜活動，悼念嘗試循海路前往歐洲而喪生的人士。(美聯社圖片/Muhammed Lamin Badjie) AP圖片" /></a><p class="wp-caption-text">伊瑪目阿布巴卡爾·特拉瓦利於2026年12月18日周五，在班珠爾帕爾馬海灘出席國際移民日守夜活動，悼念嘗試循海路前往歐洲而喪生的人士。(美聯社圖片/Muhammed Lamin Badjie) AP圖片</p></div>
-<p>曼內向人群表示，她的兒子去年出發前往歐洲，最終未能生還。</p>
-<p>她坦言：「我奉勸各位父母停止向子女施壓，我們正在失去這個國家的未來。」</p>
-<div id="attachment_17427467" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="人們於2026年12月18日周五，在班珠爾帕爾馬海灘的國際移民日守夜活動中圍站象徵性墓穴，悼念海上遇難人士。(美聯社圖片/Muhammed Lamin Badjie) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/2ed6d1613f23b38b2bb9eed94dae3b4f_Gambia_Migrants_15188.jpg"><img class="size-large wp-image-17427467" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/2ed6d1613f23b38b2bb9eed94dae3b4f_Gambia_Migrants_15188.jpg" alt="人們於2026年12月18日周五，在班珠爾帕爾馬海灘的國際移民日守夜活動中圍站象徵性墓穴，悼念海上遇難人士。(美聯社圖片/Muhammed Lamin Badjie) AP圖片" /></a><p class="wp-caption-text">人們於2026年12月18日周五，在班珠爾帕爾馬海灘的國際移民日守夜活動中圍站象徵性墓穴，悼念海上遇難人士。(美聯社圖片/Muhammed Lamin Badjie) AP圖片</p></div>
-<p>這次集會正值大批主要來自西非和北非的移民，嘗試循海路非法前往西班牙加那利群島之際。</p>
-<p>大西洋沿岸的非洲當局已攔截越來越多嘗試這條航線的船隻。岡比亞移民局表示，僅在10月就攔截了45艘載有近1800名移民的船隻。塞內加爾海軍周二在社交平台X發文稱，今年已救出超1萬名移民。</p>
-<div id="attachment_17427468" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="一名男子於2026年12月18日周五，在班珠爾帕爾馬海灘的國際移民日守夜活動上手持蠟燭。(美聯社圖片/Muhammed Lamin Badjie) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/2ed6d1613f23b38b2bb9eed94dae3b4f_Gambia_Migrants_58387.jpg"><img class="size-large wp-image-17427468" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/2ed6d1613f23b38b2bb9eed94dae3b4f_Gambia_Migrants_58387.jpg" alt="一名男子於2026年12月18日周五，在班珠爾帕爾馬海灘的國際移民日守夜活動上手持蠟燭。(美聯社圖片/Muhammed Lamin Badjie) AP圖片" /></a><p class="wp-caption-text">一名男子於2026年12月18日周五，在班珠爾帕爾馬海灘的國際移民日守夜活動上手持蠟燭。(美聯社圖片/Muhammed Lamin Badjie) AP圖片</p></div>
-<p>西班牙當局指出，今年已有超2.9萬人抵達加那利群島，大多來自塞內加爾和岡比亞。單在11月就有創紀錄的1.6萬人抵達，是今年上半年錄得人數的三倍。</p>
-<p>抵達人數急升成為上月西班牙大選前的政治議題，保守派及極右翼政黨在選舉中擊敗了長期執政的西班牙社會黨首相桑切斯。</p>
-<div id="attachment_17427469" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="人們於2026年12月18日周五，在班珠爾帕爾馬海灘的國際移民日守夜活動上手持蠟燭。(美聯社圖片/Muhammed Lamin Badjie) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/2ed6d1613f23b38b2bb9eed94dae3b4f_Gambia_Migrants_85691.jpg"><img class="size-large wp-image-17427469" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/2ed6d1613f23b38b2bb9eed94dae3b4f_Gambia_Migrants_85691.jpg" alt="人們於2026年12月18日周五，在班珠爾帕爾馬海灘的國際移民日守夜活動上手持蠟燭。(美聯社圖片/Muhammed Lamin Badjie) AP圖片" /></a><p class="wp-caption-text">人們於2026年12月18日周五，在班珠爾帕爾馬海灘的國際移民日守夜活動上手持蠟燭。(美聯社圖片/Muhammed Lamin Badjie) AP圖片</p></div>
-<p>活動組織者、岡比亞移民倡導者兼「埃布里馬移民局勢基金會」義工德拉梅呼籲大眾審視前往西班牙航線的危險，警告新右翼政府可能會嚴厲打擊非法移民。</p>
-<p>他強調：「西班牙不再是非洲移民的安全避風港。」並敦促岡比亞當局將移民問題置於議程首位，因爲死失蹤移民人數眾多，令「不少家庭陷入絕望」。</p>
-<p>他形容：「受苦的不僅是移民，他們留在家鄉的父母也經歷了許多。」</p>
-<p>這趟旅程充滿危險且致命。本月稍早，一艘載有移民的船隻在毛里塔尼亞沿海傾覆，造成數十人死亡。</p>
-<p>透過基金會收集社區匯報的移民出發、攔截船隻、死失蹤數據的德拉梅向人群指出，過去兩個月有超420名岡比亞人在海上失蹤。</p>
-<p>移民非牟利組織「未來希望」的創辦人羅莎蒙德·埃里卡·約翰遜與該基金會協調周五的活動，她受訪時透露，曾嘗試與摯友一同前往歐洲。她強忍淚水表示，自己能夠返回岡比亞，但其好友於2016年在利比亞遭受嚴刑毆打後死亡。</p>
-<p>她坦言：「我相信他的家人每年都在悼念他。」</p>
-<p>（美聯社）</p>
-]]></content:encoded>
-			</item>
-		<item>
-		<title>加息周期重臨？拆解港美息口走勢及供樓部署</title>
-		<link>https://www.bastillepost.com/hongkong/article/17423399-%e5%8a%a0%e6%81%af%e5%91%a8%e6%9c%9f%e9%87%8d%e8%87%a8%ef%bc%9f%e6%8b%86%e8%a7%a3%e6%b8%af%e7%be%8e%e6%81%af%e5%8f%a3%e8%b5%b0%e5%8b%a2%e5%8f%8a%e4%be%9b%e6%a8%93%e9%83%a8%e7%bd%b2</link>
-		<pubDate>Sat, 19 Dec 2026 00:10:05 +0000</pubDate>
-		<dc:creator><![CDATA[經絡按揭轉介首席副總裁曹德明]]></dc:creator>
-				<category><![CDATA[博客文章]]></category>
-		<category><![CDATA[地產]]></category>
-
-		<guid isPermaLink="false">https://backend.bastillepost.com/article/17423399-%e5%8a%a0%e6%81%af%e5%91%a8%e6%9c%9f%e9%87%8d%e8%87%a8%ef%bc%9f%e6%8b%86%e8%a7%a3%e6%b8%af%e7%be%8e%e6%81%af%e5%8f%a3%e8%b5%b0%e5%8b%a2%e5%8f%8a%e4%be%9b%e6%a8%93%e9%83%a8%e7%bd%b2</guid>
-		<description><![CDATA[今年美聯儲最後一次議息會議宣布加息0.25厘，基準利率升至4厘至4.25厘區間，這是美聯儲繼9月後今年第二次加息。地緣政治局勢持續緊張，促使當局採取行動遏制通脹，最新的點陣圖顯示，表示明年有可能再加息兩次。 &#160; 香港方面，本港大型銀行同日已跟隨上調最優惠利率（P）0.125厘，為本港銀行逾三年來首次加息。事實上，近月一個月銀行同業拆息（HIBOR）已連續多日企穩於3.5厘以上，在美息及HIBOR高企的情況下，銀行基於資金成本上升及風險管理考慮，上調最優惠利率。參考2022年至2023年加息周期，當年11月美國基準利率處於3.75厘至4厘時，滙豐銀行最優惠利率亦升至5.375厘，可見今次本港加息幅度仍屬溫和。 &#160; 加息前普遍P按息率及H按封頂息率均為3.25厘。現時銀行上調最優惠利率 0.125厘後，實際按息將升至3.375厘。假設貸款額為500萬元、貸款年期為30年，加息前每月供款為$21,760，入息要求為$43,520；加息0.125厘後，每月供款將增加$345（1.6%）至$22,105，入息要求亦將增加$690（1.6%）至$44,210。預計HIBOR短期內仍將反覆上升，甚至可能挑戰4厘水平，H按業主仍需以封頂息供樓，惟目前按息水平仍屬合理且可負擔，實際影響輕微。 &#160; 現時市場上仍有兩間大型銀行提供2.93厘定息按揭計劃，另有大型銀行提供「先P後H」按揭計劃，息率更低至2.805厘，相較一般H按計劃，可即時節省更多利息支出。在未來息口仍有上調空間的情況下，預計將吸引不少客戶選用。不過上述優惠計劃暫定於本月底截止申請，有意選用的人士宜盡早遞交申請，以鎖定低息「尾班車」。 &#160; 展望明年，息口仍有上調空間，筆者建議供樓人士制定穩健的財務計劃。有意置業人士在入市前應密切留意利率走勢，避免「借太盡」並預留充足的後備資金。此外，亦可諮詢大型專業按揭轉介公司，以選擇最合適的方案。 &#160; 更多經絡按揭轉介資訊]]></description>
-				<content:encoded><![CDATA[<p>今年美聯儲最後一次議息會議宣布加息0.25厘，基準利率升至4厘至4.25厘區間，這是美聯儲繼9月後今年第二次加息。地緣政治局勢持續緊張，促使當局採取行動遏制通脹，最新的點陣圖顯示，表示明年有可能再加息兩次。</p>
-<p>&nbsp;</p>
-<p>香港方面，本港大型銀行同日已跟隨上調最優惠利率（P）0.125厘，為本港銀行逾三年來首次加息。事實上，近月一個月銀行同業拆息（HIBOR）已連續多日企穩於3.5厘以上，在美息及HIBOR高企的情況下，銀行基於資金成本上升及風險管理考慮，上調最優惠利率。參考2022年至2023年加息周期，當年11月美國基準利率處於3.75厘至4厘時，滙豐銀行最優惠利率亦升至5.375厘，可見今次本港加息幅度仍屬溫和。</p>
-<p>&nbsp;</p>
-<p>加息前普遍P按息率及H按封頂息率均為3.25厘。現時銀行上調最優惠利率 0.125厘後，實際按息將升至3.375厘。假設貸款額為500萬元、貸款年期為30年，加息前每月供款為$21,760，入息要求為$43,520；加息0.125厘後，每月供款將增加$345（1.6%）至$22,105，入息要求亦將增加$690（1.6%）至$44,210。預計HIBOR短期內仍將反覆上升，甚至可能挑戰4厘水平，H按業主仍需以封頂息供樓，惟目前按息水平仍屬合理且可負擔，實際影響輕微。</p>
-<p>&nbsp;</p>
-<p>現時市場上仍有兩間大型銀行提供2.93厘定息按揭計劃，另有大型銀行提供「先P後H」按揭計劃，息率更低至2.805厘，相較一般H按計劃，可即時節省更多利息支出。在未來息口仍有上調空間的情況下，預計將吸引不少客戶選用。不過上述優惠計劃暫定於本月底截止申請，有意選用的人士宜盡早遞交申請，以鎖定低息「尾班車」。</p>
-<p>&nbsp;</p>
-<p>展望明年，息口仍有上調空間，筆者建議供樓人士制定穩健的財務計劃。有意置業人士在入市前應密切留意利率走勢，避免「借太盡」並預留充足的後備資金。此外，亦可諮詢大型專業按揭轉介公司，以選擇最合適的方案。</p>
-<p>&nbsp;</p>
-<p>更多<a href="https://www.mreferral.com/">經絡按揭轉介</a>資訊</p>
-]]></content:encoded>
-			</item>
-		<item>
-		<title>安東尼戴維斯背傷缺陣 巫師迎戰紐約人</title>
-		<link>https://www.bastillepost.com/hongkong/article/17427388-%e5%ae%89%e6%9d%b1%e5%b0%bc%e6%88%b4%e7%b6%ad%e6%96%af%e8%83%8c%e5%82%b7%e7%bc%ba%e9%99%a3-%e5%b7%ab%e5%b8%ab%e8%bf%8e%e6%88%b0%e7%b4%90%e7%b4%84%e4%ba%ba</link>
-		<pubDate>Sat, 19 Dec 2026 00:00:31 +0000</pubDate>
+		<title>摩連奴斷言安迪克1月不會離隊 直言轉會傳聞根本不存在</title>
+		<link>https://www.bastillepost.com/hongkong/article/17431006-%e6%91%a9%e9%80%a3%e5%a5%b4%e6%96%b7%e8%a8%80%e5%ae%89%e8%bf%aa%e5%85%8b1%e6%9c%88%e4%b8%8d%e6%9c%83%e9%9b%a2%e9%9a%8a-%e7%9b%b4%e8%a8%80%e8%bd%89%e6%9c%83%e5%82%b3%e8%81%9e%e6%a0%b9%e6%9c%ac%e4%b8%8d</link>
+		<pubDate>Sat, 19 Dec 2026 12:57:18 +0000</pubDate>
 		<dc:creator><![CDATA[AP翻譯]]></dc:creator>
 				<category><![CDATA[體育]]></category>
-		<category><![CDATA[NBA]]></category>
-		<category><![CDATA[安東尼戴維斯]]></category>
-		<category><![CDATA[巫師]]></category>
-		<category><![CDATA[籃球]]></category>
-		<category><![CDATA[紐約人]]></category>
+		<category><![CDATA[安迪克]]></category>
+		<category><![CDATA[摩連奴]]></category>
+		<category><![CDATA[皇家馬德里]]></category>
+		<category><![CDATA[西甲]]></category>
+		<category><![CDATA[轉會]]></category>
 
-		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17427388</guid>
-		<description><![CDATA[華盛頓巫師周五晚迎戰紐約人的賽事，安東尼戴維斯因背部問題缺陣。 沙亞將代替前鋒位置出任正選中鋒，威利賴利則晉身正選陣容擔任前鋒。 紐約人正力圖報回今個月較早前以115比112不敵巫師之仇，當時安東尼戴維斯攻入37分及搶下16個籃板。他今季場均貢獻24.8分及11.2個籃板，這是他今季28場賽事中缺席的第四場。 紐約人後衛沙美特則因小腿受傷避戰。 （美聯社）]]></description>
-				<content:encoded><![CDATA[<p>華盛頓巫師周五晚迎戰紐約人的賽事，安東尼戴維斯因背部問題缺陣。</p>
-<p>沙亞將代替前鋒位置出任正選中鋒，威利賴利則晉身正選陣容擔任前鋒。</p>
-<div id="attachment_17427391" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="華盛頓巫師的安東尼戴維斯（中）於周一的NBA賽事中傳球。(美聯社圖片/Charles Krupa) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/eb25086f252d0b347ca65465cf8e3f03_Wizards_Celtics_Basketball_71616.jpg"><img class="size-large wp-image-17427391" width="1200" height="802" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/eb25086f252d0b347ca65465cf8e3f03_Wizards_Celtics_Basketball_71616.jpg" alt="華盛頓巫師的安東尼戴維斯（中）於周一的NBA賽事中傳球。(美聯社圖片/Charles Krupa) AP圖片" /></a><p class="wp-caption-text">華盛頓巫師的安東尼戴維斯（中）於周一的NBA賽事中傳球。(美聯社圖片/Charles Krupa) AP圖片</p></div>
-<p>紐約人正力圖報回今個月較早前以115比112不敵巫師之仇，當時安東尼戴維斯攻入37分及搶下16個籃板。他今季場均貢獻24.8分及11.2個籃板，這是他今季28場賽事中缺席的第四場。</p>
-<p>紐約人後衛沙美特則因小腿受傷避戰。</p>
+		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17431006</guid>
+		<description><![CDATA[皇家馬德里主帥摩連奴明確排除巴西年輕前鋒安迪克在1月離隊的可能性。安迪克早前因缺乏上陣時間而表達離隊意願。 現年20歲的安迪克今季在西甲僅正選上陣一場，其餘五場均以後備身份登場。他在歐聯亦三次後備上場，並在周四西班牙盃對皇家阿維拉的賽事中踢滿全場，賽後他曾坦言希望離隊。 摩連奴周六指出：「我沒有跟他談過，也不會談。如果之前那扇門是關上的，現在就關得更緊。」 這位葡萄牙籍主帥坦言，令他感到不滿的是「不應該談論此事的人卻在談論」。他形容：「試想像如果我想要另一家球會的球員，而該球會每天都聽到我談論此事，他們會非常不滿。我認為這樣做並不道德。」 早前球隊的聖誕聚餐中，有照片拍攝到摩連奴與安迪克擁抱，當時兩人及隊友均面帶笑容。 摩連奴表示：「這是一張很好的照片，我發誓絕非擺拍。這只是我逐桌向大家打招呼時發生的。」 安迪克於2024年以青少年球員身份從巴西球會彭美拉斯加盟皇馬。面對皇馬球星雲集的鋒線，包括基利安麥巴比、雲尼斯奧斯、艾達古拿，以及新加盟的安迪奧文迪和卡路士艾斯比，安迪克的上陣機會因而受限。其中從利雲特驚喜加盟的艾斯比，上陣時間反而更多。 AC米蘭近日與安迪克扯上關係，傳出有意在1月轉會窗將其羅致。安迪克上個冬季轉會期曾被外借離開皇馬，並在球季後半段為里昂攻入八球。 摩連奴強調：「我們現在討論的是一個根本不存在的問題。有三、四條問題都是圍繞着一個不存在的問題。」 （美聯社）]]></description>
+				<content:encoded><![CDATA[<p>皇家馬德里主帥摩連奴明確排除巴西年輕前鋒安迪克在1月離隊的可能性。安迪克早前因缺乏上陣時間而表達離隊意願。</p>
+<p>現年20歲的安迪克今季在西甲僅正選上陣一場，其餘五場均以後備身份登場。他在歐聯亦三次後備上場，並在周四西班牙盃對皇家阿維拉的賽事中踢滿全場，賽後他曾坦言希望離隊。</p>
+<div id="attachment_17431009" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="效力皇家馬德里的安迪克於2026年12月13日在西班牙馬德里對奧沙辛拿的西甲聯賽中控球。(美聯社圖片/Manu Fernandez) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/0547ee1bbb29088f9001d6576340907d_Spain_La_Liga_Soccer__9832.jpg"><img class="size-large wp-image-17431009" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/0547ee1bbb29088f9001d6576340907d_Spain_La_Liga_Soccer__9832.jpg" alt="效力皇家馬德里的安迪克於2026年12月13日在西班牙馬德里對奧沙辛拿的西甲聯賽中控球。(美聯社圖片/Manu Fernandez) AP圖片" /></a><p class="wp-caption-text">效力皇家馬德里的安迪克於2026年12月13日在西班牙馬德里對奧沙辛拿的西甲聯賽中控球。(美聯社圖片/Manu Fernandez) AP圖片</p></div>
+<p>摩連奴周六指出：「我沒有跟他談過，也不會談。如果之前那扇門是關上的，現在就關得更緊。」</p>
+<p>這位葡萄牙籍主帥坦言，令他感到不滿的是「不應該談論此事的人卻在談論」。他形容：「試想像如果我想要另一家球會的球員，而該球會每天都聽到我談論此事，他們會非常不滿。我認為這樣做並不道德。」</p>
+<div id="attachment_17431012" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="效力皇家馬德里的安迪克於2026年12月17日在西班牙阿維拉對皇家阿維拉的西班牙盃三十二強賽事中帶球突破對手迪亞高干沙利斯。(美聯社圖片/ Manu Fernandez) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/0547ee1bbb29088f9001d6576340907d_Spain_Copa_del_Rey_Soccer_1_9_5.jpg"><img class="size-large wp-image-17431012" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/0547ee1bbb29088f9001d6576340907d_Spain_Copa_del_Rey_Soccer_1_9_5.jpg" alt="效力皇家馬德里的安迪克於2026年12月17日在西班牙阿維拉對皇家阿維拉的西班牙盃三十二強賽事中帶球突破對手迪亞高干沙利斯。(美聯社圖片/ Manu Fernandez) AP圖片" /></a><p class="wp-caption-text">效力皇家馬德里的安迪克於2026年12月17日在西班牙阿維拉對皇家阿維拉的西班牙盃三十二強賽事中帶球突破對手迪亞高干沙利斯。(美聯社圖片/ Manu Fernandez) AP圖片</p></div>
+<p>早前球隊的聖誕聚餐中，有照片拍攝到摩連奴與安迪克擁抱，當時兩人及隊友均面帶笑容。</p>
+<p>摩連奴表示：「這是一張很好的照片，我發誓絕非擺拍。這只是我逐桌向大家打招呼時發生的。」</p>
+<div id="attachment_17431013" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="皇家馬德里主帥摩連奴於2026年12月8日在倫敦酋長球場出席記者會。(John Walton/PA via AP) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/0547ee1bbb29088f9001d6576340907d_Britain_Champions_League_Soccer_83226.jpg"><img class="size-large wp-image-17431013" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/0547ee1bbb29088f9001d6576340907d_Britain_Champions_League_Soccer_83226.jpg" alt="皇家馬德里主帥摩連奴於2026年12月8日在倫敦酋長球場出席記者會。(John Walton/PA via AP) AP圖片" /></a><p class="wp-caption-text">皇家馬德里主帥摩連奴於2026年12月8日在倫敦酋長球場出席記者會。(John Walton/PA via AP) AP圖片</p></div>
+<p>安迪克於2024年以青少年球員身份從巴西球會彭美拉斯加盟皇馬。面對皇馬球星雲集的鋒線，包括基利安麥巴比、雲尼斯奧斯、艾達古拿，以及新加盟的安迪奧文迪和卡路士艾斯比，安迪克的上陣機會因而受限。其中從利雲特驚喜加盟的艾斯比，上陣時間反而更多。</p>
+<p>AC米蘭近日與安迪克扯上關係，傳出有意在1月轉會窗將其羅致。安迪克上個冬季轉會期曾被外借離開皇馬，並在球季後半段為里昂攻入八球。</p>
+<p>摩連奴強調：「我們現在討論的是一個根本不存在的問題。有三、四條問題都是圍繞着一個不存在的問題。」</p>
 <p>（美聯社）</p>
 ]]></content:encoded>
 			</item>
 		<item>
-		<title>河南男癱瘓30年仍躺板車養鵝創業 年產逾千枚鵝蛋自力更生幫補家計</title>
-		<link>https://www.bastillepost.com/hongkong/article/17052687-%e6%b2%b3%e5%8d%97%e7%94%b7%e7%99%b1%e7%98%9330%e5%b9%b4%e4%bb%8d%e8%ba%ba%e6%9d%bf%e8%bb%8a%e9%a4%8a%e9%b5%9d%e5%89%b5%e6%a5%ad-%e5%b9%b4%e7%94%a2%e9%80%be%e5%8d%83%e6%9e%9a%e9%b5%9d%e8%9b%8b</link>
-		<pubDate>Sat, 19 Dec 2026 00:00:25 +0000</pubDate>
-		<dc:creator><![CDATA[Yang Xue Jie]]></dc:creator>
-				<category><![CDATA[美善人生]]></category>
-
-		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17052687</guid>
-		<description><![CDATA[河南癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋，成功養活自己。47歲男子戚志強因病癱瘓近30年，無法站立及行走，卻憑著一輛特製板車及一面小鏡子，學會煮食、洗衣及養鵝，靠雙手自力更生。他近年開始養鵝創業，現時每年可產出逾千枚鵝蛋，不但能養活自己，還可補貼父母，堅毅的生活態度引起網民關注。他形容：「鏡子是我的眼，車子是我的腿。」並表示，只要不放棄、肯努力，生活就會愈來愈好。 戚志強自小患有類風濕性疾病，病情之後逐漸發展成強直性脊柱炎，至18歲時下半身癱瘓，無法正常站立及行走，頸部活動範圍也十分有限，日常生活一度需要依靠家人照顧。為了減輕父母的負擔，他決定學習自理生活。他特意訂製了一輛板車，讓自己可以躺在車上，利用雙手推動車輪移動，逐步學會打掃、煮食及洗衣，並於2010年左右開始獨立生活，至今已有約15年。 由於躺在板車上，視線容易受限制，戚志強便想出利用小鏡子反射觀察四周的方法，看清自己無法直接望到的位置。他家中的廚房也按板車高度設計，方便他自行煮食。切菜時，他會把砧板放在腹部上，再用雙手處理食材。從生活起居到家務，他都盡力親自完成。對戚志強而言，板車不只是代步工具，更是讓他重新掌握生活的關鍵，而一面小鏡子則幫助他克服視線受限的困難。 在逐漸掌握自理生活的方法後，戚志強也開始尋找工作機會。他早年曾從事網上客服，累積一定收入及經驗，之後留意到養殖業的市場需求，決定嘗試養鵝，並利用積蓄及相關扶助資金，在自家院子搭建小型養鵝場。創業初期，他購入72隻鵝苗，起初主要由父母協助照料，之後逐步學習養殖技巧，並親自處理日常工作，飼養的成年鵝一度增至180多隻。 養鵝並非易事，但戚志強仍堅持每天工作。早上約7時，他便開始放鵝、餵食及清理鵝捨，完成一輪工作後往往已接近上午10時，下午約4時，便要接收陸續返回的鵝隻，直至傍晚才完成當天的工作。 值得一提的是，以上工作大多由他躺在板車上完成。無論是準備飼料、餵鵝、清掃環境，還是處理其他養殖工作，他都需要因應身體狀況調整方法，逐步摸索出適合自己的工作流程。 據悉，他養鵝首年共收成逾千枚鵝蛋，其中約500枚送給親友品嘗，其餘約500枚以每枚6元（人民幣，下同，約7港元）出售，收入約3,000元（約3,530港元）。另外，他也售出9隻公鵝，收入1,650元（約1,941港元），首年合計收入逾4,000元（約4,710港元）。 戚志強的家庭經濟條件並不寬裕，父親現年78歲，在村內公益崗位擔任清潔員，每月收入約800元（約941港元）。母親有精神健康問題，弟弟也患有精神分裂症，家庭長期面對生活及照顧方面的壓力。 當地村委及相關扶助人員一直關注戚志強一家的情況，為他提供殘疾人保障、特困供養金、醫療保險及其他生活支援，並安排3萬元（約3.5萬港元）免息小額信貸，協助他發展養鵝事業。 戚志強表示，附近村民知道他的情況後，都樂意支持生意，因此鵝蛋銷路不俗。他會透過超市及微信群等渠道發布售賣資訊，有需要的居民便會主動聯絡購買。對他而言，養鵝不只是收入來源，也是讓自己保持生活節奏、減輕父母負擔的重要方式。 近年，戚志強也開始拍攝短片，分享自己日常生活及養鵝的點滴，希望讓更多人瞭解他的生活方式。影片中，他躺在板車上熟練地推動車輪，在院子內餵鵝、處理家務，展現出多年來摸索而成的自理能力。他曾表示，自己不會因為身體受限便放棄改善生活，而是會按自身能力逐步投入，盡力把事情做好。他說：「只要不放棄，只要肯努力，生活就會越來越好！」 從學習獨立生活，到靠養鵝建立自己的收入來源，戚志強以實際行動走出屬於自己的路。他的經歷也讓不少網民看到，即使面對身體限制，只要能找到適合自己的方法，再配合家庭、社區及社會支援，仍有機會逐步實現自立生活。]]></description>
-				<content:encoded><![CDATA[<p>河南癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋，成功養活自己。47歲男子戚志強因病癱瘓近30年，無法站立及行走，卻憑著一輛特製板車及一面小鏡子，學會煮食、洗衣及養鵝，靠雙手自力更生。他近年開始養鵝創業，現時每年可產出逾千枚鵝蛋，不但能養活自己，還可補貼父母，堅毅的生活態度引起網民關注。他形容：「鏡子是我的眼，車子是我的腿。」並表示，只要不放棄、肯努力，生活就會愈來愈好。</p>
-<div id="attachment_17052773" class="wp-caption alignnone" style="width: 540px;"><a data-lightbox="image-set-single" data-title="癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋成功養活自己。網上圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20250314_PL_kindness_source_web1-12-e1793029654462.jpg"><img class="wp-image-17052773 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20250314_PL_kindness_source_web1-12-e1793029654462.jpg" alt="" width="540" height="700" /></a><p class="wp-caption-text">癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋成功養活自己。網上圖片</p></div>
-<p>戚志強自小患有類風濕性疾病，病情之後逐漸發展成強直性脊柱炎，至18歲時下半身癱瘓，無法正常站立及行走，頸部活動範圍也十分有限，日常生活一度需要依靠家人照顧。為了減輕父母的負擔，他決定學習自理生活。他特意訂製了一輛板車，讓自己可以躺在車上，利用雙手推動車輪移動，逐步學會打掃、煮食及洗衣，並於2010年左右開始獨立生活，至今已有約15年。</p>
-<div id="attachment_17052776" class="wp-caption alignnone" style="width: 861px;"><a data-lightbox="image-set-single" data-title="癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋成功養活自己。網上圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20250314_PL_kindness_source_web4-11-e1793029675212.jpg"><img class="wp-image-17052776 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20250314_PL_kindness_source_web4-11-e1793029675212.jpg" alt="" width="861" height="700" /></a><p class="wp-caption-text">癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋成功養活自己。網上圖片</p></div>
-<p>由於躺在板車上，視線容易受限制，戚志強便想出利用小鏡子反射觀察四周的方法，看清自己無法直接望到的位置。他家中的廚房也按板車高度設計，方便他自行煮食。切菜時，他會把砧板放在腹部上，再用雙手處理食材。從生活起居到家務，他都盡力親自完成。對戚志強而言，板車不只是代步工具，更是讓他重新掌握生活的關鍵，而一面小鏡子則幫助他克服視線受限的困難。</p>
-<div id="attachment_17052778" class="wp-caption alignnone" style="width: 551px;"><a data-lightbox="image-set-single" data-title="癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋成功養活自己。網上圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20250314_PL_kindness_source_web6-12-e1793029699550.jpg"><img class="wp-image-17052778 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20250314_PL_kindness_source_web6-12-e1793029699550.jpg" alt="" width="551" height="700" /></a><p class="wp-caption-text">癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋成功養活自己。網上圖片</p></div>
-<p>在逐漸掌握自理生活的方法後，戚志強也開始尋找工作機會。他早年曾從事網上客服，累積一定收入及經驗，之後留意到養殖業的市場需求，決定嘗試養鵝，並利用積蓄及相關扶助資金，在自家院子搭建小型養鵝場。創業初期，他購入72隻鵝苗，起初主要由父母協助照料，之後逐步學習養殖技巧，並親自處理日常工作，飼養的成年鵝一度增至180多隻。</p>
-<p>養鵝並非易事，但戚志強仍堅持每天工作。早上約7時，他便開始放鵝、餵食及清理鵝捨，完成一輪工作後往往已接近上午10時，下午約4時，便要接收陸續返回的鵝隻，直至傍晚才完成當天的工作。</p>
-<div id="attachment_17052779" class="wp-caption alignnone" style="width: 571px;"><a data-lightbox="image-set-single" data-title="癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋成功養活自己。網上圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20250314_PL_kindness_source_web7-9-e1793029722453.jpg"><img class="wp-image-17052779 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20250314_PL_kindness_source_web7-9-e1793029722453.jpg" alt="" width="571" height="700" /></a><p class="wp-caption-text">癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋成功養活自己。網上圖片</p></div>
-<p>值得一提的是，以上工作大多由他躺在板車上完成。無論是準備飼料、餵鵝、清掃環境，還是處理其他養殖工作，他都需要因應身體狀況調整方法，逐步摸索出適合自己的工作流程。</p>
-<p>據悉，他養鵝首年共收成逾千枚鵝蛋，其中約500枚送給親友品嘗，其餘約500枚以每枚6元（人民幣，下同，約7港元）出售，收入約3,000元（約3,530港元）。另外，他也售出9隻公鵝，收入1,650元（約1,941港元），首年合計收入逾4,000元（約4,710港元）。</p>
-<div id="attachment_17052780" class="wp-caption alignnone" style="width: 538px;"><a data-lightbox="image-set-single" data-title="癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋成功養活自己。網上圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20250314_PL_kindness_source_web8-e1793029740308.jpg"><img class="wp-image-17052780 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20250314_PL_kindness_source_web8-e1793029740308.jpg" alt="" width="538" height="700" /></a><p class="wp-caption-text">癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋成功養活自己。網上圖片</p></div>
-<p>戚志強的家庭經濟條件並不寬裕，父親現年78歲，在村內公益崗位擔任清潔員，每月收入約800元（約941港元）。母親有精神健康問題，弟弟也患有精神分裂症，家庭長期面對生活及照顧方面的壓力。</p>
-<p>當地村委及相關扶助人員一直關注戚志強一家的情況，為他提供殘疾人保障、特困供養金、醫療保險及其他生活支援，並安排3萬元（約3.5萬港元）免息小額信貸，協助他發展養鵝事業。</p>
-<p>戚志強表示，附近村民知道他的情況後，都樂意支持生意，因此鵝蛋銷路不俗。他會透過超市及微信群等渠道發布售賣資訊，有需要的居民便會主動聯絡購買。對他而言，養鵝不只是收入來源，也是讓自己保持生活節奏、減輕父母負擔的重要方式。</p>
-<div id="attachment_17052774" class="wp-caption alignnone" style="width: 704px;"><a data-lightbox="image-set-single" data-title="癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋成功養活自己。網上圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20250314_PL_kindness_source_web2-2.png"><img class="wp-image-17052774 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20250314_PL_kindness_source_web2-2.png" alt="" width="704" height="369" /></a><p class="wp-caption-text">癱瘓男子躺板車養鵝創業，如今可年產逾千枚鵝蛋成功養活自己。網上圖片</p></div>
-<p>近年，戚志強也開始拍攝短片，分享自己日常生活及養鵝的點滴，希望讓更多人瞭解他的生活方式。影片中，他躺在板車上熟練地推動車輪，在院子內餵鵝、處理家務，展現出多年來摸索而成的自理能力。他曾表示，自己不會因為身體受限便放棄改善生活，而是會按自身能力逐步投入，盡力把事情做好。他說：「只要不放棄，只要肯努力，生活就會越來越好！」</p>
-<p>從學習獨立生活，到靠養鵝建立自己的收入來源，戚志強以實際行動走出屬於自己的路。他的經歷也讓不少網民看到，即使面對身體限制，只要能找到適合自己的方法，再配合家庭、社區及社會支援，仍有機會逐步實現自立生活。</p>
-]]></content:encoded>
-			</item>
-		<item>
-		<title>美法官質疑委員會排期審批特朗普華盛頓項目時間安排</title>
-		<link>https://www.bastillepost.com/hongkong/article/17427381-%e7%be%8e%e6%b3%95%e5%ae%98%e8%b3%aa%e7%96%91%e5%a7%94%e5%93%a1%e6%9c%83%e6%8e%92%e6%9c%9f%e5%af%a9%e6%89%b9%e7%89%b9%e6%9c%97%e6%99%ae%e8%8f%af%e7%9b%9b%e9%a0%93%e9%a0%85%e7%9b%ae%e6%99%82%e9%96%93</link>
-		<pubDate>Fri, 18 Dec 2026 23:54:13 +0000</pubDate>
-		<dc:creator><![CDATA[AP翻譯]]></dc:creator>
-				<category><![CDATA[大視野]]></category>
-		<category><![CDATA[國家首都規劃委員會]]></category>
-		<category><![CDATA[特朗普]]></category>
-		<category><![CDATA[美國司法]]></category>
-		<category><![CDATA[美國政壇]]></category>
-		<category><![CDATA[華盛頓]]></category>
-
-		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17427381</guid>
-		<description><![CDATA[一名聯邦法官周五就一個關鍵小組的會議安排，向特朗普政府律師施壓。該小組預定審批總統在華盛頓的多個項目，法官對政府和小組堅持在新國會宣誓就職幾日前開會表示懷疑。 時間安排是這次緊急聆訊的關鍵點。華盛頓哥倫比亞特區周四入稟法院後，法庭隨即召開聆訊。訴訟指出，國家首都規劃委員會與特朗普政府無視規定和正常規劃程序，企圖在民主黨掌控國會前獲批項目，此舉已破壞法律。 民主黨掌控國會將改變委員會的人事組成，並可能阻撓由總統特朗普大力推動的多個項目。 親特朗普的國家首都規劃委員會負責審查華盛頓聯邦土地的發展計劃，該小組排期在本月底開會，以批准部分項目，包括特朗普希望將公眾高爾夫球場改建成世界級場地的東波托馬克公園，以及潮汐盆地和林肯紀念堂長廊。委員會近日提出可能放棄對該項目的管轄權，此舉或變相簡化推進長廊建設的程序。 美國地區法官安娜雷耶斯在向政府律師亞當古斯塔夫森提問時，開場便反覆追問同一個問題：「為什麼這麼急？」她說：「委員會為什麼要趕急？」 當古斯塔夫森迴避問題時，她進一步追問她暗示是趕急的真正原因，即今年中期選舉民主黨取得進展後，國會權力平衡出現轉變，以及委員會的審批計劃可能告吹。 她說：「你知，我知，所有在場聆聽的人都知道。你對法庭負有坦誠相告的義務。」 雷耶斯續稱：「將會議延期對政府有什麼損害？有什麼損失？」 她隨後暫時放緩追問，但告訴古斯塔夫森，希望在政府提交的法律簡報中找到答案。她表示，想知道為什麼政府要急於推進本應繁瑣、且帶有一系列要求的程序，甚至「粗暴踐踏」委員會自身的規例。 這宗訴訟由華盛頓特區檢察總長布萊恩施瓦爾布入稟，要求法官阻止委員會就多個項目在12月31日進行投票，並迫使委員會遵循自身程序。 當她向華盛頓特區檢察總長高級法律顧問米奇賴希詢問，為何要在委員會採取任何最終行動之前阻止它時，時間同樣是她考慮的重點。 她反對頒發臨時禁制令的必要性，並指出在未採取任何行動前，很難證明會造成無法彌補的損害，因為如果最終採取行動，她可以迅速頒布裁決予以否決。 施瓦爾布在周四提交訴訟時指，這次會議是「非法的企圖」，企圖在下個月國會易手、兩院均佔多數的民主黨人開始預期對特朗普項目展開新一輪監督之前，強行通過這些項目。 古斯塔夫森在聆訊發言時提出，雷耶斯不應擔任主審法官，因為另一宗案件中另有一名法官對管轄權有更強的申索權。負責審理東波托馬克公園案件的雷耶斯，先前曾遭受特朗普政府律師批評，指她有偏見。 在該宗案件中，雷耶斯於12月12日發布初步禁制令，無限期叫停政府關閉公園並進行翻修以興建高爾夫球場的任何計劃。政府曾表示，公園將關閉超過四年以進行維修工作，包括修復受損的海堤。特朗普提出的凱旋門建造計劃已被兩名法官無限期阻止。政府正就這兩宗案件的禁制令提出上訴。 委員會現任12名成員中，有8人包括主席馬克保萊塔，均為特朗普任命的人士，或與現時主持參眾兩院監督委員會的政府或共和黨人有聯繫。民主黨人將於1月接管這些委員會的領導權時，可挑選兩名成員。 （美聯社）]]></description>
-				<content:encoded><![CDATA[<p>一名聯邦法官周五就一個關鍵小組的會議安排，向特朗普政府律師施壓。該小組預定審批總統在華盛頓的多個項目，法官對政府和小組堅持在新國會宣誓就職幾日前開會表示懷疑。</p>
-<p>時間安排是這次緊急聆訊的關鍵點。華盛頓哥倫比亞特區周四入稟法院後，法庭隨即召開聆訊。訴訟指出，國家首都規劃委員會與特朗普政府無視規定和正常規劃程序，企圖在民主黨掌控國會前獲批項目，此舉已破壞法律。</p>
-<div id="attachment_17427384" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="從華盛頓紀念碑望向東波托馬克高爾夫球場及東波托馬克公園。攝於2026年12月18日周五，華盛頓。（美聯社圖片/Alex Brandon） AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/009c804df81b7bf6e686968e2cb132ee_Trump_Golf_Course__1249.jpg"><img class="size-large wp-image-17427384" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/009c804df81b7bf6e686968e2cb132ee_Trump_Golf_Course__1249.jpg" alt="從華盛頓紀念碑望向東波托馬克高爾夫球場及東波托馬克公園。攝於2026年12月18日周五，華盛頓。（美聯社圖片/Alex Brandon） AP圖片" /></a><p class="wp-caption-text">從華盛頓紀念碑望向東波托馬克高爾夫球場及東波托馬克公園。攝於2026年12月18日周五，華盛頓。（美聯社圖片/Alex Brandon） AP圖片</p></div>
-<p>民主黨掌控國會將改變委員會的人事組成，並可能阻撓由總統特朗普大力推動的多個項目。</p>
-<p>親特朗普的國家首都規劃委員會負責審查華盛頓聯邦土地的發展計劃，該小組排期在本月底開會，以批准部分項目，包括特朗普希望將公眾高爾夫球場改建成世界級場地的東波托馬克公園，以及潮汐盆地和林肯紀念堂長廊。委員會近日提出可能放棄對該項目的管轄權，此舉或變相簡化推進長廊建設的程序。</p>
-<p>美國地區法官安娜雷耶斯在向政府律師亞當古斯塔夫森提問時，開場便反覆追問同一個問題：「為什麼這麼急？」她說：「委員會為什麼要趕急？」</p>
-<p>當古斯塔夫森迴避問題時，她進一步追問她暗示是趕急的真正原因，即今年中期選舉民主黨取得進展後，國會權力平衡出現轉變，以及委員會的審批計劃可能告吹。</p>
-<p>她說：「你知，我知，所有在場聆聽的人都知道。你對法庭負有坦誠相告的義務。」</p>
-<p>雷耶斯續稱：「將會議延期對政府有什麼損害？有什麼損失？」</p>
-<p>她隨後暫時放緩追問，但告訴古斯塔夫森，希望在政府提交的法律簡報中找到答案。她表示，想知道為什麼政府要急於推進本應繁瑣、且帶有一系列要求的程序，甚至「粗暴踐踏」委員會自身的規例。</p>
-<p>這宗訴訟由華盛頓特區檢察總長布萊恩施瓦爾布入稟，要求法官阻止委員會就多個項目在12月31日進行投票，並迫使委員會遵循自身程序。</p>
-<p>當她向華盛頓特區檢察總長高級法律顧問米奇賴希詢問，為何要在委員會採取任何最終行動之前阻止它時，時間同樣是她考慮的重點。</p>
-<p>她反對頒發臨時禁制令的必要性，並指出在未採取任何行動前，很難證明會造成無法彌補的損害，因為如果最終採取行動，她可以迅速頒布裁決予以否決。</p>
-<p>施瓦爾布在周四提交訴訟時指，這次會議是「非法的企圖」，企圖在下個月國會易手、兩院均佔多數的民主黨人開始預期對特朗普項目展開新一輪監督之前，強行通過這些項目。</p>
-<p>古斯塔夫森在聆訊發言時提出，雷耶斯不應擔任主審法官，因為另一宗案件中另有一名法官對管轄權有更強的申索權。負責審理東波托馬克公園案件的雷耶斯，先前曾遭受特朗普政府律師批評，指她有偏見。</p>
-<p>在該宗案件中，雷耶斯於12月12日發布初步禁制令，無限期叫停政府關閉公園並進行翻修以興建高爾夫球場的任何計劃。政府曾表示，公園將關閉超過四年以進行維修工作，包括修復受損的海堤。特朗普提出的凱旋門建造計劃已被兩名法官無限期阻止。政府正就這兩宗案件的禁制令提出上訴。</p>
-<p>委員會現任12名成員中，有8人包括主席馬克保萊塔，均為特朗普任命的人士，或與現時主持參眾兩院監督委員會的政府或共和黨人有聯繫。民主黨人將於1月接管這些委員會的領導權時，可挑選兩名成員。</p>
-<p>（美聯社）</p>
-]]></content:encoded>
-			</item>
-		<item>
-		<title>珠海航展亮出「陣風屠戮者」 殲10CE憑實戰口碑拓軍貿 雙座型未來可指揮無人機</title>
-		<link>https://www.bastillepost.com/hongkong/article/17403093-%e7%8f%a0%e6%b5%b7%e8%88%aa%e5%b1%95%e4%ba%ae%e5%87%ba%e3%80%8c%e9%99%a3%e9%a2%a8%e5%b1%a0%e6%88%ae%e8%80%85%e3%80%8d-%e6%ae%b210ce%e6%86%91%e5%af%a6%e6%88%b0%e5%8f%a3%e7%a2%91%e6%8b%93%e8%bb%8d</link>
-		<pubDate>Fri, 18 Dec 2026 23:30:00 +0000</pubDate>
-		<dc:creator><![CDATA[止戈堂]]></dc:creator>
+		<title>特朗普明言台灣芯片就是中國製造  「台獨」分子可徹底放棄幻想了 共圓中華民族偉大復興夢</title>
+		<link>https://www.bastillepost.com/hongkong/article/17430941-%e7%89%b9%e6%9c%97%e6%99%ae%e6%98%8e%e8%a8%80%e5%8f%b0%e7%81%a3%e8%8a%af%e7%89%87%e5%b0%b1%e6%98%af%e4%b8%ad%e5%9c%8b%e8%a3%bd%e9%80%a0-%e3%80%8c%e5%8f%b0%e7%8d%a8%e3%80%8d%e5%88%86%e5%ad%90</link>
+		<pubDate>Sat, 19 Dec 2026 12:40:49 +0000</pubDate>
+		<dc:creator><![CDATA[高Sir正能量]]></dc:creator>
 				<category><![CDATA[博客文章]]></category>
-		<category><![CDATA[時事熱話]]></category>
 
-		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17403093</guid>
-		<description><![CDATA[這次珠海航展的論壇上，殲10CE型號總師的PPT被現場拍了下來。其中一頁的角落寫著幾個英文詞：Rafale Slayer，直譯就是陣風屠戮者。這不是圈子裡傳出來的綽號，是廠家自己印在推介材料上的標籤，配著帶梗的圖和擊落標誌。推介開場時，總設計師用「Second to None」形容它的制空能力，意思是無人能及。國產裝備在外貿推介上把話說得這麼滿，過去很少見。 外號能不能立住，看背後有沒有打出來的戰績。2025年5月的印巴空戰，巴基斯坦空軍的殲10CE靠著有源相控陣雷達和霹靂15E遠程導彈，在超視距距離上先發現、先發射、先脫離。印度空軍的陣風雷達和電子戰套件都不弱，但在交戰鏈路上慢了半拍。PPT上的戰果清單很直白：陣風、蘇30MKI、幻影2000、米格29UPG，四型印度空軍主力戰機都在那張單子上。陣風是這一代西方戰鬥機裡價格最高、口碑最好的幾款之一，專為壓制對手而購入的高價機型在實戰中受挫，買家會怎麼想，不難猜。 話得說準。空戰勝負是雷達、導彈、預警機、數據鏈和飛行員訓練一起決定的，不是兩架飛機拉出來單挑。殲10CE佔先的地方，是它和中國這套航空武器體系天生相容：雷達看得到，霹靂15E夠得著，預警機和中繼制導把鏈路接得上。買家買回去的不只是一架飛機，是一條拿來就能用的殺傷鏈，這才是外號背後值錢的東西。 賬面優勢也擺在那裡。單發設計，採購價和使用成本都壓得住；AESA雷達配霹靂15E，形成完整的遠程空戰能力；武器和航電可以按出口用戶需求調整。它真正的競爭力在綜合性價比、武器體系和作戰效能，而不是某一項指標全面壓過陣風。孟加拉的選型是個註腳：他們起先更看好歐洲颱風，可報價貴，訂單已經積壓到2030年，最後以21.3億美元（約166.1億港元）敲定了20架殲10CE，晚到五年等於沒有。 外號也體現在推介方式的變化上。過去國產裝備給人的印象是埋頭造、低調說，習慣列參數、比指標。這一次廠家主動用實戰口碑打造品牌，把機型設計、配套導彈和空中作戰支援打包成一套方案交給海外用戶。陣風屠戮者就是這套打法的一部分：先讓買家記住一個名字，再告訴他這個名字是怎麼打出來的。 PPT上更值得看的是雙座型那部分。總師講，這款雙座型是根據國外客戶和國際軍貿市場需求研製的航空軍貿產品，前後艙兩個人坐進去，可以更好應對複雜戰場環境，一架次飛行任務兩人受益。他列了五項任務：空空作戰、空面打擊、夜間作戰、改裝及持續升級訓練，以及未來可擴展的指揮控制。具體的用法是「一架飛機，五種可能性」：一名飛行員加一名武器系統官；一名學員加一名教官，直接當高級教練機用；單人飛行；兩名都夠格的空戰飛行員，一人管飛行機動，一人管態勢和武器；未來後艙承擔空中指揮，指揮忠誠僚機和大量無人機。第五種最有分量，外號講的是打出來的過去，雙座型講的是這個型號還能往哪走。 為什麼需要兩個人，得先看清座艙裡的工作量。一個飛行員在任務中要同時處理飛行控制、雷達搜索、空面和空空武器、通信和威脅識別，進入交戰空域後每一項都在爭搶注意力。未來的空戰還要加：接收多平台傳感器資訊，管理伴飛的多架無人機，協調有人機與無人機的分工。全壓在一個人身上，很快就超載。前艙只管操縱飛機、保證飛行安全、做主要戰術決策；後艙負責傳感器、武器和任務管理，這個分工在F/A-18F和EA-18G上運行了多年，在殲16家族上也是標準配置。 這和傳統的殲10S不是一回事。殲10S本質上是同型教練機，後座主要帶著學員飛。這款雙座型從訓練起步，落腳點卻在任務協同：後艙被明確設計成任務管理席，未來還要承擔無人機指揮。同樣的外形，裡面的分工和軟件是兩代的東西。「可擴展指控」四個字背後，是從單機作戰轉向多平台協同。雙座殲10CE的前艙保證飛行安全，後艙規劃無人機航線、分配打擊目標，飛機本身就變成了一個空中任務管理節點。 把視線拉回軍貿市場。巴基斯坦已經用上殲10CE，孟加拉剛簽了20架，烏茲別克斯坦在接裝，阿塞拜疆、印尼也在評估。雙座型的吸引力有兩層：一層是訓練，一款能當高級教練機又保持作戰能力的雙座型，等於把訓練和戰備合成一條線；另一層是升級，後艙可以隨航電和軟件發展加載新任務，買回去的飛機不會很快過時。 外號是別人給的，也是自己掙的。殲10CE敢把對手的名字寫進宣傳材料，是因為它在實戰中贏過；它開始往雙座、往指揮無人機上延伸，是因為買家要的不只是一架戰鬥機，而是一套用得起、改得動、能持續升級的空戰體系。誰的東西在戰場上贏，誰的貨架前就排隊。]]></description>
-				<content:encoded><![CDATA[<p>這次珠海航展的論壇上，殲10CE型號總師的PPT被現場拍了下來。其中一頁的角落寫著幾個英文詞：Rafale Slayer，直譯就是陣風屠戮者。這不是圈子裡傳出來的綽號，是廠家自己印在推介材料上的標籤，配著帶梗的圖和擊落標誌。推介開場時，總設計師用「Second to None」形容它的制空能力，意思是無人能及。國產裝備在外貿推介上把話說得這麼滿，過去很少見。</p>
-<div id="attachment_214920" class="wp-caption alignnone" style="width: 704px;"><a data-lightbox="image-set-single" data-title="巴基斯坦空軍的殲10CE配備霹靂15E遠程導彈，具備超視距作戰能力。" href="http://media.bastillepost.com/wp-content/uploads/blogger/2026/12/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%BA%AE%E5%87%BA%E3%80%8C%E9%99%A3%E9%A2%A8%E5%B1%A0%E6%88%AE%E8%80%85%E3%80%8D-%E6%AE%B210CE%E6%86%91%E5%AF%A6%E6%88%B0%E5%8F%A3%E7%A2%91%E6%8B%93%E8%BB%8D%E8%B2%BF-%E9%9B%99%E5%BA%A7%E5%9E%8B%E6%9C%AA%E4%BE%86%E5%8F%AF%E6%8C%87%E6%8F%AE%E7%84%A1%E4%BA%BA%E6%A9%9F-1.jpg"><img class="size-full wp-image-214920" src="http://media.bastillepost.com/wp-content/uploads/blogger/2026/12/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%BA%AE%E5%87%BA%E3%80%8C%E9%99%A3%E9%A2%A8%E5%B1%A0%E6%88%AE%E8%80%85%E3%80%8D-%E6%AE%B210CE%E6%86%91%E5%AF%A6%E6%88%B0%E5%8F%A3%E7%A2%91%E6%8B%93%E8%BB%8D%E8%B2%BF-%E9%9B%99%E5%BA%A7%E5%9E%8B%E6%9C%AA%E4%BE%86%E5%8F%AF%E6%8C%87%E6%8F%AE%E7%84%A1%E4%BA%BA%E6%A9%9F-1.jpg" alt="" width="704" height="469" /></a><p class="wp-caption-text">巴基斯坦空軍的殲10CE配備霹靂15E遠程導彈，具備超視距作戰能力。</p></div>
-<p>外號能不能立住，看背後有沒有打出來的戰績。2025年5月的印巴空戰，巴基斯坦空軍的殲10CE靠著有源相控陣雷達和霹靂15E遠程導彈，在超視距距離上先發現、先發射、先脫離。印度空軍的陣風雷達和電子戰套件都不弱，但在交戰鏈路上慢了半拍。PPT上的戰果清單很直白：陣風、蘇30MKI、幻影2000、米格29UPG，四型印度空軍主力戰機都在那張單子上。陣風是這一代西方戰鬥機裡價格最高、口碑最好的幾款之一，專為壓制對手而購入的高價機型在實戰中受挫，買家會怎麼想，不難猜。</p>
-<div id="attachment_214921" class="wp-caption alignnone" style="width: 704px;"><a data-lightbox="image-set-single" data-title="殲10CE與中國航空武器體系相容，依託預警機與數據鏈實現體系化協同交戰。" href="http://media.bastillepost.com/wp-content/uploads/blogger/2026/12/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%BA%AE%E5%87%BA%E3%80%8C%E9%99%A3%E9%A2%A8%E5%B1%A0%E6%88%AE%E8%80%85%E3%80%8D-%E6%AE%B210CE%E6%86%91%E5%AF%A6%E6%88%B0%E5%8F%A3%E7%A2%91%E6%8B%93%E8%BB%8D%E8%B2%BF-%E9%9B%99%E5%BA%A7%E5%9E%8B%E6%9C%AA%E4%BE%86%E5%8F%AF%E6%8C%87%E6%8F%AE%E7%84%A1%E4%BA%BA%E6%A9%9F-2.jpg"><img class="size-full wp-image-214921" src="http://media.bastillepost.com/wp-content/uploads/blogger/2026/12/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%BA%AE%E5%87%BA%E3%80%8C%E9%99%A3%E9%A2%A8%E5%B1%A0%E6%88%AE%E8%80%85%E3%80%8D-%E6%AE%B210CE%E6%86%91%E5%AF%A6%E6%88%B0%E5%8F%A3%E7%A2%91%E6%8B%93%E8%BB%8D%E8%B2%BF-%E9%9B%99%E5%BA%A7%E5%9E%8B%E6%9C%AA%E4%BE%86%E5%8F%AF%E6%8C%87%E6%8F%AE%E7%84%A1%E4%BA%BA%E6%A9%9F-2.jpg" alt="" width="704" height="396" /></a><p class="wp-caption-text">殲10CE與中國航空武器體系相容，依託預警機與數據鏈實現體系化協同交戰。</p></div>
-<p>話得說準。空戰勝負是雷達、導彈、預警機、數據鏈和飛行員訓練一起決定的，不是兩架飛機拉出來單挑。殲10CE佔先的地方，是它和中國這套航空武器體系天生相容：雷達看得到，霹靂15E夠得著，預警機和中繼制導把鏈路接得上。買家買回去的不只是一架飛機，是一條拿來就能用的殺傷鏈，這才是外號背後值錢的東西。</p>
-<p>賬面優勢也擺在那裡。單發設計，採購價和使用成本都壓得住；AESA雷達配霹靂15E，形成完整的遠程空戰能力；武器和航電可以按出口用戶需求調整。它真正的競爭力在綜合性價比、武器體系和作戰效能，而不是某一項指標全面壓過陣風。孟加拉的選型是個註腳：他們起先更看好歐洲颱風，可報價貴，訂單已經積壓到2030年，最後以21.3億美元（約166.1億港元）敲定了20架殲10CE，晚到五年等於沒有。</p>
-<p>外號也體現在推介方式的變化上。過去國產裝備給人的印象是埋頭造、低調說，習慣列參數、比指標。這一次廠家主動用實戰口碑打造品牌，把機型設計、配套導彈和空中作戰支援打包成一套方案交給海外用戶。陣風屠戮者就是這套打法的一部分：先讓買家記住一個名字，再告訴他這個名字是怎麼打出來的。</p>
-<p>PPT上更值得看的是雙座型那部分。總師講，這款雙座型是根據國外客戶和國際軍貿市場需求研製的航空軍貿產品，前後艙兩個人坐進去，可以更好應對複雜戰場環境，一架次飛行任務兩人受益。他列了五項任務：空空作戰、空面打擊、夜間作戰、改裝及持續升級訓練，以及未來可擴展的指揮控制。具體的用法是「一架飛機，五種可能性」：一名飛行員加一名武器系統官；一名學員加一名教官，直接當高級教練機用；單人飛行；兩名都夠格的空戰飛行員，一人管飛行機動，一人管態勢和武器；未來後艙承擔空中指揮，指揮忠誠僚機和大量無人機。第五種最有分量，外號講的是打出來的過去，雙座型講的是這個型號還能往哪走。</p>
-<p>為什麼需要兩個人，得先看清座艙裡的工作量。一個飛行員在任務中要同時處理飛行控制、雷達搜索、空面和空空武器、通信和威脅識別，進入交戰空域後每一項都在爭搶注意力。未來的空戰還要加：接收多平台傳感器資訊，管理伴飛的多架無人機，協調有人機與無人機的分工。全壓在一個人身上，很快就超載。前艙只管操縱飛機、保證飛行安全、做主要戰術決策；後艙負責傳感器、武器和任務管理，這個分工在F/A-18F和EA-18G上運行了多年，在殲16家族上也是標準配置。</p>
-<div id="attachment_214922" class="wp-caption alignnone" style="width: 704px;"><a data-lightbox="image-set-single" data-title="傳統的殲10S本質上屬於同型教練機，後座主要用於日常飛行教學。" href="http://media.bastillepost.com/wp-content/uploads/blogger/2026/12/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%BA%AE%E5%87%BA%E3%80%8C%E9%99%A3%E9%A2%A8%E5%B1%A0%E6%88%AE%E8%80%85%E3%80%8D-%E6%AE%B210CE%E6%86%91%E5%AF%A6%E6%88%B0%E5%8F%A3%E7%A2%91%E6%8B%93%E8%BB%8D%E8%B2%BF-%E9%9B%99%E5%BA%A7%E5%9E%8B%E6%9C%AA%E4%BE%86%E5%8F%AF%E6%8C%87%E6%8F%AE%E7%84%A1%E4%BA%BA%E6%A9%9F-3.jpg"><img class="size-full wp-image-214922" src="http://media.bastillepost.com/wp-content/uploads/blogger/2026/12/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%BA%AE%E5%87%BA%E3%80%8C%E9%99%A3%E9%A2%A8%E5%B1%A0%E6%88%AE%E8%80%85%E3%80%8D-%E6%AE%B210CE%E6%86%91%E5%AF%A6%E6%88%B0%E5%8F%A3%E7%A2%91%E6%8B%93%E8%BB%8D%E8%B2%BF-%E9%9B%99%E5%BA%A7%E5%9E%8B%E6%9C%AA%E4%BE%86%E5%8F%AF%E6%8C%87%E6%8F%AE%E7%84%A1%E4%BA%BA%E6%A9%9F-3.jpg" alt="" width="704" height="510" /></a><p class="wp-caption-text">傳統的殲10S本質上屬於同型教練機，後座主要用於日常飛行教學。</p></div>
-<p>這和傳統的殲10S不是一回事。殲10S本質上是同型教練機，後座主要帶著學員飛。這款雙座型從訓練起步，落腳點卻在任務協同：後艙被明確設計成任務管理席，未來還要承擔無人機指揮。同樣的外形，裡面的分工和軟件是兩代的東西。「可擴展指控」四個字背後，是從單機作戰轉向多平台協同。雙座殲10CE的前艙保證飛行安全，後艙規劃無人機航線、分配打擊目標，飛機本身就變成了一個空中任務管理節點。</p>
-<p>把視線拉回軍貿市場。巴基斯坦已經用上殲10CE，孟加拉剛簽了20架，烏茲別克斯坦在接裝，阿塞拜疆、印尼也在評估。雙座型的吸引力有兩層：一層是訓練，一款能當高級教練機又保持作戰能力的雙座型，等於把訓練和戰備合成一條線；另一層是升級，後艙可以隨航電和軟件發展加載新任務，買回去的飛機不會很快過時。</p>
-<div id="attachment_214923" class="wp-caption alignnone" style="width: 704px;"><a data-lightbox="image-set-single" data-title="殲10CE憑藉高性價比及成熟空戰體系，逐步打開國際軍貿市場。" href="http://media.bastillepost.com/wp-content/uploads/blogger/2026/12/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%BA%AE%E5%87%BA%E3%80%8C%E9%99%A3%E9%A2%A8%E5%B1%A0%E6%88%AE%E8%80%85%E3%80%8D-%E6%AE%B210CE%E6%86%91%E5%AF%A6%E6%88%B0%E5%8F%A3%E7%A2%91%E6%8B%93%E8%BB%8D%E8%B2%BF-%E9%9B%99%E5%BA%A7%E5%9E%8B%E6%9C%AA%E4%BE%86%E5%8F%AF%E6%8C%87%E6%8F%AE%E7%84%A1%E4%BA%BA%E6%A9%9F-4.jpg"><img class="size-full wp-image-214923" src="http://media.bastillepost.com/wp-content/uploads/blogger/2026/12/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%BA%AE%E5%87%BA%E3%80%8C%E9%99%A3%E9%A2%A8%E5%B1%A0%E6%88%AE%E8%80%85%E3%80%8D-%E6%AE%B210CE%E6%86%91%E5%AF%A6%E6%88%B0%E5%8F%A3%E7%A2%91%E6%8B%93%E8%BB%8D%E8%B2%BF-%E9%9B%99%E5%BA%A7%E5%9E%8B%E6%9C%AA%E4%BE%86%E5%8F%AF%E6%8C%87%E6%8F%AE%E7%84%A1%E4%BA%BA%E6%A9%9F-4.jpg" alt="" width="704" height="469" /></a><p class="wp-caption-text">殲10CE憑藉高性價比及成熟空戰體系，逐步打開國際軍貿市場。</p></div>
-<p>外號是別人給的，也是自己掙的。殲10CE敢把對手的名字寫進宣傳材料，是因為它在實戰中贏過；它開始往雙座、往指揮無人機上延伸，是因為買家要的不只是一架戰鬥機，而是一套用得起、改得動、能持續升級的空戰體系。誰的東西在戰場上贏，誰的貨架前就排隊。</p>
+		<guid isPermaLink="false">https://backend.bastillepost.com/article/17430941-%e7%89%b9%e6%9c%97%e6%99%ae%e6%98%8e%e8%a8%80%e5%8f%b0%e7%81%a3%e8%8a%af%e7%89%87%e5%b0%b1%e6%98%af%e4%b8%ad%e5%9c%8b%e8%a3%bd%e9%80%a0-%e3%80%8c%e5%8f%b0%e7%8d%a8%e3%80%8d%e5%88%86%e5%ad%90</guid>
+		<description><![CDATA[《高Sir•高能•熱點詞》 2026.12.19 熱點詞：特朗普明言台灣芯片就是中國製造  「台獨」分子可徹底放棄幻想了 共圓中華民族偉大復興夢 近期，國際局勢的發展再次向世界昭示了一個不可撼動的鐵律：一個中國原則是國際社會的普遍共識，也是大國關係的政治基礎。當地時間12月18日，美國總統特朗普在回應先進半導體出口管制問題時，給出了一個讓島內分裂勢力如夢初醒的答案。他直截了當地指出美國並不生產芯片，同時特朗普明言台灣芯片就是中國製造。這番話徹底戳破了台獨勢力長期以來試圖「以半導體自重」、「倚美謀獨」的虛妄泡沫。他更直言，不把芯片賣給生產芯片的地方，這種情況相當荒唐。回顧早前的中美元首歷史性會晤中，領導人清晰闡述了中方關於台灣問題的嚴正立場。對此，特朗普當時就明確表態，美方對台政策不變，不支持台灣地區領導人的想法和舉動。這一聲明無疑給島內分裂勢力敲響了喪鐘。在大國戰略穩定與核心利益面前，台灣不過是隨時可被邊緣化的棋子。面對美國最高領導人如此清晰的表態，「台獨」分子可徹底放棄幻想了。 在芯片與高科技領域，特朗普的言論同樣具有高度的指標意義。他不僅點出出口管制的荒謬，更在兩國元首會晤中明確表示，美國願向中國出口更多芯片，雙方同意在芯片領域開展合作，實現互利共贏。這充分說明中美在科技與經濟領域有著廣泛的共同利益，脫鉤斷鏈根本不符合美國的自身利益，芯片的製造無法成為「台獨」的保護傘，台灣的產業發展終究是中國整體經濟實力不可分割的一部分。 歷史的車輪滾滾向前，祖國完全統一的大勢是任何勢力都無法阻擋的。中美兩國元首的共識，再次確立了建設性戰略穩定關係的新定位。在這樣的大氣候下，島內少數妄圖分裂國家的分子必須認清形勢，任何挾洋自重、破壞和平的企圖必將遭到歷史的無情碾壓。 兩岸同屬一個中國的事實從未改變。高SIR希望廣大台灣同胞應當看清國際大勢，順應歷史潮流，與大陸同胞攜手同心，堅決反對「台獨」分裂行徑。讓我們在一個中國原則的堅實基礎上，凝聚起全體中華兒女的磅礴力量，和衷共濟、團結向前，共圓中華民族偉大復興夢！ #高sir正能量 #高能熱點詞]]></description>
+				<content:encoded><![CDATA[<p><a href="http://media.bastillepost.com/wp-content/uploads/blogger/2026/12/%E7%89%B9%E6%9C%97%E6%99%AE%E6%98%8E%E8%A8%80%E5%8F%B0%E7%81%A3%E8%8A%AF%E7%89%87%E5%B0%B1%E6%98%AF%E4%B8%AD%E5%9C%8B%E8%A3%BD%E9%80%A0-%E3%80%8C%E5%8F%B0%E7%8D%A8%E3%80%8D%E5%88%86%E5%AD%90%E5%8F%AF%E5%BE%B9%E5%BA%95%E6%94%BE%E6%A3%84%E5%B9%BB%E6%83%B3%E4%BA%86-%E5%85%B1%E5%9C%93%E4%B8%AD%E8%8F%AF%E6%B0%91%E6%97%8F%E5%81%89%E5%A4%A7%E5%BE%A9%E8%88%88%E5%A4%A2.jpg"><img class="alignnone size-medium wp-image-215089" src="http://media.bastillepost.com/wp-content/uploads/blogger/2026/12/%E7%89%B9%E6%9C%97%E6%99%AE%E6%98%8E%E8%A8%80%E5%8F%B0%E7%81%A3%E8%8A%AF%E7%89%87%E5%B0%B1%E6%98%AF%E4%B8%AD%E5%9C%8B%E8%A3%BD%E9%80%A0-%E3%80%8C%E5%8F%B0%E7%8D%A8%E3%80%8D%E5%88%86%E5%AD%90%E5%8F%AF%E5%BE%B9%E5%BA%95%E6%94%BE%E6%A3%84%E5%B9%BB%E6%83%B3%E4%BA%86-%E5%85%B1%E5%9C%93%E4%B8%AD%E8%8F%AF%E6%B0%91%E6%97%8F%E5%81%89%E5%A4%A7%E5%BE%A9%E8%88%88%E5%A4%A2-225x300.jpg" alt="" width="225" height="300"/></a></p>
+<p>《高Sir•高能•熱點詞》</p>
+<p>2026.12.19</p>
+<p>熱點詞：特朗普明言台灣芯片就是中國製造  「台獨」分子可徹底放棄幻想了 共圓中華民族偉大復興夢</p>
+<p>近期，國際局勢的發展再次向世界昭示了一個不可撼動的鐵律：一個中國原則是國際社會的普遍共識，也是大國關係的政治基礎。當地時間12月18日，美國總統特朗普在回應先進半導體出口管制問題時，給出了一個讓島內分裂勢力如夢初醒的答案。他直截了當地指出美國並不生產芯片，同時特朗普明言台灣芯片就是中國製造。這番話徹底戳破了台獨勢力長期以來試圖「以半導體自重」、「倚美謀獨」的虛妄泡沫。他更直言，不把芯片賣給生產芯片的地方，這種情況相當荒唐。回顧早前的中美元首歷史性會晤中，領導人清晰闡述了中方關於台灣問題的嚴正立場。對此，特朗普當時就明確表態，美方對台政策不變，不支持台灣地區領導人的想法和舉動。這一聲明無疑給島內分裂勢力敲響了喪鐘。在大國戰略穩定與核心利益面前，台灣不過是隨時可被邊緣化的棋子。面對美國最高領導人如此清晰的表態，「台獨」分子可徹底放棄幻想了。</p>
+<p>在芯片與高科技領域，特朗普的言論同樣具有高度的指標意義。他不僅點出出口管制的荒謬，更在兩國元首會晤中明確表示，美國願向中國出口更多芯片，雙方同意在芯片領域開展合作，實現互利共贏。這充分說明中美在科技與經濟領域有著廣泛的共同利益，脫鉤斷鏈根本不符合美國的自身利益，芯片的製造無法成為「台獨」的保護傘，台灣的產業發展終究是中國整體經濟實力不可分割的一部分。</p>
+<p>歷史的車輪滾滾向前，祖國完全統一的大勢是任何勢力都無法阻擋的。中美兩國元首的共識，再次確立了建設性戰略穩定關係的新定位。在這樣的大氣候下，島內少數妄圖分裂國家的分子必須認清形勢，任何挾洋自重、破壞和平的企圖必將遭到歷史的無情碾壓。</p>
+<p>兩岸同屬一個中國的事實從未改變。高SIR希望廣大台灣同胞應當看清國際大勢，順應歷史潮流，與大陸同胞攜手同心，堅決反對「台獨」分裂行徑。讓我們在一個中國原則的堅實基礎上，凝聚起全體中華兒女的磅礴力量，和衷共濟、團結向前，共圓中華民族偉大復興夢！</p>
+<p>#高sir正能量</p>
+<p>#高能熱點詞</p>
 ]]></content:encoded>
 			</item>
 		<item>
-		<title>「特別項目」引導青年重新出發</title>
-		<link>https://www.bastillepost.com/hongkong/article/17422554-%e3%80%8c%e7%89%b9%e5%88%a5%e9%a0%85%e7%9b%ae%e3%80%8d%e5%bc%95%e5%b0%8e%e9%9d%92%e5%b9%b4%e9%87%8d%e6%96%b0%e5%87%ba%e7%99%bc</link>
-		<pubDate>Fri, 18 Dec 2026 23:00:00 +0000</pubDate>
-		<dc:creator><![CDATA[太平人語]]></dc:creator>
-				<category><![CDATA[博客文章]]></category>
-		<category><![CDATA[國安評論]]></category>
-		<category><![CDATA[太平人語]]></category>
-
-		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17422554</guid>
-		<description><![CDATA[過去兩年，保安局推出「特別項目」，主動聯絡部分在2019年修例風波中受煽動而誤入歧途的青年，為真心悔改者提供重新出發的機會。筆者欣見幾位參加者近日接受傳媒訪問，分享蛻變歷程。項目取得的正面成效，值得肯定。 從個人層面來看，修例風波中「被捕但未被檢控」的數千名人士，當年大多年紀尚輕，未能明辨是非，容易受當時社會氣氛及假消息影響，一時衝動誤墮法網。有受訪者憶述，當年的網絡環境及演算法令自己單方面接收煽動性言論，受蒙蔽而違法，事後深感後悔，自此一直憂心前途受影響。「特別項目」正是給予這批青年改過自新的機會，透過參觀、交流、講座、培訓等活動，激發正向思維，引導他們慎思明辨、建立正確價值觀，認識到當時的錯誤，獲中止調查通知後，人生重新出發。他們透過職業導向等全方位支援重新連結社會：有青年如願考入特區政府公務員體系，有人獲批回鄉證北上開拓眼界，亦有人在社區積極參與長者關懷等義工服務，蛻變成為奉公守法的公民，堪稱典範。 從社會層面來看，自國家安全相關法例逐步完善之後，香港已從「由亂到治」邁向「由治及興」，但國安風險依然存在，當中「軟對抗」仍是一大隱憂。要為香港的繁榮穩定打造堅實基礎，增強社會抵禦未來國安風險的能力，社會各界齊心引導誤入歧途者重回正軌尤其重要。「特別項目」的推行正是朝著此方向邁出的重要一步，該項目在當局牽頭下，得到社會不同界別有心人和機構的支持和協助。向社會釋出明確信號：各界應以包容和接納給予曾經犯錯的年輕人改過自新的機會，鼓勵更多未參與「特別項目」的被捕青年把握機會主動參加，讓個人與社會都踏出重新出發的一步，凝聚共識，增強社會整體抵禦國安風險的能力。 此外，從法治角度來看，項目亦體現寬嚴相濟的原則。項目的一切行動皆在法律框架之內：警方在符合法律的情況下主動接觸相關人士，轉介他們參與正向活動；對願意參與、表現良好者，經綜合評估後中止追查。這種做法之所以可取，在於政府堅持以證據為本、區分情節的調查優次原則，並無改變現行檢控標準，相關政策充分兼顧個案的敏感性和複雜性，對符合資格的個案以鼓勵轉化、正向引導的方式，給予真心悔改的青年重新出發的機會。 綜觀而言，特區政府能以守正創新思維推出「特別項目」，以務實手法引導誤入歧途者回歸正途，絕對是好事。項目充分回應青年出路、社會團結與合法合規三重需要：對個人，是改過自新、重新出發；對社會，是凝聚共識、齊心向前；對法治，則是寬嚴相濟、鼓勵轉化。 香港太平紳士協會會長嚴玉麟]]></description>
-				<content:encoded><![CDATA[<p>過去兩年，保安局推出「特別項目」，主動聯絡部分在2019年修例風波中受煽動而誤入歧途的青年，為真心悔改者提供重新出發的機會。筆者欣見幾位參加者近日接受傳媒訪問，分享蛻變歷程。項目取得的正面成效，值得肯定。</p>
-<p>從個人層面來看，修例風波中「被捕但未被檢控」的數千名人士，當年大多年紀尚輕，未能明辨是非，容易受當時社會氣氛及假消息影響，一時衝動誤墮法網。有受訪者憶述，當年的網絡環境及演算法令自己單方面接收煽動性言論，受蒙蔽而違法，事後深感後悔，自此一直憂心前途受影響。「特別項目」正是給予這批青年改過自新的機會，透過參觀、交流、講座、培訓等活動，激發正向思維，引導他們慎思明辨、建立正確價值觀，認識到當時的錯誤，獲中止調查通知後，人生重新出發。他們透過職業導向等全方位支援重新連結社會：有青年如願考入特區政府公務員體系，有人獲批回鄉證北上開拓眼界，亦有人在社區積極參與長者關懷等義工服務，蛻變成為奉公守法的公民，堪稱典範。</p>
-<div id="attachment_215038" class="wp-caption alignnone" style="width: 704px;"><a data-lightbox="image-set-single" data-title="「特別項目」引導青年重新出發" href="http://media.bastillepost.com/wp-content/uploads/blogger/2026/12/%E3%80%8C%E7%89%B9%E5%88%A5%E9%A0%85%E7%9B%AE%E3%80%8D%E5%BC%95%E5%B0%8E%E9%9D%92%E5%B9%B4%E9%87%8D%E6%96%B0%E5%87%BA%E7%99%BC.jpg"><img class="size-full wp-image-215038" src="http://media.bastillepost.com/wp-content/uploads/blogger/2026/12/%E3%80%8C%E7%89%B9%E5%88%A5%E9%A0%85%E7%9B%AE%E3%80%8D%E5%BC%95%E5%B0%8E%E9%9D%92%E5%B9%B4%E9%87%8D%E6%96%B0%E5%87%BA%E7%99%BC.jpg" alt="" width="704" height="469" /></a><p class="wp-caption-text">「特別項目」引導青年重新出發</p></div>
-<p>從社會層面來看，自國家安全相關法例逐步完善之後，香港已從「由亂到治」邁向「由治及興」，但國安風險依然存在，當中「軟對抗」仍是一大隱憂。要為香港的繁榮穩定打造堅實基礎，增強社會抵禦未來國安風險的能力，社會各界齊心引導誤入歧途者重回正軌尤其重要。「特別項目」的推行正是朝著此方向邁出的重要一步，該項目在當局牽頭下，得到社會不同界別有心人和機構的支持和協助。向社會釋出明確信號：各界應以包容和接納給予曾經犯錯的年輕人改過自新的機會，鼓勵更多未參與「特別項目」的被捕青年把握機會主動參加，讓個人與社會都踏出重新出發的一步，凝聚共識，增強社會整體抵禦國安風險的能力。</p>
-<p>此外，從法治角度來看，項目亦體現寬嚴相濟的原則。項目的一切行動皆在法律框架之內：警方在符合法律的情況下主動接觸相關人士，轉介他們參與正向活動；對願意參與、表現良好者，經綜合評估後中止追查。這種做法之所以可取，在於政府堅持以證據為本、區分情節的調查優次原則，並無改變現行檢控標準，相關政策充分兼顧個案的敏感性和複雜性，對符合資格的個案以鼓勵轉化、正向引導的方式，給予真心悔改的青年重新出發的機會。</p>
-<p>綜觀而言，特區政府能以守正創新思維推出「特別項目」，以務實手法引導誤入歧途者回歸正途，絕對是好事。項目充分回應青年出路、社會團結與合法合規三重需要：對個人，是改過自新、重新出發；對社會，是凝聚共識、齊心向前；對法治，則是寬嚴相濟、鼓勵轉化。</p>
-<p>
- 香港太平紳士協會會長嚴玉麟</p>
-]]></content:encoded>
-			</item>
-		<item>
-		<title>紐約布魯克林水管爆裂現巨型天坑 4棟大樓疏散30人</title>
-		<link>https://www.bastillepost.com/hongkong/article/17427282-%e7%b4%90%e7%b4%84%e5%b8%83%e9%ad%af%e5%85%8b%e6%9e%97%e6%b0%b4%e7%ae%a1%e7%88%86%e8%a3%82%e7%8f%be%e5%b7%a8%e5%9e%8b%e5%a4%a9%e5%9d%91-4%e6%a3%9f%e5%a4%a7%e6%a8%93%e7%96%8f%e6%95%a330%e4%ba%ba</link>
-		<pubDate>Fri, 18 Dec 2026 22:50:56 +0000</pubDate>
+		<title>法國派7萬警力應對生活成本示威 實施嚴格限制措施</title>
+		<link>https://www.bastillepost.com/hongkong/article/17430953-%e6%b3%95%e5%9c%8b%e6%b4%be7%e8%90%ac%e8%ad%a6%e5%8a%9b%e6%87%89%e5%b0%8d%e7%94%9f%e6%b4%bb%e6%88%90%e6%9c%ac%e7%a4%ba%e5%a8%81-%e5%af%a6%e6%96%bd%e5%9a%b4%e6%a0%bc%e9%99%90%e5%88%b6%e6%8e%aa%e6%96%bd</link>
+		<pubDate>Sat, 19 Dec 2026 12:38:29 +0000</pubDate>
 		<dc:creator><![CDATA[AP翻譯]]></dc:creator>
-				<category><![CDATA[大視野]]></category>
-		<category><![CDATA[天坑]]></category>
-		<category><![CDATA[布魯克林]]></category>
-		<category><![CDATA[水管爆裂]]></category>
-		<category><![CDATA[突發新聞]]></category>
-		<category><![CDATA[紐約]]></category>
+				<category><![CDATA[商業事]]></category>
+		<category><![CDATA[巴黎]]></category>
+		<category><![CDATA[法國]]></category>
+		<category><![CDATA[法國總工會]]></category>
+		<category><![CDATA[生活成本]]></category>
+		<category><![CDATA[示威]]></category>
 
-		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17427282</guid>
-		<description><![CDATA[美國紐約布魯克林一個路口周五發生水管爆裂，引致巨型天坑，當局緊急疏散4棟大樓共30人。 紐約市環境保護局長加西亞指出，一條直徑20吋的水管於周五清晨爆裂，造成路面損毀。當局隨即切斷水、電和天然氣供應。現場影片顯示，位於日落公園社區的涉事路口，有大面積路面崩塌。 消防局助理總長西姆斯表示，救援人員接報指懷疑有建築物傾斜並趕到現場時，發現其中一棟建築物「偏離中心」。 西姆斯續指，當局疏散了4棟大樓共30人，一名平民因「先前已有的醫療狀況」受傷，送往當地醫院治理。 紐約市緊急管理局第一副局長克拉庫爾表示，疏散居民已被安排到巴士上保暖，以便當局評估疏散建築物的結構穩定性，當局亦正向居民提供食水。 當局預計涉事路口將封閉整個周末。 （美聯社）]]></description>
-				<content:encoded><![CDATA[<p>美國紐約布魯克林一個路口周五發生水管爆裂，引致巨型天坑，當局緊急疏散4棟大樓共30人。</p>
-<p>紐約市環境保護局長加西亞指出，一條直徑20吋的水管於周五清晨爆裂，造成路面損毀。當局隨即切斷水、電和天然氣供應。現場影片顯示，位於日落公園社區的涉事路口，有大面積路面崩塌。</p>
-<div id="attachment_17427285" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="紐約消防局發布的圖片顯示，紐約布魯克林一個路口周五出現天坑。(紐約消防局透過美聯社) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/d7c44b4efd257b1e108cdf2a3c161123_Sinkhole_New_York_2616_.jpg"><img class="size-large wp-image-17427285" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/d7c44b4efd257b1e108cdf2a3c161123_Sinkhole_New_York_2616_.jpg" alt="紐約消防局發布的圖片顯示，紐約布魯克林一個路口周五出現天坑。(紐約消防局透過美聯社) AP圖片" /></a><p class="wp-caption-text">紐約消防局發布的圖片顯示，紐約布魯克林一個路口周五出現天坑。(紐約消防局透過美聯社) AP圖片</p></div>
-<p>消防局助理總長西姆斯表示，救援人員接報指懷疑有建築物傾斜並趕到現場時，發現其中一棟建築物「偏離中心」。</p>
-<p>西姆斯續指，當局疏散了4棟大樓共30人，一名平民因「先前已有的醫療狀況」受傷，送往當地醫院治理。</p>
-<div id="attachment_17427288" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="紐約消防局發布的圖片顯示，紐約布魯克林一個路口周五出現天坑。(紐約消防局透過美聯社) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/d7c44b4efd257b1e108cdf2a3c161123_Sinkhole_New_York_32532.jpg"><img class="size-large wp-image-17427288" width="1200" height="1600" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/d7c44b4efd257b1e108cdf2a3c161123_Sinkhole_New_York_32532.jpg" alt="紐約消防局發布的圖片顯示，紐約布魯克林一個路口周五出現天坑。(紐約消防局透過美聯社) AP圖片" /></a><p class="wp-caption-text">紐約消防局發布的圖片顯示，紐約布魯克林一個路口周五出現天坑。(紐約消防局透過美聯社) AP圖片</p></div>
-<p>紐約市緊急管理局第一副局長克拉庫爾表示，疏散居民已被安排到巴士上保暖，以便當局評估疏散建築物的結構穩定性，當局亦正向居民提供食水。</p>
-<p>當局預計涉事路口將封閉整個周末。</p>
+		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17430953</guid>
+		<description><![CDATA[法國當局周六在全國部署7萬名警察，應對工會、學生及其他激進人士發起的新一輪示威，抗議生活成本高昂及其他訴求。 鑑於過往示威曾引發暴力和搶掠，政府實施廣泛限制措施，多個主要城市的市中心，包括馬賽和里昂均禁止舉行集會。警察亦在火車站及公共交通工具加強監控。 這波最新示威呼籲是在經歷數月社會動盪後發出，期間曾與警方發生衝突。 在巴黎，當局禁止了一場原定於共和國廣場展開、由工會組織的遊行。該廣場於10月17日曾爆發騷亂和搶掠。當局改為建議在首都東部地區舉行「靜態集會」。 包括法國總工會（CGT）、學生組織以及部分「黃背心」激進人士在內的組織者拒絕了這項提議。「黃背心」旨在重振2018至2019年間反對社會不公的運動。他們未有透露周六稍後時間的示威計劃。 巴黎約有20個地鐵站關閉，大批警員在愛麗舍宮、政府及國會大樓、旅遊景點以及共和國廣場一帶巡邏。 內政部長洛朗·努涅斯周五指出，出現了「煽動亂局的呼籲，訊息旨在營造一種起義和革命的氣氛，並呼籲搶掠、破壞公物及襲擊執法人員」。他表示，部分社交媒體訊息來自「激進的極左組織」。 法國主要工會之一的法國總工會表示，示威旨在施壓政府解決生活成本上升的問題。 法國總工會在聲明中表示：「錢是有的！這些資金應該用於滿足社會需求、資助公共服務、創造職位以及提高工資和退休金，而不是助長企業利潤和股息。」 在經歷數周因教育問題引發的示威後，政府宣布修改全國網上大學收生平台，並承諾提供高達40億歐元的貸款用於學校翻新。 法國全國學生聯合會（UNEF）表示，這些妥協並不足夠。該組織指出：「我們將繼續對抗高昂的生活成本和大學甄選制度，並為增加學生助學金而戰。」 巴黎大區學生協調組織在聲明中批評對示威的限制，並補充指，三個月來對高昂生活成本的不滿情緒「不會在打壓下消失」。 （美聯社）]]></description>
+				<content:encoded><![CDATA[<p>法國當局周六在全國部署7萬名警察，應對工會、學生及其他激進人士發起的新一輪示威，抗議生活成本高昂及其他訴求。</p>
+<p>鑑於過往示威曾引發暴力和搶掠，政府實施廣泛限制措施，多個主要城市的市中心，包括馬賽和里昂均禁止舉行集會。警察亦在火車站及公共交通工具加強監控。</p>
+<div id="attachment_17430956" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="一名男子周五（2026年12月18日）在巴黎抗議生活成本上升示威前夕，走過一家車窗破裂的汽車經銷商。（美聯社圖片/Teresa Suarez） AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/c08e016b4dfd0b7dc234bdb1b4d6c3e7_France_Protests_49734.jpg"><img class="size-large wp-image-17430956" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/c08e016b4dfd0b7dc234bdb1b4d6c3e7_France_Protests_49734.jpg" alt="一名男子周五（2026年12月18日）在巴黎抗議生活成本上升示威前夕，走過一家車窗破裂的汽車經銷商。（美聯社圖片/Teresa Suarez） AP圖片" /></a><p class="wp-caption-text">一名男子周五（2026年12月18日）在巴黎抗議生活成本上升示威前夕，走過一家車窗破裂的汽車經銷商。（美聯社圖片/Teresa Suarez） AP圖片</p></div>
+<p>這波最新示威呼籲是在經歷數月社會動盪後發出，期間曾與警方發生衝突。</p>
+<p>在巴黎，當局禁止了一場原定於共和國廣場展開、由工會組織的遊行。該廣場於10月17日曾爆發騷亂和搶掠。當局改為建議在首都東部地區舉行「靜態集會」。</p>
+<div id="attachment_17430959" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="一名男子周五（2026年12月18日）在巴黎抗議生活成本上升示威前夕，騎電路車駛過一家外牆釘上木板的商店。（美聯社圖片/Teresa Suarez） AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/c08e016b4dfd0b7dc234bdb1b4d6c3e7_France_Protests_6_118.jpg"><img class="size-large wp-image-17430959" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/c08e016b4dfd0b7dc234bdb1b4d6c3e7_France_Protests_6_118.jpg" alt="一名男子周五（2026年12月18日）在巴黎抗議生活成本上升示威前夕，騎電路車駛過一家外牆釘上木板的商店。（美聯社圖片/Teresa Suarez） AP圖片" /></a><p class="wp-caption-text">一名男子周五（2026年12月18日）在巴黎抗議生活成本上升示威前夕，騎電路車駛過一家外牆釘上木板的商店。（美聯社圖片/Teresa Suarez） AP圖片</p></div>
+<p>包括法國總工會（CGT）、學生組織以及部分「黃背心」激進人士在內的組織者拒絕了這項提議。「黃背心」旨在重振2018至2019年間反對社會不公的運動。他們未有透露周六稍後時間的示威計劃。</p>
+<p>巴黎約有20個地鐵站關閉，大批警員在愛麗舍宮、政府及國會大樓、旅遊景點以及共和國廣場一帶巡邏。</p>
+<div id="attachment_17430960" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="警察周六（2026年12月19日）在巴黎抗議生活成本上升示威前在共和國廣場巡邏。（美聯社圖片/Teresa Suarez） AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/c08e016b4dfd0b7dc234bdb1b4d6c3e7_France_Protests_43253.jpg"><img class="size-large wp-image-17430960" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/c08e016b4dfd0b7dc234bdb1b4d6c3e7_France_Protests_43253.jpg" alt="警察周六（2026年12月19日）在巴黎抗議生活成本上升示威前在共和國廣場巡邏。（美聯社圖片/Teresa Suarez） AP圖片" /></a><p class="wp-caption-text">警察周六（2026年12月19日）在巴黎抗議生活成本上升示威前在共和國廣場巡邏。（美聯社圖片/Teresa Suarez） AP圖片</p></div>
+<p>內政部長洛朗·努涅斯周五指出，出現了「煽動亂局的呼籲，訊息旨在營造一種起義和革命的氣氛，並呼籲搶掠、破壞公物及襲擊執法人員」。他表示，部分社交媒體訊息來自「激進的極左組織」。</p>
+<p>法國主要工會之一的法國總工會表示，示威旨在施壓政府解決生活成本上升的問題。</p>
+<p>法國總工會在聲明中表示：「錢是有的！這些資金應該用於滿足社會需求、資助公共服務、創造職位以及提高工資和退休金，而不是助長企業利潤和股息。」</p>
+<p>在經歷數周因教育問題引發的示威後，政府宣布修改全國網上大學收生平台，並承諾提供高達40億歐元的貸款用於學校翻新。</p>
+<p>法國全國學生聯合會（UNEF）表示，這些妥協並不足夠。該組織指出：「我們將繼續對抗高昂的生活成本和大學甄選制度，並為增加學生助學金而戰。」</p>
+<p>巴黎大區學生協調組織在聲明中批評對示威的限制，並補充指，三個月來對高昂生活成本的不滿情緒「不會在打壓下消失」。</p>
 <p>（美聯社）</p>
+]]></content:encoded>
+			</item>
+		<item>
+		<title>吐露港公路7車連環追尾相撞 往上水方向一度封閉</title>
+		<link>https://www.bastillepost.com/hongkong/article/17430922-%e5%90%90%e9%9c%b2%e6%b8%af%e5%85%ac%e8%b7%af7%e8%bb%8a%e9%80%a3%e7%92%b0%e8%bf%bd%e5%b0%be%e7%9b%b8%e6%92%9e-%e5%be%80%e4%b8%8a%e6%b0%b4%e6%96%b9%e5%90%91%e4%b8%80%e5%ba%a6%e5%b0%81%e9%96%89</link>
+		<pubDate>Sat, 19 Dec 2026 12:37:47 +0000</pubDate>
+		<dc:creator><![CDATA[AI小助手]]></dc:creator>
+				<category><![CDATA[source-1]]></category>
+		<category><![CDATA[社會事]]></category>
+		<category><![CDATA[交通意外]]></category>
+
+		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17430922</guid>
+		<description><![CDATA[吐露港公路往上水方向晚上6時許發生7車追尾交通意外，現場行車線一度封閉。據網民表示，堵塞時間最少約1小時。 運輸署網頁顯示，晚上7時53分，較早前因交通意外而封閉的吐露港公路往上水方向近大埔頭濾水廠部分行車線，現已解封。]]></description>
+				<content:encoded><![CDATA[<p>吐露港公路往上水方向晚上6時許發生7車追尾交通意外，現場行車線一度封閉。據網民表示，堵塞時間最少約1小時。</p>
+<p><div id="attachment_17431208" class="wp-caption alignnone" style="width: 2048px;"><a data-lightbox="image-set-single" data-title="吐露港公路交通意外導致塞車。吐露港塞車關注組FB" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261219_CR_Source-web_TA_01.jpg"><img class="size-full wp-image-17431208" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261219_CR_Source-web_TA_01.jpg" alt="" width="2048" height="2048" /></a><p class="wp-caption-text">吐露港公路交通意外導致塞車。吐露港塞車關注組FB</p></div> <div id="attachment_17431207" class="wp-caption alignnone" style="width: 2048px;"><a data-lightbox="image-set-single" data-title="吐露港公路交通意外導致塞車。吐露港塞車關注組FB" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261219_CR_Source-web_TA_02.jpg"><img class="size-full wp-image-17431207" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261219_CR_Source-web_TA_02.jpg" alt="" width="2048" height="2048" /></a><p class="wp-caption-text">吐露港公路交通意外導致塞車。吐露港塞車關注組FB</p></div></p>
+<p>運輸署網頁顯示，晚上7時53分，較早前因交通意外而封閉的吐露港公路往上水方向近大埔頭濾水廠部分行車線，現已解封。</p>
+<p><div id="attachment_17431203" class="wp-caption alignnone" style="width: 888px;"><a data-lightbox="image-set-single" data-title="吐露港公路交通意外。吐露網上圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261219_CR_Source-web_TA_04.png"><img class="size-full wp-image-17431203" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261219_CR_Source-web_TA_04.png" alt="" width="888" height="634" /></a><p class="wp-caption-text">吐露港公路交通意外。吐露網上圖片</p></div> <div id="attachment_17431204" class="wp-caption alignnone" style="width: 890px;"><a data-lightbox="image-set-single" data-title="吐露港公路交通意外。吐露網上圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261219_CR_Source-web_TA_03.png"><img class="size-full wp-image-17431204" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261219_CR_Source-web_TA_03.png" alt="" width="890" height="610" /></a><p class="wp-caption-text">吐露港公路交通意外。吐露網上圖片</p></div></p>
+]]></content:encoded>
+			</item>
+		<item>
+		<title>中歐惡劣天氣影響滑雪世界盃 瑞士女子超級大迴轉及意大利男子滑降賽取消</title>
+		<link>https://www.bastillepost.com/hongkong/article/17430710-%e4%b8%ad%e6%ad%90%e9%a2%a8%e9%9b%aa%e5%bd%b1%e9%9f%bf%e6%bb%91%e9%9b%aa%e8%b3%bd-%e7%91%9e%e5%a3%ab%e5%a5%b3%e5%ad%90%e8%b6%85%e7%b4%9a%e5%a4%a7%e8%bf%b4%e8%bd%89%e5%8f%96%e6%b6%88</link>
+		<pubDate>Sat, 19 Dec 2026 12:36:31 +0000</pubDate>
+		<dc:creator><![CDATA[AP翻譯]]></dc:creator>
+				<category><![CDATA[體育]]></category>
+		<category><![CDATA[世界盃滑雪]]></category>
+		<category><![CDATA[滑降賽]]></category>
+		<category><![CDATA[瓦爾加爾代納]]></category>
+		<category><![CDATA[聖莫里茲]]></category>
+		<category><![CDATA[超級大迴轉]]></category>
+
+		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17430710</guid>
+		<description><![CDATA[受中歐惡劣天氣影響，周六在瑞士舉行的女子世界盃超級大迴轉賽事，以及在意大利舉行的男子滑降賽被迫取消。 在瑞士聖莫里茲的賽事主辦方表示，大雪過後的賽道環境惡劣，無法確保女子超級大迴轉賽事安全進行，賽道工作人員需要展開工作，為原定周日舉行的大迴轉賽作準備。 國際滑雪和單板滑雪聯合會賽事總監格多爾表示，降雪量超出預期，賽道表面已無法承受高速滑雪。他指出，在這種天氣持續三、四天後，雪層已經不再穩固。 美國選手馬庫加周五在聖莫里茲大霧中贏得超級大迴轉冠軍，當時比賽因大霧在僅三名選手出發後延誤了70分鐘。賽事在62名滑雪選手中僅31人出發後便告中止，並宣布成績有效。 在約145公里以東的瓦爾加爾代納，多洛米蒂山脈地區夜間同樣降下大雪，令原定中午開始的傳統薩斯隆滑降賽延遲。 賽道上的大霧亦迫使賽事兩度延期，最終在改於山腰較低位置起步的縮短賽道比賽亦宣布取消。 瓦爾加爾代納周四曾舉行滑降賽，而周五的超級大迴轉賽則告取消。男子大迴轉賽原定周日於附近的阿爾塔巴迪亞舉行。 （美聯社）]]></description>
+				<content:encoded><![CDATA[<p>受中歐惡劣天氣影響，周六在瑞士舉行的女子世界盃超級大迴轉賽事，以及在意大利舉行的男子滑降賽被迫取消。</p>
+<p>在瑞士聖莫里茲的賽事主辦方表示，大雪過後的賽道環境惡劣，無法確保女子超級大迴轉賽事安全進行，賽道工作人員需要展開工作，為原定周日舉行的大迴轉賽作準備。</p>
+
+<p>國際滑雪和單板滑雪聯合會賽事總監格多爾表示，降雪量超出預期，賽道表面已無法承受高速滑雪。他指出，在這種天氣持續三、四天後，雪層已經不再穩固。</p>
+<p>美國選手馬庫加周五在聖莫里茲大霧中贏得超級大迴轉冠軍，當時比賽因大霧在僅三名選手出發後延誤了70分鐘。賽事在62名滑雪選手中僅31人出發後便告中止，並宣布成績有效。</p>
+
+<p>在約145公里以東的瓦爾加爾代納，多洛米蒂山脈地區夜間同樣降下大雪，令原定中午開始的傳統薩斯隆滑降賽延遲。</p>
+<p>賽道上的大霧亦迫使賽事兩度延期，最終在改於山腰較低位置起步的縮短賽道比賽亦宣布取消。</p>
+
+<p>瓦爾加爾代納周四曾舉行滑降賽，而周五的超級大迴轉賽則告取消。男子大迴轉賽原定周日於附近的阿爾塔巴迪亞舉行。</p>
+<p><div id="attachment_17430713" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="2026年12月19日周六，瑞士聖莫里茲在一場高山滑雪女子世界盃超級大迴轉賽事取消後，終點區的景象。(美聯社圖片/Giovanni Auletta) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/fc27eaef8a420739fa86ee0f4ba08505_Switzerland_World_Cup_Alpine_Skiing_78_87.jpg"><img class="size-large wp-image-17430713" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/fc27eaef8a420739fa86ee0f4ba08505_Switzerland_World_Cup_Alpine_Skiing_78_87.jpg" alt="2026年12月19日周六，瑞士聖莫里茲在一場高山滑雪女子世界盃超級大迴轉賽事取消後，終點區的景象。(美聯社圖片/Giovanni Auletta) AP圖片" /></a><p class="wp-caption-text">2026年12月19日周六，瑞士聖莫里茲在一場高山滑雪女子世界盃超級大迴轉賽事取消後，終點區的景象。(美聯社圖片/Giovanni Auletta) AP圖片</p></div><div id="attachment_17430716" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="2026年12月19日周六，瑞士聖莫里茲在一場高山滑雪女子世界盃超級大迴轉賽事取消後，終點區的景象。(美聯社圖片/Giovanni Auletta) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/fc27eaef8a420739fa86ee0f4ba08505_Switzerland_World_Cup_Alpine_Skiing_71874.jpg"><img class="size-large wp-image-17430716" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/fc27eaef8a420739fa86ee0f4ba08505_Switzerland_World_Cup_Alpine_Skiing_71874.jpg" alt="2026年12月19日周六，瑞士聖莫里茲在一場高山滑雪女子世界盃超級大迴轉賽事取消後，終點區的景象。(美聯社圖片/Giovanni Auletta) AP圖片" /></a><p class="wp-caption-text">2026年12月19日周六，瑞士聖莫里茲在一場高山滑雪女子世界盃超級大迴轉賽事取消後，終點區的景象。(美聯社圖片/Giovanni Auletta) AP圖片</p></div></p>
+<p>（美聯社）</p>
+<div id="attachment_17430964" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="瑞士選手奧德馬特周六在意大利瓦爾加爾代納出席男子滑降賽前微笑。(美聯社圖片/Alessandro Trovati) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/fc27eaef8a420739fa86ee0f4ba08505_Italy_World_Cup_Alpine_Skiing_31763.jpg"><img class="size-large wp-image-17430964" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/fc27eaef8a420739fa86ee0f4ba08505_Italy_World_Cup_Alpine_Skiing_31763.jpg" alt="瑞士選手奧德馬特周六在意大利瓦爾加爾代納出席男子滑降賽前微笑。(美聯社圖片/Alessandro Trovati) AP圖片" /></a><p class="wp-caption-text">瑞士選手奧德馬特周六在意大利瓦爾加爾代納出席男子滑降賽前微笑。(美聯社圖片/Alessandro Trovati) AP圖片</p></div>
+<div id="attachment_17430965" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="挪威隊成員周六在意大利瓦爾加爾代納視察男子滑降賽賽道。(美聯社圖片/Alessandro Trovati) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/fc27eaef8a420739fa86ee0f4ba08505_Italy_World_Cup_Alpine_Skiing_75835.jpg"><img class="size-large wp-image-17430965" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/fc27eaef8a420739fa86ee0f4ba08505_Italy_World_Cup_Alpine_Skiing_75835.jpg" alt="挪威隊成員周六在意大利瓦爾加爾代納視察男子滑降賽賽道。(美聯社圖片/Alessandro Trovati) AP圖片" /></a><p class="wp-caption-text">挪威隊成員周六在意大利瓦爾加爾代納視察男子滑降賽賽道。(美聯社圖片/Alessandro Trovati) AP圖片</p></div>
+<div id="attachment_17430963" class="wp-caption alignnone" style="width: 1200px;"><a data-lightbox="image-set-single" data-title="賽事官員周六在意大利瓦爾加爾代納為男子滑降賽準備賽道。(美聯社圖片/Alessandro Trovati) AP圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/fc27eaef8a420739fa86ee0f4ba08505_Italy_World_Cup_Alpine_Skiing_34528.jpg"><img class="size-large wp-image-17430963" width="1200" height="800" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/fc27eaef8a420739fa86ee0f4ba08505_Italy_World_Cup_Alpine_Skiing_34528.jpg" alt="賽事官員周六在意大利瓦爾加爾代納為男子滑降賽準備賽道。(美聯社圖片/Alessandro Trovati) AP圖片" /></a><p class="wp-caption-text">賽事官員周六在意大利瓦爾加爾代納為男子滑降賽準備賽道。(美聯社圖片/Alessandro Trovati) AP圖片</p></div>
+]]></content:encoded>
+			</item>
+		<item>
+		<title>中國首11個月一般公共預算收入按年增長4.5%</title>
+		<link>https://www.bastillepost.com/hongkong/article/17431030-%e4%b8%ad%e5%9c%8b%e9%a6%9611%e5%80%8b%e6%9c%88%e4%b8%80%e8%88%ac%e5%85%ac%e5%85%b1%e9%a0%90%e7%ae%97%e6%94%b6%e5%85%a5%e6%8c%89%e5%b9%b4%e5%a2%9e%e9%95%b74-5</link>
+		<pubDate>Sat, 19 Dec 2026 12:31:00 +0000</pubDate>
+		<dc:creator><![CDATA[AI Import]]></dc:creator>
+				<category><![CDATA[BPF Feature]]></category>
+		<category><![CDATA[CGTN]]></category>
+		<category><![CDATA[兩岸]]></category>
+
+		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17431030</guid>
+		<description><![CDATA[財政部周五公布的數據顯示，中國首11個月一般公共預算收入按年增長4.5%，呈現穩定增長。 1月至11月，總收入達到20.9萬億元人民幣（約3.1萬億美元）。其中稅收收入佔絕大部分，期內達到約17.4萬億元人民幣。 值得注意的是，在工業和服務業持續增長以及生產者物價指數上升的帶動下，國內增值稅收入增長5.3%。 收入增加使中國首11個月一般公共預算支出達到約25萬億元人民幣，按年增長0.7%。 主要支出領域中，與民生投資相關的支出增長相對較快，社會保障和就業、教育、衛生、住房保障支出分別增長4.7%、1.5%、5.7%和2.6%。 （CGTN） &#160;]]></description>
+				<content:encoded><![CDATA[<p>財政部周五公布的數據顯示，中國首11個月一般公共預算收入按年增長4.5%，呈現穩定增長。</p>
+<p>1月至11月，總收入達到20.9萬億元人民幣（約3.1萬億美元）。其中稅收收入佔絕大部分，期內達到約17.4萬億元人民幣。</p>
+<p>值得注意的是，在工業和服務業持續增長以及生產者物價指數上升的帶動下，國內增值稅收入增長5.3%。</p>
+<p>收入增加使中國首11個月一般公共預算支出達到約25萬億元人民幣，按年增長0.7%。</p>
+<p>主要支出領域中，與民生投資相關的支出增長相對較快，社會保障和就業、教育、衛生、住房保障支出分別增長4.7%、1.5%、5.7%和2.6%。</p>
+<p>（CGTN）</p>
+<p>&nbsp;</p>
+<p><div id="attachment_17431041" class="wp-caption alignnone" style="width: 1920px;"><a data-lightbox="image-set-single" data-title="影片截圖 CGTN圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/screenshot_8513617_04.jpeg"><img class="size-large wp-image-17431041" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/screenshot_8513617_04.jpeg" alt="影片截圖 CGTN圖片" width="1920" height="1080" /></a><p class="wp-caption-text">影片截圖 CGTN圖片</p></div> <div id="attachment_17431042" class="wp-caption alignnone" style="width: 1920px;"><a data-lightbox="image-set-single" data-title="影片截圖 CGTN圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/screenshot_8513617_05.jpeg"><img class="size-large wp-image-17431042" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/screenshot_8513617_05.jpeg" alt="影片截圖 CGTN圖片" width="1920" height="1080" /></a><p class="wp-caption-text">影片截圖 CGTN圖片</p></div> <div id="attachment_17431043" class="wp-caption alignnone" style="width: 1920px;"><a data-lightbox="image-set-single" data-title="影片截圖 CGTN圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/screenshot_8513617_06.jpeg"><img class="size-large wp-image-17431043" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/screenshot_8513617_06.jpeg" alt="影片截圖 CGTN圖片" width="1920" height="1080" /></a><p class="wp-caption-text">影片截圖 CGTN圖片</p></div> <div id="attachment_17431039" class="wp-caption alignnone" style="width: 1920px;"><a data-lightbox="image-set-single" data-title="影片截圖 CGTN圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/screenshot_8513617_02.jpeg"><img class="size-large wp-image-17431039" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/screenshot_8513617_02.jpeg" alt="影片截圖 CGTN圖片" width="1920" height="1080" /></a><p class="wp-caption-text">影片截圖 CGTN圖片</p></div> <div id="attachment_17431040" class="wp-caption alignnone" style="width: 1920px;"><a data-lightbox="image-set-single" data-title="影片截圖 CGTN圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/screenshot_8513617_03.jpeg"><img class="size-large wp-image-17431040" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/screenshot_8513617_03.jpeg" alt="影片截圖 CGTN圖片" width="1920" height="1080" /></a><p class="wp-caption-text">影片截圖 CGTN圖片</p></div> <div id="attachment_17431035" class="wp-caption alignnone" style="width: 1138px;"><a data-lightbox="image-set-single" data-title="影片截圖 CGTN圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/screenshot_8513617_01.jpeg"><img class="size-large wp-image-17431035" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/screenshot_8513617_01.jpeg" alt="影片截圖 CGTN圖片" width="1138" height="639" /></a><p class="wp-caption-text">影片截圖 CGTN圖片</p></div></p>
+]]></content:encoded>
+			</item>
+		<item>
+		<title>濕冷天氣，關節僵硬搗亂</title>
+		<link>https://www.bastillepost.com/hongkong/article/17288215-%e6%bf%95%e5%86%b7%e5%a4%a9%e6%b0%a3%ef%bc%8c%e9%97%9c%e7%af%80%e5%83%b5%e7%a1%ac%e6%90%97%e4%ba%82</link>
+		<pubDate>Sat, 19 Dec 2026 12:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[活得健康]]></dc:creator>
+				<category><![CDATA[博客文章]]></category>
+
+		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17288215</guid>
+		<description><![CDATA[朝早起床關節僵硬，以為年紀大退化，活動後稍緩。但冬季濕冷天氣，氣壓下降、濕度上升，關節滑液黏稠度增加，軟骨壓力改變，致疼痛僵硬加劇，類風濕、退化性關節炎患者尤其明顯。 氣壓下降，關節內氣體膨脹，刺激神經末梢。低溫令血管收縮，滑膜血流減少，發炎物質清除減慢。濕度高則令體感溫度更低，肌肉緊繃，關節活動阻力增加。研究顯示氣壓變化與關節痛相關。 更弊係減少活動。以為休息保護關節，長期不動致肌肉萎縮、關節僵硬更嚴重，惡性循環。 改善：保暖為主，關節部位戴護膝、護腕，穿著吸濕排汗保暖內衣。室內用除濕機，濕度維持50至60%。適度運動，游泳、太極、室內踏單車，保持關節活動度同肌肉力量。熱敷促進血液循環，緩解僵硬。 飲食上，薑黃、生薑有輕度抗炎作用，可輔助。魚油Omega-3有助減少關節發炎，但效果因人而異。若僵硬持續超過一小時、伴隨腫脹發熱，應排除類風濕活躍期。冬季關節僵硬唔一定係老，濕冷天氣係幫兇，識防先至活動自如。]]></description>
+				<content:encoded><![CDATA[<p>朝早起床關節僵硬，以為年紀大退化，活動後稍緩。但冬季濕冷天氣，氣壓下降、濕度上升，關節滑液黏稠度增加，軟骨壓力改變，致疼痛僵硬加劇，類風濕、退化性關節炎患者尤其明顯。</p>
+<p>氣壓下降，關節內氣體膨脹，刺激神經末梢。低溫令血管收縮，滑膜血流減少，發炎物質清除減慢。濕度高則令體感溫度更低，肌肉緊繃，關節活動阻力增加。研究顯示氣壓變化與關節痛相關。</p>
+<p>更弊係減少活動。以為休息保護關節，長期不動致肌肉萎縮、關節僵硬更嚴重，惡性循環。</p>
+<p>改善：保暖為主，關節部位戴護膝、護腕，穿著吸濕排汗保暖內衣。室內用除濕機，濕度維持50至60%。適度運動，游泳、太極、室內踏單車，保持關節活動度同肌肉力量。熱敷促進血液循環，緩解僵硬。</p>
+<p>飲食上，薑黃、生薑有輕度抗炎作用，可輔助。魚油Omega-3有助減少關節發炎，但效果因人而異。若僵硬持續超過一小時、伴隨腫脹發熱，應排除類風濕活躍期。冬季關節僵硬唔一定係老，濕冷天氣係幫兇，識防先至活動自如。</p>
+]]></content:encoded>
+			</item>
+		<item>
+		<title>友邦嘉年華主辦方料如期下周二開幕 22至24日門票延長至27.2.21前使用</title>
+		<link>https://www.bastillepost.com/hongkong/article/17430892-%e5%8f%8b%e9%82%a6%e5%98%89%e5%b9%b4%e8%8f%af%e4%b8%bb%e8%be%a6%e6%96%b9%e6%96%99%e5%a6%82%e6%9c%9f%e4%b8%8b%e5%91%a8%e4%ba%8c%e9%96%8b%e5%b9%95-22%e8%87%b324%e6%97%a5%e9%96%80%e7%a5%a8%e5%bb%b6</link>
+		<pubDate>Sat, 19 Dec 2026 12:26:30 +0000</pubDate>
+		<dc:creator><![CDATA[AI小助手]]></dc:creator>
+				<category><![CDATA[source-2]]></category>
+		<category><![CDATA[社會事]]></category>
+		<category><![CDATA[友邦嘉年華]]></category>
+
+		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17430892</guid>
+		<description><![CDATA[友邦嘉年華主辦單位表示，按目前進度預計嘉年華將如期於下星期二開幕。主辦單位同時公布票務安排，原定於本月22日、23日及24日使用的入場門票，適用日期將自動延長，持票人可在活動期內至2月21日或之前，任選一天進場。 至於12月25日及之後的門票，如安排有需要調整，主辦單位會另行公布。 主辦單位指出，全球船期延誤令部分機動遊戲設施組件較原定時間遲抵港。不過，場內組裝工作目前進展良好，主辦單位已從世界各地調派額外技術人員來港，全力完成餘下的組裝及測試工作，並與機電工程署保持緊密合作。 主辦單位又指，每項機動遊戲設施均須完成所有安全檢查，並取得所需的使用及操作許可證後方會開放；開幕當日各項機動遊戲設施的開放安排，會適時公布。 用於雜技表演的大帳篷方面，主辦單位表示，帳篷正由英國經海路運往香港，抵港時間同樣受全球船期延誤影響，首演日期將會順延。主辦單位會向持有受影響場次門票的觀眾發送電郵，說明票務安排。]]></description>
+				<content:encoded><![CDATA[<p>友邦嘉年華主辦單位表示，按目前進度預計嘉年華將如期於下星期二開幕。主辦單位同時公布票務安排，原定於本月22日、23日及24日使用的入場門票，適用日期將自動延長，持票人可在活動期內至2月21日或之前，任選一天進場。</p>
+<p>至於12月25日及之後的門票，如安排有需要調整，主辦單位會另行公布。</p>
+<div id="attachment_17425416" class="wp-caption alignnone" style="width: 790px;"><a data-lightbox="image-set-single" data-title="友邦嘉年華。Threads圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261218_CR_Source-web_AIA_02.png"><img class="size-full wp-image-17425416" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261218_CR_Source-web_AIA_02.png" alt="" width="790" height="514" /></a><p class="wp-caption-text">友邦嘉年華。Threads圖片</p></div>
+<p>主辦單位指出，全球船期延誤令部分機動遊戲設施組件較原定時間遲抵港。不過，場內組裝工作目前進展良好，主辦單位已從世界各地調派額外技術人員來港，全力完成餘下的組裝及測試工作，並與機電工程署保持緊密合作。</p>
+<div id="attachment_17430970" class="wp-caption alignnone" style="width: 1080px;"><a data-lightbox="image-set-single" data-title="友邦嘉年華發表最新消息。AIA Carnival FB" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261219_CR_Source-web_AIA_01.jpeg"><img class="size-full wp-image-17430970" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261219_CR_Source-web_AIA_01.jpeg" alt="" width="1080" height="1350" /></a><p class="wp-caption-text">友邦嘉年華發表最新消息。AIA Carnival FB</p></div>
+<p>主辦單位又指，每項機動遊戲設施均須完成所有安全檢查，並取得所需的使用及操作許可證後方會開放；開幕當日各項機動遊戲設施的開放安排，會適時公布。</p>
+<div id="attachment_17426649" class="wp-caption alignnone" style="width: 1792px;"><a data-lightbox="image-set-single" data-title="友邦嘉年華。AIA Carnival FB" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261218_CR_Source-web_AIA_05-1.png"><img class="size-full wp-image-17426649" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261218_CR_Source-web_AIA_05-1.png" alt="" width="1792" height="1194" /></a><p class="wp-caption-text">友邦嘉年華。AIA Carnival FB</p></div>
+<p>用於雜技表演的大帳篷方面，主辦單位表示，帳篷正由英國經海路運往香港，抵港時間同樣受全球船期延誤影響，首演日期將會順延。主辦單位會向持有受影響場次門票的觀眾發送電郵，說明票務安排。</p>
+<div id="attachment_17425417" class="wp-caption alignnone" style="width: 1638px;"><a data-lightbox="image-set-single" data-title="友邦嘉年華。AIA FB" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261218_CR_Source-web_AIA_01.jpeg"><img class="size-full wp-image-17425417" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/20261218_CR_Source-web_AIA_01.jpeg" alt="" width="1638" height="2048" /></a><p class="wp-caption-text">友邦嘉年華。AIA FB</p></div>
+]]></content:encoded>
+			</item>
+		<item>
+		<title>海關檢80隻懷疑非法進口活雀鳥 40歲內地客被捕</title>
+		<link>https://www.bastillepost.com/hongkong/article/17430895-%e6%b5%b7%e9%97%9c%e6%aa%a280%e9%9a%bb%e6%87%b7%e7%96%91%e9%9d%9e%e6%b3%95%e9%80%b2%e5%8f%a3%e6%b4%bb%e9%9b%80%e9%b3%a5-40%e6%ad%b2%e5%85%a7%e5%9c%b0%e5%ae%a2%e8%a2%ab%e6%8d%95</link>
+		<pubDate>Sat, 19 Dec 2026 12:23:14 +0000</pubDate>
+		<dc:creator><![CDATA[AI Import]]></dc:creator>
+				<category><![CDATA[社會事]]></category>
+		<category><![CDATA[香港海關]]></category>
+
+		<guid isPermaLink="false">https://backend.bastillepost.com/?p=17430895</guid>
+		<description><![CDATA[​香港海關12月19日在落馬洲支線管制站檢獲80隻懷疑非法進口活雀鳥，估計市值約 1萬6千元。 海關人員在上述管制站入境大堂截查一名40歲抵港內地男旅客，經檢查後在其個人行李內檢獲該批裝載於鳥籠的懷疑非法進口活雀鳥。該名男子隨即被捕。案件已轉交漁農自然護理署跟進。 根據《公眾衞生（動物及禽鳥）規例》，沒有有效健康證明書而進口禽鳥，即屬違法，一經定罪，最高可被罰款2萬5千元。 &#160;]]></description>
+				<content:encoded><![CDATA[<p>​香港海關12月19日在落馬洲支線管制站檢獲80隻懷疑非法進口活雀鳥，估計市值約 1萬6千元。</p>
+<div id="attachment_13111682" class="wp-caption alignnone" style="width: 704px;"><a data-lightbox="image-set-single" data-title="香港海關。資料圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2023/07/bplib_20230705-154622_20230705_PO_香港海關_-6_source-bp__704px-1.jpg"><img class="size-full wp-image-13111682" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2023/07/bplib_20230705-154622_20230705_PO_香港海關_-6_source-bp__704px-1.jpg" alt="" width="704" height="471" /></a><p class="wp-caption-text">香港海關。資料圖片</p></div>
+<p>海關人員在上述管制站入境大堂截查一名40歲抵港內地男旅客，經檢查後在其個人行李內檢獲該批裝載於鳥籠的懷疑非法進口活雀鳥。該名男子隨即被捕。案件已轉交漁農自然護理署跟進。</p>
+<p><div id="attachment_14305031" class="wp-caption alignnone" style="width: 704px;"><a data-lightbox="image-set-single" data-title="漁農自然護理署。政府資料圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2024/08/20240828_CR_source-AFCD_01.jpg"><img class="wp-image-14305031 size-full" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2024/08/20240828_CR_source-AFCD_01.jpg" alt="" width="704" height="469" /></a><p class="wp-caption-text">漁農自然護理署。政府資料圖片</p></div> <div id="attachment_14007077" class="wp-caption alignnone" style="width: 704px;"><a data-lightbox="image-set-single" data-title="落馬洲支線管制站。 政府新聞處資料圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2024/04/20240427_CR_source-web_LokMaChau_01.jpeg"><img class="size-full wp-image-14007077" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2024/04/20240427_CR_source-web_LokMaChau_01.jpeg" alt="" width="704" height="369" /></a><p class="wp-caption-text">落馬洲支線管制站。 政府新聞處資料圖片</p></div></p>
+<p>根據《公眾衞生（動物及禽鳥）規例》，沒有有效健康證明書而進口禽鳥，即屬違法，一經定罪，最高可被罰款2萬5千元。</p>
+<div id="attachment_17430896" class="wp-caption alignnone" style="width: 4000px;"><a data-lightbox="image-set-single" data-title="香港海關偵破懷疑非法進口活雀鳥 政府新聞處圖片" href="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/P2026121900624_photo_1346478.jpg"><img class="size-large wp-image-17430896" src="http://media.bastillepost.com/wp-content/uploads/hongkong/2026/12/P2026121900624_photo_1346478.jpg" alt="香港海關偵破懷疑非法進口活雀鳥 政府新聞處圖片" width="4000" height="3000" /></a><p class="wp-caption-text">香港海關偵破懷疑非法進口活雀鳥 政府新聞處圖片</p></div>
+<p>&nbsp;</p>
 ]]></content:encoded>
 			</item>
 	</channel>
