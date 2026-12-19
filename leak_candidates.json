@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-18T21:17:35+08:00",
+ "scanned_at": "2026-12-19T09:07:16+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-18T21:16:38+08:00",
+ "rss_fetched_at": "2026-12-19T09:06:21+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,21 +52,27 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 19,
+ "candidate_count": 11,
  "candidates": [
   {
    "title": "醫衞局研究基金秘書處系統約5000帳戶疑資料外泄 涉銀行帳戶號碼",
    "link": "https://www.hk01.com/社會新聞/60423566/醫衞局研究基金秘書處系統約5000帳戶疑資料外泄-涉銀行帳戶號碼",
    "source": "香港01",
    "published": "2026-12-18T21:12:53+08:00",
-   "summary": "近月本港資料外泄事故停不了，不同企業及機構紛紛中招。醫務衞生局今日（18日）公布，轄下研究基金秘書處的研究項目管理電腦系統今年12月2日發生系",
+   "summary": "",
    "keywords": [
     "資料外泄"
    ],
    "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-health-research-fund",
+     "organization": "醫務衞生局研究基金秘書處（研究項目管理電腦系統，外判承辦商維護）",
+     "date": "2026-12-18"
+    }
+   ],
+   "note": "提及已收錄機構：醫衞局研究基金秘書處；專題庫已記錄到 2026-12-18 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "醫衞局轄下研究基金系統本月初疑遭入侵 約5千個帳戶受影響",
@@ -137,36 +143,6 @@
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
-   "title": "美眾議院報告 倡優先售台E2D預警機共建護衞艦",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218154537004-1218_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-18T15:45:37+08:00",
-   "summary": "美國眾議院美中戰略競爭特別委員會周四（17日）發表報告，建議優先向台灣出售E2D預警機、擴大Link16戰術數據鏈整合及共同建造新型護衞艦等，提高聯合作戰互通能力。同時，美台須同步強化網絡防護，防止敏感資訊暴露在黑客入侵風險中。 台灣曾要求",
-   "keywords": [
-    "黑客入侵"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "私隱條例擬修例 獲兩委員會支持",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218154516749-1218_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-18T15:45:16+08:00",
-   "summary": "隨着數碼科技急速發展，全球各地的網絡攻擊風險加劇，加上香港近年的資料外洩事故個案數目不斷增加，個人資料私隱專員公署今日(18日)就建議修訂《個人資料(私隱)條例》，以應對個人資料私隱和安全挑戰的擬議方向，諮詢個人資料(私隱)諮詢委員會及科技發展常務委員會，獲兩個委員會一致支持。&l",
-   "keywords": [
-    "資料外洩",
-    "私隱專員",
-    "個人資料私隱"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
    "title": "Hong Kong insurer Blue Cross halts online, app services after detecting cyberattack",
    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378539/hong-kong-insurer-blue-cross-halts-online-app-services-after-detecting-cyberattack",
    "source": "南華早報 SCMP（Hong Kong）",
@@ -205,19 +181,28 @@
    "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
   },
   {
-   "title": "藍十字保險遭網絡攻擊 所有電子平台及應用程式暫停服務",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261218/bkn-20261218000003367-1218_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-18T00:00:03+08:00",
-   "summary": "藍十字（亞太）保險本周四(17日)公布，於本周三（16日）電腦系統遭受網絡攻擊，已暫停所有電子平台及應用程式服務，目前未有發現客戶資料遭到未經授權存取，技術團隊正推行相關安全強化措施，將在確認安全後，盡快恢復正常服務。",
+   "title": "醫衞局研究基金秘書處系統被入侵",
+   "link": "https://www.news.gov.hk/chi/2026/12/20261218/20261218_215102_774.html",
+   "source": "政府新聞網",
+   "published": "2026-12-18T00:00:00+08:00",
+   "summary": "醫務衞生局今日公布，該局轄下研究基金秘書處的研究項目管理電腦系統早前發生系統保安事件，涉及約5,000個系統帳戶的個人資料和約2,600名非本地評審員的收款資料遭未經授權查閱。 該局已即時採取應對措施，包括聘用外部獨立事件應變顧問為系統進行全面掃描、修復及驗證，並在把安全威脅解除後於本月14日恢復系統對外服務，其後未有再錄得系統保安事件。 涉事系統用以處理醫療衞生研究基金資助項目的文書往來，包括撥款申請、評審和報告提交事宜，並由外判承辦商負責維護。系統用戶主要為基金申請人和評審人員，大多為大學的研究人員。 外部顧問昨日向醫衞局提交報告，確定受影響帳戶約5,000個，涉及儲存於系統內的個人資料主",
    "keywords": [
+    "資料外洩",
     "資料遭",
-    "未經授權存取"
+    "未經授權查閱",
+    "私隱專員",
+    "個人資料私隱"
    ],
    "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-health-research-fund",
+     "organization": "醫務衞生局研究基金秘書處（研究項目管理電腦系統，外判承辦商維護）",
+     "date": "2026-12-18"
+    }
+   ],
+   "note": "提及已收錄機構：醫衞局研究基金秘書處；專題庫已記錄到 2026-12-18 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "TVB男團成員宋懿芳宣告離巢 曾被內地劇組拖糧捲盜用資料遭追數",
@@ -262,120 +247,6 @@
    "status": "可能新事件",
    "matched_records": [],
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "資料外洩頻生 銀公︰銀行業推動四大工作應對 「以AI對抗AI」",
-   "link": "https://www.hk01.com/財經快訊/60423110/資料外洩頻生-銀公-銀行業推動四大工作應對-以ai對抗ai",
-   "source": "香港01",
-   "published": "2026-12-17T18:11:03+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外洩"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "遭黑客攻擊波及50校資料 據悉eClass明早9時起陸續恢復服務",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261217/bkn-20261217174233046-1217_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-17T17:42:33+08:00",
-   "summary": "",
-   "keywords": [
-    "遭黑客"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-eclass",
-     "organization": "eClass 校園綜合平台（學校內聯網供應商）",
-     "date": "2026-12-15"
-    }
-   ],
-   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-17 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "‘It felt like genuine customer service’: Ikea scam calls spark data leak fears",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378446/it-felt-genuine-customer-service-ikea-scam-calls-spark-data-leak-fears",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-17T15:14:14+08:00",
-   "summary": "Ikea customers in Hong Kong have complained of apparently tailored scams in which callers accurately cited their order and delivery details, fuelling fears that the retailer’s customer data has been leaked. Residents flocked to social media platform Threads on Thursday to share their experiences of ",
-   "keywords": [
-    "data leak",
-    "customer data"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-weee-park",
-     "organization": "WEEE·PARK 廢電器電子產品處理及回收設施（環保署；電器捐贈申請系統由承辦商開發及擁有）",
-     "date": "2026-12-15"
-    },
-    {
-     "id": "2026-12-turnitin",
-     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
-     "date": "2026-12-09"
-    }
-   ],
-   "note": "提及已收錄機構：Turnitin、WEEE·PARK（環保署）；報道日期遲過專題庫已知最新日期 2026-12-15，請人手核實係咪新進展。"
-  },
-  {
-   "title": "eClass遭攻擊 聖保羅男女中學受影響 2800名師生及家長資料外泄",
-   "link": "https://www.hk01.com/社會新聞/60422947/eclass遭攻擊-聖保羅男女中學受影響-2800名師生及家長資料外泄",
-   "source": "香港01",
-   "published": "2026-12-17T15:04:38+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外泄"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-eclass",
-     "organization": "eClass 校園綜合平台（學校內聯網供應商）",
-     "date": "2026-12-15"
-    }
-   ],
-   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-17 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "樹仁大學網上表格系統資料外泄 涉逾7700帳戶姓名地址電話等資料",
-   "link": "https://www.hk01.com/社會新聞/60422864/樹仁大學網上表格系統資料外泄-涉逾7700帳戶姓名地址電話等資料",
-   "source": "香港01",
-   "published": "2026-12-17T12:28:00+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外泄"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "eClass死機｜聖保羅男女中學資料遭非法存取 籲家長提高警覺",
-   "link": "https://www.hk01.com/社會新聞/60422757/eclass死機-聖保羅男女中學資料遭非法存取-籲家長提高警覺",
-   "source": "香港01",
-   "published": "2026-12-17T10:21:07+08:00",
-   "summary": "",
-   "keywords": [
-    "資料遭"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-eclass",
-     "organization": "eClass 校園綜合平台（學校內聯網供應商）",
-     "date": "2026-12-15"
-    }
-   ],
-   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-17 的報道，呢篇唔遲過該日期。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"
