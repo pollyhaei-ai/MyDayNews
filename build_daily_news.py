@@ -90,6 +90,7 @@ CONCEPTS = {
     "houthi": ["houthi", "胡塞"],
     "saudi": ["saudi", "沙特", "沙烏地"],
     "hormuz": ["hormuz", "霍爾木茲", "霍峽"],
+    "usboatstrike": ["boat strike", "販毒船", "drug boat", "drug-trafficking boat", "drug trafficking boat"],
     "oct7inquiry": ["oct. 7", "oct 7", "october 7", "7 october", "10.7襲擊", "十月七日", "10月7日"],
 }
 

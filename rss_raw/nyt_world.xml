@@ -7,13 +7,59 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 13:12:09 +0000</lastBuildDate>
-    <pubDate>Sat, 19 Dec 2026 12:42:07 +0000</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:03:07 +0000</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 00:59:35 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com/section/world</link>
     </image>
+    <item>
+      <title>U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions</title>
+      <link>https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html" rel="standout"></atom:link>
+      <description>The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.</description>
+      <dc:creator>Michael Schwirtz, Julian E. Barnes and Adam Entous</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 20:04:12 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Serbia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Djordje Kostic/Associated Press</media:credit>
+      <media:description>Russian involvement in the explosions at the Prva Iskra factory would raise difficult questions for Serbia. An attack of this kind could be considered an act of war.</media:description>
+    </item>
+    <item>
+      <title>Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti</title>
+      <link>https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html" rel="standout"></atom:link>
+      <description>The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.</description>
+      <dc:creator>Andrew Higgins</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 18:17:53 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">World War II (1939-45)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Propaganda</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Vandalism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Holocaust and the Nazi Era</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ukrainian Partisan Army (UPA)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nawrocki, Karol</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Skripal, Sergei V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Sergei Gapon/Agence France-Presse — Getty Images</media:credit>
+    </item>
     <item>
       <title>Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time</title>
       <link>https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html</link>
@@ -21,7 +67,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html" rel="standout"></atom:link>
       <description>India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.</description>
       <dc:creator>Pragati K.B. and Anindito Mukherjee</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 05:01:13 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 15:37:06 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Museums</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Funerals and Memorials</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Archaeology and Anthropology</category>
@@ -40,9 +86,9 @@
       <link>https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html" rel="standout"></atom:link>
-      <description>Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.</description>
+      <description>Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.</description>
       <dc:creator>Mark Landler</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 05:01:06 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 19:21:33 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Le Pen, Marine</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lecornu, Sebastien</category>
@@ -64,18 +110,16 @@
       <description>Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.</description>
       <dc:creator>Christina Goldbaum</dc:creator>
       <pubDate>Fri, 18 Dec 2026 10:27:39 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hezbollah</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Qassem, Naim</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Aoun, Joseph (1964- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Beirut (Lebanon)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Middle East</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Iran-Israel Proxy Conflict</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Terrorism</category>
       <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/10/multimedia/00int-Lebanon-Protest-qzjl/00int-Lebanon-Protest-qzjl-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Joseph Eid/Agence France-Presse — Getty Images</media:credit>
       <media:description>A Hezbollah supporter waving a flag of the militant group as protesters blocked a road leading to the government palace during a protest in Beirut, Lebanon, this month.</media:description>
@@ -130,17 +174,15 @@
       <description>The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.</description>
       <dc:creator>Michael D. Shear</dc:creator>
       <pubDate>Fri, 18 Dec 2026 16:34:17 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Royal Families</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Appointments and Executive Changes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burnham, Andrew M (1970- )</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Lords (Great Britain)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Commons (Great Britain)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Labour Party (Great Britain)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Buckingham Palace</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Royal Families</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">England</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">London (England)</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-lords-01-bmjt/18int-uk-lords-01-bmjt-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
       <media:credit>Richard A. Brooks/Agence France-Presse — Getty Images</media:credit>
       <media:description>People posing for a photo by the Houses of Parliament, home to the House of Lords, in London on Thursday.</media:description>
@@ -213,10 +255,11 @@
       <dc:creator>Christopher F. Schuetze</dc:creator>
       <pubDate>Fri, 18 Dec 2026 18:49:15 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Germany</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Right-Wing Extremism and Alt-Right</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saxony-Anhalt (Germany)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Alternative for Germany</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Siegmund, Ulrich (1990- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saxony-Anhalt (Germany)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Right-Wing Extremism and Alt-Right</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18germany-afd-ltfk/18germany-afd-ltfk-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Annegret Hilse/Reuters</media:credit>
       <media:description>Germany’s upper house of Parliament, on Friday. The decision to look into banning the AfD reflects how Germany is grappling with the ability of the party to break through a system designed to marginalize groups deemed extremist. </media:description>
@@ -229,41 +272,15 @@
       <description>France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.</description>
       <dc:creator>Mark Landler</dc:creator>
       <pubDate>Fri, 18 Dec 2026 16:21:49 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Divorce, Separations and Annulments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Rights and Human Rights Violations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Marriages</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sex</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Divorce, Separations and Annulments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-France-Marriage-01-zmwv/18int-France-Marriage-01-zmwv-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Guillaume Baptiste/Agence France-Presse — Getty Images</media:credit>
       <media:description>Marie-Charlotte Garin, a French legislator who sponsored the legislation, said it would foster a culture of consent in marriages and help to fight sexual violence.</media:description>
-    </item>
-    <item>
-      <title>Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift</title>
-      <link>https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html" rel="standout"></atom:link>
-      <description>The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.</description>
-      <dc:creator>Michael Schwirtz and Adam Goldman</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 09:59:30 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberwarfare and Defense</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Security Service</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burnham, Andrew M (1970- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">London (England)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-FSB-kjwf/18int-FSB-kjwf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Associated Press</media:credit>
-      <media:description>The headquarters of Russia’s Federal Security Service, or F.S.B., in Moscow in 2023. Center 16, a unit of the F.S.B., has launched cyberattacks in Poland and Britain over the past year.</media:description>
     </item>
     <item>
       <title>With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion</title>
@@ -291,25 +308,66 @@
       <media:description>Prime Minister Sanae Takaichi of Japan has approved a new national security strategy.</media:description>
     </item>
     <item>
-      <title>What to Know About the Air India Flight 171 Crash Investigation</title>
-      <link>https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html" rel="standout"></atom:link>
-      <description>More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.</description>
-      <dc:creator>Pranav Baskar and Suhasini Raj</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 06:48:20 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Aviation Accidents, Safety and Disasters</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Air India Flight 171</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Air India</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court of India</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ahmedabad (India)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airlines and Airplanes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pilots</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-india-crash-wtk-cjlg/18int-india-crash-wtk-cjlg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Atul Loke for The New York Times</media:credit>
-      <media:description>Workers at the site where Air India Flight 171 crashed in Ahmedabad, India, in June 2025.</media:description>
+      <title>Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination</title>
+      <link>https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html" rel="standout"></atom:link>
+      <description>The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.</description>
+      <dc:creator>Mark Colley</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 00:46:51 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civil Rights and Liberties</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Traffic and Parking Violations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Black People</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Roads and Traffic</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Police</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Racial Profiling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Search and Seizure</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Quebec Province (Canada)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19xp-stops-lkmv/19xp-stops-lkmv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Chris Helgren/Reuters</media:credit>
+      <media:description>The Supreme Court of Canada in Ottawa ruled on Friday that a highway code that allows the police to stop drivers without grounds or guidance “inevitably allows unconscious racial biases to influence police.”</media:description>
+    </item>
+    <item>
+      <title>Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84</title>
+      <link>https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html" rel="standout"></atom:link>
+      <description>She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”</description>
+      <dc:creator>Alex Williams</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 23:59:51 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bujold, Genevieve</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Actors and Actresses</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Dead Ringers (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Hiroshima Mon Amour (Movie)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/00bujold-bpgq/00bujold-bpgq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>McCarthy/Daily Express/Getty Images</media:credit>
+      <media:description>Geneviève Bujold in 1970.</media:description>
+    </item>
+    <item>
+      <title>Thousands Demonstrate Against Eisenkot’s Government in Israel</title>
+      <link>https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html" rel="standout"></atom:link>
+      <description>At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.</description>
+      <dc:creator>Aaron Boxerman</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 00:59:35 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19VID-ISRAEL-PROTESTS-COVER-bmjt/19VID-ISRAEL-PROTESTS-COVER-bmjt-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ilia Yefimovich/Agence France-Presse — Getty Images</media:credit>
     </item>
     <item>
       <title>Short Story</title>
@@ -381,9 +439,9 @@
       <link>https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html" rel="standout"></atom:link>
-      <description>A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.</description>
+      <description>A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. The carnival will not reopen for the rest of its winter season.</description>
       <dc:creator>Francesca Regalado</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 08:25:08 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 16:53:49 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Accidents and Safety</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Shutdowns (Institutional)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Evacuations and Evacuees</category>
@@ -415,7 +473,7 @@
       <atom:link href="https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html" rel="standout"></atom:link>
       <description>Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.</description>
       <dc:creator>Christina Goldbaum, Leila Medina, Rebecca Suner and Joey Sendaydiego</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 10:02:05 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 14:20:43 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hezbollah</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Beirut (Lebanon)</category>
@@ -485,6 +543,53 @@
       <media:credit>Photo illustration by Rebecca Lieberman/The New York Times; photographs by Colossal Biosciences, via Cover Images, via Associated Press.</media:credit>
     </item>
     <item>
+      <title>Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift</title>
+      <link>https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html" rel="standout"></atom:link>
+      <description>The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.</description>
+      <dc:creator>Michael Schwirtz and Adam Goldman</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 09:59:30 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberwarfare and Defense</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Federal Security Service</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burnham, Andrew M (1970- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">London (England)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-FSB-kjwf/18int-FSB-kjwf-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Associated Press</media:credit>
+      <media:description>The headquarters of Russia’s Federal Security Service, or F.S.B., in Moscow in 2023. Center 16, a unit of the F.S.B., has launched cyberattacks in Poland and Britain over the past year.</media:description>
+    </item>
+    <item>
+      <title>What to Know About the Air India Flight 171 Crash Investigation</title>
+      <link>https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html" rel="standout"></atom:link>
+      <description>More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.</description>
+      <dc:creator>Pranav Baskar and Suhasini Raj</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 06:48:20 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Aviation Accidents, Safety and Disasters</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Air India Flight 171</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Air India</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court of India</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ahmedabad (India)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Airlines and Airplanes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pilots</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-india-crash-wtk-cjlg/18int-india-crash-wtk-cjlg-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Atul Loke for The New York Times</media:credit>
+      <media:description>Workers at the site where Air India Flight 171 crashed in Ahmedabad, India, in June 2025.</media:description>
+    </item>
+    <item>
       <title>Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms</title>
       <link>https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html</guid>
@@ -494,20 +599,17 @@
       <pubDate>Fri, 18 Dec 2026 20:46:49 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Sydney, Australia, Hanukkah Attack (Dec 14, 2025)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Anti-Semitism</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Jews and Judaism</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of Speech and Expression</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Hate Crimes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of Speech and Expression</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Terrorism</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mass Shootings</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Security and Warning Systems</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Islamic State in Iraq and Syria (ISIS)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Akram, Naveed</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Akram, Sajid (d 2025)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Albanese, Anthony (1963- )</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Australia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bondi Beach (Sydney, Australia)</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-OZ-Royalcommission-jkcv/18int-OZ-Royalcommission-jkcv-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>David Gray/Agence France-Presse — Getty Images</media:credit>
       <media:description>Dignitaries lay flowers at a tribute at the Bondi Pavilion on the one-year anniversary of the Bondi terror attack on Monday.</media:description>
@@ -1116,145 +1218,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-Germany-AfD-kbmc/16int-Germany-AfD-kbmc-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Markus Schreiber/Associated Press</media:credit>
       <media:description>Ulrich Siegmund, the AfD’s state premier in Saxony-Anhalt, speaking to journalists in Berlin last week.</media:description>
-    </item>
-    <item>
-      <title>Thousands Flee by Sea as Haiti Gang Raid Unravels</title>
-      <link>https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html" rel="standout"></atom:link>
-      <description>A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.</description>
-      <dc:creator>André Paultre, David C. Adams and Frances Robles</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 20:51:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gangs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Police</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Carrefour (Haiti)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Haiti</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">El Salvador</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ti Bwa (Gang)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Chery, Christ-Roi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Vectus Global</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bukele, Nayib</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Evacuations and Evacuees</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Patrice Noel/Associated Press</media:credit>
-      <media:description>Residents boarding a boat to leave the Haitian city of Carrefour this month, where security forces are battling armed gangs.</media:description>
-    </item>
-    <item>
-      <title>Why Are El Salvador’s Troops Fighting Gangs in Haiti?</title>
-      <link>https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html" rel="standout"></atom:link>
-      <description>An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.</description>
-      <dc:creator>Frances Robles</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 19:04:18 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Rights and Human Rights Violations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gangs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Amnesty International</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Vectus Global</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bukele, Nayib</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Haiti</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">El Salvador</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Port-au-Prince (Haiti)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/15/multimedia/15int-haiti-wtk-vgbz/15int-haiti-wtk-vgbz-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Fildor Pq Egeder/Reuters</media:credit>
-      <media:description>Salvadoran soldiers patrolling the area near Sylvio Cator Stadium in Port-au-Prince, Haiti. Many residents fled their homes amid operations this month against armed gangs in the city.</media:description>
-    </item>
-    <item>
-      <title>Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says</title>
-      <link>https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html" rel="standout"></atom:link>
-      <description>The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.</description>
-      <dc:creator>Adam Rasgon and Johnatan Reiss</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 21:15:51 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Golan Heights</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Syria</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-Israel-Golan-jthl/16int-Israel-Golan-jthl-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ayal Margolin/Reuters</media:credit>
-      <media:description>An Israeli armored military vehicle drives near the border with Syria in the Israeli-controlled Golan Heights.</media:description>
-    </item>
-    <item>
-      <title>UK Announces New Household Fee for BBC as Viewers Head Elsewhere</title>
-      <link>https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html" rel="standout"></atom:link>
-      <description>Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.</description>
-      <dc:creator>Michael D. Shear</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 14:44:03 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">News and News Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">British Broadcasting Corp</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Burnham, Andrew M (1970- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nandy, Lisa (1979- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">London (England)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Public Broadcasting</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-UK-BBC-gtfj/16int-UK-BBC-gtfj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Isabel Infantes/Reuters</media:credit>
-      <media:description>Broadcasting House, the BBC’s headquarters in London, last year. The government said on Wednesday that the broadcaster’s headquarters would move out of the capital as part of the plan.</media:description>
-    </item>
-    <item>
-      <title>Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists</title>
-      <link>https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html" rel="standout"></atom:link>
-      <description>Tommy Robinson, an anti-immigrant agitator whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.</description>
-      <dc:creator>Stephen Castle</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 18:34:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Robinson, Tommy (1982- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Musk, Elon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sentences (Criminal)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Right-Wing Extremism and Alt-Right</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">News and News Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Threats and Threatening Messages</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberharassment</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">X (Formerly Twitter)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Daily Mail</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">London (England)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-uk-tommy-robinson-02-plvf/16int-uk-tommy-robinson-02-plvf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Henry Nicholls/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Tommy Robinson leaving Southwark Crown Court in London on Wednesday. He was found guilty in October of harassing journalists.</media:description>
-    </item>
-    <item>
-      <title>Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’</title>
-      <link>https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html" rel="standout"></atom:link>
-      <description>Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.</description>
-      <dc:creator>Ana Ionova</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 12:14:46 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberharassment</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rumors and Misinformation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Democracy (Theory and Philosophy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Courts and the Judiciary</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Federal Court (Brazil)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bolsonaro, Jair (1955- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Moraes, Alexandre de (1968- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vorcaro, Daniel (1983- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Brazil</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/world/16int-brazil-court/16int-brazil-court-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Jorge Silva/Reuters</media:credit>
-      <media:description>Brazil’s Supreme Court Judge Alexandre de Moraes during the trial of Jair Bolsonaro, the country’s former president, last year in Brasília.</media:description>
     </item>
   </channel>
 </rss>

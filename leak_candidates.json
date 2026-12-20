@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-19T21:17:00+08:00",
+ "scanned_at": "2026-12-20T09:05:33+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-19T21:16:07+08:00",
+ "rss_fetched_at": "2026-12-20T09:04:35+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,15 +52,83 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 4,
+ "candidate_count": 5,
  "candidates": [
   {
-   "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
-   "link": "https://www.channelnewsasia.com/business/australia-kmart-apologises-cyberattack-yotpo-6726686",
-   "source": "CNA（World）",
-   "published": "2026-12-19T11:06:00+08:00",
-   "summary": "Customer information \"being names, email addresses, order numbers and products ordered\" was affected, a Kmart spokesperson said.",
+   "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+   "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data",
+   "source": "Al Jazeera",
+   "published": "2026-12-20T04:24:59+08:00",
+   "summary": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
    "keywords": [
+    "personal data",
+    "cyberattack"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "eClass未完全復常服務 24校作外洩通報",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220033526130-1220_00822_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-20T03:35:26+08:00",
+   "summary": "網上教育平台eClass早前涉資料外洩事故，平台昨日在社交媒體公布最新消息，指自前日早上9時起已開始陸續分批恢復全港學校的eClass系統服務，相關工作至昨日仍在持續進行中。同時，平台亦再就事件為各校師生、家長及學生帶來的不便致歉。個人資料私隱專員公署回覆本報查詢時則指，截至上周四",
+   "keywords": [
+    "資料外洩",
+    "私隱專員",
+    "個人資料私隱"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-eclass",
+     "organization": "eClass 校園綜合平台（學校內聯網供應商）",
+     "date": "2026-12-15"
+    }
+   ],
+   "note": "提及已收錄機構：eClass；報道日期遲過專題庫已知最新日期 2026-12-17，請人手核實係咪新進展。"
+  },
+  {
+   "title": "東方日報A1：教育機構洩個資頻繁 學子家長私隱災難",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220033032345-1220_00822_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-20T03:30:32+08:00",
+   "summary": "網絡攻擊情況猖獗，教育界亦難逃一劫。學界一周接連發生最少兩宗網絡安全事故，包括網上教育平台eClass在上周一（14日）遭惡意攻擊，事件涉約50間學校資料外洩，及翌日（15日）香港樹仁大學網上表格系統（eForm）出現未經授權活動，逾7,700人資料或遭存取。而上月更有多間大學出現",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-shue-yan-eform",
+     "organization": "香港樹仁大學（網上表格系統 eForm）",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2026-12-eclass",
+     "organization": "eClass 校園綜合平台（學校內聯網供應商）",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "2026-12-shue-yan",
+     "organization": "香港樹仁大學",
+     "date": "2026-12-01"
+    }
+   ],
+   "note": "提及已收錄機構：eClass、香港樹仁大學、香港樹仁大學（eForm）；報道日期遲過專題庫已知最新日期 2026-12-17，請人手核實係咪新進展。"
+  },
+  {
+   "title": "Spain's rail operator hit by cyberattack",
+   "link": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191",
+   "source": "CNA（World）",
+   "published": "2026-12-19T22:21:00+08:00",
+   "summary": "Renfe said that online intruders gained access to personal data such as email addresses and telephone numbers, as well as passwords for its loyalty programme.",
+   "keywords": [
+    "personal data",
     "cyberattack"
    ],
    "hong_kong_related": false,
@@ -87,45 +155,6 @@
     }
    ],
    "note": "提及已收錄機構：醫衞局研究基金秘書處；專題庫已記錄到 2026-12-18 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "醫務衞生局通報及跟進轄下研究基金秘書處系統保安事件",
-   "link": "https://www.info.gov.hk/gia/general/202612/18/P2026121800763.htm",
-   "source": "政府新聞公報",
-   "published": "2026-12-18T20:40:00+08:00",
-   "summary": "醫務衞生局（醫衞局）今日（十二月十八日）公布，該局轄下研究基金秘書處（秘書處）的研究項目管理電腦系統（系統）早前發生系統保安事件，涉及系統帳戶及資料懷疑遭到未經授權取用。醫衞局即時採取應對措施，包括聘用外部獨立事件應變顧問（外部顧問）為系統進行全面掃描、修復及驗證，並在把安全威脅解除後於十二月十四日恢復系統對外服務。 系統用以處理醫療衞生研究基金（基金）資助項目的文書往來，包括撥款申請、評審及報告提交事宜，並由外判承辦商負責維護。系統用戶主要為基金申請人和評審人員，大多為大學的研究人員。秘書處於十二月二日偵測到懷疑未經授權的登入活動後，即時將系統與互聯網斷開連接，以防止系統進一步被入侵。同日，",
-   "keywords": [
-    "資料外洩",
-    "資料遭",
-    "未經授權查閱",
-    "私隱專員",
-    "個人資料私隱"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
-   "matched_records": [
-    {
-     "id": "2009-12-06-police-foxy",
-     "organization": "香港警務處（多個分區／投訴警察課等文件）",
-     "date": "2009-12-06"
-    }
-   ],
-   "note": "提及已收錄機構：香港警務處；報道日期遲過專題庫已知最新日期 2009-12-06，請人手核實係咪新進展。"
-  },
-  {
-   "title": "港券商接連遭黑客入侵 第一上海客戶資料恐外洩 鴻昇停線上交易",
-   "link": "https://www.hk01.com/財經快訊/60423497/港券商接連遭黑客入侵-第一上海客戶資料恐外洩-鴻昇停線上交易",
-   "source": "香港01",
-   "published": "2026-12-18T18:20:02+08:00",
-   "summary": "",
-   "keywords": [
-    "黑客入侵",
-    "遭黑客"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"
