@@ -9,17 +9,41 @@
             <link>https://www.bbc.com/zhongwen/trad</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 01:05:03 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 13:20:13 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[英國廣播公司 版權所有 ]]></copyright>
         <language><![CDATA[zh-hant]]></language>
         <ttl>15</ttl>
         <item>
-            <title><![CDATA[《沙丘3》中國首映禮取消，發行方就達賴喇嘛言論風波道歉]]></title>
+            <title><![CDATA[美國擴大出口管制清單  台灣實體罕見入列]]></title>
+            <description><![CDATA[美國商務部週五（12月18日）宣佈，在其出口管制清單上新增47個企業及個人，多個台灣實體罕見入列。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad#0</guid>
+            <pubDate>Sun, 20 Dec 2026 08:14:52 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/046a/live/2af60190-fc4e-11f1-a6aa-3337ec24d3a5.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[以色列反政府示威演變成暴力衝突  數十人受傷]]></title>
+            <description><![CDATA[前總理內塔尼亞胡（Benjamin Netanyahu）呼籲示威後，數以千計民眾走上特拉維夫（Tel Aviv）街頭。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad#0</guid>
+            <pubDate>Sun, 20 Dec 2026 06:01:20 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[日本批准大幅增加防衛開支　稱面臨「強烈危機感」]]></title>
+            <description><![CDATA[該計畫稱中國是日本「最大的戰略挑戰」，引發北京指責東京威脅區域和平。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad#0</guid>
+            <pubDate>Sun, 20 Dec 2026 08:30:36 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[電影《沙丘3》中國首映禮取消]]></title>
             <description><![CDATA[首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad#0</guid>
-            <pubDate>Sat, 19 Dec 2026 11:52:35 GMT</pubDate>
+            <pubDate>Sun, 20 Dec 2026 04:22:20 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"/>
         </item>
         <item>
@@ -31,10 +55,18 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg"/>
         </item>
         <item>
+            <title><![CDATA[亞馬遜對決沃爾瑪：一場送貨速度的競賽]]></title>
+            <description><![CDATA[這兩家零售巨頭正投入數十億美元，以加快送貨速度。到底誰勝誰負？]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad#1</guid>
+            <pubDate>Sun, 20 Dec 2026 02:01:47 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？]]></title>
             <description><![CDATA[美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad#0</guid>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad#1</guid>
             <pubDate>Fri, 18 Dec 2026 08:45:45 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"/>
         </item>
@@ -42,7 +74,7 @@
             <title><![CDATA[中國企業為何聘請非洲年輕人打電子遊戲「代跑刀」？]]></title>
             <description><![CDATA[中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad#0</guid>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad#1</guid>
             <pubDate>Fri, 18 Dec 2026 01:21:24 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png"/>
         </item>
@@ -50,7 +82,7 @@
             <title><![CDATA[美國國會通過法案禁售中國汽車至2042年]]></title>
             <description><![CDATA[美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad#0</guid>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad#1</guid>
             <pubDate>Fri, 18 Dec 2026 07:24:24 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg"/>
         </item>
@@ -71,44 +103,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4eb7/live/ddd8b700-fa49-11f1-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
-            <title><![CDATA[梁傑財出殯前夕 紐約法官下令釋放15歲女孩]]></title>
-            <description><![CDATA[該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad#1</guid>
-            <pubDate>Fri, 18 Dec 2026 14:11:09 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f07c/live/83e4a600-fae9-11f1-83aa-1be806eb3ef7.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[「身體在說不」：減肥針如何改變聖誕節]]></title>
-            <description><![CDATA[許多人表示，在沒有對食物的強烈渴望下，他們的重心便轉向了家庭；但也有人坦言，若聖誕節少了盡情享樂的環節，感覺會有些奇怪。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/ckge339501dvo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ckge339501dvo/trad#1</guid>
-            <pubDate>Thu, 17 Dec 2026 06:43:14 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a243/live/5740e6c0-f8bb-11f1-8195-9b194497d3ab.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[各國如何為公共廣播服務籌措經費？]]></title>
             <description><![CDATA[公共廣播機構透過電視、廣播及數位平台，製作新聞、教育及娛樂節目。BBC Verify深入研究了其他國家如何為公共廣播服務籌措經費。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad#1</guid>
             <pubDate>Thu, 17 Dec 2026 14:38:37 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c03f/live/da0c0b60-f948-11f1-a177-cdd300155b36.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[因涉華提問威脅殺掉記者 新西蘭市長將接受衝突解決培訓]]></title>
-            <description><![CDATA[奧克蘭市長韋恩·布朗（Wayne Brown）事發時向提問記者連番爆粗，並發出死亡威脅。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/trad#1</guid>
-            <pubDate>Thu, 17 Dec 2026 15:53:26 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/179e/live/20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[黃仁勳國會承認與更多外籍人士有過性關係 包含一台灣女性]]></title>
-            <description><![CDATA[在上週一場美國國會機密聽證會中，輝達黃仁勳坦承，發生婚外性關係的數量超出先前說法，涉及多國女性，包含一名台灣女性。該公司與晶片出口監管問題也再度受質疑。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad#1</guid>
-            <pubDate>Thu, 17 Dec 2026 06:51:36 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg"/>
         </item>
         <item>
             <title><![CDATA[BBC新收費每戶每年150英鎊，為何難以說服英國民眾？]]></title>
@@ -127,20 +127,20 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/637a/live/f9cfaa30-f4aa-11f1-a11e-7d1d67700488.jpg"/>
         </item>
         <item>
+            <title><![CDATA[從農民工到零零後派對：「殺馬特」為何在中國重新流行？]]></title>
+            <description><![CDATA[一種誕生於20年前、名為「殺馬特」的文化正在重新流行。這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/trad#2</guid>
+            <pubDate>Sun, 20 Dec 2026 04:02:13 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff16/live/d8308ac0-fa9f-11f1-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓]]></title>
             <description><![CDATA[G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國國家主席習近平在多個場合並肩站立。這是他們一年來的第四次會見。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/trad?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/trad#2</guid>
             <pubDate>Tue, 15 Dec 2026 15:02:48 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6a3/live/70b93760-f898-11f1-a11e-7d1d67700488.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」]]></title>
-            <description><![CDATA[梁傑財表弟受訪時表示，梁傑財一直努力工作、償還債務，「他的生活正開始變好，卻被奪走了生命」。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/ckgj3p0l48xxo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ckgj3p0l48xxo/trad#2</guid>
-            <pubDate>Wed, 09 Dec 2026 09:53:21 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e5ce/live/4c64ade0-f3b6-11f1-99b6-a35a62fa4264.jpg"/>
         </item>
         <item>
             <title><![CDATA[紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」]]></title>
@@ -279,6 +279,14 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg"/>
         </item>
         <item>
+            <title><![CDATA[預訂假期時你的個人資料有多安全？我們請教了專家]]></title>
+            <description><![CDATA[從護照號碼到醫療資訊，預訂假期可能令我們生活中一些出乎意料的私密資料面臨外洩風險。隨著網絡攻擊日益頻繁，專家解釋如何降低風險。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cklyey56xq86o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cklyey56xq86o/trad#6</guid>
+            <pubDate>Sun, 20 Dec 2026 03:24:45 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e3a6/live/921c9890-fb02-11f1-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[你身體內住著其他人的細胞，它們如何影響你的健康？]]></title>
             <description><![CDATA[我們很多人身體內藏著別人的細胞，可能來自媽媽、消失雙胞胎甚至性伴侶的「嵌合細胞」正悄悄影響傷口癒合、免疫與自體免疫疾病。這發現正重寫人類對遺傳的認知。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/cm0ev02wly1wo/trad?at_medium=RSS&amp;at_campaign=rss</link>
@@ -309,14 +317,6 @@
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad#6</guid>
             <pubDate>Fri, 11 Dec 2026 00:12:07 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d310/live/71c17ff0-f4c4-11f1-8195-9b194497d3ab.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[為何擁抱獨處有助改善心理健康]]></title>
-            <description><![CDATA[「孤獨網紅」推崇獨處時與思緒相伴的時光。科學顯示，他們的觀點或許有其道理——前提是你抱持著正確的心態。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad#6</guid>
-            <pubDate>Sun, 13 Dec 2026 10:07:17 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/25f3/live/ebcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg"/>
         </item>
     </channel>
 </rss>

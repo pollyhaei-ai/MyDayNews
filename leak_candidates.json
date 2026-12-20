@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-20T09:05:33+08:00",
+ "scanned_at": "2026-12-20T21:20:47+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-20T09:04:35+08:00",
+ "rss_fetched_at": "2026-12-20T21:19:51+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,22 +52,102 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 5,
+ "candidate_count": 9,
  "candidates": [
   {
-   "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-   "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data",
-   "source": "Al Jazeera",
-   "published": "2026-12-20T04:24:59+08:00",
-   "summary": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
+   "title": "黑客勒索公開房客資料 龍堡國際賓館報警",
+   "link": "https://www.bastillepost.com/hongkong/article/17435390-%e9%bb%91%e5%ae%a2%e5%8b%92%e7%b4%a2%e5%85%ac%e9%96%8b%e6%88%bf%e5%ae%a2%e8%b3%87%e6%96%99-%e9%be%8d%e5%a0%a1%e5%9c%8b%e9%9a%9b%e8%b3%93%e9%a4%a8%e5%a0%b1%e8%ad%a6",
+   "source": "巴士的報",
+   "published": "2026-12-20T21:12:30+08:00",
+   "summary": "尖沙咀龍堡國際賓館上月發現內部系統遭未獲授權的第三方查閱，隨即報警；賓館20日凌晨收到黑客組織勒索，對方聲稱已取得賓館的房客姓名、護照、電話及訂房紀錄，要求賓館支付贖款，否則會把有關資料公開。據報，龍堡國際已就這次勒索事件再次報警。 龍堡國際於11月24日發出公告，表示正調查部分網絡系統內發現的異常活動，並指事件顯示有未獲授權的第三方曾查閱公司內部系統。公告在察覺異常活動後，技術團隊即時啟動應變措施，加固受影響系統以控制事件風險，同時委聘獨立第三方網絡安全專家協助全面審查及調查。公司已就事件通報個人資料私隱專員公署，案件交由警方跟進處理，現時調查仍屬初步階段，並持續進行中。 根據龍堡國際目前掌",
    "keywords": [
-    "personal data",
-    "cyberattack"
+    "資料外洩",
+    "私隱專員",
+    "個人資料私隱"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "How many more data breaches before companies in Hong Kong act?",
+   "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378500/how-many-more-data-breaches-companies-hong-kong-act",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-20T16:30:07+08:00",
+   "summary": "A Hong Kong business owner recently told us what happened when ransomware attackers broke into his company and stole confidential client records. The word he used was not “anger”. It was “shame”. He had not reported the breach to the authorities or spoken publicly. As far as Hong Kong’s official sta",
+   "keywords": [
+    "data breach",
+    "ransomware"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "Hong Kong businesses warned of AI automation risks as 7.5m records compromised",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3378743/hong-kong-businesses-warned-ai-automation-risks-data-leaks-hit-75-million",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-20T14:00:39+08:00",
+   "summary": "Businesses should be vigilant about the risks of automating tasks with artificial intelligence (AI), a Hong Kong government-owned agency has warned, with 7.5 million personal data records affected by leaks over the past two months. The Hong Kong Productivity Council, which supports small and medium-",
+   "keywords": [
+    "personal data"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-turnitin",
+     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
+     "date": "2026-12-09"
+    }
+   ],
+   "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
+  },
+  {
+   "title": "網絡攻擊 生產力局黎少斌籲企業設輪班制應對長假或周末事故",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882207-20261220.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-20T11:39:17+08:00",
+   "summary": "政府提出修訂《私隱修例》，設立強制個人資料外洩通報機制，建議資料使用者通報指明時限訂在48小時，違者可被罰款最高800萬元或全年營業額10%。 生產力局總裁黎少斌在一個電台節目表示，企業要考慮在周末或長假期時的應對，建議企業設輪班制度，即時應對一旦發生的事故。 黎少斌認為，要考慮企業與第三方服務提供者之間的溝通，企業亦可考慮將合規要求，轉化成為自身的競爭優勢。 編輯：汪溟曦",
+   "keywords": [
+    "資料外洩",
+    "個人資料外"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+   "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+   "source": "The Guardian（World）",
+   "published": "2026-12-20T10:27:23+08:00",
+   "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar ",
+   "keywords": [
+    "data breach",
+    "cyber-attack"
    ],
    "hong_kong_related": false,
    "status": "非香港事件",
    "matched_records": [],
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "本月網絡安全事故遠超11月 累計逾750萬人次受資料外洩影響",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220095943419-1220_00822_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-20T09:59:43+08:00",
+   "summary": "網絡攻擊情況猖獗，政府早前公布為中小企及非政府機構提供一次性免費AI保安掃描。香港生產力促進局今日(20日)表示，至今已接獲850宗申請，超過100宗正在進行，並有20多宗準備完成。生產力局指，本港上月錄得25次網絡安全事故，本月至今的個案數字已遠超上月，並呈持續上升趨勢，累計已有",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
    "title": "eClass未完全復常服務 24校作外洩通報",
@@ -81,7 +161,7 @@
     "個人資料私隱"
    ],
    "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
+   "status": "已收錄事件，未見新進展",
    "matched_records": [
     {
      "id": "2026-12-eclass",
@@ -89,7 +169,7 @@
      "date": "2026-12-15"
     }
    ],
-   "note": "提及已收錄機構：eClass；報道日期遲過專題庫已知最新日期 2026-12-17，請人手核實係咪新進展。"
+   "note": "提及已收錄機構：eClass；專題庫已記錄到 2026-12-20 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "東方日報A1：教育機構洩個資頻繁 學子家長私隱災難",
@@ -101,7 +181,7 @@
     "資料外洩"
    ],
    "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
+   "status": "已收錄事件，未見新進展",
    "matched_records": [
     {
      "id": "2026-12-shue-yan-eform",
@@ -119,7 +199,7 @@
      "date": "2026-12-01"
     }
    ],
-   "note": "提及已收錄機構：eClass、香港樹仁大學、香港樹仁大學（eForm）；報道日期遲過專題庫已知最新日期 2026-12-17，請人手核實係咪新進展。"
+   "note": "提及已收錄機構：eClass、香港樹仁大學、香港樹仁大學（eForm）；專題庫已記錄到 2026-12-20 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "Spain's rail operator hit by cyberattack",
@@ -135,26 +215,6 @@
    "status": "非香港事件",
    "matched_records": [],
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "醫衞局研究基金秘書處系統約5000帳戶疑資料外泄 涉銀行帳戶號碼",
-   "link": "https://www.hk01.com/社會新聞/60423566/醫衞局研究基金秘書處系統約5000帳戶疑資料外泄-涉銀行帳戶號碼",
-   "source": "香港01",
-   "published": "2026-12-18T21:12:53+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外泄"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-health-research-fund",
-     "organization": "醫務衞生局研究基金秘書處（研究項目管理電腦系統，外判承辦商維護）",
-     "date": "2026-12-18"
-    }
-   ],
-   "note": "提及已收錄機構：醫衞局研究基金秘書處；專題庫已記錄到 2026-12-18 的報道，呢篇唔遲過該日期。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"
