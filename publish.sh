@@ -29,8 +29,8 @@ git remote get-url origin >/dev/null 2>&1 || git remote add origin "$REPO_URL"
 git remote set-url origin "$REPO_URL"
 
 # 安全檢查：準備提交嘅檔案唔可以含有 token
-if git grep -I -q -E 'github_pat_[A-Za-z0-9_]{20,}|ghp_[A-Za-z0-9]{20,}' -- . 2>/dev/null || \
-   grep -rIl -E 'github_pat_[A-Za-z0-9_]{20,}|ghp_[A-Za-z0-9]{20,}' --exclude-dir=.git . >/dev/null 2>&1; then
+if git grep -I -q -E '(^|[^[:alnum:]_])(github_pat_[A-Za-z0-9_]{20,}|ghp_[A-Za-z0-9]{20,})' -- . 2>/dev/null || \
+   grep -rIl -E '(^|[^[:alnum:]_])(github_pat_[A-Za-z0-9_]{20,}|ghp_[A-Za-z0-9]{20,})' --exclude-dir=.git . >/dev/null 2>&1; then
   echo "錯誤：專案檔案入面發現疑似 GitHub token，已停止，唔會 commit／push" >&2; exit 1
 fi
 

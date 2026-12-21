@@ -7,8 +7,8 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 13:19:05 +0000</lastBuildDate>
-    <pubDate>Sun, 20 Dec 2026 13:17:00 +0000</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:05:03 +0000</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 23:39:24 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
@@ -21,7 +21,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html" rel="standout"></atom:link>
       <description>A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.</description>
       <dc:creator>Hannah Beech, Sajal Pradhan and Binod Ghimire</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 10:00:16 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 18:41:30 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Nepal-Tibet Floods (August 2026)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Aid</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
@@ -45,13 +45,32 @@
       <media:description>The Nepali Army was on the front line of search-and-rescue operations after a flood washed away riverside villages in Nepal.</media:description>
     </item>
     <item>
+      <title>Ukraine Launches Fresh Strikes on Key Crimean Bridge</title>
+      <link>https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html" rel="standout"></atom:link>
+      <description>Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.</description>
+      <dc:creator>Andrew E. Kramer</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 16:54:43 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Crimea (Ukraine)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kerch Strait</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Moscow (Russia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-ukraine-attack-01-qljz/20int-ukraine-attack-01-qljz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Vantor</media:credit>
+      <media:description>A satellite photograph taken and released by the company Vantor on Saturday before the latest attack shows a damaged span of the Kerch Bridge connecting the annexed Crimea to Russia.</media:description>
+    </item>
+    <item>
       <title>Hezbollah Supporters Protest Lebanese Government in Beirut</title>
       <link>https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html" rel="standout"></atom:link>
-      <description>The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.</description>
+      <description>The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.</description>
       <dc:creator>Abdi Latif Dahir and Hwaida Saad</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 11:34:16 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 17:45:26 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Salam, Nawaf</category>
@@ -60,18 +79,42 @@
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/nyregion/20int-lebanon-hezbollah-top-345d/20int-lebanon-hezbollah-top-345d-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Hassan Ammar/Associated Press</media:credit>
-      <media:description>Thousands of Hezbollah supporters protested against Lebanon’s government on Sunday in Beirut.</media:description>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-lebanon-hezbollah-011-qfhl/20int-lebanon-hezbollah-011-qfhl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Anwar Amro/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Supporters of Hezbollah, the Iranian-backed militia in Lebanon, take part in an anti-government demonstration in downtown Beirut on Sunday.</media:description>
     </item>
     <item>
-      <title>India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</title>
+      <title>Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again</title>
+      <link>https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html" rel="standout"></atom:link>
+      <description>Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.</description>
+      <dc:creator>Aaron Boxerman and Heedo Abu Laban</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 16:34:35 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Police</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fringe Groups and Movements</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Jack Guez/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Clashing with the police in Tel Aviv on Saturday during a protest by right-wing activists against Israel’s new government.</media:description>
+    </item>
+    <item>
+      <title>A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers</title>
       <link>https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html" rel="standout"></atom:link>
-      <description>More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions.</description>
+      <description>Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.</description>
       <dc:creator>Suhasini Raj and Pranav Baskar</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 06:00:07 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 14:15:27 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Accidents and Safety</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Mines and Mining</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Coal</category>
@@ -91,16 +134,15 @@
       <atom:link href="https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html" rel="standout"></atom:link>
       <description>A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.</description>
       <dc:creator>John Eligon</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 05:01:06 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:01:07 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Africa</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Johannesburg (South Africa)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Nigeria</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">University of the Witwatersrand</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Visas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Visas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Johannesburg (South Africa)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-safrica-immigration-top-photo-qpjl/20int-safrica-immigration-top-photo-qpjl-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Joao Silva/The New York Times</media:credit>
       <media:description>Oluwafolahanmi Kester-Akinpelumi with his stepmother, Rashida Akinpelumi, outside the Nigerian Embassy in Pretoria, South Africa, as he prepared to leave the country.</media:description>
@@ -113,14 +155,13 @@
       <description>At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.</description>
       <dc:creator>Aaron Boxerman</dc:creator>
       <pubDate>Sun, 20 Dec 2026 08:53:31 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19VID-ISRAEL-PROTESTS-COVER-bmjt/19VID-ISRAEL-PROTESTS-COVER-bmjt-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Ilia Yefimovich/Agence France-Presse — Getty Images</media:credit>
     </item>
@@ -132,14 +173,18 @@
       <description>The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.</description>
       <dc:creator>Michael Schwirtz, Julian E. Barnes and Adam Entous</dc:creator>
       <pubDate>Sat, 19 Dec 2026 20:04:12 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Serbia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bombs and Explosives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sabotage (Crime)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Serbia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Djordje Kostic/Associated Press</media:credit>
       <media:description>Russian involvement in the explosions at the Prva Iskra factory would raise difficult questions for Serbia. An attack of this kind could be considered an act of war.</media:description>
@@ -152,21 +197,20 @@
       <description>The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.</description>
       <dc:creator>Andrew Higgins</dc:creator>
       <pubDate>Sat, 19 Dec 2026 18:17:53 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">World War II (1939-45)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Poland</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Propaganda</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Vandalism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">World War II (1939-45)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Holocaust and the Nazi Era</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ukrainian Partisan Army (UPA)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nawrocki, Karol</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Skripal, Sergei V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Monuments and Memorials (Structures)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Sergei Gapon/Agence France-Presse — Getty Images</media:credit>
     </item>
@@ -213,29 +257,6 @@
       <media:description>Prime Minister Sébastien Lecornu answered questions on Wednesday in Paris in France’s Senate after right-wing lawmakers left the room to protest the government’s proposed budget.</media:description>
     </item>
     <item>
-      <title>Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots</title>
-      <link>https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html" rel="standout"></atom:link>
-      <description>Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.</description>
-      <dc:creator>Christina Goldbaum</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 10:27:39 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hezbollah</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Qassem, Naim</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Aoun, Joseph (1964- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Beirut (Lebanon)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Iran-Israel Proxy Conflict</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Terrorism</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/10/multimedia/00int-Lebanon-Protest-qzjl/00int-Lebanon-Protest-qzjl-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Joseph Eid/Agence France-Presse — Getty Images</media:credit>
-      <media:description>A Hezbollah supporter waving a flag of the militant group as protesters blocked a road leading to the government palace during a protest in Beirut, Lebanon, this month.</media:description>
-    </item>
-    <item>
       <title>Germany Gives Vast New Powers to Intelligence Agencies</title>
       <link>https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html</guid>
@@ -279,46 +300,50 @@
       <media:description>People posing for a photo by the Houses of Parliament, home to the House of Lords, in London on Thursday.</media:description>
     </item>
     <item>
-      <title>Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again</title>
-      <link>https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html" rel="standout"></atom:link>
-      <description>Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.</description>
-      <dc:creator>Aaron Boxerman</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 13:17:00 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Police</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fringe Groups and Movements</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Jack Guez/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Clashing with the police in Tel Aviv on Saturday during a protest by right-wing activists against Israel’s new government.</media:description>
+      <title>Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes</title>
+      <link>https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html" rel="standout"></atom:link>
+      <description>There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.</description>
+      <dc:creator>Ephrat Livni</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 23:39:24 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Grand Theft Auto VI (Video Game)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Censorship</category>
     </item>
     <item>
-      <title>Senate Approves Surveillance Extension, but Defense Bill Stalls</title>
+      <title>A Deadly Virus Nears a Megacity</title>
+      <link>https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html" rel="standout"></atom:link>
+      <description>Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.</description>
+      <pubDate>Sun, 20 Dec 2026 20:22:25 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ebola Virus</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Congo, Republic of (Congo-Brazzaville)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Congo River</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kinshasa (Democratic Republic of Congo)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hezbollah</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Disease Rates</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/15/multimedia/21int-theworld-ebola-city-promo/21int-theworld-ebola-city-promo-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Daniel Berehulak/The New York Times</media:credit>
+      <media:description>In the mining town of PK-51, in eastern Congo, in November.</media:description>
+    </item>
+    <item>
+      <title>Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak</title>
       <link>https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html" rel="standout"></atom:link>
       <description>The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.</description>
-      <dc:creator>Robert Jimison</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 10:05:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Surveillance of Citizens by Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Intelligence Surveillance Act (FISA)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lee, Michael S (1971- )</category>
+      <dc:creator>Robert Jimison and Charlie Savage</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 16:23:07 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Budgets and Budgeting</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Federal Budget (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Intelligence Surveillance Act (FISA)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Classified Information and State Secrets</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/20/multimedia/20dc-cong-surveillance-law-01-lhvm/20dc-cong-surveillance-law-01-lhvm-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Kenny Holston/The New York Times</media:credit>
       <media:description>Split outcomes on two national security and defense matters highlighted how Democrats were using their leverage in their final weeks as the minority party in Congress.</media:description>
@@ -330,18 +355,16 @@
       <atom:link href="https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html" rel="standout"></atom:link>
       <description>The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.</description>
       <dc:creator>Mark Colley</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 01:07:41 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 01:07:42 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court of Canada</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civil Rights and Liberties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Race and Ethnicity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Racial Profiling</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Traffic and Parking Violations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Black People</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Roads and Traffic</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Discrimination</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civil Rights and Liberties</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Police</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Racial Profiling</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Search and Seizure</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Quebec Province (Canada)</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/19/multimedia/19xp-stops-lkmv/19xp-stops-lkmv-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Chris Helgren/Reuters</media:credit>
@@ -354,14 +377,14 @@
       <atom:link href="https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html" rel="standout"></atom:link>
       <description>She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”</description>
       <dc:creator>Alex Williams</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 23:59:51 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 18:45:50 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bujold, Genevieve</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Actors and Actresses</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Dead Ringers (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Hiroshima Mon Amour (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Anne of the Thousand Days (Movie)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/00bujold-bpgq/00bujold-bpgq-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>McCarthy/Daily Express/Getty Images</media:credit>
       <media:description>Geneviève Bujold in 1970.</media:description>
@@ -418,7 +441,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html" rel="standout"></atom:link>
       <description>Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.</description>
       <dc:creator>Zane Irwin and Sarah Lyall</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 23:02:44 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 17:24:19 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Fiennes, Ranulph</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Adult Guardianships and Conservatorships</category>
@@ -532,6 +555,29 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/18int-France-Marriage-01-zmwv/18int-France-Marriage-01-zmwv-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Guillaume Baptiste/Agence France-Presse — Getty Images</media:credit>
       <media:description>Marie-Charlotte Garin, a French legislator who sponsored the legislation, said it would foster a culture of consent in marriages and help to fight sexual violence.</media:description>
+    </item>
+    <item>
+      <title>Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots</title>
+      <link>https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html" rel="standout"></atom:link>
+      <description>Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.</description>
+      <dc:creator>Christina Goldbaum</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 10:27:39 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hezbollah</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Qassem, Naim</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Aoun, Joseph (1964- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Beirut (Lebanon)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Iran-Israel Proxy Conflict</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Terrorism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/10/multimedia/00int-Lebanon-Protest-qzjl/00int-Lebanon-Protest-qzjl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Joseph Eid/Agence France-Presse — Getty Images</media:credit>
+      <media:description>A Hezbollah supporter waving a flag of the militant group as protesters blocked a road leading to the government palace during a protest in Beirut, Lebanon, this month.</media:description>
     </item>
     <item>
       <title>Hezbollah Demonstrations Shut Down Beirut Streets</title>
@@ -1040,7 +1086,7 @@
       <atom:link href="https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html" rel="standout"></atom:link>
       <description>Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.</description>
       <dc:creator>Declan Walsh and Daniel Berehulak</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 21:42:04 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 15:26:39 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Ebola Virus</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Disease Rates</category>
@@ -1195,81 +1241,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
       <media:credit>Noriko Hayashi for The New York Times</media:credit>
       <media:description>A coal storage yard at a thermal power station in Hekinan, Japan, in 2023. Japan and other countries have bought and burned more coal this year,</media:description>
-    </item>
-    <item>
-      <title>Fake Field Hockey Players Had One Goal: Getting to Arizona</title>
-      <link>https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html" rel="standout"></atom:link>
-      <description>After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.</description>
-      <dc:creator>Zia ur-Rehman</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 05:01:05 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Immigration and Emigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frauds and Swindling</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Visas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Diplomatic Service, Embassies and Consulates</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hockey, Field</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Arizona</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Punjab (India)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/17/multimedia/17pakistan-hockey-kjzf/17pakistan-hockey-kjzf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Asif Hassan/Agence France-Presse — Getty Images</media:credit>
-      <media:description>The U.S. Consulate in Karachi, Pakistan. Questions about field hockey from a visa official there led to arrests in what the police called an immigration scheme.</media:description>
-    </item>
-    <item>
-      <title>Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times</title>
-      <link>https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html" rel="standout"></atom:link>
-      <description>As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.</description>
-      <dc:creator>Laura Chung</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 12:16:40 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Australia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberattacks and Hackers</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Have I Been Pwned (Website)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Security</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computers and the Internet</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Consumer Protection</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Privacy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Software</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">E-Mail</category>
-      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/17/world/17int-oz-hack-awer/17int-oz-hack-awer-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Carolyn Kaster/Associated Press</media:credit>
-      <media:description>Troy Hunt started the website Have I Been Pwned in 2013.</media:description>
-    </item>
-    <item>
-      <title>Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’</title>
-      <link>https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html" rel="standout"></atom:link>
-      <description>In reviewing the past year, Prime Minister Mark Carney of Canada said that he was working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.</description>
-      <dc:creator>Ian Austen</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 00:08:28 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Carney, Mark J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Customs (Tariff)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-canada-carney-cpfg/16int-canada-carney-cpfg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Adrian Wyld/The Canadian Press</media:credit>
-      <media:description>Prime Minister Mark Carney of Canada, at his year-end news conference in Ottawa on Wednesday, has spent much of the year making trade deals with countries other than the United States.</media:description>
-    </item>
-    <item>
-      <title>Witnessing a Russia-Ukraine Prisoner Swap</title>
-      <link>https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html</guid>
-      <atom:link href="https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html" rel="standout"></atom:link>
-      <description>Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.</description>
-      <dc:creator>Anton Troianovski, Rebecca Suner, Nikolay Nikolov, Joey Sendaydiego and James Hill</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 17:02:13 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prisoners of War</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Belarus</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T21:19:51+08:00",
+ "fetched_at": "2026-12-21T09:07:27+08:00",
  "timezone": "Asia/Taipei",
  "sources": [
   {
@@ -12,7 +12,7 @@
    "reason": "",
    "items": 20,
    "kept": 20,
-   "newest": "2026-12-20T20:10:21+08:00"
+   "newest": "2026-12-21T07:51:59+08:00"
   },
   {
    "id": "rthk_intl",
@@ -24,7 +24,7 @@
    "reason": "",
    "items": 20,
    "kept": 20,
-   "newest": "2026-12-20T20:54:01+08:00"
+   "newest": "2026-12-21T08:57:09+08:00"
   },
   {
    "id": "govnews",
@@ -48,7 +48,7 @@
    "reason": "",
    "items": 100,
    "kept": 100,
-   "newest": "2026-12-20T18:55:00+08:00"
+   "newest": "2026-12-21T06:45:24+08:00"
   },
   {
    "id": "scmp_hk",
@@ -59,8 +59,8 @@
    "ok": true,
    "reason": "",
    "items": 50,
-   "kept": 47,
-   "newest": "2026-12-20T18:44:50+08:00"
+   "kept": 46,
+   "newest": "2026-12-21T08:30:10+08:00"
   },
   {
    "id": "scmp_news",
@@ -71,8 +71,8 @@
    "ok": true,
    "reason": "",
    "items": 50,
-   "kept": 41,
-   "newest": "2026-12-20T20:44:28+08:00"
+   "kept": 39,
+   "newest": "2026-12-21T09:00:10+08:00"
   },
   {
    "id": "stheadline",
@@ -95,8 +95,8 @@
    "ok": true,
    "reason": "",
    "items": 10,
-   "kept": 8,
-   "newest": "2026-12-20T21:12:30+08:00"
+   "kept": 9,
+   "newest": "2026-12-21T09:00:09+08:00"
   },
   {
    "id": "oriental",
@@ -140,9 +140,9 @@
    "content_type": "text/xml; charset=utf-8",
    "ok": true,
    "reason": "",
-   "items": 23,
-   "kept": 23,
-   "newest": "2026-12-20T21:11:23+08:00"
+   "items": 22,
+   "kept": 22,
+   "newest": "2026-12-21T06:19:15+08:00"
   },
   {
    "id": "bbc_zh",
@@ -154,7 +154,7 @@
    "reason": "",
    "items": 38,
    "kept": 38,
-   "newest": "2026-12-20T16:30:36+08:00"
+   "newest": "2026-12-21T08:20:43+08:00"
   },
   {
    "id": "guardian_world",
@@ -166,7 +166,7 @@
    "reason": "",
    "items": 45,
    "kept": 45,
-   "newest": "2026-12-20T21:00:37+08:00"
+   "newest": "2026-12-21T08:19:42+08:00"
   },
   {
    "id": "aljazeera",
@@ -178,7 +178,7 @@
    "reason": "",
    "items": 25,
    "kept": 25,
-   "newest": "2026-12-20T21:13:48+08:00"
+   "newest": "2026-12-21T08:51:23+08:00"
   },
   {
    "id": "nyt_world",
@@ -188,9 +188,9 @@
    "content_type": "application/xml",
    "ok": true,
    "reason": "",
-   "items": 58,
-   "kept": 58,
-   "newest": "2026-12-20T21:17:00+08:00"
+   "items": 57,
+   "kept": 57,
+   "newest": "2026-12-21T07:39:24+08:00"
   },
   {
    "id": "cna_world",
@@ -202,7 +202,7 @@
    "reason": "",
    "items": 20,
    "kept": 20,
-   "newest": "2026-12-20T17:13:00+08:00"
+   "newest": "2026-12-21T04:04:00+08:00"
   },
   {
    "id": "france24",
@@ -214,7 +214,7 @@
    "reason": "",
    "items": 24,
    "kept": 24,
-   "newest": "2026-12-20T19:11:09+08:00"
+   "newest": "2026-12-21T04:53:13+08:00"
   },
   {
    "id": "un_news",
@@ -226,7 +226,7 @@
    "reason": "",
    "items": 30,
    "kept": 30,
-   "newest": "2026-12-19T20:00:00+08:00"
+   "newest": "2026-12-20T20:00:00+08:00"
   },
   {
    "id": "reuters",
