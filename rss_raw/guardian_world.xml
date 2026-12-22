@@ -6,8 +6,8 @@
     <description>Latest World news news, comment and analysis from the Guardian, the world's leading liberal voice</description>
     <language>en-gb</language>
     <copyright>Guardian News and Media Limited or its affiliated companies. All rights reserved. 2026</copyright>
-    <pubDate>Tue, 22 Dec 2026 01:02:27 GMT</pubDate>
-    <dc:date>2026-12-22T01:02:27Z</dc:date>
+    <pubDate>Tue, 22 Dec 2026 13:18:01 GMT</pubDate>
+    <dc:date>2026-12-22T13:18:01Z</dc:date>
     <dc:language>en-gb</dc:language>
     <dc:rights>Guardian News and Media Limited or its affiliated companies. All rights reserved. 2026</dc:rights>
     <image>
@@ -15,6 +15,28 @@
       <url>https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png</url>
       <link>https://www.theguardian.com</link>
     </image>
+    <item>
+      <title>Ethiopian refugees fleeing fighting told to leave school shelters in Kenya</title>
+      <link>https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting</link>
+      <description>&lt;p&gt;Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence&lt;/p&gt;&lt;p&gt;Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.&lt;/p&gt;&lt;p&gt;At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/world/ethiopia">Ethiopia</category>
+      <category domain="https://www.theguardian.com/world/kenya">Kenya</category>
+      <category domain="https://www.theguardian.com/world/africa">Africa</category>
+      <category domain="https://www.theguardian.com/world/world">World news</category>
+      <pubDate>Tue, 22 Dec 2026 05:00:56 GMT</pubDate>
+      <guid>https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/e77fdde0ff70594dc5f265b57fab34951ac66471/369_0_3500_2800/master/3500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0bc4dd3d96fedc8048dd5687c8a52c4f">
+        <media:credit scheme="urn:ebu">Photograph: Tony Karumba/AFP/Getty Images</media:credit>
+      </media:content>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/e77fdde0ff70594dc5f265b57fab34951ac66471/369_0_3500_2800/master/3500.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=66768295a35817e6febceba989dd3fe0">
+        <media:credit scheme="urn:ebu">Photograph: Tony Karumba/AFP/Getty Images</media:credit>
+      </media:content>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/e77fdde0ff70594dc5f265b57fab34951ac66471/369_0_3500_2800/master/3500.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=768e27de8335faef053d64a36544ddd6">
+        <media:credit scheme="urn:ebu">Photograph: Tony Karumba/AFP/Getty Images</media:credit>
+      </media:content>
+      <dc:creator>Jacob Walter in Moyale and Carlos Mureithi in Nairobi</dc:creator>
+      <dc:date>2026-12-22T05:00:56Z</dc:date>
+    </item>
     <item>
       <title>King of Egyptian pop Mohamed Mounir dies aged 72</title>
       <link>https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies</link>
@@ -122,33 +144,6 @@
       </media:content>
       <dc:creator>Associated Press</dc:creator>
       <dc:date>2026-12-18T20:06:26Z</dc:date>
-    </item>
-    <item>
-      <title>Egypt to train new police force in Gaza after deal with Trump’s Board of Peace</title>
-      <link>https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump</link>
-      <description>&lt;p&gt;The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory&lt;/p&gt;&lt;p&gt;Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.&lt;/p&gt;&lt;p&gt;The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/world/gaza">Gaza</category>
-      <category domain="https://www.theguardian.com/world/palestinian-territories">Palestine</category>
-      <category domain="https://www.theguardian.com/world/world">World news</category>
-      <category domain="https://www.theguardian.com/world/middleeast">Middle East and north Africa</category>
-      <category domain="https://www.theguardian.com/world/egypt">Egypt</category>
-      <category domain="https://www.theguardian.com/world/israel">Israel</category>
-      <category domain="https://www.theguardian.com/world/israel-hamas-war">Israel-Gaza war</category>
-      <category domain="https://www.theguardian.com/world/middle-east-peace-talks">Middle East peace talks</category>
-      <category domain="https://www.theguardian.com/world/africa">Africa</category>
-      <pubDate>Thu, 17 Dec 2026 21:58:47 GMT</pubDate>
-      <guid>https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6cde8578909bbc22455fcbe0f6e7aa08">
-        <media:credit scheme="urn:ebu">Photograph: Dawoud Abu Alkas/Reuters</media:credit>
-      </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f834f55ff39d550daf1910e7884dd1f5">
-        <media:credit scheme="urn:ebu">Photograph: Dawoud Abu Alkas/Reuters</media:credit>
-      </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9190e82e327dd497036a1642b79a85fb">
-        <media:credit scheme="urn:ebu">Photograph: Dawoud Abu Alkas/Reuters</media:credit>
-      </media:content>
-      <dc:creator>Reuters</dc:creator>
-      <dc:date>2026-12-17T21:58:47Z</dc:date>
     </item>
     <item>
       <title>Anglo American mine’s toxic spill into Chilean river creates environmental crisis</title>
@@ -284,6 +279,31 @@
       <dc:date>2026-12-19T18:33:08Z</dc:date>
     </item>
     <item>
+      <title>Chinese spies thought to have targeted US news site reporting on national security</title>
+      <link>https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network</link>
+      <description>&lt;p&gt;Investigation by Hewa Network finds link between attack on The Intercept tip line and Chinese hacking tools&lt;/p&gt;&lt;p&gt;Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber espionage threats to journalism.&lt;/p&gt;&lt;p&gt;It emerged in July that an account on the encrypted messaging app Signal intended for confidential sources to contact &lt;a href="https://theintercept.com/"&gt;The Intercept&lt;/a&gt;, a New York outlet, had been hijacked. It meant potentially highly sensitive messages intended for journalists could have been read by unknown recipients.&lt;/p&gt; &lt;a href="https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/technology/hacking">Hacking</category>
+      <category domain="https://www.theguardian.com/technology/cybercrime">Cybercrime</category>
+      <category domain="https://www.theguardian.com/world/china">China</category>
+      <category domain="https://www.theguardian.com/media/media">Media</category>
+      <category domain="https://www.theguardian.com/us-news/us-news">US news</category>
+      <category domain="https://www.theguardian.com/world/espionage">Espionage</category>
+      <category domain="https://www.theguardian.com/world/asia-pacific">Asia Pacific</category>
+      <pubDate>Tue, 22 Dec 2026 13:13:07 GMT</pubDate>
+      <guid>https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/6702b9a83b56df13c40e302bf758d1de940e6cc1/0_0_5157_4125/master/5157.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=846434d597a8cc9ccbcf15fe3393cdc8">
+        <media:credit scheme="urn:ebu">Photograph: Science Photo Library/Alamy</media:credit>
+      </media:content>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/6702b9a83b56df13c40e302bf758d1de940e6cc1/0_0_5157_4125/master/5157.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=34cbdc53e88c2400bfee2ea129fd7601">
+        <media:credit scheme="urn:ebu">Photograph: Science Photo Library/Alamy</media:credit>
+      </media:content>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/6702b9a83b56df13c40e302bf758d1de940e6cc1/0_0_5157_4125/master/5157.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7fc8ffc7407d67d4e402abc9380e1492">
+        <media:credit scheme="urn:ebu">Photograph: Science Photo Library/Alamy</media:credit>
+      </media:content>
+      <dc:creator>Robert Booth UK technology editor</dc:creator>
+      <dc:date>2026-12-22T13:13:07Z</dc:date>
+    </item>
+    <item>
       <title>China confirms first Mers virus cases since 2015, including one death</title>
       <link>https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death</link>
       <description>&lt;p&gt;Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says&lt;/p&gt;&lt;p&gt;China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said.&lt;/p&gt;&lt;p&gt;The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"&gt;Continue reading...&lt;/a&gt;</description>
@@ -390,87 +410,78 @@
       <dc:date>2026-12-18T19:13:43Z</dc:date>
     </item>
     <item>
-      <title>Guardian publishes US government records on RFK Jr’s trip to Samoa</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip</link>
-      <description>&lt;p&gt;Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href="https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles"&gt;RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.theguardian.com/us-news/robert-f-kennedy-jr"&gt;Robert F Kennedy Jr&lt;/a&gt; traveled to &lt;a href="https://www.theguardian.com/world/samoa"&gt;Samoa&lt;/a&gt; in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak &lt;a href="https://www.theguardian.com/world/2020/jan/23/pacific-nations-prepare-for-coronavirus-arrival-after-devastating-measles-outbreak"&gt;killed 83 people&lt;/a&gt; in the Pacific island country, mostly children under the age of five who had not received a vaccine.&lt;/p&gt;&lt;p&gt;Years later, after &lt;a href="https://www.theguardian.com/us-news/donaldtrump"&gt;Donald Trump&lt;/a&gt; picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators presented concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of a vaccination crisis.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/29007975-fl-2025-00084-january-2026-initial-production/"&gt;January Foia production&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/29007973-fl-2025-00084-february-2026-production/"&gt;February Foia production&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/29007972-fl-2025-00084-april-2026-production/"&gt;April Foia production&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/29007970-fl-2025-00084-may-2026-production/"&gt;May Foia production&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/29007967-fl-2025-00084-june-2026-production/"&gt;June Foia production&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/29007966-fl-2025-00084-july-2026-production/"&gt;July Foia production&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/29007969-fl-2025-00084-august-2026-production/"&gt;August Foia production&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/29007974-fl-2025-00084-september-2026-production/"&gt;September Foia production&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/29007968-fl-2025-00084-october-2026-production/"&gt;October Foia production&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/29007971-fl-2025-00084-november-2026-production/"&gt;November Foia production&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/29007982-complaint/"&gt;Complaint&lt;/a&gt; filed by Reporters Committee on behalf of the AP and Smith&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/29007981-foia-request/"&gt;Foia request&lt;/a&gt; and communications with the US state department&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/28581231-letter-from-rfk-jr/"&gt;Kennedy’s letter to the Samoan PM&lt;/a&gt; (from the August Foia production)&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.documentcloud.org/documents/28581232-letter-from-samoan-pm/"&gt;Samoan PM’s reply to Kennedy&lt;/a&gt; (from the August Foia production)&lt;/p&gt; &lt;a href="https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/us-news/robert-f-kennedy-jr">Robert F Kennedy Jr</category>
-      <category domain="https://www.theguardian.com/world/samoa">Samoa</category>
-      <category domain="https://www.theguardian.com/us-news/us-senate">US Senate</category>
-      <category domain="https://www.theguardian.com/society/vaccines">Vaccines and immunisation</category>
-      <category domain="https://www.theguardian.com/society/mmr">MMR</category>
-      <category domain="https://www.theguardian.com/science/infectiousdiseases">Infectious diseases</category>
-      <category domain="https://www.theguardian.com/us-news/trump-administration">Trump administration</category>
-      <category domain="https://www.theguardian.com/us-news/us-congress">US Congress</category>
-      <category domain="https://www.theguardian.com/us-news/us-politics">US politics</category>
-      <category domain="https://www.theguardian.com/us-news/us-news">US news</category>
-      <category domain="https://www.theguardian.com/world/pacific-islands">Pacific islands</category>
-      <category domain="https://www.theguardian.com/world/southpacific">South Pacific</category>
-      <category domain="https://www.theguardian.com/world/asia-pacific">Asia Pacific</category>
-      <category domain="https://www.theguardian.com/world/world">World news</category>
-      <pubDate>Fri, 18 Dec 2026 17:58:54 GMT</pubDate>
-      <guid>https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e671fe114779126af0c530a3a6c5879e">
-        <media:credit scheme="urn:ebu">Photograph: Win McNamee/Getty Images</media:credit>
+      <title>Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack</title>
+      <link>https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb</link>
+      <description>&lt;p&gt;Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href="https://www.theguardian.com/email-newsletters?CMP=cvau_sfl"&gt;daily political email&lt;/a&gt;, &lt;a href="https://app.adjust.com/w4u7jx3"&gt;free app&lt;/a&gt; or &lt;a href="https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Every politician in Australia’s parliament will be issued with mobile duress alarms registered with triple zero as security is ramped up following the alleged attack on &lt;a href="https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb"&gt;Victorian MP Helen Haines&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Two months after the alleged attack, the government has announced several new security measures for MPs, including mobile duress alarms, after some MPs expressed frustration that changes to security processes have not been updated fast enough, leaving them and their staff feeling vulnerable.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.theguardian.com/australia-news/2026/aug/28/politics-really-newsletter-guardian-australia-free-best-daily-auspol-email-subscribe?CMP=copyembed"&gt;Sign up for Guardian Australia’s Politics, really newsletter here&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; &lt;a href="https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/australia-news/australian-politics">Australian politics</category>
+      <category domain="https://www.theguardian.com/australia-news/helen-haines">Helen Haines</category>
+      <category domain="https://www.theguardian.com/australia-news/australia-news">Australia news</category>
+      <category domain="https://www.theguardian.com/australia-news/canberra">Canberra</category>
+      <category domain="https://www.theguardian.com/australia-news/australian-security-and-counter-terrorism">Australian security and counter-terrorism</category>
+      <pubDate>Tue, 22 Dec 2026 13:01:04 GMT</pubDate>
+      <guid>https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/182f247508c4737d24cd571a676ef2f6476fd021/438_0_6880_5504/master/6880.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9520bef7695b5e4e4d945f79c61a5c7b">
+        <media:credit scheme="urn:ebu">Photograph: Lukas Coch/AAP</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6ed95ccd37e1ccb1e214edb349780c1b">
-        <media:credit scheme="urn:ebu">Photograph: Win McNamee/Getty Images</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/182f247508c4737d24cd571a676ef2f6476fd021/438_0_6880_5504/master/6880.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=34ce157b1ea5c046ba58d4889af5e628">
+        <media:credit scheme="urn:ebu">Photograph: Lukas Coch/AAP</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=69a08f9a25a5df3a28a3070fb005d35b">
-        <media:credit scheme="urn:ebu">Photograph: Win McNamee/Getty Images</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/182f247508c4737d24cd571a676ef2f6476fd021/438_0_6880_5504/master/6880.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c83abe92992144b6e326c2161e2b214d">
+        <media:credit scheme="urn:ebu">Photograph: Lukas Coch/AAP</media:credit>
       </media:content>
-      <dc:creator>Michelle R Smith</dc:creator>
-      <dc:date>2026-12-18T17:58:54Z</dc:date>
+      <dc:creator>Krishani Dhanji</dc:creator>
+      <dc:date>2026-12-22T13:01:04Z</dc:date>
     </item>
     <item>
-      <title>Sydney Swans players foreshadow defamation action against lawyers of women accusing them of sexual assault</title>
-      <link>https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb</link>
-      <description>&lt;p&gt;Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href="https://www.theguardian.com/email-newsletters?CMP=cvau_sfl"&gt;breaking news email&lt;/a&gt;, &lt;a href="https://app.adjust.com/w4u7jx3"&gt;free app&lt;/a&gt; or &lt;a href="https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Sydney Swans stars Isaac Heeney and Chad Warner have foreshadowed defamation action in the latest chapter of the Pullman hotel scandal.&lt;/p&gt;&lt;p&gt;The AFL club confirmed on Monday that Heeney and Warner had issued concern notices following an alleged sexual assault at the East Melbourne hotel on 17 August.&lt;/p&gt; &lt;a href="https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/sport/sydney-swans">Sydney Swans</category>
+      <title>Nearly one in 10 recently-bought properties selling at a loss as house price downturn hits</title>
+      <link>https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners</link>
+      <description>&lt;p&gt;Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href="https://www.theguardian.com/email-newsletters?CMP=cvau_sfl"&gt;breaking news email&lt;/a&gt;, &lt;a href="https://app.adjust.com/w4u7jx3"&gt;free app&lt;/a&gt; or &lt;a href="https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;
+ &lt;br&gt;
+&lt;/p&gt;&lt;p&gt;Almost one in 10 recent property buyers who sold in the September quarter recorded a loss, as the nation’s largest &lt;a href="https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows"&gt;housing downturn&lt;/a&gt; in 40 years puts the squeeze on new homeowners looking to sell.&lt;/p&gt; &lt;a href="https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/australia-news/housing">Housing</category>
       <category domain="https://www.theguardian.com/australia-news/australia-news">Australia news</category>
-      <category domain="https://www.theguardian.com/sport/afl">AFL</category>
-      <category domain="https://www.theguardian.com/sport/sport">Sport</category>
-      <category domain="https://www.theguardian.com/australia-news/victoria">Victoria</category>
-      <category domain="https://www.theguardian.com/law/defamation-law--australia-">Defamation law (Australia)</category>
-      <category domain="https://www.theguardian.com/sport/australia-sport">Australia sport</category>
-      <pubDate>Mon, 21 Dec 2026 21:41:01 GMT</pubDate>
-      <guid>https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/42df75499b58b30e9da6ab4751d0c183268ff162/963_1_4290_3432/master/4290.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d47edcd6faafbe4a4011ff129515f3bc">
-        <media:credit scheme="urn:ebu">Photograph: Dan Himbrechts/AAP</media:credit>
+      <category domain="https://www.theguardian.com/business/business">Business</category>
+      <pubDate>Tue, 22 Dec 2026 13:01:03 GMT</pubDate>
+      <guid>https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/01a6ba8c63e4609b64e66b868d87a33d2ec037c1/681_0_6772_5418/master/6772.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=67e76e842481d8e14170323573e77f68">
+        <media:credit scheme="urn:ebu">Photograph: Joel Carrett/AAP</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/42df75499b58b30e9da6ab4751d0c183268ff162/963_1_4290_3432/master/4290.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1c4f565a8d987b99ce94a164fe849a25">
-        <media:credit scheme="urn:ebu">Photograph: Dan Himbrechts/AAP</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/01a6ba8c63e4609b64e66b868d87a33d2ec037c1/681_0_6772_5418/master/6772.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4f423a7f270b50c4625c91f203c1eda5">
+        <media:credit scheme="urn:ebu">Photograph: Joel Carrett/AAP</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/42df75499b58b30e9da6ab4751d0c183268ff162/963_1_4290_3432/master/4290.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6cd29a2255782813084f51c0016b0c66">
-        <media:credit scheme="urn:ebu">Photograph: Dan Himbrechts/AAP</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/01a6ba8c63e4609b64e66b868d87a33d2ec037c1/681_0_6772_5418/master/6772.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e7603e1a48ffe5ecadae24b273a4bb1d">
+        <media:credit scheme="urn:ebu">Photograph: Joel Carrett/AAP</media:credit>
       </media:content>
-      <dc:creator>Australian Associated Press</dc:creator>
-      <dc:date>2026-12-21T21:41:01Z</dc:date>
+      <dc:creator>Jonathan Barrett Business editor</dc:creator>
+      <dc:date>2026-12-22T13:01:03Z</dc:date>
     </item>
     <item>
-      <title>Sydney woman charged with domestic violence murder over death of one-year-old</title>
-      <link>https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb</link>
-      <description>&lt;p&gt;Police allege the boy suffered head injury following incident at Seven Hills home on Bulah Way&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href="https://www.theguardian.com/email-newsletters?CMP=cvau_sfl"&gt;breaking news email&lt;/a&gt;, &lt;a href="https://app.adjust.com/w4u7jx3"&gt;free app&lt;/a&gt; or &lt;a href="https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west.&lt;/p&gt;&lt;p&gt;Emergency services were called to a home on Bulah Way in Seven Hills at about 9.45am on Wednesday 16 December for a welfare check.&lt;/p&gt; &lt;a href="https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/australia-news/sydney">Sydney</category>
-      <category domain="https://www.theguardian.com/australia-news/australia-news">Australia news</category>
+      <title>Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000</title>
+      <link>https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb</link>
+      <description>&lt;p&gt;New South Wales civil and administrative tribunal (Ncat) finds it lacks authority to judge Latham’s claim of constitutional breach&lt;/p&gt;&lt;p&gt;A tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP Alex Greenwich as compensation for alleged homosexual vilification and workplace sexual harassment.&lt;/p&gt;&lt;p&gt;Greenwich vowed to appeal the “deeply frustrating” decision, after the New South Wales civil and administrative tribunal (Ncat) found it lacked authority to judge Latham’s claim that the original ruling breached the implied freedom of political communication under the constitution.&lt;/p&gt; &lt;a href="https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/australia-news/mark-latham">Mark Latham</category>
+      <category domain="https://www.theguardian.com/australia-news/alex-greenwich">Alex Greenwich</category>
       <category domain="https://www.theguardian.com/australia-news/new-south-wales">New South Wales</category>
-      <pubDate>Mon, 21 Dec 2026 20:43:50 GMT</pubDate>
-      <guid>https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/8fae3335b5e3af4f9c1bfb011b6dcd2ab1126055/480_0_4796_3837/master/4796.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2465dbf4e8b0aecb5b28ad25a66c7e87">
-        <media:credit scheme="urn:ebu">Photograph: David Gray/AFP/Getty Images</media:credit>
+      <category domain="https://www.theguardian.com/australia-news/new-south-wales-politics">New South Wales politics</category>
+      <category domain="https://www.theguardian.com/australia-news/australia-news">Australia news</category>
+      <pubDate>Tue, 22 Dec 2026 11:29:52 GMT</pubDate>
+      <guid>https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/80e7415b2a53dc8736fcdd6687a9401b16039884/316_0_3125_2500/master/3125.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=767fd57d5ab6e667cf1c98ad32cbc6ee">
+        <media:credit scheme="urn:ebu">Photograph: Flavio Brancaleone, Dan Himbrechts/AAP</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/8fae3335b5e3af4f9c1bfb011b6dcd2ab1126055/480_0_4796_3837/master/4796.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=50bcc008ec6e35f689759c00641dceda">
-        <media:credit scheme="urn:ebu">Photograph: David Gray/AFP/Getty Images</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/80e7415b2a53dc8736fcdd6687a9401b16039884/316_0_3125_2500/master/3125.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=854f4028b993b46359b5a3a2df109992">
+        <media:credit scheme="urn:ebu">Photograph: Flavio Brancaleone, Dan Himbrechts/AAP</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/8fae3335b5e3af4f9c1bfb011b6dcd2ab1126055/480_0_4796_3837/master/4796.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e2d57237ff2c88a946d33b6aeed61465">
-        <media:credit scheme="urn:ebu">Photograph: David Gray/AFP/Getty Images</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/80e7415b2a53dc8736fcdd6687a9401b16039884/316_0_3125_2500/master/3125.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9ad144a9f060f6eabfab0de3993969cb">
+        <media:credit scheme="urn:ebu">Photograph: Flavio Brancaleone, Dan Himbrechts/AAP</media:credit>
       </media:content>
-      <dc:creator>Guardian staff</dc:creator>
-      <dc:date>2026-12-21T20:43:50Z</dc:date>
+      <dc:creator>Luca Ittimani</dc:creator>
+      <dc:date>2026-12-22T11:29:52Z</dc:date>
     </item>
     <item>
-      <title>Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20</title>
+      <title>Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued</title>
       <link>https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires</link>
-      <description>&lt;p&gt;Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href="https://www.theguardian.com/email-newsletters?CMP=cvau_sfl"&gt;breaking news email&lt;/a&gt;, &lt;a href="https://app.adjust.com/w4u7jx3"&gt;free app&lt;/a&gt; or &lt;a href="https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Millions of people in Victoria, South Australia and Tasmania are facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates catastrophic bushfire conditions.&lt;/p&gt;&lt;p&gt;South Australian fire authorities have mobilised 40 firefighting aircraft and the government is warning conditions could be the worst since the &lt;a href="https://www.theguardian.com/australia-news/2024/dec/31/our-sky-turned-red-in-black-summer-australia-stepped-off-some-kind-of-precipice"&gt;2019-20 black summer bushfires&lt;/a&gt;.&lt;/p&gt; &lt;a href="https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires"&gt;Continue reading...&lt;/a&gt;</description>
+      <description>&lt;p&gt;Operation under way to relocate more than 170 hikers and staff from Tasman national park by boat and helicopter due to fire threat&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href="https://www.theguardian.com/email-newsletters?CMP=cvau_sfl"&gt;breaking news email&lt;/a&gt;, &lt;a href="https://app.adjust.com/w4u7jx3"&gt;free app&lt;/a&gt; or &lt;a href="https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania on Tuesday and an operation is under way to evacuate more than 170 bushwalkers and staff from a national park in Tasmania threatened by fire.&lt;/p&gt;&lt;p&gt;Millions of people across the three states faced a day of soaring temperatures as the third major heatwave of the summer swept across swathes of southern Australia.&lt;/p&gt; &lt;a href="https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires"&gt;Continue reading...&lt;/a&gt;</description>
       <category domain="https://www.theguardian.com/australia-news/australia-weather">Australia weather</category>
       <category domain="https://www.theguardian.com/australia-news/bushfires">Bushfires</category>
       <category domain="https://www.theguardian.com/environment/climate-crisis">Climate crisis</category>
@@ -484,193 +495,211 @@
       <category domain="https://www.theguardian.com/australia-news/melbourne">Melbourne</category>
       <category domain="https://www.theguardian.com/australia-news/hobart">Hobart</category>
       <category domain="https://www.theguardian.com/australia-news/adelaide">Adelaide</category>
-      <pubDate>Mon, 21 Dec 2026 14:00:39 GMT</pubDate>
+      <category domain="https://www.theguardian.com/world/wildfires">Wildfires</category>
+      <pubDate>Tue, 22 Dec 2026 10:19:12 GMT</pubDate>
       <guid>https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/2b475cea8bda1aebf210ef6c447a91f1e4e8d93a/516_0_3859_3090/master/3859.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e9603d518507714cbb4ad8b76d61883c">
-        <media:credit scheme="urn:ebu">Photograph: David Crosling/EPA</media:credit>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/ec000338207bd5f52b9ac48fce0d328f47e52aee/56_0_1300_1040/master/1300.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7be73218c394808b22b36b673c1b6560">
+        <media:credit scheme="urn:ebu">Photograph: SA Country Fire Service</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/2b475cea8bda1aebf210ef6c447a91f1e4e8d93a/516_0_3859_3090/master/3859.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=96396f343d6d2b84d52cac5741567abb">
-        <media:credit scheme="urn:ebu">Photograph: David Crosling/EPA</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/ec000338207bd5f52b9ac48fce0d328f47e52aee/56_0_1300_1040/master/1300.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6e5ce55f729493a62039aa41d475e18c">
+        <media:credit scheme="urn:ebu">Photograph: SA Country Fire Service</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/2b475cea8bda1aebf210ef6c447a91f1e4e8d93a/516_0_3859_3090/master/3859.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a5ecfba19f749f7767893f17fb972520">
-        <media:credit scheme="urn:ebu">Photograph: David Crosling/EPA</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/ec000338207bd5f52b9ac48fce0d328f47e52aee/56_0_1300_1040/master/1300.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=99c0fbe92bde5849a5e44b7bcbf06be3">
+        <media:credit scheme="urn:ebu">Photograph: SA Country Fire Service</media:credit>
       </media:content>
-      <dc:creator>Graham Readfearn Environment and climate correspondent</dc:creator>
-      <dc:date>2026-12-21T14:00:39Z</dc:date>
+      <dc:creator>Graham Readfearn, Achol Arok and Luca Ittimani</dc:creator>
+      <dc:date>2026-12-22T10:19:12Z</dc:date>
     </item>
     <item>
-      <title>The six bills Jess Wilson wants passed in Victoria before Christmas</title>
-      <link>https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax</link>
-      <description>&lt;p&gt;Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href="https://www.theguardian.com/email-newsletters?CMP=cvau_sfl"&gt;breaking news email&lt;/a&gt;, &lt;a href="https://app.adjust.com/w4u7jx3"&gt;free app&lt;/a&gt; or &lt;a href="https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”.&lt;/p&gt;&lt;p&gt;In the final days before Christmas, her government will do just that, introducing six pieces of legislation to parliament and committing to working through to Christmas Eve to get them passed. Five of the bills are related to crime, and another would change the state’s tax laws.&lt;/p&gt; &lt;a href="https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/australia-news/victorian-politics">Victorian politics</category>
-      <category domain="https://www.theguardian.com/australia-news/victoria">Victoria</category>
-      <category domain="https://www.theguardian.com/australia-news/jess-wilson">Jess Wilson</category>
+      <title>Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year</title>
+      <link>https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns</link>
+      <description>&lt;p&gt;State Trustees Victoria and JB Hi-Fi among latest organisations to report being affected by hacks&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href="https://www.theguardian.com/email-newsletters?CMP=cvau_sfl"&gt;breaking news email&lt;/a&gt;, &lt;a href="https://app.adjust.com/w4u7jx3"&gt;free app&lt;/a&gt; or &lt;a href="https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The data of nearly 30,000 people and 6,900 businesses have been accessed in a hack involving Queensland Health as security agencies reveal cyber-attacks in Australia have surged by more than 70% compared with 2025.&lt;/p&gt;&lt;p&gt;The latest reported cybersecurity breach, which affected Queensland Health’s third-party licensing and regulatory compliance platform, Maple, occurred between 7 and 10 December, the department said in a statement on Tuesday.&lt;/p&gt; &lt;a href="https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/technology/cybercrime">Cybercrime</category>
+      <category domain="https://www.theguardian.com/technology/hacking">Hacking</category>
+      <category domain="https://www.theguardian.com/australia-news/australian-politics">Australian politics</category>
+      <category domain="https://www.theguardian.com/technology/technology">Technology</category>
+      <category domain="https://www.theguardian.com/australia-news/anthony-albanese">Anthony Albanese</category>
       <category domain="https://www.theguardian.com/australia-news/australia-news">Australia news</category>
-      <pubDate>Mon, 21 Dec 2026 14:00:38 GMT</pubDate>
-      <guid>https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/f9f84fe68e7ec1cff2f5a73b2838dd34fb8f4b47/0_429_1598_1278/master/1598.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3e0e0454334d8e441ff1971fc92e790c">
-        <media:credit scheme="urn:ebu">Photograph: Joel Carrett/AAP</media:credit>
+      <pubDate>Tue, 22 Dec 2026 07:12:12 GMT</pubDate>
+      <guid>https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/8b91abe1b26e975765b93c9f5b594e218610dc51/458_0_4583_3667/master/4583.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fde864f782207f504db6d6a7262bd00f">
+        <media:credit scheme="urn:ebu">Photograph: Saeed Khan/AFP/Getty Images</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/f9f84fe68e7ec1cff2f5a73b2838dd34fb8f4b47/0_429_1598_1278/master/1598.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8fa3803f20e615fe3172aa3e45c5af38">
-        <media:credit scheme="urn:ebu">Photograph: Joel Carrett/AAP</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/8b91abe1b26e975765b93c9f5b594e218610dc51/458_0_4583_3667/master/4583.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=681d7036ed5bf6b74b44d20bbcc16e6f">
+        <media:credit scheme="urn:ebu">Photograph: Saeed Khan/AFP/Getty Images</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/f9f84fe68e7ec1cff2f5a73b2838dd34fb8f4b47/0_429_1598_1278/master/1598.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=87ffc565a74fd02e9f9cdffe1ee6856a">
-        <media:credit scheme="urn:ebu">Photograph: Joel Carrett/AAP</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/8b91abe1b26e975765b93c9f5b594e218610dc51/458_0_4583_3667/master/4583.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=88d7fc6f7fb504f1473358b19bb033dc">
+        <media:credit scheme="urn:ebu">Photograph: Saeed Khan/AFP/Getty Images</media:credit>
       </media:content>
-      <dc:creator>Benita Kolovos Victorian state correspondent</dc:creator>
-      <dc:date>2026-12-21T14:00:38Z</dc:date>
+      <dc:creator>Josh Butler, Josh Taylor and Luca Ittimani</dc:creator>
+      <dc:date>2026-12-22T07:12:12Z</dc:date>
     </item>
     <item>
-      <title>Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’</title>
-      <link>https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb</link>
-      <description>&lt;p&gt;Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Get our &lt;a href="https://www.theguardian.com/email-newsletters?CMP=cvau_sfl"&gt;breaking news email&lt;/a&gt;, &lt;a href="https://app.adjust.com/w4u7jx3"&gt;free app&lt;/a&gt; or &lt;a href="https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl"&gt;daily news podcast&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Well-known Melbourne identity Mick Gatto has denied any wrongdoing after he and his wife were charged with fraud offences, and claimed the allegations relate to demerit points.&lt;/p&gt;&lt;p&gt;Gatto, 70, and his wife, Cheryl, 72, were charged as part of a broader police investigation into alleged criminal activity in Victoria’s construction industry.&lt;/p&gt; &lt;a href="https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/australia-news/victoria">Victoria</category>
-      <category domain="https://www.theguardian.com/australia-news/australia-news">Australia news</category>
-      <category domain="https://www.theguardian.com/business/construction">Construction industry</category>
-      <pubDate>Mon, 21 Dec 2026 08:42:47 GMT</pubDate>
-      <guid>https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/03b287a5399cba69f276393ebc87f41c34bb7d2f/667_0_6673_5338/master/6673.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eebfee72cc8098b382cc534c61fc8e6f">
-        <media:credit scheme="urn:ebu">Photograph: James Ross/AAP</media:credit>
+      <title>Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great</title>
+      <link>https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece</link>
+      <description>&lt;p&gt;Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era&lt;/p&gt;&lt;p&gt;Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surviving artworks of the classical era.&lt;/p&gt;&lt;p&gt;Uncovered at Mieza near modern-day Naousa, the 150 sq metre floor is made of thousands of tiny natural pebbles and once adorned a fourth century BC banquet hall where Aristotle and the Macedonian elite dined with Alexander.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/world/greece">Greece</category>
+      <category domain="https://www.theguardian.com/science/archaeology">Archaeology</category>
+      <category domain="https://www.theguardian.com/world/europe-news">Europe</category>
+      <category domain="https://www.theguardian.com/world/world">World news</category>
+      <category domain="https://www.theguardian.com/science/science">Science</category>
+      <pubDate>Tue, 22 Dec 2026 11:19:18 GMT</pubDate>
+      <guid>https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/be1e6ba8d13b0b40faf4cf271f049846ff15de4e/430_0_2387_1909/master/2387.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7821f014e4d5e11cf92c4ed55f2317c4">
+        <media:credit scheme="urn:ebu">Photograph: Hellenic  Ministry of Culture</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/03b287a5399cba69f276393ebc87f41c34bb7d2f/667_0_6673_5338/master/6673.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e09dd86ea4f9cfa816b47679cfe3e54d">
-        <media:credit scheme="urn:ebu">Photograph: James Ross/AAP</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/be1e6ba8d13b0b40faf4cf271f049846ff15de4e/430_0_2387_1909/master/2387.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=21d8b249abae0dcfc1cd338cfa1828fc">
+        <media:credit scheme="urn:ebu">Photograph: Hellenic  Ministry of Culture</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/03b287a5399cba69f276393ebc87f41c34bb7d2f/667_0_6673_5338/master/6673.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2f2fcfaca3069646d9f11f6dfc560ba5">
-        <media:credit scheme="urn:ebu">Photograph: James Ross/AAP</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/be1e6ba8d13b0b40faf4cf271f049846ff15de4e/430_0_2387_1909/master/2387.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ac14bfac3d40dfa6c44bbf7ac48c4f3d">
+        <media:credit scheme="urn:ebu">Photograph: Hellenic  Ministry of Culture</media:credit>
       </media:content>
-      <dc:creator>Australian Associated Press</dc:creator>
-      <dc:date>2026-12-21T08:42:47Z</dc:date>
+      <dc:creator>Jon Henley Europe correspondent</dc:creator>
+      <dc:date>2026-12-22T11:19:18Z</dc:date>
     </item>
     <item>
-      <title>EU and UK agree to suspend tariffs on each other’s EV exports</title>
-      <link>https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit</link>
-      <description>&lt;p&gt;European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals&lt;/p&gt;&lt;p&gt;The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets.&lt;/p&gt;&lt;p&gt;A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation agreement in 2020.&lt;/p&gt; &lt;a href="https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/business/automotive-industry">Automotive industry</category>
-      <category domain="https://www.theguardian.com/business/tariffs">Tariffs</category>
-      <category domain="https://www.theguardian.com/business/internationaltrade">International trade</category>
-      <category domain="https://www.theguardian.com/business/business">Business</category>
-      <category domain="https://www.theguardian.com/environment/electric-cars">Electric, hybrid and low-emission cars</category>
-      <category domain="https://www.theguardian.com/business/manufacturing-sector">Manufacturing sector</category>
+      <title>‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline</title>
+      <link>https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline</link>
+      <description>&lt;p&gt;Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went&lt;/p&gt;&lt;p&gt;When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, he believed they would be in the dugout for a month – perhaps six weeks at most&lt;/p&gt;&lt;p&gt;Two metres long by two metres wide, the crude shelter was too small for them to stand up in. The nearest Russian forces were so close that Kyrylo could hear their generator.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/world/ukraine">Ukraine</category>
+      <category domain="https://www.theguardian.com/world/russia">Russia</category>
+      <category domain="https://www.theguardian.com/world/europe-news">Europe</category>
+      <category domain="https://www.theguardian.com/world/world">World news</category>
+      <pubDate>Tue, 22 Dec 2026 10:56:13 GMT</pubDate>
+      <guid>https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/8c0ce3c71fef1da6f058acf831c2a5bead4fa06d/678_0_3538_2832/master/3538.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1a3513d1046b8419d3942e7a16901974">
+        <media:credit scheme="urn:ebu">Photograph: Julia Kochetova/The Guardian</media:credit>
+      </media:content>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/8c0ce3c71fef1da6f058acf831c2a5bead4fa06d/678_0_3538_2832/master/3538.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fa9ea16fd6f11da7d937367af7184654">
+        <media:credit scheme="urn:ebu">Photograph: Julia Kochetova/The Guardian</media:credit>
+      </media:content>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/8c0ce3c71fef1da6f058acf831c2a5bead4fa06d/678_0_3538_2832/master/3538.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ae1b0de6356f62cc881dcf3e2e2ed4dc">
+        <media:credit scheme="urn:ebu">Photograph: Julia Kochetova/The Guardian</media:credit>
+      </media:content>
+      <dc:creator>Peter Beaumont near Zaporizhzhia</dc:creator>
+      <dc:date>2026-12-22T10:56:13Z</dc:date>
+    </item>
+    <item>
+      <title>Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows</title>
+      <link>https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe</link>
+      <description>&lt;p&gt;Scientists credit cleaner cars for 10-year turnaround but NO&lt;sub&gt;2&lt;/sub&gt; levels remain above WHO guidelines in many cities&lt;/p&gt;&lt;p&gt;Traffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found.&lt;/p&gt;&lt;p&gt;NO&lt;sub&gt;2&lt;/sub&gt; pollution can come from a wide range of sources, from wood-burning stoves to the industrial burning of fossil fuels. But the &lt;a href="https://www.gov.uk/government/statistics/emissions-of-air-pollutants/emissions-of-air-pollutants-in-the-uk-nitrogen-oxides-nox"&gt;leading source&lt;/a&gt; is pollution from petrol and diesel vehicles.&lt;/p&gt; &lt;a href="https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/environment/air-pollution">Air pollution</category>
+      <category domain="https://www.theguardian.com/environment/pollution">Pollution</category>
+      <category domain="https://www.theguardian.com/environment/travel-and-transport">Travel and transport</category>
+      <category domain="https://www.theguardian.com/environment/low-emission-zones">Low emission zones</category>
       <category domain="https://www.theguardian.com/environment/environment">Environment</category>
       <category domain="https://www.theguardian.com/uk/uk">UK news</category>
-      <category domain="https://www.theguardian.com/world/eu">European Union</category>
       <category domain="https://www.theguardian.com/world/europe-news">Europe</category>
       <category domain="https://www.theguardian.com/world/world">World news</category>
-      <pubDate>Mon, 21 Dec 2026 15:07:24 GMT</pubDate>
-      <guid>https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e1c43e646e7004ee5a7124a1c917cf57">
-        <media:credit scheme="urn:ebu">Photograph: Christopher Neundorf/EPA</media:credit>
+      <pubDate>Tue, 22 Dec 2026 09:00:02 GMT</pubDate>
+      <guid>https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/2a7595fed15091914cc7026f8c9d2f657ad03622/969_0_7217_5773/master/7217.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=15b0bc990ad25808aa4191d689b5ae7b">
+        <media:credit scheme="urn:ebu">Photograph: Images By Tang Ming Tung/Getty Images</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e86a16b19d6882ee7f93ba5f961fde41">
-        <media:credit scheme="urn:ebu">Photograph: Christopher Neundorf/EPA</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/2a7595fed15091914cc7026f8c9d2f657ad03622/969_0_7217_5773/master/7217.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5301a59003a785d372146e33dcc5f731">
+        <media:credit scheme="urn:ebu">Photograph: Images By Tang Ming Tung/Getty Images</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c99ac823e3282d409734f62a27062c4d">
-        <media:credit scheme="urn:ebu">Photograph: Christopher Neundorf/EPA</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/2a7595fed15091914cc7026f8c9d2f657ad03622/969_0_7217_5773/master/7217.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3e099634a2f68eeea0231d8995c24bbb">
+        <media:credit scheme="urn:ebu">Photograph: Images By Tang Ming Tung/Getty Images</media:credit>
+      </media:content>
+      <dc:creator>Pippa Neill Environment reporter</dc:creator>
+      <dc:date>2026-12-22T09:00:02Z</dc:date>
+    </item>
+    <item>
+      <title>Sweden has highest rate of post-Brexit residency rejections in EU, data shows</title>
+      <link>https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data</link>
+      <description>&lt;p&gt;Country-by-country data analysed by UK Foreign Office reveals one in 10 refused applications were in Sweden&lt;/p&gt;&lt;p&gt;British people had a higher chance of being refused post-Brexit residency in Sweden than in any other country in the EU, data shows.&lt;/p&gt;&lt;p&gt;Country-by-country data analysed by the UK Foreign Office reveals that one in 10 refused applications for post-Brexit residency were in Sweden, even though it is estimated to have hosted fewer than one in 50 of all British citizens living across the EU in 2020.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/world/sweden">Sweden</category>
+      <category domain="https://www.theguardian.com/uk/uk">UK news</category>
+      <category domain="https://www.theguardian.com/politics/eu-referendum">Brexit</category>
+      <category domain="https://www.theguardian.com/world/eu">European Union</category>
+      <category domain="https://www.theguardian.com/world/europe-news">Europe</category>
+      <category domain="https://www.theguardian.com/politics/politics">Politics</category>
+      <category domain="https://www.theguardian.com/world/world">World news</category>
+      <pubDate>Tue, 22 Dec 2026 07:00:56 GMT</pubDate>
+      <guid>https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/3172fb7a9441eeba4b6c36f8018ae8d8d14adedd/0_656_2096_1676/master/2096.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7070d5a11865cf905bdc69f0e36cb9c3">
+        <media:credit scheme="urn:ebu">Photograph: Copyright: The Mason family</media:credit>
+      </media:content>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/3172fb7a9441eeba4b6c36f8018ae8d8d14adedd/0_656_2096_1676/master/2096.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=73947c2c06158ef6c2da357e352d1421">
+        <media:credit scheme="urn:ebu">Photograph: Copyright: The Mason family</media:credit>
+      </media:content>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/3172fb7a9441eeba4b6c36f8018ae8d8d14adedd/0_656_2096_1676/master/2096.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7b83f378cec21582529ae4b3a5ad5203">
+        <media:credit scheme="urn:ebu">Photograph: Copyright: The Mason family</media:credit>
       </media:content>
       <dc:creator>Lisa O’Carroll Senior correspondent</dc:creator>
-      <dc:date>2026-12-21T15:07:24Z</dc:date>
+      <dc:date>2026-12-22T07:00:56Z</dc:date>
     </item>
     <item>
-      <title>Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike</title>
-      <link>https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike</link>
-      <description>&lt;p&gt;Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea&lt;/p&gt;&lt;p&gt;Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"&gt;Ukraine targeted the bridge with drones and missiles over the weekend&lt;/a&gt;, with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section. The full scale of the damage was not immediately clear.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/world/crimea">Crimea</category>
-      <category domain="https://www.theguardian.com/world/russia">Russia</category>
-      <category domain="https://www.theguardian.com/world/ukraine">Ukraine</category>
-      <category domain="https://www.theguardian.com/world/europe-news">Europe</category>
-      <category domain="https://www.theguardian.com/world/world">World news</category>
-      <pubDate>Mon, 21 Dec 2026 13:49:18 GMT</pubDate>
-      <guid>https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/724e25a5c67dfc56ec1b5d28f0b6db6d37f69415/0_2_2160_1727/master/2160.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7efce44c6ff6d906920f3ab3b36fe7c8">
-        <media:credit scheme="urn:ebu">Photograph: The Ministry of Defense of Ukraine</media:credit>
-      </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/724e25a5c67dfc56ec1b5d28f0b6db6d37f69415/0_2_2160_1727/master/2160.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d5d95ca2510b03392127df27c59ba964">
-        <media:credit scheme="urn:ebu">Photograph: The Ministry of Defense of Ukraine</media:credit>
-      </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/724e25a5c67dfc56ec1b5d28f0b6db6d37f69415/0_2_2160_1727/master/2160.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e8dcb5a9a52956ea4602bc7ad8989b89">
-        <media:credit scheme="urn:ebu">Photograph: The Ministry of Defense of Ukraine</media:credit>
-      </media:content>
-      <dc:creator>Pjotr Sauer</dc:creator>
-      <dc:date>2026-12-21T13:49:18Z</dc:date>
-    </item>
-    <item>
-      <title>EU sends experts to Serbia to help investigate explosives factory blasts</title>
-      <link>https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts</link>
-      <description>&lt;p&gt;Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16&lt;/p&gt;&lt;p&gt;EU investigators are due to arrive in Serbia to assist the investigation into last week’s &lt;a href="https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"&gt;deadly explosions at a TNT plant&lt;/a&gt;, as Brussels says it is “deeply concerned” at reports that US intelligence believed Russian military spies were behind the blasts.&lt;/p&gt;&lt;p&gt;Three prosecutors and two experts from Eurojust, the bloc’s criminal justice cooperation agency, would join Serbian organised crime prosecutors leading the investigation on Monday, the country’s chief prosecutor said over the weekend, with the UK and the US also offering assistance.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/world/serbia">Serbia</category>
-      <category domain="https://www.theguardian.com/world/eu">European Union</category>
-      <category domain="https://www.theguardian.com/world/russia">Russia</category>
-      <category domain="https://www.theguardian.com/world/espionage">Espionage</category>
-      <category domain="https://www.theguardian.com/world/ukraine">Ukraine</category>
-      <category domain="https://www.theguardian.com/world/arms-trade">Arms trade</category>
-      <category domain="https://www.theguardian.com/world/europe-news">Europe</category>
-      <category domain="https://www.theguardian.com/world/world">World news</category>
-      <pubDate>Mon, 21 Dec 2026 12:49:50 GMT</pubDate>
-      <guid>https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/f8671d77c52aa53789d5940df32cbd27fe0a2323/701_0_4169_3334/master/4169.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=83521b30458ef11493edb99ffc51355b">
-        <media:credit scheme="urn:ebu">Photograph: Aleksa Stankovic/AFP/Getty Images</media:credit>
-      </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/f8671d77c52aa53789d5940df32cbd27fe0a2323/701_0_4169_3334/master/4169.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c1cc9a6c4d3aee1fa3ae823a89a98f06">
-        <media:credit scheme="urn:ebu">Photograph: Aleksa Stankovic/AFP/Getty Images</media:credit>
-      </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/f8671d77c52aa53789d5940df32cbd27fe0a2323/701_0_4169_3334/master/4169.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b158a52ffd2517d9c0d176d89490c194">
-        <media:credit scheme="urn:ebu">Photograph: Aleksa Stankovic/AFP/Getty Images</media:credit>
-      </media:content>
-      <dc:creator>Jon Henley in Paris</dc:creator>
-      <dc:date>2026-12-21T12:49:50Z</dc:date>
-    </item>
-    <item>
-      <title>Sicily approves €500-a-month grants for young people who stay on the island</title>
-      <link>https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay</link>
-      <description>&lt;p&gt;Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus&lt;/p&gt;&lt;p&gt;Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the island, as it grapples with a dramatic decline in its population after tens of thousands of young people left in recent years to work or study on the Italian mainland.&lt;/p&gt;&lt;p&gt;Under the scheme, called the &lt;a href="https://www.ilpost.it/2026/12/17/500-euro-sicilia/"&gt;“income to stay”&lt;/a&gt;, eligible young Sicilians whose household income is €35,000 or less a year will be able to claim up to €6,000 over 12 months to help cover rent, university fees or vocational training.&lt;/p&gt; &lt;a href="https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/world/italy">Italy</category>
-      <category domain="https://www.theguardian.com/society/youngpeople">Young people</category>
-      <category domain="https://www.theguardian.com/world/depopulation">Depopulation</category>
-      <category domain="https://www.theguardian.com/world/europe-news">Europe</category>
-      <category domain="https://www.theguardian.com/world/world">World news</category>
-      <category domain="https://www.theguardian.com/society/society">Society</category>
-      <pubDate>Mon, 21 Dec 2026 10:39:38 GMT</pubDate>
-      <guid>https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/66f567c38df29863619875a30f110269f90fbf77/1000_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2d5fa555cb598b2c745b245abc0859bd">
-        <media:credit scheme="urn:ebu">Photograph: Sergio Catastini/Getty Images/500px</media:credit>
-      </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/66f567c38df29863619875a30f110269f90fbf77/1000_0_5000_4000/master/5000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1a3ed0547df5419274271f563e93192c">
-        <media:credit scheme="urn:ebu">Photograph: Sergio Catastini/Getty Images/500px</media:credit>
-      </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/66f567c38df29863619875a30f110269f90fbf77/1000_0_5000_4000/master/5000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6200bd4020bfa0b246c43a243932f092">
-        <media:credit scheme="urn:ebu">Photograph: Sergio Catastini/Getty Images/500px</media:credit>
-      </media:content>
-      <dc:creator>Lorenzo Tondo in Palermo</dc:creator>
-      <dc:date>2026-12-21T10:39:38Z</dc:date>
-    </item>
-    <item>
-      <title>Eurostar hit by cyber-attack that may have stolen customer travel details</title>
-      <link>https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe</link>
-      <description>&lt;p&gt;Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href="https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned"&gt;How long can organisations keep your data, and should you be concerned?&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Eurostar has been hit by a cyber-attack days before Christmas, marking the second hack of a big European rail operator in recent weeks.&lt;/p&gt;&lt;p&gt;The rail company, which runs services connecting the UK, France, Belgium, the Netherlands and Germany, said its systems had detected unauthorised activity.&lt;/p&gt; &lt;a href="https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/business/eurostar">Eurostar</category>
-      <category domain="https://www.theguardian.com/business/business">Business</category>
-      <category domain="https://www.theguardian.com/uk/rail-transport">Rail transport</category>
-      <category domain="https://www.theguardian.com/uk/transport">Transport</category>
-      <category domain="https://www.theguardian.com/world/rail-transport">Rail transport</category>
-      <category domain="https://www.theguardian.com/world/europe-news">Europe</category>
-      <category domain="https://www.theguardian.com/world/world">World news</category>
+      <title>TV drama based on Cachou the poisoned bear sparks row in rural Spain</title>
+      <link>https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row</link>
+      <description>&lt;p&gt;Authorities in region where animal died have accused series of peddling rural stereotypes, but makers say it is fictional&lt;/p&gt;&lt;p&gt;Authorities in a small region of the Spanish Pyrenees have accused the makers of a new TV drama based on the &lt;a href="https://www.independent.co.uk/tech/cachou-spanish-bear-life-death-b1883276.html"&gt;notorious poisoning of a brown bear&lt;/a&gt; of peddling urban-centric “stereotypes and distortions” that are damaging the reputation of the area and its inhabitants.&lt;/p&gt;&lt;p&gt;The thriller &lt;a href="https://www.movistarplus.es/series/matar-a-un-oso/ficha?tipo=E&amp;amp;id=3393882"&gt;Matar a un oso&lt;/a&gt; (The Killing of a Bear) is inspired by the death of Cachou, a six-year-old 140kg (310lb) bear that was found dead in a forest in the Val d’Aran region of north-east Spain in April 2020.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row"&gt;Continue reading...&lt;/a&gt;</description>
       <category domain="https://www.theguardian.com/world/spain">Spain</category>
-      <category domain="https://www.theguardian.com/technology/cybercrime">Cybercrime</category>
-      <category domain="https://www.theguardian.com/technology/technology">Technology</category>
-      <category domain="https://www.theguardian.com/uk/uk">UK news</category>
-      <pubDate>Mon, 21 Dec 2026 08:31:35 GMT</pubDate>
-      <guid>https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/be715dbc746ce801c753fa047eed44bd8dca3df7/798_0_4183_3347/master/4183.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=806b868b32bd76f92e8d62072efaec6e">
-        <media:credit scheme="urn:ebu">Photograph: Peter Summers/Getty Images</media:credit>
+      <category domain="https://www.theguardian.com/world/europe-news">Europe</category>
+      <category domain="https://www.theguardian.com/world/animals">Animals</category>
+      <pubDate>Tue, 22 Dec 2026 06:00:56 GMT</pubDate>
+      <guid>https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/05fdc560dd070d2c642e9a2a5c27e2efaf76ff10/359_0_2000_1600/master/2000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a3c83ea0dfb45476d901acf8d3a4dcc2">
+        <media:credit scheme="urn:ebu">Photograph: Bárbara Sánchez Palomero/Movistar Plus +</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/be715dbc746ce801c753fa047eed44bd8dca3df7/798_0_4183_3347/master/4183.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a26f66990d02758e986df52f0e4151b2">
-        <media:credit scheme="urn:ebu">Photograph: Peter Summers/Getty Images</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/05fdc560dd070d2c642e9a2a5c27e2efaf76ff10/359_0_2000_1600/master/2000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=08986aa4e3902017c1285876f03d6476">
+        <media:credit scheme="urn:ebu">Photograph: Bárbara Sánchez Palomero/Movistar Plus +</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/be715dbc746ce801c753fa047eed44bd8dca3df7/798_0_4183_3347/master/4183.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=14cd6076f7908324d9442ae240257913">
-        <media:credit scheme="urn:ebu">Photograph: Peter Summers/Getty Images</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/05fdc560dd070d2c642e9a2a5c27e2efaf76ff10/359_0_2000_1600/master/2000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d8635e61b8173706fb595944a6591abe">
+        <media:credit scheme="urn:ebu">Photograph: Bárbara Sánchez Palomero/Movistar Plus +</media:credit>
       </media:content>
-      <dc:creator>Lauren Almeida</dc:creator>
-      <dc:date>2026-12-21T08:31:35Z</dc:date>
+      <dc:creator>Sam Jones</dc:creator>
+      <dc:date>2026-12-22T06:00:56Z</dc:date>
+    </item>
+    <item>
+      <title>Deal to unify Libya after 15 years of east-west division falters over incendiary report</title>
+      <link>https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report</link>
+      <description>&lt;p&gt;Man proposed by US to become president allegedly linked to destabilisation plot against western Libya this summer&lt;/p&gt;&lt;p&gt;A deal to end to 15 years of military and political divisions between east and west Libya has been put in jeopardy by an internal military report claiming the man proposed by the US to become president of a united Libya was linked to a plot in August to destabilise the country’s west and assassinate some of its key leaders.&lt;/p&gt;&lt;p&gt;The report, seen by the Guardian, names those involved in the alleged destabilisation plot as answering to Saddam Haftar and being drawn from his military apparatus.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/world/libya">Libya</category>
+      <category domain="https://www.theguardian.com/us-news/us-foreign-policy">US foreign policy</category>
+      <category domain="https://www.theguardian.com/us-news/trump-administration">Trump administration</category>
+      <category domain="https://www.theguardian.com/world/middleeast">Middle East and north Africa</category>
+      <category domain="https://www.theguardian.com/world/world">World news</category>
+      <pubDate>Tue, 22 Dec 2026 08:00:03 GMT</pubDate>
+      <guid>https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/8b5034347312e88d3d12d32858c09c254dd51dc8/480_0_4800_3840/master/4800.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dc1a1f8eb785c61eec3d84af3907d6cd">
+        <media:credit scheme="urn:ebu">Photograph: Anadolu Agency/Getty Images</media:credit>
+      </media:content>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/8b5034347312e88d3d12d32858c09c254dd51dc8/480_0_4800_3840/master/4800.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=162408f64e91bed4a30fe81eeef858b8">
+        <media:credit scheme="urn:ebu">Photograph: Anadolu Agency/Getty Images</media:credit>
+      </media:content>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/8b5034347312e88d3d12d32858c09c254dd51dc8/480_0_4800_3840/master/4800.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ecfabf27e54b0c7ca55cab3c3e3db7eb">
+        <media:credit scheme="urn:ebu">Photograph: Anadolu Agency/Getty Images</media:credit>
+      </media:content>
+      <dc:creator>Patrick Wintour Diplomatic editor</dc:creator>
+      <dc:date>2026-12-22T08:00:03Z</dc:date>
+    </item>
+    <item>
+      <title>Human rights experts urge Oman to call off deportation of Guantánamo Yemenis</title>
+      <link>https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis</link>
+      <description>&lt;p&gt;UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk&lt;/p&gt;&lt;p&gt;A UN panel of human rights experts has called on Oman to halt the proposed deportation of 11 former Guantánamo prisoners to Yemen, saying it would put their lives at “grave risk”.&lt;/p&gt;&lt;p&gt;The 11 Yemeni men have been living in Oman for two years after they were &lt;a href="https://www.theguardian.com/us-news/2025/jan/06/yemeni-prisoners-guantanamo-oman-transfer"&gt;transferred there&lt;/a&gt; from the Guantánamo Bay prison camp by the US in the last days of the Biden administration in January 2025.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/world/oman">Oman</category>
+      <category domain="https://www.theguardian.com/us-news/guantanamo-bay">Guantánamo Bay</category>
+      <category domain="https://www.theguardian.com/world/yemen">Yemen</category>
+      <category domain="https://www.theguardian.com/world/unitednations">United Nations</category>
+      <category domain="https://www.theguardian.com/us-news/us-politics">US politics</category>
+      <category domain="https://www.theguardian.com/world/world">World news</category>
+      <category domain="https://www.theguardian.com/world/middleeast">Middle East and north Africa</category>
+      <category domain="https://www.theguardian.com/law/human-rights">Human rights</category>
+      <category domain="https://www.theguardian.com/us-news/us-news">US news</category>
+      <pubDate>Tue, 22 Dec 2026 06:00:55 GMT</pubDate>
+      <guid>https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/bf8be39b1eaf761918208077633ce664aa18c1f2/422_0_3640_2912/master/3640.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d148440a09bbfd165f42077f844b8e6c">
+        <media:credit scheme="urn:ebu">Photograph: Mohammed Huwais/AFP/Getty Images</media:credit>
+      </media:content>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/bf8be39b1eaf761918208077633ce664aa18c1f2/422_0_3640_2912/master/3640.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a18c8b25ec5c1b55b2aa94ae130d7382">
+        <media:credit scheme="urn:ebu">Photograph: Mohammed Huwais/AFP/Getty Images</media:credit>
+      </media:content>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/bf8be39b1eaf761918208077633ce664aa18c1f2/422_0_3640_2912/master/3640.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=80746ea54fa3fe774390dcae89763135">
+        <media:credit scheme="urn:ebu">Photograph: Mohammed Huwais/AFP/Getty Images</media:credit>
+      </media:content>
+      <dc:creator>Julian Borger Senior international correspondent</dc:creator>
+      <dc:date>2026-12-22T06:00:55Z</dc:date>
     </item>
     <item>
       <title>UN forced to appoint caretaker secretary general as UK row with UAE deepens</title>
@@ -746,53 +775,6 @@
       </media:content>
       <dc:creator>Emma Graham-Harrison in Jerusalem and Lorenzo Tondo</dc:creator>
       <dc:date>2026-12-21T14:31:15Z</dc:date>
-    </item>
-    <item>
-      <title>Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut</title>
-      <link>https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon</link>
-      <description>&lt;p&gt;Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally &lt;/p&gt;&lt;p&gt;Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday.&lt;/p&gt;&lt;p&gt;The army later said shots fired at the protesters killed one person.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/world/hezbollah">Hezbollah</category>
-      <category domain="https://www.theguardian.com/world/lebanon">Lebanon</category>
-      <category domain="https://www.theguardian.com/us-news/trump-administration">Trump administration</category>
-      <category domain="https://www.theguardian.com/world/israel">Israel</category>
-      <category domain="https://www.theguardian.com/world/middleeast">Middle East and north Africa</category>
-      <pubDate>Mon, 21 Dec 2026 02:00:16 GMT</pubDate>
-      <guid>https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/59fea7c35a4903fd198354f1a000bf6440bb7221/1365_0_6827_5462/master/6827.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=77a8d7a6a72e1a39cae9270425e67e25">
-        <media:credit scheme="urn:ebu">Photograph: Anwar Amro/AFP/Getty Images</media:credit>
-      </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/59fea7c35a4903fd198354f1a000bf6440bb7221/1365_0_6827_5462/master/6827.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=382b1e30ba4401e603c9b8dcba0aaba5">
-        <media:credit scheme="urn:ebu">Photograph: Anwar Amro/AFP/Getty Images</media:credit>
-      </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/59fea7c35a4903fd198354f1a000bf6440bb7221/1365_0_6827_5462/master/6827.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8f04bb85884eda5f72aff9bf0e59f58e">
-        <media:credit scheme="urn:ebu">Photograph: Anwar Amro/AFP/Getty Images</media:credit>
-      </media:content>
-      <dc:creator>Agence France-Presse</dc:creator>
-      <dc:date>2026-12-21T02:00:16Z</dc:date>
-    </item>
-    <item>
-      <title>Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened</title>
-      <link>https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates</link>
-      <description>&lt;p&gt;At least 45 people, including many officers, were injured after a night of protests in Tel Aviv&lt;/p&gt;&lt;p&gt;We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers.&lt;/p&gt;&lt;p&gt;Police responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioters.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ibrahim Amash: &lt;/strong&gt;The resident of Jisr az-Zarqa said his armed attackers beat him, shouted racist slogans and extensively damaged his car, and despite his calls for help, police only arrived after considerable delay. They also refused to register his complaint after he was discharged from hospital.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Nouran Farra&lt;/strong&gt; was with her husband and two children in their car when they were surrounded by attacker who identified her by her hijab.&lt;/p&gt;&lt;p&gt;“The attackers surrounded their car, attempted to open its doors and shouted racist slogans. When a bystander urged them to stop because young children were inside, they responded: ‘They’re Arabs’ children, let them die too’, the NGO says.&lt;/p&gt; &lt;a href="https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/world/middleeast">Middle East and north Africa</category>
-      <category domain="https://www.theguardian.com/world/world">World news</category>
-      <category domain="https://www.theguardian.com/world/israel">Israel</category>
-      <category domain="https://www.theguardian.com/world/benjamin-netanyahu">Benjamin Netanyahu</category>
-      <category domain="https://www.theguardian.com/world/gadi-eisenkot">Gadi Eisenkot</category>
-      <category domain="https://www.theguardian.com/world/protest">Protest</category>
-      <pubDate>Sun, 20 Dec 2026 15:52:00 GMT</pubDate>
-      <guid>https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4781220b8a3d67c2377dbacbc8801520">
-        <media:credit scheme="urn:ebu">Photograph: Jack Guez/AFP/Getty Images</media:credit>
-      </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=181d202e28696e8a8a5aee4f1b1b2841">
-        <media:credit scheme="urn:ebu">Photograph: Jack Guez/AFP/Getty Images</media:credit>
-      </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2ace25945b6951036f5da1192a2291e1">
-        <media:credit scheme="urn:ebu">Photograph: Jack Guez/AFP/Getty Images</media:credit>
-      </media:content>
-      <dc:creator>Frances Mao</dc:creator>
-      <dc:date>2026-12-20T15:52:00Z</dc:date>
     </item>
     <item>
       <title>India coalmine explosion kills 42 as toxic gases impede rescue mission</title>
@@ -922,266 +904,257 @@
       <dc:date>2026-12-15T07:30:14Z</dc:date>
     </item>
     <item>
-      <title>Inspectors had already shut two rides at Glasgow funfair where woman was badly injured</title>
-      <link>https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival</link>
-      <description>&lt;p&gt;Health and Safety Executive attended Irn-Bru Carnival day before ride cart reportedly overturned on to people&lt;/p&gt;&lt;p&gt;Safety inspectors shut down two rides at a funfair in Glasgow the day before a serious accident on a third ride left a woman with life-threatening injuries.&lt;/p&gt;&lt;p&gt;Three people, including a nine-year-old girl, were injured in &lt;a href="https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"&gt;the accident&lt;/a&gt; on a spinning ride called the Jumpin’ Frog on Friday – the opening day of the Irn-Bru Carnival – which witnesses compared to a car crash.&lt;/p&gt; &lt;a href="https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/uk/glasgow">Glasgow</category>
-      <category domain="https://www.theguardian.com/uk/scotland">Scotland</category>
+      <title>‘Scrooges’ cancel Hampstead’s mixed Christmas Day swim</title>
+      <link>https://www.theguardian.com/uk-news/2026/dec/22/scrooges-cancel-hampstead-london-mixed-christmas-swim</link>
+      <description>&lt;p&gt;Pond devotees condemn City of London’s decision to end ‘a beloved tradition for countless families’&lt;/p&gt;&lt;p&gt;The City of London Corporation has been compared to Scrooge for cancelling a “beloved” mixed Christmas swim in the ponds on Hampstead Heath.&lt;/p&gt;&lt;p&gt;Swimmers at the famed ladies’ pond in the north London park, which has attracted celebrities including Helena Bonham Carter, Emma Thompson and Kate Moss for a dip, also branded the corporation “ridiculous” for banning nudity in the showers.&lt;/p&gt; &lt;a href="https://www.theguardian.com/uk-news/2026/dec/22/scrooges-cancel-hampstead-london-mixed-christmas-swim"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/uk/london">London</category>
       <category domain="https://www.theguardian.com/uk/uk">UK news</category>
-      <pubDate>Mon, 21 Dec 2026 22:27:16 GMT</pubDate>
-      <guid>https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/0c856923257762c2eee66ec55617a5509dee7120/477_0_4259_3407/master/4259.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ba8351f5ff2fd807f75b4d8764186777">
-        <media:credit scheme="urn:ebu">Photograph: Jacob Hughes/Alamy</media:credit>
+      <category domain="https://www.theguardian.com/lifeandstyle/swimming">Swimming</category>
+      <category domain="https://www.theguardian.com/travel/water-sports-holidays">Water sports holidays</category>
+      <pubDate>Tue, 22 Dec 2026 13:11:31 GMT</pubDate>
+      <guid>https://www.theguardian.com/uk-news/2026/dec/22/scrooges-cancel-hampstead-london-mixed-christmas-swim</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/80051fc6aabbfccf035e2d7af695d876281d90e8/199_0_4162_3330/master/4162.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=68dde1cbd1e2ac31cb78f3ece7e7343d">
+        <media:credit scheme="urn:ebu">Photograph: ImageryBT/Alamy</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/0c856923257762c2eee66ec55617a5509dee7120/477_0_4259_3407/master/4259.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a2ba8f8632728de5f439393bd60576f5">
-        <media:credit scheme="urn:ebu">Photograph: Jacob Hughes/Alamy</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/80051fc6aabbfccf035e2d7af695d876281d90e8/199_0_4162_3330/master/4162.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7ca80bc3961e46129bfdeaa2ba94fef1">
+        <media:credit scheme="urn:ebu">Photograph: ImageryBT/Alamy</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/0c856923257762c2eee66ec55617a5509dee7120/477_0_4259_3407/master/4259.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=af42561f23be86cebe2e51d22dd23e4a">
-        <media:credit scheme="urn:ebu">Photograph: Jacob Hughes/Alamy</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/80051fc6aabbfccf035e2d7af695d876281d90e8/199_0_4162_3330/master/4162.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a777445cb81f208ac64c9b4d379cd932">
+        <media:credit scheme="urn:ebu">Photograph: ImageryBT/Alamy</media:credit>
       </media:content>
-      <dc:creator>Harry Cockburn</dc:creator>
-      <dc:date>2026-12-21T22:27:16Z</dc:date>
+      <dc:creator>Helena Horton</dc:creator>
+      <dc:date>2026-12-22T13:11:31Z</dc:date>
     </item>
     <item>
-      <title>Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’</title>
-      <link>https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties</link>
-      <description>&lt;p&gt;Escalation follows investigation into alleged sexual misconduct of kissing a student in 2018&lt;/p&gt;&lt;p&gt;The University of Cambridge has escalated its action against its chancellor, Chris Smith, asking him to “step back from all official duties”.&lt;/p&gt;&lt;p&gt;The Labour peer and former cabinet minister had already withdrawn from some student-facing duties after an investigation into alleged sexual misconduct, specifically that he kissed a student in 2018 while master of Pembroke College.&lt;/p&gt; &lt;a href="https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/politics/chris-smith">Chris Smith</category>
-      <category domain="https://www.theguardian.com/education/cambridgeuniversity">University of Cambridge</category>
-      <category domain="https://www.theguardian.com/education/education">Education</category>
-      <category domain="https://www.theguardian.com/education/higher-education">Higher education</category>
-      <category domain="https://www.theguardian.com/politics/labour">Labour</category>
-      <category domain="https://www.theguardian.com/uk/uk">UK news</category>
-      <pubDate>Mon, 21 Dec 2026 20:00:57 GMT</pubDate>
-      <guid>https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/40aa70efa00a373bd5a8aad77547c3de79ead939/0_1137_4000_3197/master/4000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8355900946a25233f9438bede51042b3">
-        <media:credit scheme="urn:ebu">Photograph: Joe Giddens/PA</media:credit>
-      </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/40aa70efa00a373bd5a8aad77547c3de79ead939/0_1137_4000_3197/master/4000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9e4626b91d8100b0035517991dbd12fc">
-        <media:credit scheme="urn:ebu">Photograph: Joe Giddens/PA</media:credit>
-      </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/40aa70efa00a373bd5a8aad77547c3de79ead939/0_1137_4000_3197/master/4000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=11e02dcdb453fbdb3fe699a45645ca49">
-        <media:credit scheme="urn:ebu">Photograph: Joe Giddens/PA</media:credit>
-      </media:content>
-      <dc:creator>Sally Weale Education correspondent</dc:creator>
-      <dc:date>2026-12-21T20:00:57Z</dc:date>
-    </item>
-    <item>
-      <title>Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her</title>
-      <link>https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young</link>
-      <description>&lt;p&gt;Philip Young given 24-year minimum term, with four others he invited to family home also jailed and a fifth to be sentenced&lt;/p&gt;&lt;p&gt;A woman who was raped and sexually abused by her then husband and strangers he had recruited online has been hailed as a “hero of our times”, as her former partner was sentenced to life in prison.&lt;/p&gt;&lt;p&gt;The former Conservative councillor Philip Young, 50, advertised his then wife, Joanne Young, on dating and swinging websites so he could invite men to the home to abuse her in a case of “horror and utter depravity” that has been likened to Gisèle Pelicot’s ordeal in France.&lt;/p&gt; &lt;a href="https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/society/rape">Rape and sexual assault</category>
-      <category domain="https://www.theguardian.com/uk/ukcrime">Crime</category>
-      <category domain="https://www.theguardian.com/uk/swindon">Swindon</category>
-      <category domain="https://www.theguardian.com/uk-news/wiltshire">Wiltshire</category>
-      <category domain="https://www.theguardian.com/uk-news/england">England</category>
-      <category domain="https://www.theguardian.com/uk/uk">UK news</category>
-      <category domain="https://www.theguardian.com/society/violence-against-women-and-girls">Violence against women and girls</category>
-      <pubDate>Mon, 21 Dec 2026 19:13:25 GMT</pubDate>
-      <guid>https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/3fb373c4031300093a343c73219a4b351d9be7ab/0_270_3822_3057/master/3822.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=81255703093df6fdb914c599dc72702c">
-        <media:credit scheme="urn:ebu">Photograph: Leon Neal/Getty Images</media:credit>
-      </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/3fb373c4031300093a343c73219a4b351d9be7ab/0_270_3822_3057/master/3822.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=86e3d6158239375311cf731c9a5fa94e">
-        <media:credit scheme="urn:ebu">Photograph: Leon Neal/Getty Images</media:credit>
-      </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/3fb373c4031300093a343c73219a4b351d9be7ab/0_270_3822_3057/master/3822.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c6ea9671172f0195d91c138d8291aaa5">
-        <media:credit scheme="urn:ebu">Photograph: Leon Neal/Getty Images</media:credit>
-      </media:content>
-      <dc:creator>Jamie Grierson</dc:creator>
-      <dc:date>2026-12-21T19:13:25Z</dc:date>
-    </item>
-    <item>
-      <title>Catching chemical rapists requires paradigm shift in policing, official says</title>
-      <link>https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca</link>
-      <description>&lt;p&gt;NCA deputy director says officers turning to tactics used against organised crime to identify sex offender networks &lt;/p&gt;&lt;p&gt;Catching so-called chemical rapists like Philip Young who use online networks to arrange their crimes requires a “paradigm shift” in police work, a senior official has said.&lt;/p&gt;&lt;p&gt;Young, 50, was &lt;a href="https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"&gt;jailed for life&lt;/a&gt; with a minimum term of 24 years on Monday for drugging and raping his then wife, Joanne Young. Men he had recruited online to abuse her were also sentenced to lengthy prison terms.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Information and support for anyone affected by rape or sexual abuse issues is available from the following organisations. In the UK, &lt;a href="https://rapecrisis.org.uk/"&gt;Rape Crisis&lt;/a&gt; offers support on 0808 500 2222 in England and Wales, 0808 801 0302 in &lt;a href="https://www.rapecrisisscotland.org.uk/"&gt;Scotland&lt;/a&gt;, or 0800 0246 991 in &lt;a href="https://rapecrisisni.org.uk/"&gt;Northern Ireland&lt;/a&gt;. In the US, &lt;a href="https://www.rainn.org/"&gt;Rainn&lt;/a&gt; offers support on 800-656-4673. In Australia, support is available at &lt;a href="https://www.1800respect.org.au/"&gt;1800Respect&lt;/a&gt; (1800 737 732). Other international helplines can be found at &lt;a href="http://ibiblio.org/rcip/internl.html"&gt;ibiblio.org/rcip/internl.html&lt;/a&gt;&lt;/em&gt;&lt;/p&gt; &lt;a href="https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/uk-news/national-crime-agency">NCA (National Crime Agency)</category>
-      <category domain="https://www.theguardian.com/uk/police">Police</category>
-      <category domain="https://www.theguardian.com/society/rape">Rape and sexual assault</category>
-      <category domain="https://www.theguardian.com/uk/ukcrime">Crime</category>
-      <category domain="https://www.theguardian.com/society/society">Society</category>
-      <category domain="https://www.theguardian.com/uk/uk">UK news</category>
-      <pubDate>Mon, 21 Dec 2026 18:05:05 GMT</pubDate>
-      <guid>https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/24184d0ebe52084a7265f481588c29b74a56485c/0_982_4000_3200/master/4000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d512c6fe220a7bb5c913df19147cdc0c">
-        <media:credit scheme="urn:ebu">Photograph: CPS/PA</media:credit>
-      </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/24184d0ebe52084a7265f481588c29b74a56485c/0_982_4000_3200/master/4000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4f045d8c9cb20fb04f1d50c18f9c314c">
-        <media:credit scheme="urn:ebu">Photograph: CPS/PA</media:credit>
-      </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/24184d0ebe52084a7265f481588c29b74a56485c/0_982_4000_3200/master/4000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=62d03812483ebe4628966bf588873c69">
-        <media:credit scheme="urn:ebu">Photograph: CPS/PA</media:credit>
-      </media:content>
-      <dc:creator>Jamie Grierson</dc:creator>
-      <dc:date>2026-12-21T18:05:05Z</dc:date>
-    </item>
-    <item>
-      <title>Manchester City owners received £120m in taxpayer-funded property loans</title>
-      <link>https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans</link>
-      <description>&lt;p&gt;Exclusive: Sum criticised as ‘sweetheart’ deal that failed to deliver single affordable home&lt;/p&gt;&lt;p&gt;The billionaire owners of Manchester City received £120m in taxpayer-funded loans as part of a “sweetheart” property deal that failed to deliver a single affordable home, the Guardian can reveal.&lt;/p&gt;&lt;p&gt;Sheikh Mansour, the UAE vice-president and a scion of one of the world’s richest families, was lent the sums as part of a property project that has faced scrutiny since the &lt;a href="https://www.theguardian.com/football/2026/sep/25/manchester-city-found-guilty-of-breaking-premier-leagues-financial-fair-play-rules"&gt;financial cheating scandal&lt;/a&gt; engulfing his Premier League club.&lt;/p&gt; &lt;a href="https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/uk/manchester">Manchester</category>
-      <category domain="https://www.theguardian.com/football/sheikh-mansour">Sheikh Mansour</category>
-      <category domain="https://www.theguardian.com/politics/andyburnham">Andy Burnham</category>
-      <category domain="https://www.theguardian.com/business/realestate">Real estate</category>
-      <category domain="https://www.theguardian.com/uk/greater-manchester">Greater Manchester</category>
-      <category domain="https://www.theguardian.com/business/business">Business</category>
+      <title>Burnham confirms he wants new second chamber to be elected by regional list system – UK politics live</title>
+      <link>https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news</link>
+      <description>&lt;p&gt;Prime minister gives details on how a senate of the nations and regions, his planned replacement for the House of Lords, would work&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Andy Burnham&lt;/strong&gt; has suggested that the government may tighten the law to stop anyone thinking that third-party consent could be a defence against a charge of rape.&lt;/p&gt;&lt;p&gt;The prime minister was speaking today in response to &lt;a href="https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"&gt;the sentencing of the last of the defendants in the case of Joanne Young&lt;/a&gt;, who was drugged and raped by her husband and by other men he invited to abuse her while she was unconscious.&lt;/p&gt;&lt;p&gt;Joanne’s bravery is just immense and I think we all pay tribute to her. But it’s not enough for somebody like me just to say that and not hear what she’s saying, and I do hear what she’s saying.&lt;/p&gt;&lt;p&gt;She’s made a call for the consent laws to be strengthened and I’m ready, absolutely, to look at that with her and see if we can get in place a law that prevents the notion of third-party consent, which obviously is completely wrong.&lt;/p&gt;&lt;p&gt;[Young] also talked about images circulating on social media and I think the social media companies need to step up here again and take more responsibility.&lt;/p&gt;&lt;p&gt;More broadly, she makes the justified call for male allies to step forward and speak out more, and I guess that falls to me more than anybody else in the country. And I’m ready to do it.&lt;/p&gt;&lt;p&gt;I said in the 10-year plan last week that in the new year I will personally lead a national drive around culture change.&lt;/p&gt;&lt;p&gt;People said to me, you’re going to have to change when you do the job [as PM].&lt;/p&gt;&lt;p&gt;And at the start, I didn’t because … I’ve used it as a bit of a barometer, really. What are people saying about this? What are they saying about that? As a mayor you could use it like that. Has this gone down well? Has this gone down badly?&lt;/p&gt; &lt;a href="https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news"&gt;Continue reading...&lt;/a&gt;</description>
       <category domain="https://www.theguardian.com/politics/politics">Politics</category>
       <category domain="https://www.theguardian.com/uk/uk">UK news</category>
-      <category domain="https://www.theguardian.com/football/manchestercity">Manchester City</category>
-      <category domain="https://www.theguardian.com/money/property">Property</category>
-      <category domain="https://www.theguardian.com/society/housing">Housing</category>
-      <category domain="https://www.theguardian.com/society/society">Society</category>
-      <category domain="https://www.theguardian.com/inequality/inequality">Inequality</category>
-      <category domain="https://www.theguardian.com/society/communities">Communities</category>
-      <pubDate>Mon, 21 Dec 2026 18:00:41 GMT</pubDate>
-      <guid>https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/a10b4127e1f5c22f1db9b281d1bb1f1734f576ee/0_0_7200_5760/master/7200.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3bc608f500ea8766f8cd0315137fead0">
-        <media:credit scheme="urn:ebu">Photograph: Christopher Furlong/Getty Images</media:credit>
+      <category domain="https://www.theguardian.com/politics/labour">Labour</category>
+      <category domain="https://www.theguardian.com/politics/andyburnham">Andy Burnham</category>
+      <category domain="https://www.theguardian.com/politics/kemi-badenoch">Kemi Badenoch</category>
+      <category domain="https://www.theguardian.com/politics/conservatives">Conservatives</category>
+      <category domain="https://www.theguardian.com/money/energy">Energy bills</category>
+      <category domain="https://www.theguardian.com/business/cost-of-living-crisis">UK cost of living crisis</category>
+      <category domain="https://www.theguardian.com/politics/hmrc">HMRC</category>
+      <category domain="https://www.theguardian.com/politics/lords">House of Lords</category>
+      <category domain="https://www.theguardian.com/politics/pr">Proportional representation</category>
+      <category domain="https://www.theguardian.com/technology/smartphones">Smartphones</category>
+      <category domain="https://www.theguardian.com/media/social-media">Social media</category>
+      <category domain="https://www.theguardian.com/politics/lordreform">Lords reform</category>
+      <category domain="https://www.theguardian.com/uk-news/social-media-ban">Social media ban</category>
+      <category domain="https://www.theguardian.com/technology/mobilephones">Mobile phones</category>
+      <category domain="https://www.theguardian.com/society/rape">Rape and sexual assault</category>
+      <category domain="https://www.theguardian.com/society/violence-against-women-and-girls">Violence against women and girls</category>
+      <pubDate>Tue, 22 Dec 2026 13:09:55 GMT</pubDate>
+      <guid>https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/ef16d1afec48a6b4f1d3aeeab40207a4bbb1bae7/0_0_4167_3333/master/4167.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e336eb48794486591c19fe53c68c05a6">
+        <media:credit scheme="urn:ebu">Photograph: Peter Nicholls/Pool AFP/AP</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/a10b4127e1f5c22f1db9b281d1bb1f1734f576ee/0_0_7200_5760/master/7200.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0e8e3c693e4f69e6a18ff60e9ae5ceaa">
-        <media:credit scheme="urn:ebu">Photograph: Christopher Furlong/Getty Images</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/ef16d1afec48a6b4f1d3aeeab40207a4bbb1bae7/0_0_4167_3333/master/4167.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e12790c48c4f7871c6fb7a1474773198">
+        <media:credit scheme="urn:ebu">Photograph: Peter Nicholls/Pool AFP/AP</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/a10b4127e1f5c22f1db9b281d1bb1f1734f576ee/0_0_7200_5760/master/7200.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7dd88146d5d5bb9569105c3290be77eb">
-        <media:credit scheme="urn:ebu">Photograph: Christopher Furlong/Getty Images</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/ef16d1afec48a6b4f1d3aeeab40207a4bbb1bae7/0_0_4167_3333/master/4167.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=244701ffe8a4ecadfe42a54604476176">
+        <media:credit scheme="urn:ebu">Photograph: Peter Nicholls/Pool AFP/AP</media:credit>
       </media:content>
-      <dc:creator>Josh Halliday North of England editor</dc:creator>
-      <dc:date>2026-12-21T18:00:41Z</dc:date>
+      <dc:creator>Andrew Sparrow</dc:creator>
+      <dc:date>2026-12-22T13:09:55Z</dc:date>
     </item>
     <item>
-      <title>US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live</title>
-      <link>https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates</link>
-      <description>&lt;p&gt;House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href="https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"&gt;House passes export-control bill in emphatic rebuke to Trump&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;a href="https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&amp;amp;utm_campaign=BN22326&amp;amp;utm_content=signup&amp;amp;utm_term=standfirst&amp;amp;utm_source=GUARDIAN_WEB"&gt;Sign up for the Breaking News US email&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models,&lt;/strong&gt; according to an Axios &lt;a href="https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"&gt;report.&lt;/a&gt;&lt;/p&gt;&lt;p&gt;On Monday, OpenAI announced Voyager, a new program which gives a small group of partners access to its newest model, GPT-Ada, which the company has not released to the public or subscribers.&lt;/p&gt; &lt;a href="https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/us-news/us-congress">US Congress</category>
-      <category domain="https://www.theguardian.com/us-news/us-news">US news</category>
-      <category domain="https://www.theguardian.com/world/world">World news</category>
-      <category domain="https://www.theguardian.com/technology/technology">Technology</category>
-      <category domain="https://www.theguardian.com/technology/nvidia">Nvidia</category>
-      <category domain="https://www.theguardian.com/us-news/us-politics">US politics</category>
-      <category domain="https://www.theguardian.com/us-news/trump-administration">Trump administration</category>
-      <category domain="https://www.theguardian.com/us-news/donaldtrump">Donald Trump</category>
-      <category domain="https://www.theguardian.com/us-news/us-senate">US Senate</category>
-      <category domain="https://www.theguardian.com/us-news/house-of-representatives">House of Representatives</category>
-      <category domain="https://www.theguardian.com/us-news/republicans">Republicans</category>
-      <category domain="https://www.theguardian.com/us-news/democrats">Democrats</category>
-      <pubDate>Tue, 22 Dec 2026 00:59:17 GMT</pubDate>
-      <guid>https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9fecb3530c86c884e19f4e944599df41">
-        <media:credit scheme="urn:ebu">Photograph: Walid Berrazeg/SOPA Images/LightRocket/Getty Images</media:credit>
+      <title>Judge calls on digital platforms for full disclosure as sixth man jailed in Joanne Young case</title>
+      <link>https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young</link>
+      <description>&lt;p&gt;Mohammed Hassan, 38, jailed for eight years after he was recruited online by Philip Young &lt;/p&gt;&lt;p&gt;Digital platforms used to arrange sexual offending should disclose all exchanges made by perpetrators, a judge has said, as the last of the men involved in the abuse of Joanne Young was jailed.&lt;/p&gt;&lt;p&gt;Mohammed Hassan, 38, was jailed for eight years on Tuesday for sexually assaulting Joanne Young, who was drugged and raped by her ex-husband and strangers her former partner had recruited online.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Information and support for anyone affected by rape or sexual abuse issues is available from the following organisations. In the UK, &lt;a href="https://rapecrisis.org.uk/"&gt;Rape Crisis&lt;/a&gt; offers support on 0808 500 2222 in England and Wales, 0808 801 0302 in &lt;a href="https://www.rapecrisisscotland.org.uk/"&gt;Scotland&lt;/a&gt;, or 0800 0246 991 in &lt;a href="https://rapecrisisni.org.uk/"&gt;Northern Ireland&lt;/a&gt;. In the US, &lt;a href="https://www.rainn.org/"&gt;Rainn&lt;/a&gt; offers support on 800-656-4673. In Australia, support is available at &lt;a href="https://www.1800respect.org.au/"&gt;1800Respect&lt;/a&gt; (1800 737 732). Other international helplines can be found at &lt;a href="http://ibiblio.org/rcip/internl.html"&gt;ibiblio.org/rcip/internl.html&lt;/a&gt;&lt;/em&gt;&lt;/p&gt; &lt;a href="https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/society/rape">Rape and sexual assault</category>
+      <category domain="https://www.theguardian.com/society/violence-against-women-and-girls">Violence against women and girls</category>
+      <category domain="https://www.theguardian.com/uk/ukcrime">Crime</category>
+      <category domain="https://www.theguardian.com/uk/uk">UK news</category>
+      <pubDate>Tue, 22 Dec 2026 13:06:30 GMT</pubDate>
+      <guid>https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/d9d34391109c42056ae91f71bde29b93894ac3e9/0_282_1100_880/master/1100.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5457f862a0189c448c15583c8d8be55f">
+        <media:credit scheme="urn:ebu">Photograph: Wiltshire Police/PA</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2911b36a91732890a67cebdc821691ea">
-        <media:credit scheme="urn:ebu">Photograph: Walid Berrazeg/SOPA Images/LightRocket/Getty Images</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/d9d34391109c42056ae91f71bde29b93894ac3e9/0_282_1100_880/master/1100.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2c2b337e8de168f4367f6114447dd7d9">
+        <media:credit scheme="urn:ebu">Photograph: Wiltshire Police/PA</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0f47b9607cffe14f0b0adff009c29723">
-        <media:credit scheme="urn:ebu">Photograph: Walid Berrazeg/SOPA Images/LightRocket/Getty Images</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/d9d34391109c42056ae91f71bde29b93894ac3e9/0_282_1100_880/master/1100.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aab3ce543b5260288bf1a2720478d991">
+        <media:credit scheme="urn:ebu">Photograph: Wiltshire Police/PA</media:credit>
       </media:content>
-      <dc:creator>Cecilia Nowell (now); Léonie Chao-Fong, Lucy Campbell, Kirsty McEwen and Tom Ambrose (earlier)</dc:creator>
-      <dc:date>2026-12-22T00:59:17Z</dc:date>
+      <dc:creator>Jamie Grierson</dc:creator>
+      <dc:date>2026-12-22T13:06:30Z</dc:date>
     </item>
     <item>
-      <title>Maga supporter and former Trump ally Lauren Boebert resigns early from Congress</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns</link>
-      <description>&lt;p&gt;The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active &lt;/p&gt;&lt;p&gt;Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying “I’m not done fighting, and I have absolutely no intention of becoming quiet as it is written in the scripture in Isaiah.”&lt;/p&gt;&lt;p&gt;Boebert’s resignation, 13 days ahead of the new Congress being sworn in January, may give her a head start on lucrative private speaking fees and engagements, though she has framed her decision to leave early as principled cost savings for voters.&lt;/p&gt; &lt;a href="https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/us-news/house-of-representatives">House of Representatives</category>
+      <title>Wessex Water faces prosecution over alleged illegal sewage discharges</title>
+      <link>https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges</link>
+      <description>&lt;p&gt;Case is the first to come from criminal investigation into suspected widespread sewage dumping by water firms&lt;/p&gt;&lt;p&gt;The Environment Agency is prosecuting Wessex Water for alleged illegal sewage discharges, in the first case arising from a criminal investigation into suspicions of widespread sewage dumping by the privatised water companies.&lt;/p&gt;&lt;p&gt;The EA, which has its own independent prosecuting powers, said Wessex Water was being prosecuted for alleged breaches to its permits. Permits are issued by the EA to allow the discharge of wastewater, including treated and untreated sewage into rivers and seas.&lt;/p&gt; &lt;a href="https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/environment/water">Water</category>
+      <category domain="https://www.theguardian.com/business/water-industry">Water industry</category>
+      <category domain="https://www.theguardian.com/environment/environment-agency">Environment Agency</category>
+      <category domain="https://www.theguardian.com/environment/pollution">Pollution</category>
+      <category domain="https://www.theguardian.com/environment/environment">Environment</category>
+      <category domain="https://www.theguardian.com/uk-news/england">England</category>
+      <category domain="https://www.theguardian.com/uk/uk">UK news</category>
+      <category domain="https://www.theguardian.com/business/business">Business</category>
+      <pubDate>Tue, 22 Dec 2026 13:02:28 GMT</pubDate>
+      <guid>https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/8188ccf75c330f90df81313a7b3ca58d98e90f3a/1490_443_5883_4708/master/5883.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9f6c82b06762192a6584bfa0a16f017d">
+        <media:credit scheme="urn:ebu">Photograph: Finnbarr Webster/Getty Images</media:credit>
+      </media:content>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/8188ccf75c330f90df81313a7b3ca58d98e90f3a/1490_443_5883_4708/master/5883.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=97e2fb42dab00ce05f93b02b6479f70f">
+        <media:credit scheme="urn:ebu">Photograph: Finnbarr Webster/Getty Images</media:credit>
+      </media:content>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/8188ccf75c330f90df81313a7b3ca58d98e90f3a/1490_443_5883_4708/master/5883.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c342b08bf8fc115e5108a148ac88a9cc">
+        <media:credit scheme="urn:ebu">Photograph: Finnbarr Webster/Getty Images</media:credit>
+      </media:content>
+      <dc:creator>Sandra Laville Environment correspondent</dc:creator>
+      <dc:date>2026-12-22T13:02:28Z</dc:date>
+    </item>
+    <item>
+      <title>No evidence the UUP was aware of Jeffrey Donaldson’s child sexual abuse, internal investigation finds</title>
+      <link>https://www.theguardian.com/society/2026/dec/22/uup-jeffrey-donaldson-child-sexual-abuse-internal-investigation</link>
+      <description>&lt;p&gt;The safeguarding review of the disgraced politician’s 21 years in the party did find concerns about alleged infidelity&lt;/p&gt;&lt;p&gt;An independent investigation into disgraced MP Jeffrey Donaldson’s time in the Ulster Unionist party has found “no evidence” the UUP was aware of his child sexual abuse crimes before his arrest but did find concerns about alleged infidelity.&lt;/p&gt;&lt;p&gt;The safeguarding review of the party and Donaldson, who went on to become leader of the rival Democratic Unionist party, was commissioned immediately after his conviction in October.&lt;/p&gt; &lt;a href="https://www.theguardian.com/society/2026/dec/22/uup-jeffrey-donaldson-child-sexual-abuse-internal-investigation"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/society/rape">Rape and sexual assault</category>
+      <category domain="https://www.theguardian.com/society/violence-against-women-and-girls">Violence against women and girls</category>
+      <category domain="https://www.theguardian.com/uk/northernireland">Northern Ireland</category>
+      <category domain="https://www.theguardian.com/uk/uk">UK news</category>
+      <pubDate>Tue, 22 Dec 2026 13:00:05 GMT</pubDate>
+      <guid>https://www.theguardian.com/society/2026/dec/22/uup-jeffrey-donaldson-child-sexual-abuse-internal-investigation</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/fc7c9e0d4ef467ba741ea2d465f5db8fb42272a6/0_0_3110_2488/master/3110.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7cdd4d68fd70b894765b6c77bfd0ac08">
+        <media:credit scheme="urn:ebu">Photograph: Brian Lawless/PA</media:credit>
+      </media:content>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/fc7c9e0d4ef467ba741ea2d465f5db8fb42272a6/0_0_3110_2488/master/3110.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2598c316af47dc9486f8b119d665db91">
+        <media:credit scheme="urn:ebu">Photograph: Brian Lawless/PA</media:credit>
+      </media:content>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/fc7c9e0d4ef467ba741ea2d465f5db8fb42272a6/0_0_3110_2488/master/3110.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b942edf705291ba49b66128c50335bc5">
+        <media:credit scheme="urn:ebu">Photograph: Brian Lawless/PA</media:credit>
+      </media:content>
+      <dc:creator>Lisa O’Carroll Senior correspondent</dc:creator>
+      <dc:date>2026-12-22T13:00:05Z</dc:date>
+    </item>
+    <item>
+      <title>Worried about the apocalypse? Do we have the right home for you</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/22/colorado-home-underground-bunker</link>
+      <description>&lt;p&gt;A Colorado home with a five-bedroom underground bunker is on the market for $750,000 – a haven for potential doomsday preppers&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.realtor.com/realestateandhomes-detail/18461-Little-Park-Rd_Glade-Park_CO_81523_M17142-72718"&gt;A Colorado home &lt;/a&gt;that promises “unmatched privacy” for potential doomsday preppers is being sold for $750,000 and comes with a handy surprise – a huge five-bedroom bunker equipped for long-term survival underground.&lt;/p&gt;&lt;p&gt;Built in Glade Park near the Colorado National Monument, the above-ground part of the property holds three bedrooms in a 2,340-square-foot interior with modern appliances that looks like any other modern American home. Underground, however, is the real allure. The 1,400-square-foot bunker comes complete with steel walls, five bedrooms, a full kitchen and living space.&lt;/p&gt; &lt;a href="https://www.theguardian.com/us-news/2026/dec/22/colorado-home-underground-bunker"&gt;Continue reading...&lt;/a&gt;</description>
       <category domain="https://www.theguardian.com/us-news/colorado">Colorado</category>
-      <category domain="https://www.theguardian.com/us-news/far-right--us-">Far right (US)</category>
+      <category domain="https://www.theguardian.com/business/realestate">Real estate</category>
       <category domain="https://www.theguardian.com/us-news/us-news">US news</category>
-      <category domain="https://www.theguardian.com/us-news/us-politics">US politics</category>
-      <category domain="https://www.theguardian.com/us-news/us-congress">US Congress</category>
-      <category domain="https://www.theguardian.com/us-news/republicans">Republicans</category>
-      <category domain="https://www.theguardian.com/us-news/donaldtrump">Donald Trump</category>
-      <pubDate>Mon, 21 Dec 2026 23:33:40 GMT</pubDate>
-      <guid>https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/f948c4ba1fa102c381a58051d9cb0f6c2217c037/124_0_3216_2573/master/3216.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c96d227e5a85efe1e3202f355251fac6">
-        <media:credit scheme="urn:ebu">Photograph: Evelyn Hockstein/Reuters</media:credit>
+      <pubDate>Tue, 22 Dec 2026 13:00:05 GMT</pubDate>
+      <guid>https://www.theguardian.com/us-news/2026/dec/22/colorado-home-underground-bunker</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/95104d16c262281e84c4586c77dfd89db3cdb713/495_0_5001_4000/master/5001.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9b5cc52e38cea20f298a469ff5df9ab5">
+        <media:credit scheme="urn:ebu">Photograph: Hyoung Chang/The Denver Post/Denver Post/Getty Images</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/f948c4ba1fa102c381a58051d9cb0f6c2217c037/124_0_3216_2573/master/3216.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=11e016182b8fa810eec36f6f0bea5366">
-        <media:credit scheme="urn:ebu">Photograph: Evelyn Hockstein/Reuters</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/95104d16c262281e84c4586c77dfd89db3cdb713/495_0_5001_4000/master/5001.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f7511bccc31352847fa813b1a8fee6c4">
+        <media:credit scheme="urn:ebu">Photograph: Hyoung Chang/The Denver Post/Denver Post/Getty Images</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/f948c4ba1fa102c381a58051d9cb0f6c2217c037/124_0_3216_2573/master/3216.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4e85668bc2b3ee9af83511567d8455ea">
-        <media:credit scheme="urn:ebu">Photograph: Evelyn Hockstein/Reuters</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/95104d16c262281e84c4586c77dfd89db3cdb713/495_0_5001_4000/master/5001.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=690c88745dada8ebd369cb1fe1c87312">
+        <media:credit scheme="urn:ebu">Photograph: Hyoung Chang/The Denver Post/Denver Post/Getty Images</media:credit>
       </media:content>
-      <dc:creator>Edward Helmore</dc:creator>
-      <dc:date>2026-12-21T23:33:40Z</dc:date>
+      <dc:creator>Auzzy Byrdsell</dc:creator>
+      <dc:date>2026-12-22T13:00:05Z</dc:date>
     </item>
     <item>
-      <title>California sues DraftKings for allegedly running illegal sports betting platform</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform</link>
-      <description>&lt;p&gt;Rob Bonta, the state attorney general, had penned an opinion stating that fantasy sports games constitute betting&lt;/p&gt;&lt;p&gt;California’s attorney general sued DraftKings on Monday, arguing that ⁠the popular online platform’s daily fantasy sports contests are illegal under state law and must be shut down in the most populous US ⁠state.&lt;/p&gt;&lt;p&gt;Rob ⁠Bonta, the California attorney general, in ​a lawsuit filed in state court in Sacramento took aim at one of the nation’s largest fantasy sports companies in what he portrayed ⁠as an effort to put the industry on notice that platforms such as DraftKings run afoul of state law.&lt;/p&gt; &lt;a href="https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/us-news/california">California</category>
-      <category domain="https://www.theguardian.com/sport/sport-betting">Sport betting</category>
-      <category domain="https://www.theguardian.com/us-news/west-coast">West Coast</category>
-      <category domain="https://www.theguardian.com/us-news/us-news">US news</category>
-      <category domain="https://www.theguardian.com/sport/sport">Sport</category>
-      <pubDate>Mon, 21 Dec 2026 22:34:24 GMT</pubDate>
-      <guid>https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/5b6a784a3da974c75873c9feaa4f2b660cc43613/503_0_2699_2160/master/2699.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0d1ca32c955525b238ab552ac9f1b782">
-        <media:credit scheme="urn:ebu">Photograph: Charles Krupa/AP</media:credit>
-      </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/5b6a784a3da974c75873c9feaa4f2b660cc43613/503_0_2699_2160/master/2699.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=39c2d5a3845210eede9dfea80a0fff21">
-        <media:credit scheme="urn:ebu">Photograph: Charles Krupa/AP</media:credit>
-      </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/5b6a784a3da974c75873c9feaa4f2b660cc43613/503_0_2699_2160/master/2699.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ee425896286ae6f1207d0ff75dccb3fd">
-        <media:credit scheme="urn:ebu">Photograph: Charles Krupa/AP</media:credit>
-      </media:content>
-      <dc:creator>Reuters</dc:creator>
-      <dc:date>2026-12-21T22:34:24Z</dc:date>
-    </item>
-    <item>
-      <title>US House unanimously passes export-control bill in emphatic rebuke to Trump</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips</link>
-      <description>&lt;p&gt;Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal&lt;/p&gt;&lt;p&gt;The &lt;a href="https://www.theguardian.com/us-news/us-congress"&gt;US Congress&lt;/a&gt; has issued its second emphatic rebuke of &lt;a href="https://www.theguardian.com/us-news/donaldtrump"&gt;Donald Trump&lt;/a&gt; in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent &lt;a href="https://www.theguardian.com/technology/nvidia"&gt;Nvidia&lt;/a&gt; scandal.&lt;/p&gt;&lt;p&gt;The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured &lt;a href="https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"&gt;unanimous passage in the Senate&lt;/a&gt;, even as some analysts warned that it could usher in a new era of tensions between Washington and Beijing.&lt;/p&gt; &lt;a href="https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/us-news/house-of-representatives">House of Representatives</category>
-      <category domain="https://www.theguardian.com/us-news/us-congress">US Congress</category>
-      <category domain="https://www.theguardian.com/us-news/us-politics">US politics</category>
-      <category domain="https://www.theguardian.com/us-news/donaldtrump">Donald Trump</category>
+      <title>US bans Chinese cars for 15 years despite global shift to electric vehicles</title>
+      <link>https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts</link>
+      <description>&lt;p&gt;While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis&lt;/p&gt;&lt;p&gt;The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing forward with electric cars, to the detriment of American drivers and the climate crisis.&lt;/p&gt;&lt;p&gt;Last week, the US Congress &lt;a href="https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act"&gt;passed legislation to ban Chinese cars until at least 2042 over national security and job concerns&lt;/a&gt;, with Donald Trump set to sign the law into effect. Bernie Moreno, a Republican senator and former car dealer who sponsored the bill, said that the ban will halt “predatory and massively subsidized Chinese state enterprises hellbent on the destruction of our economy” and prevent an attempt to “undermine our industries”.&lt;/p&gt; &lt;a href="https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/business/automotive-industry">Automotive industry</category>
       <category domain="https://www.theguardian.com/us-news/trump-administration">Trump administration</category>
       <category domain="https://www.theguardian.com/us-news/us-news">US news</category>
-      <category domain="https://www.theguardian.com/technology/nvidia">Nvidia</category>
-      <category domain="https://www.theguardian.com/technology/technology">Technology</category>
-      <category domain="https://www.theguardian.com/technology/artificialintelligenceai">AI (artificial intelligence)</category>
-      <category domain="https://www.theguardian.com/world/world">World news</category>
-      <category domain="https://www.theguardian.com/technology/computing">Computing</category>
+      <category domain="https://www.theguardian.com/environment/electric-cars">Electric, hybrid and low-emission cars</category>
       <category domain="https://www.theguardian.com/world/china">China</category>
-      <pubDate>Mon, 21 Dec 2026 21:56:24 GMT</pubDate>
-      <guid>https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5ad08de680775bab77ba59423e90465a">
-        <media:credit scheme="urn:ebu">Photograph: Tasos Katopodis/Getty Images</media:credit>
+      <category domain="https://www.theguardian.com/environment/environment">Environment</category>
+      <category domain="https://www.theguardian.com/technology/technology">Technology</category>
+      <category domain="https://www.theguardian.com/environment/travel-and-transport">Travel and transport</category>
+      <category domain="https://www.theguardian.com/business/tariffs">Tariffs</category>
+      <pubDate>Tue, 22 Dec 2026 13:00:04 GMT</pubDate>
+      <guid>https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/972fb729c16d36f28fd4fbfdc932f048a8472500/0_0_3000_2400/master/3000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=64b0e9a84d81d3b5eabb60945e80aebb">
+        <media:credit scheme="urn:ebu">Photograph: Americo Roberto/EPA</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0eb827617114a0c3b9f62a0c82400d96">
-        <media:credit scheme="urn:ebu">Photograph: Tasos Katopodis/Getty Images</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/972fb729c16d36f28fd4fbfdc932f048a8472500/0_0_3000_2400/master/3000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8db99c9f88c6d8017e4334150251207e">
+        <media:credit scheme="urn:ebu">Photograph: Americo Roberto/EPA</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e1433310bc42d56d0d359be078dd0677">
-        <media:credit scheme="urn:ebu">Photograph: Tasos Katopodis/Getty Images</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/972fb729c16d36f28fd4fbfdc932f048a8472500/0_0_3000_2400/master/3000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5827a5da77eeb0dd3764d7714b355e21">
+        <media:credit scheme="urn:ebu">Photograph: Americo Roberto/EPA</media:credit>
       </media:content>
-      <dc:creator>Robert Tait in Washington</dc:creator>
-      <dc:date>2026-12-21T21:56:24Z</dc:date>
+      <dc:creator>Oliver Milman</dc:creator>
+      <dc:date>2026-12-22T13:00:04Z</dc:date>
     </item>
     <item>
-      <title>Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation</link>
-      <description>&lt;p&gt;Trump praises Musk, who pledged to match shares for child investment accounts, as ‘very spectacular’&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.theguardian.com/technology/elon-musk"&gt;Elon Musk&lt;/a&gt; and &lt;a href="https://www.theguardian.com/science/spacex"&gt;SpaceX&lt;/a&gt; have donated billions of dollars’ worth of shares in the rocket and satellite giant to “&lt;a href="https://www.theguardian.com/us-news/2026/jul/04/trump-accounts-savings"&gt;Trump accounts&lt;/a&gt;” for US children, Donald Trump announced.&lt;/p&gt;&lt;p&gt;Each account holder received two shares in SpaceX on Monday, after the CEO pledged &lt;a href="https://www.theguardian.com/technology/2026/nov/26/elon-musk-pledges-to-give-two-spacex-shares-to-every-child-in-the-us"&gt;to personally match&lt;/a&gt; each share provided by his company.&lt;/p&gt; &lt;a href="https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation"&gt;Continue reading...&lt;/a&gt;</description>
-      <category domain="https://www.theguardian.com/us-news/us-news">US news</category>
-      <category domain="https://www.theguardian.com/us-news/donaldtrump">Donald Trump</category>
-      <category domain="https://www.theguardian.com/science/spacex">SpaceX</category>
-      <category domain="https://www.theguardian.com/technology/elon-musk">Elon Musk</category>
-      <category domain="https://www.theguardian.com/us-news/trump-administration">Trump administration</category>
+      <title>Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – live</title>
+      <link>https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates</link>
+      <description>&lt;p&gt;‘Status quo has failed’, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href="https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&amp;amp;utm_campaign=BN22326&amp;amp;utm_content=signup&amp;amp;utm_term=standfirst&amp;amp;utm_source=GUARDIAN_WEB"&gt;Sign up for the Breaking News US email&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;em&gt;Geoff Hing and Lauren Villagran for the Marshall Project&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;John David Montero-Tenelema stood in a federal courtroom in Las Cruces, New Mexico, after pleading guilty to crossing the border illegally. He wore green jail scrubs, his wrists and ankles cuffed and chained to his waist.&lt;/strong&gt;&lt;/p&gt; &lt;a href="https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"&gt;Continue reading...&lt;/a&gt;</description>
       <category domain="https://www.theguardian.com/us-news/us-politics">US politics</category>
-      <category domain="https://www.theguardian.com/society/children">Children</category>
+      <category domain="https://www.theguardian.com/us-news/donaldtrump">Donald Trump</category>
+      <category domain="https://www.theguardian.com/technology/artificialintelligenceai">AI (artificial intelligence)</category>
+      <category domain="https://www.theguardian.com/technology/nvidia">Nvidia</category>
+      <category domain="https://www.theguardian.com/us-news/house-of-representatives">House of Representatives</category>
       <category domain="https://www.theguardian.com/technology/technology">Technology</category>
-      <category domain="https://www.theguardian.com/us-news/florida">Florida</category>
-      <pubDate>Mon, 21 Dec 2026 21:34:35 GMT</pubDate>
-      <guid>https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation</guid>
-      <media:content width="140" url="https://i.guim.co.uk/img/media/bf912b70d8ab606ffa3a2dc7a882cde355e706d7/358_0_3334_2667/master/3334.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cda1a98e8ce3d883f7452303c01d42b1">
-        <media:credit scheme="urn:ebu">Photograph: Eva Marie Uzcategui/EPA</media:credit>
+      <category domain="https://www.theguardian.com/world/gadi-eisenkot">Gadi Eisenkot</category>
+      <category domain="https://www.theguardian.com/world/israel">Israel</category>
+      <category domain="https://www.theguardian.com/us-news/us-news">US news</category>
+      <category domain="https://www.theguardian.com/us-news/republicans">Republicans</category>
+      <category domain="https://www.theguardian.com/us-news/trump-administration">Trump administration</category>
+      <pubDate>Tue, 22 Dec 2026 12:40:10 GMT</pubDate>
+      <guid>https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/4a39e4704d733e06bb6bcbc50264c8fca9fb751e/850_0_4267_3416/master/4267.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=13824dee354e963104231d8d47d3899b">
+        <media:credit scheme="urn:ebu">Photograph: Mandel Ngan/AFP/Getty Images</media:credit>
       </media:content>
-      <media:content width="460" url="https://i.guim.co.uk/img/media/bf912b70d8ab606ffa3a2dc7a882cde355e706d7/358_0_3334_2667/master/3334.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4cce060981512721e04eb75d68a1dab3">
-        <media:credit scheme="urn:ebu">Photograph: Eva Marie Uzcategui/EPA</media:credit>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/4a39e4704d733e06bb6bcbc50264c8fca9fb751e/850_0_4267_3416/master/4267.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a84e05cd33a3b19293ced3f7e3143e98">
+        <media:credit scheme="urn:ebu">Photograph: Mandel Ngan/AFP/Getty Images</media:credit>
       </media:content>
-      <media:content width="700" url="https://i.guim.co.uk/img/media/bf912b70d8ab606ffa3a2dc7a882cde355e706d7/358_0_3334_2667/master/3334.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=be52c26efc77fe3171583dbc5ea5fc72">
-        <media:credit scheme="urn:ebu">Photograph: Eva Marie Uzcategui/EPA</media:credit>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/4a39e4704d733e06bb6bcbc50264c8fca9fb751e/850_0_4267_3416/master/4267.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b61855fe873768556c6236e9de5a5351">
+        <media:credit scheme="urn:ebu">Photograph: Mandel Ngan/AFP/Getty Images</media:credit>
       </media:content>
-      <dc:creator>Ariana Baio</dc:creator>
-      <dc:date>2026-12-21T21:34:35Z</dc:date>
+      <dc:creator>Lucy Campbell (now) and Tom Ambrose (earlier)</dc:creator>
+      <dc:date>2026-12-22T12:40:10Z</dc:date>
+    </item>
+    <item>
+      <title>Gold poised for worst year since 2013 and first annual fall in four years</title>
+      <link>https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years</link>
+      <description>&lt;p&gt;Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January&lt;/p&gt;&lt;p&gt;Gold is poised to suffer its worst year since 2013 after a bruising 12 months for the precious metal.&lt;/p&gt;&lt;p&gt;Often billed as a safe haven against inflation and political turmoil, gold is instead down by almost 17% since 1 January, in a year dominated by &lt;a href="https://www.theguardian.com/world/ng-interactive/2026/aug/28/how-the-iran-war-unfolded-every-attack-and-oil-price-change-visualised"&gt;conflict in the Middle East&lt;/a&gt; and geopolitical instability.&lt;/p&gt; &lt;a href="https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/business/gold">Gold</category>
+      <category domain="https://www.theguardian.com/business/commodities">Commodities</category>
+      <category domain="https://www.theguardian.com/business/business">Business</category>
+      <category domain="https://www.theguardian.com/world/us-israel-war-on-iran">US-Israel war on Iran</category>
+      <category domain="https://www.theguardian.com/world/world">World news</category>
+      <category domain="https://www.theguardian.com/us-news/us-news">US news</category>
+      <category domain="https://www.theguardian.com/business/dollar">Dollar</category>
+      <category domain="https://www.theguardian.com/technology/bitcoin">Bitcoin</category>
+      <category domain="https://www.theguardian.com/technology/cryptocurrencies">Cryptocurrencies</category>
+      <category domain="https://www.theguardian.com/business/inflation">Inflation</category>
+      <pubDate>Tue, 22 Dec 2026 12:00:04 GMT</pubDate>
+      <guid>https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/f259cd0f244591ff4f49fb2bca067eb047878b8c/818_20_3481_2787/master/3481.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1694bff667b0ae279a65a77274df7bda">
+        <media:credit scheme="urn:ebu">Photograph: Hiba Kola/Reuters</media:credit>
+      </media:content>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/f259cd0f244591ff4f49fb2bca067eb047878b8c/818_20_3481_2787/master/3481.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=86fa8d12c81edc63b924f62fbee3fb78">
+        <media:credit scheme="urn:ebu">Photograph: Hiba Kola/Reuters</media:credit>
+      </media:content>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/f259cd0f244591ff4f49fb2bca067eb047878b8c/818_20_3481_2787/master/3481.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9685ae309cd951e8f1cf9b925a628d74">
+        <media:credit scheme="urn:ebu">Photograph: Hiba Kola/Reuters</media:credit>
+      </media:content>
+      <dc:creator>Graeme Wearden</dc:creator>
+      <dc:date>2026-12-22T12:00:04Z</dc:date>
+    </item>
+    <item>
+      <title>Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel</link>
+      <description>&lt;p&gt;Israeli government steps up protection for security minister after week of far-right violence. Plus TV drama about poisoned bear sparks row&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href="https://www.theguardian.com/info/2018/sep/17/guardian-us-morning-briefing-sign-up-to-stay-informed"&gt;&lt;strong&gt;Don’t already get First Thing in your inbox? Sign up here&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Good morning. Israel’s new prime minister, Gadi Eisenkot, &lt;a href="https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting"&gt;will meet Donald Trump today&lt;/a&gt; for a high-stakes summit that both sides hope will begin to repair an alliance frayed by the wars in Iran and Gaza and settler violence in the West Bank. Eisenkot will travel to Florida in an attempt to wipe the slate clean with Trump, who has vented publicly about his distrust of Benjamin Netanyahu.&lt;/p&gt;&lt;p&gt;Pro-Netanyahu protesters have stoked violence in Jersualem and Tel Aviv, which Eisenkot has warned could provoke major clashes between Jews and Arabs. Netanyahu was “playing with fire”, he suggested on Monday, without naming the former prime minister directly. Eisenkot has said Netanyahu is fomenting ethnic conflict in an attempt to retain power, suggesting he is “riding a tiger without knowing where it might take us”.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why has Israel tightened security for a minister?&lt;/strong&gt; Israel has &lt;a href="https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"&gt;increased protection for the security minister&lt;/a&gt;, Yair Golan, after a week of violent far-right protests. Crowds thousands strong have hunted down Palestinian drivers while shouting “death to Arabs”, destroyed cars, and attacked journalists and police, injuring dozens. After losing power, Netanyahu in a video message urged supporters to fight “in the Knesset, in the streets, and everywhere for our identity and our very existence”.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why has the French foreign minister visited Gaza?&lt;/strong&gt; France’s foreign minister &lt;a href="https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"&gt;made a symbolic entry to Gaza&lt;/a&gt; to highlight the lack of diplomatic and media access. Jean-Noël Barrot also secured the entry of seven lorries carrying tents for displaced families and the evacuation of Palestinians with ties to France. The visit came as a 38-day-old girl died of hypothermia, the fourth baby killed by cold in the territory this winter.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why are China and the EU unhappy about a US law to restrict chip exports?&lt;/strong&gt; The European Union &lt;a href="https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy"&gt;strongly opposes&lt;/a&gt; measures in the bills that would require US allies to restrict more sales of chipmaking equipment to China, or face unilateral US restrictions on their equipment. The Chinese government does not want China cut out of vital tech supply chains.&lt;/p&gt; &lt;a href="https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel"&gt;Continue reading...&lt;/a&gt;</description>
+      <category domain="https://www.theguardian.com/us-news/us-news">US news</category>
+      <category domain="https://www.theguardian.com/world/world">World news</category>
+      <pubDate>Tue, 22 Dec 2026 11:41:12 GMT</pubDate>
+      <guid>https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel</guid>
+      <media:content width="140" url="https://i.guim.co.uk/img/media/5dde0c364bc2692968c205378c7ce35b4a76f585/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e0527db25a8f8685e90479f417d32ea4">
+        <media:credit scheme="urn:ebu">Photograph: AFP/Getty Images</media:credit>
+      </media:content>
+      <media:content width="460" url="https://i.guim.co.uk/img/media/5dde0c364bc2692968c205378c7ce35b4a76f585/0_0_5000_4000/master/5000.jpg?width=460&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ea59ba262776ac74550f2f529285129b">
+        <media:credit scheme="urn:ebu">Photograph: AFP/Getty Images</media:credit>
+      </media:content>
+      <media:content width="700" url="https://i.guim.co.uk/img/media/5dde0c364bc2692968c205378c7ce35b4a76f585/0_0_5000_4000/master/5000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e3ef45e409c2d95285c4a86ca524f0ca">
+        <media:credit scheme="urn:ebu">Photograph: AFP/Getty Images</media:credit>
+      </media:content>
+      <dc:creator>Martin Belam</dc:creator>
+      <dc:date>2026-12-22T11:41:12Z</dc:date>
     </item>
   </channel>
 </rss>

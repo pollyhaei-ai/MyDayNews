@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-22T09:08:05+08:00",
+ "scanned_at": "2026-12-22T21:20:19+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-22T09:07:10+08:00",
+ "rss_fetched_at": "2026-12-22T21:19:20+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,17 +52,89 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 6,
+ "candidate_count": 10,
  "candidates": [
   {
-   "title": "Australia warns hacked data could power next wave of cyberattacks",
-   "link": "https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks",
-   "source": "南華早報 SCMP（News）",
-   "published": "2026-12-22T08:46:28+08:00",
-   "summary": "Australia’s Interior Minister Tony Burke warned on Tuesday that a second wave of cyberattacks could be coming, urging people to be vigilant after his own department was hit by an incident along with scores of companies. Cybercriminals have launched waves of attacks against Australia in recent weeks,",
+   "title": "Increasing data breaches in France",
+   "link": "https://www.france24.com/en/increasing-data-breaches-in-france",
+   "source": "France 24",
+   "published": "2026-12-22T21:02:20+08:00",
+   "summary": "Your name, date of birth and home address – just some of the personal information hackers have been getting their hands on in France. Cyberattacks have become increasingly common in 2026, while growing more sophisticated and difficult to prevent. Sophie Samaille and Jack Pownall report.",
    "keywords": [
-    "hacked",
+    "data breach",
+    "personal information",
     "cyberattack"
+   ],
+   "hong_kong_related": false,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-turnitin",
+     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
+     "date": "2026-12-09"
+    }
+   ],
+   "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
+  },
+  {
+   "title": "Hong Kong braces for cyberattack surge over holidays as IT experts go offline",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3379026/hong-kong-braces-cyberattack-surge-over-holidays-it-experts-go-offline",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-22T19:57:59+08:00",
+   "summary": "Hong Kong is bracing for a holiday surge in cybersecurity attacks as IT experts go offline, with experts warning that smaller businesses are especially vulnerable without in-house specialists. Steve Pang Chung-yan, a cybersecurity expert and member of the Hong Kong Anti-Fraud Alliance, said on Tuesd",
+   "keywords": [
+    "personal data",
+    "cyberattack"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-turnitin",
+     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
+     "date": "2026-12-09"
+    }
+   ],
+   "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
+  },
+  {
+   "title": "市民遇電騙損失逾150萬元 議員贊成盡快修例",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882490-20261222.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-22T19:36:32+08:00",
+   "summary": "有市民在大型家品店購物後，被騙徒以寄錯貨為由，誘騙他輸入銀行資料並轉帳，損失逾150萬元。 有立法會議員贊成盡快修訂《私隱條例》，強制機構在限定時間內通報資料外洩，減低其他人中招的機會。 編輯：梁家奇",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "民間反詐騙大聯盟將助資料外洩苦主尋求私隱公署法律協助",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882475-20261222.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-22T16:57:34+08:00",
+   "summary": "本港近期接連發生不少機構被黑客非法存取個人資料並外洩事件，立法會議員吳傑莊表示，他與團隊深人研究法例，希望為公眾探尋一條可索償的途徑，認為循《私隱條例》第66B 條是可行方向。 吳傑莊聯同民間反詐騙大聯盟舉行記者會，有苦主講述受騙經歷，早前在傢俬店購入一張椅子，隨後接獲自稱客服及銀聯職員的來電，騙徒精準說出購物時間、地點及貨品細節，最終在對方引導下被騙去高達150萬港元的積蓄。 民間反詐騙大聯盟成員、大律師陳文煇說，根據現行《個人資料（私隱）條例》第66條，受害者有權就資料外洩造成的損失，包括感情創傷，提出民事索償；而第 66B 條更賦予私隱專員公署權力，可向受害者提供法律協助。聯盟將協助苦主",
+   "keywords": [
+    "資料外洩",
+    "私隱專員",
+    "私隱公署"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
+   "link": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+   "source": "The Guardian（World）",
+   "published": "2026-12-22T15:12:12+08:00",
+   "summary": "State Trustees Victoria and JB Hi-Fi among latest organisations to report being affected by hacks Get our breaking news email , free app or daily news podcast The data of nearly 30,000 people and 6,900 businesses have been accessed in a hack involving Queensland Health as security agencies reveal cy",
+   "keywords": [
+    "cyber-attack"
    ],
    "hong_kong_related": false,
    "status": "非香港事件",
@@ -70,24 +142,51 @@
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   },
   {
-   "title": "AEON信貸截至11月底止9個月純利按年升8.3% 早前資料安全事件未產生財務損失",
-   "link": "https://www.bastillepost.com/hongkong/article/17444250-aeon%e4%bf%a1%e8%b2%b8%e6%88%aa%e8%87%b311%e6%9c%88%e5%ba%95%e6%ad%a29%e5%80%8b%e6%9c%88%e7%b4%94%e5%88%a9%e6%8c%89%e5%b9%b4%e5%8d%878-3-%e6%97%a9%e5%89%8d%e8%b3%87%e6%96%99%e5%ae%89%e5%85%a8%e4%ba%8b",
-   "source": "巴士的報",
-   "published": "2026-12-22T08:37:32+08:00",
-   "summary": "AEON信貸財務(00900)公布，截至2026年11月底止9個月，公司擁有人應佔溢利3.82億元，按年升8.3%。 截至11月底，該公司客戶貸款及應收款項總額較2月底增加1.8%，減值信貸(即第二階段及第三階段應收款項)佔客戶貸款及應收款項總額的百分比，則由2月底的3.9%，改善至11月底的3.7%。有效的信貸風險監察令資產質素持續改善，成功控制信貸風險顯著增加的客戶貸款及應收款項比例。 截至11月底止的9個月，該公司收入14.41億元，按年升6.1%，主要因為利息收入以及手續費與逾期收費增加，部分被徵收費用及佣金減少所抵銷。 期內淨利息收入11.4億元，按年升8.2%。平均資金成本降至3.",
+   "title": "Data breach fines to depend on scale and precautions taken: privacy chief",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378953/data-breach-fines-depend-scale-and-precautions-taken-privacy-chief",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-22T13:54:21+08:00",
+   "summary": "Hong Kong’s privacy watchdog will factor in the scale of a data breach and an organisation’s safeguards before imposing administrative fines under a proposed framework to counter a recent surge in leaks. Privacy Commissioner Ada Chung Lai-ling said on Tuesday that authorities would weigh several fac",
    "keywords": [
-    "未經授權查閱"
+    "data breach",
+    "personal data",
+    "privacy watchdog"
    ],
    "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
-   "matched_records": [
-    {
-     "id": "2026-11-aeon-credit",
-     "organization": "AEON 信貸財務（亞洲）",
-     "date": "2026-11-21"
-    }
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "資料外洩通報擬48小時為限 鍾麗玲：由得知事故後開始計",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261222/bkn-20261222100609522-1222_00822_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-22T10:06:09+08:00",
+   "summary": "因應近年個人資料外洩事故頻生及衍生「精準詐騙」風險，當局建議修訂《個人資料（私隱）條例》，設立48小時強制性個人資料外洩通報機制。個人資料私隱專員鍾麗玲表示，通報起算點是由機構察覺到有洩漏事故時開始計算，機構有合理懷疑的時候亦計算在內，例如發現系統有問題、開不到電腦、收到勒索通知等",
+   "keywords": [
+    "資料外洩",
+    "個人資料外",
+    "私隱專員",
+    "個人資料私隱"
    ],
-   "note": "提及已收錄機構：AEON 信貸財務；報道日期遲過專題庫已知最新日期 2026-11-26，請人手核實係咪新進展。"
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "資料外洩金融機構一文看清 慎防醞釀騙案 教你自保四招",
+   "link": "https://www.hk01.com/投資理財/60421701/資料外洩金融機構一文看清-慎防醞釀騙案-教你自保四招",
+   "source": "香港01",
+   "published": "2026-12-22T09:56:47+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   },
   {
    "title": "48-hour data breach reporting rule needed to counter AI attacks, official says",
@@ -105,21 +204,6 @@
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
-   "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-   "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-   "source": "The Guardian（World）",
-   "published": "2026-12-21T16:31:35+08:00",
-   "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Eurostar has been hit by a cyber-attack days before Christmas, marking the second hack of a big European rail",
-   "keywords": [
-    "cyber-attack",
-    "stolen customer"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
    "title": "政制及內地事務局局長在立法會政制事務委員會會議就修訂《個人資料（私隱）條例》以應對個人資料私隱和安全挑戰開場發言（只有中文）",
    "link": "https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm",
    "source": "政府新聞公報",
@@ -134,20 +218,6 @@
    "status": "一般評論／趨勢，非個別事件",
    "matched_records": [],
    "note": "講資料外洩趨勢或工具風險，冇指明個別香港機構，一般唔需要加入專題庫。"
-  },
-  {
-   "title": "尖沙咀龍堡國際疑遭黑客勒索公開房客資料 已報警及通報私隱署",
-   "link": "https://www.hk01.com/社會新聞/60424018/尖沙咀龍堡國際疑遭黑客勒索公開房客資料-已報警及通報私隱署",
-   "source": "香港01",
-   "published": "2026-12-20T22:56:26+08:00",
-   "summary": "",
-   "keywords": [
-    "遭黑客"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"
