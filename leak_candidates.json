@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-21T21:16:56+08:00",
+ "scanned_at": "2026-12-22T09:08:05+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-21T21:15:57+08:00",
+ "rss_fetched_at": "2026-12-22T09:07:10+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,17 +52,52 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 7,
+ "candidate_count": 6,
  "candidates": [
   {
-   "title": "證監會：持牌或註冊機構識別出實際或懷疑網絡安全事故應立即匯報",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882345-20261221.htm",
-   "source": "香港電台（港聞）",
-   "published": "2026-12-21T17:57:45+08:00",
-   "summary": "證監會向中介機構、獲發牌虛擬資產服務提供者及有聯繫實體等持牌或註冊機構發出通函，訂明網絡安全事故匯報及通知要求，強調一旦識別出實際或懷疑網絡安全事故，應立即通知證監會。 當局指，多份文件及通函已規定須就黑客入侵事故及資料外洩事故等作出匯報，但部分持牌或註冊機構沒有匯報或立即匯報網絡安全事故，或認為事故並不重大，或者因為服務沒有中斷，斷定無須匯報。 證監會強調，服務沒有中斷，不足以反映網絡安全事故的全部潛在影響，可能危及客戶資產及資料、干擾持牌或註冊機構的業務運作，削弱市場信心。機構立即匯報可讓證監會監察有關事故及新興威脅，評估對客戶及整體市場的潛在影響，識別共通漏洞及相互關連的風險敞口，並採取",
+   "title": "Australia warns hacked data could power next wave of cyberattacks",
+   "link": "https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks",
+   "source": "南華早報 SCMP（News）",
+   "published": "2026-12-22T08:46:28+08:00",
+   "summary": "Australia’s Interior Minister Tony Burke warned on Tuesday that a second wave of cyberattacks could be coming, urging people to be vigilant after his own department was hit by an incident along with scores of companies. Cybercriminals have launched waves of attacks against Australia in recent weeks,",
    "keywords": [
-    "資料外洩",
-    "黑客入侵"
+    "hacked",
+    "cyberattack"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "AEON信貸截至11月底止9個月純利按年升8.3% 早前資料安全事件未產生財務損失",
+   "link": "https://www.bastillepost.com/hongkong/article/17444250-aeon%e4%bf%a1%e8%b2%b8%e6%88%aa%e8%87%b311%e6%9c%88%e5%ba%95%e6%ad%a29%e5%80%8b%e6%9c%88%e7%b4%94%e5%88%a9%e6%8c%89%e5%b9%b4%e5%8d%878-3-%e6%97%a9%e5%89%8d%e8%b3%87%e6%96%99%e5%ae%89%e5%85%a8%e4%ba%8b",
+   "source": "巴士的報",
+   "published": "2026-12-22T08:37:32+08:00",
+   "summary": "AEON信貸財務(00900)公布，截至2026年11月底止9個月，公司擁有人應佔溢利3.82億元，按年升8.3%。 截至11月底，該公司客戶貸款及應收款項總額較2月底增加1.8%，減值信貸(即第二階段及第三階段應收款項)佔客戶貸款及應收款項總額的百分比，則由2月底的3.9%，改善至11月底的3.7%。有效的信貸風險監察令資產質素持續改善，成功控制信貸風險顯著增加的客戶貸款及應收款項比例。 截至11月底止的9個月，該公司收入14.41億元，按年升6.1%，主要因為利息收入以及手續費與逾期收費增加，部分被徵收費用及佣金減少所抵銷。 期內淨利息收入11.4億元，按年升8.2%。平均資金成本降至3.",
+   "keywords": [
+    "未經授權查閱"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-11-aeon-credit",
+     "organization": "AEON 信貸財務（亞洲）",
+     "date": "2026-11-21"
+    }
+   ],
+   "note": "提及已收錄機構：AEON 信貸財務；報道日期遲過專題庫已知最新日期 2026-11-26，請人手核實係咪新進展。"
+  },
+  {
+   "title": "48-hour data breach reporting rule needed to counter AI attacks, official says",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378894/48-hour-data-breach-reporting-rule-needed-counter-ai-attacks-official-says",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-21T22:35:27+08:00",
+   "summary": "A 48-hour deadline for firms to report data breaches is necessary to ensure people are alerted to artificial intelligence-powered cyberattacks in the “shortest possible time”, a senior Hong Kong official has said, defending a proposed privacy law overhaul. Amid an ongoing wave of cyberattacks locall",
+   "keywords": [
+    "data breach",
+    "cyberattack"
    ],
    "hong_kong_related": true,
    "status": "可能新事件",
@@ -74,7 +109,7 @@
    "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
    "source": "The Guardian（World）",
    "published": "2026-12-21T16:31:35+08:00",
-   "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Business live – latest updates Eurostar has been hit by a cyber-attack days before Christmas, marking the sec",
+   "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Eurostar has been hit by a cyber-attack days before Christmas, marking the second hack of a big European rail",
    "keywords": [
     "cyber-attack",
     "stolen customer"
@@ -108,55 +143,6 @@
    "summary": "",
    "keywords": [
     "遭黑客"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "How many more data breaches before companies in Hong Kong act?",
-   "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378500/how-many-more-data-breaches-companies-hong-kong-act",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-20T16:30:07+08:00",
-   "summary": "A Hong Kong business owner recently told us what happened when ransomware attackers broke into his company and stole confidential client records. The word he used was not “anger”. It was “shame”. He had not reported the breach to the authorities or spoken publicly. As far as Hong Kong’s official sta",
-   "keywords": [
-    "data breach",
-    "ransomware"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "Hong Kong businesses warned of AI automation risks as 7.5m records compromised",
-   "link": "https://www.scmp.com/news/hong-kong/society/article/3378743/hong-kong-businesses-warned-ai-automation-risks-data-leaks-hit-75-million",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-20T14:00:39+08:00",
-   "summary": "Businesses should be vigilant about the risks of automating tasks with artificial intelligence (AI), a Hong Kong government-owned agency has warned, with 7.5 million personal data records affected by leaks over the past two months. The Hong Kong Productivity Council, which supports small and medium-",
-   "keywords": [
-    "personal data"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-turnitin",
-     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
-     "date": "2026-12-09"
-    }
-   ],
-   "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
-  },
-  {
-   "title": "本月網絡安全事故遠超11月 累計逾750萬人次受資料外洩影響",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261220/bkn-20261220095943419-1220_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-20T09:59:43+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外洩"
    ],
    "hong_kong_related": true,
    "status": "可能新事件",

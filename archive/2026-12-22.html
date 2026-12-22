@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<script id="theme-boot">
+/* 喺畫面繪製前先套用上次揀嘅主題，避免閃白 */
+(function(){var t="light";try{var s=localStorage.getItem("mydaynews-theme");if(s==="dark"||s==="light"){t=s;}}catch(e){}document.documentElement.setAttribute("data-theme",t);})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>往日新聞存檔｜每日新聞導航 2026-12-22</title>
+<style>
+body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;margin:0;background:#f5f6f8;color:#1f2328;line-height:1.55}
+header{background:#1f3a5f;color:#fff;padding:20px 16px}
+header h1{margin:0 0 6px;font-size:24px}
+header p{margin:2px 0;font-size:14px;opacity:.9}
+nav{margin-top:10px}
+.topbtns{margin:12px 0 4px!important}
+.btn-leaks{display:inline-block;background:#ffb703;color:#1f2328;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.btn-leaks:hover{background:#ffc933}
+.btn-archive{display:inline-block;background:#fff;color:#1f3a5f;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25);margin-left:8px}
+.btn-archive:hover{background:#e8eef6}
+nav a{color:#fff;margin-right:14px;text-decoration:underline}
+main{max-width:980px;margin:0 auto;padding:16px}
+section{background:#fff;border-radius:10px;padding:14px 18px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h2{font-size:20px;margin:4px 0 12px;border-left:5px solid #1f3a5f;padding-left:10px}
+.badge{font-size:13px;background:#e8eef6;color:#1f3a5f;border-radius:10px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+ol.list{list-style:none;padding:0;margin:0}
+.item{display:flex;gap:12px;padding:12px 0;border-top:1px solid #eee}
+.num{flex:0 0 28px;height:28px;border-radius:50%;background:#1f3a5f;color:#fff;text-align:center;line-height:28px;font-size:14px}
+h3{margin:0 0 4px;font-size:17px}
+h3 a{color:#0b3d91;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.bg{margin:2px 0 6px;color:#444;font-size:15px}
+.links{font-size:13px;color:#666}
+.links a{display:inline-block;margin:2px 6px 2px 0;padding:1px 8px;border:1px solid #c9d4e5;border-radius:12px;color:#1f3a5f;text-decoration:none;background:#f7f9fc}
+.links a:hover{background:#e8eef6}
+.cnt{margin-left:4px;color:#888}
+.warn{color:#a15c00}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{border-bottom:1px solid #eee;padding:5px 6px;text-align:left}
+.ok{color:#1a7f37} .fail{color:#b42318}
+footer{max-width:980px;margin:0 auto;padding:8px 16px 30px;color:#666;font-size:13px}
+
+/* ===== 共用介面：主題切換＋返回頂部（page_ui.py） ===== */
+html{scroll-behavior:smooth}
+header{position:relative}
+.theme-toggle{position:absolute;top:14px;right:14px;z-index:6;cursor:pointer;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:6px 14px;font-size:14px;font-family:inherit;line-height:1.3}
+.theme-toggle:hover{background:rgba(255,255,255,.3)}
+header h1{padding-right:110px}
+#backTop{position:fixed;right:18px;bottom:22px;z-index:50;width:48px;height:48px;border-radius:50%;border:none;cursor:pointer;background:#1f3a5f;color:#fff;font-size:24px;line-height:48px;text-align:center;padding:0;box-shadow:0 3px 10px rgba(0,0,0,.3);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s}
+#backTop.show{opacity:1;visibility:visible;transform:none}
+#backTop:hover{filter:brightness(1.15)}
+#backTop:focus-visible,.theme-toggle:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#backTop{transition:none}}
+.topbtns a{margin-bottom:6px}
+@media (max-width:520px){#backTop{right:12px;bottom:14px;width:44px;height:44px;line-height:44px}.theme-toggle{top:10px;right:10px;padding:5px 10px;font-size:13px}}
+/* ---- 深色主題 ---- */
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] body{background:#12151a;color:#e4e7eb}
+html[data-theme="dark"] header{background:#16283f}
+html[data-theme="dark"] section,html[data-theme="dark"] .card,html[data-theme="dark"] .controls{background:#1c2129;box-shadow:0 1px 3px rgba(0,0,0,.5)}
+html[data-theme="dark"] h2{border-left-color:#6ea8fe}
+html[data-theme="dark"] .badge{background:#243247;color:#bcd4ff}
+html[data-theme="dark"] .num{background:#2f5590}
+html[data-theme="dark"] .item{border-top-color:#2c333d}
+html[data-theme="dark"] h3 a{color:#8cb4ff}
+html[data-theme="dark"] .bg{color:#c3c8cf}
+html[data-theme="dark"] .links{color:#aab1ba}
+html[data-theme="dark"] .links a{border-color:#3a4554;color:#bcd4ff;background:#232b36}
+html[data-theme="dark"] .links a:hover{background:#2c3848}
+html[data-theme="dark"] .cnt{color:#9aa3ad}
+html[data-theme="dark"] .warn{color:#f0b35a}
+html[data-theme="dark"] td,html[data-theme="dark"] th{border-bottom-color:#2c333d}
+html[data-theme="dark"] .ok{color:#56d364}
+html[data-theme="dark"] .fail{color:#ff7b72}
+html[data-theme="dark"] footer{color:#aab1ba}
+html[data-theme="dark"] a{color:#8cb4ff}
+html[data-theme="dark"] nav a,html[data-theme="dark"] header a{color:#fff}
+html[data-theme="dark"] .btn-leaks{background:#e0a400;color:#1a1a1a}
+html[data-theme="dark"] .btn-leaks:hover{background:#f0b820}
+html[data-theme="dark"] .btn-archive{background:#dbe4f0;color:#16283f}
+html[data-theme="dark"] .btn-archive:hover{background:#eef3fa}
+/* 外洩專題庫 */
+html[data-theme="dark"] .controls input[type=search],html[data-theme="dark"] .controls select,html[data-theme="dark"] .controls button{background:#12161c;color:#e4e7eb;border-color:#3a4554}
+html[data-theme="dark"] .controls button.active{background:#8d3d52;color:#fff;border-color:#8d3d52}
+html[data-theme="dark"] #stat{color:#b8bec6}
+html[data-theme="dark"] .meta,html[data-theme="dark"] .group .gcount,html[data-theme="dark"] details{color:#aab1ba}
+html[data-theme="dark"] .tag{background:#2a313b;color:#d5dae0}
+html[data-theme="dark"] .tag.type{background:#3a2730;color:#f0b8c6}
+html[data-theme="dark"] .tag.sus{background:#3d3118;color:#f0c36d;border-color:#7a6230}
+html[data-theme="dark"] .group>h2{border-left-color:#d98aa0}
+html[data-theme="dark"] .empty{color:#aab1ba}
+html[data-theme="dark"] mark{background:#8a6d00;color:#fff}
+html[data-theme="dark"] #backTop{background:#3b6cb5}
+</style>
+</head>
+<body>
+<header>
+<button type="button" id="themeToggle" class="theme-toggle" aria-pressed="false" title="切換深色／淺色">🌙 深色</button>
+  <h1>每日新聞導航</h1>
+  <p>日期：2026-12-22　｜　整理時間：2026-12-22 09:08（Asia/Taipei）　｜　RSS 抓取時間：2026-12-22 09:07（Asia/Taipei）　｜　純文字來源抓取時間：2026-12-22 09:07（Asia/Taipei）</p>
+  <p>標題、一句背景同連結取自各媒體 RSS，以及東方日報／東網、香港01 嘅公開新聞 sitemap 同列表頁（純文字抓取）；同一單新聞已合併，並列唔同媒體原文連結。</p>
+  <p class="topbtns"><a class="btn-leaks" href="../leaks.html">🔒 香港個人資料外洩專題庫 →</a> <a class="btn-archive" href="../archive.html">🗂️ 往日新聞存檔 →</a></p>
+  <nav><a href="#hk">香港焦點</a><a href="#intl">國際大事</a><a href="../leaks.html">個人資料外洩專題庫</a><a href="#src">來源狀態</a></nav>
+</header>
+<main>
+<section id="hk">
+  <h2>香港焦點<span class="badge">10 條</span></h2>
+  
+  <ol class="list">
+<li class="item">
+  <div class="num">1</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882417-20261222.htm" target="_blank" rel="noopener">李家超祝願市民冬至快樂 放慢腳步珍惜與親友相聚時光</a></h3>
+    <p class="bg">今天是冬至，行政長官李家超祝願大家冬至快樂。李家超在社交專頁說，俗語「冬大過年」，這幾天自己剛在北京工作，今早吃了一頓熱騰騰的餃子，份外感受到濃濃的節日氣氛。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.scmp.com/news/hong-kong/politics/article/3378861/xi-jinping-fully-affirms-hong-kong-leader-john-lees-work-final-duty-visit-term" target="_blank" rel="noopener" title="Xi Jinping praises John Lee for improving Hong Kong’s international competitiveness">SCMP 南華早報</a><a href="https://www.hk01.com/政情/60424418/港澳特首述職-習近平評價李家超-岑浩輝表現全文" target="_blank" rel="noopener" title="港澳特首述職｜習近平評價李家超、岑浩輝表現全文">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1882417-20261222.htm" target="_blank" rel="noopener" title="李家超祝願市民冬至快樂 放慢腳步珍惜與親友相聚時光">香港電台</a><a href="https://www.news.gov.hk/chi/2026/12/20261221/20261221_183027_314.html" target="_blank" rel="noopener" title="習近平：中央充分肯定李家超工作">政府新聞網（官方）</a><span class="cnt">4 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">2</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882365-20261221.htm" target="_blank" rel="noopener">東華三院黃大仙醫院再多兩名女病人感染甲型流感 正隔離治療</a></h3>
+    <p class="bg">東華三院黃大仙醫院早前公布一個甲型流感病毒個案組群，經接觸追蹤調查，在同一療養病房再發現多兩名分別48歲及76歲女病人，出現發燒或呼吸道感染徵狀，兩人均對甲型流感病毒呈陽性反應，現正接受隔離治療，其中一人因自身疾病情況嚴重，另一名病人情況穩定。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.hk01.com/社會新聞/60424424/流感-東華三院黃大仙醫院再多兩病人感染甲流-累計7人中招" target="_blank" rel="noopener" title="流感｜東華三院黃大仙醫院再多兩病人感染甲流 累計7人中招">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1882365-20261221.htm" target="_blank" rel="noopener" title="東華三院黃大仙醫院再多兩名女病人感染甲型流感 正隔離治療">香港電台</a><a href="https://www.info.gov.hk/gia/general/202612/21/P2026122100573.htm" target="_blank" rel="noopener" title="東華三院黃大仙醫院甲型流感病毒個案組群最新公布">政府新聞公報（官方）</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">3</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/突發/60423999/國泰飛印度航班疑故障突中止起飛-制動系統過熱-消防戒備-有片" target="_blank" rel="noopener">國泰飛印度航班疑故障突中止起飛 制動系統過熱 消防戒備</a></h3>
+    <p class="bg">A Cathay Pacific flight bound for New Delhi was unable to take off from Hong Kong airport on Sunday evening…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.scmp.com/news/hong-kong/transport/article/3378773/hot-brake-grounds-cathay-pacific-flight-new-delhi-hong-kong-airport" target="_blank" rel="noopener" title="Hot brake grounds Cathay Pacific flight to New Delhi at Hong Kong airport">SCMP 南華早報</a><a href="https://www.hk01.com/突發/60423999/國泰飛印度航班疑故障突中止起飛-制動系統過熱-消防戒備-有片" target="_blank" rel="noopener" title="國泰飛印度航班疑故障突中止起飛 制動系統過熱 消防戒備">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">4</div>
+  <div class="body">
+    <h3><a href="https://www.bastillepost.com/hongkong/article/17444428-%e6%a8%82%e6%80%9d%e9%9b%86%e5%9c%98%e6%8a%98%e8%ae%93%e9%80%be12%e9%85%8d%e8%82%a1" target="_blank" rel="noopener">樂思集團折讓逾12%配股</a></h3>
+    <p class="bg">樂思集團(02540)公布，配售最多1億股予獨立第三方，每股配售股份0.77元，較上日聯交所收 市價0.880港元折讓約12.50%，及配售前交易日平均收市價0.842元折讓8.55%。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bastillepost.com/hongkong/article/17444428-%e6%a8%82%e6%80%9d%e9%9b%86%e5%9c%98%e6%8a%98%e8%ae%93%e9%80%be12%e9%85%8d%e8%82%a1" target="_blank" rel="noopener" title="樂思集團折讓逾12%配股">巴士的報</a></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">5</div>
+  <div class="body">
+    <h3><a href="https://www.bastillepost.com/hongkong/article/17444422-%e6%99%af%e6%97%ba%e9%9b%bb%e5%ad%90%e6%93%ac%e6%96%bc%e5%85%a7%e5%9c%b0%e5%90%91%e4%b8%8d%e6%8c%81%e5%ae%9a%e5%b0%8d%e8%b1%a1%e7%99%bc%e4%b8%8d%e9%80%be45-19%e5%84%84%e4%ba%ba%e5%b9%a3a%e8%82%a1" target="_blank" rel="noopener">景旺電子擬於內地向不持定對象發不逾45.19億人幣A股可轉債</a></h3>
+    <p class="bg">景旺電子(03228)宣布，擬向上海證交所申請，在中國堷內向不特定對象發行不超過45.19億元(人民幣．下同)的A股可轉債。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bastillepost.com/hongkong/article/17444422-%e6%99%af%e6%97%ba%e9%9b%bb%e5%ad%90%e6%93%ac%e6%96%bc%e5%85%a7%e5%9c%b0%e5%90%91%e4%b8%8d%e6%8c%81%e5%ae%9a%e5%b0%8d%e8%b1%a1%e7%99%bc%e4%b8%8d%e9%80%be45-19%e5%84%84%e4%ba%ba%e5%b9%a3a%e8%82%a1" target="_blank" rel="noopener" title="景旺電子擬於內地向不持定對象發不逾45.19億人幣A股可轉債">巴士的報</a></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">6</div>
+  <div class="body">
+    <h3><a href="https://www.bastillepost.com/hongkong/article/17444423-%e6%95%8f%e8%8f%af%e5%9b%9e%e8%b3%bc%e9%80%be193%e8%90%ac%e8%82%a1-%e5%b0%87%e4%ba%88%e8%a8%bb%e9%8a%b7" target="_blank" rel="noopener">敏華回購逾193萬股 將予註銷</a></h3>
+    <p class="bg">敏華控股(01999)宣佈，於12月21日從市場上購回公司193.64萬股股份。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bastillepost.com/hongkong/article/17444423-%e6%95%8f%e8%8f%af%e5%9b%9e%e8%b3%bc%e9%80%be193%e8%90%ac%e8%82%a1-%e5%b0%87%e4%ba%88%e8%a8%bb%e9%8a%b7" target="_blank" rel="noopener" title="敏華回購逾193萬股 將予註銷">巴士的報</a></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">7</div>
+  <div class="body">
+    <h3><a href="https://www.bastillepost.com/hongkong/article/17444389-%e4%bb%99%e5%b7%a5%e6%99%ba%e8%83%bd%e6%93%ac%e5%8b%95%e7%94%a8%e4%b8%8d%e9%80%be2%e5%84%84%e5%85%83%e5%9b%9e%e8%b3%bc" target="_blank" rel="noopener">仙工智能擬動用不逾2億元回購</a></h3>
+    <p class="bg">仙工智能(06160)宣布，擬行使回購授權，動用不超過2億元不時於公開市場回購H股。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bastillepost.com/hongkong/article/17444389-%e4%bb%99%e5%b7%a5%e6%99%ba%e8%83%bd%e6%93%ac%e5%8b%95%e7%94%a8%e4%b8%8d%e9%80%be2%e5%84%84%e5%85%83%e5%9b%9e%e8%b3%bc" target="_blank" rel="noopener" title="仙工智能擬動用不逾2億元回購">巴士的報</a></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">8</div>
+  <div class="body">
+    <h3><a href="https://www.bastillepost.com/hongkong/article/17444379-%e6%bb%99%e8%b1%90%e5%85%a5%e7%a8%9f%e7%94%b3%e8%ab%8b%e6%97%ad%e8%bc%9d%e6%b8%85%e7%9b%a4-%e8%81%86%e8%a8%8a%e6%98%8e%e5%b9%b43%e6%9c%88%e9%80%b2%e8%a1%8c" target="_blank" rel="noopener">滙豐入稟申請旭輝清盤 聆訊明年3月進行</a></h3>
+    <p class="bg">旭輝控股(00884)公布，透過若干媒體報道及查閱法院紀錄得悉，香港上海滙豐銀行已向高等法院提出針對公司的清盤呈請。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bastillepost.com/hongkong/article/17444379-%e6%bb%99%e8%b1%90%e5%85%a5%e7%a8%9f%e7%94%b3%e8%ab%8b%e6%97%ad%e8%bc%9d%e6%b8%85%e7%9b%a4-%e8%81%86%e8%a8%8a%e6%98%8e%e5%b9%b43%e6%9c%88%e9%80%b2%e8%a1%8c" target="_blank" rel="noopener" title="滙豐入稟申請旭輝清盤 聆訊明年3月進行">巴士的報</a></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">9</div>
+  <div class="body">
+    <h3><a href="https://www.bastillepost.com/hongkong/article/17444357-%e7%91%9e%e5%8d%9a%e7%94%9f%e7%89%a9%e6%93%ac%e5%b0%87%e5%9b%9e%e8%b3%bc%e7%b8%bd%e9%a1%8d%e7%94%b11%e5%84%84%e5%8a%a0%e7%a2%bc%e8%87%b3%e4%b8%8d%e9%80%be3%e5%84%84%e4%ba%ba%e5%b9%a3" target="_blank" rel="noopener">瑞博生物擬將回購總額由1億加碼至不逾3億人幣</a></h3>
+    <p class="bg">瑞博生物(06938)於6月上旬宣布擬動用最多1億元(人民幣．下同)不時入市回購H股後，剛再發公告，表示擬將回購總額加碼至合共不超過3億元。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bastillepost.com/hongkong/article/17444357-%e7%91%9e%e5%8d%9a%e7%94%9f%e7%89%a9%e6%93%ac%e5%b0%87%e5%9b%9e%e8%b3%bc%e7%b8%bd%e9%a1%8d%e7%94%b11%e5%84%84%e5%8a%a0%e7%a2%bc%e8%87%b3%e4%b8%8d%e9%80%be3%e5%84%84%e4%ba%ba%e5%b9%a3" target="_blank" rel="noopener" title="瑞博生物擬將回購總額由1億加碼至不逾3億人幣">巴士的報</a></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">10</div>
+  <div class="body">
+    <h3><a href="https://www.bastillepost.com/hongkong/article/17444347-%e7%bf%b0%e6%a3%ae%e8%a3%bd%e8%97%a5%e8%82%ba%e7%99%8c%e5%89%b5%e6%96%b0%e8%97%a5%e7%8d%b2%e5%87%86%e6%ad%90%e7%9b%9f%e4%b8%8a%e5%b8%82" target="_blank" rel="noopener">翰森製藥肺癌創新藥獲准歐盟上市</a></h3>
+    <p class="bg">翰森製藥(03692)公布，於2026年12月21日，集團創新藥阿 美替尼已獲得歐盟委員會(EC)批准。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bastillepost.com/hongkong/article/17444347-%e7%bf%b0%e6%a3%ae%e8%a3%bd%e8%97%a5%e8%82%ba%e7%99%8c%e5%89%b5%e6%96%b0%e8%97%a5%e7%8d%b2%e5%87%86%e6%ad%90%e7%9b%9f%e4%b8%8a%e5%b8%82" target="_blank" rel="noopener" title="翰森製藥肺癌創新藥獲准歐盟上市">巴士的報</a></div>
+  </div>
+</li>
+  </ol>
+</section>
+<section id="intl">
+  <h2>國際大事<span class="badge">10 條</span></h2>
+  
+  <ol class="list">
+<li class="item">
+  <div class="num">1</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya" target="_blank" rel="noopener">Who is Saddam Haftar, eastern Libya’s new military commander?</a></h3>
+    <p class="bg">Son of powerful commander of Libya&#x27;s eastern military forces eyes presidency amid efforts to reunify country.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya" target="_blank" rel="noopener" title="Who is Saddam Haftar, eastern Libya’s new military commander?">Al Jazeera</a><a href="https://www.channelnewsasia.com/world/saddam-haftar-take-over-his-father-libyas-eastern-military-chief-6730101" target="_blank" rel="noopener" title="Saddam Haftar to take over from his father as Libya&#x27;s eastern military chief">CNA</a><a href="https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military" target="_blank" rel="noopener" title="Saddam Haftar takes over from his father as head of eastern Libya&#x27;s military">France 24</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">2</div>
+  <div class="body">
+    <h3><a href="https://www.channelnewsasia.com/world/joanne-young-husband-philip-rape-life-sentence-6730321" target="_blank" rel="noopener">UK man who raped wife in Pelicot-like case given life sentence</a></h3>
+    <p class="bg">A British man who raped his unconscious wife and invited strangers found online to sexually abuse her was…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case" target="_blank" rel="noopener" title="British court sentences man to life for raping ex-wife in Pelicot-like case">Al Jazeera</a><a href="https://www.channelnewsasia.com/world/joanne-young-husband-philip-rape-life-sentence-6730321" target="_blank" rel="noopener" title="UK man who raped wife in Pelicot-like case given life sentence">CNA</a><a href="https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence" target="_blank" rel="noopener" title="UK man who raped wife in Pelicot-like case given life sentence">France 24</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">3</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts" target="_blank" rel="noopener">Russia accused of involvement in deadly Serbia factory blasts</a></h3>
+    <p class="bg">US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts" target="_blank" rel="noopener" title="Russia accused of involvement in deadly Serbia factory blasts">Al Jazeera</a><a href="https://www.bbc.co.uk/news/articles/cvrllr2w18n0o" target="_blank" rel="noopener" title="European investigators to help Serbia establish cause of deadly explosion">BBC</a><a href="https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts" target="_blank" rel="noopener" title="EU sends experts to Serbia to help investigate explosives factory blasts">The Guardian</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">4</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza" target="_blank" rel="noopener">France’s foreign minister briefly visits Gaza</a></h3>
+    <p class="bg">The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza" target="_blank" rel="noopener" title="France’s foreign minister briefly visits Gaza">Al Jazeera</a><a href="https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza" target="_blank" rel="noopener" title="French foreign minister Barrot briefly enters Gaza">France 24</a><a href="https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia" target="_blank" rel="noopener" title="French foreign minister enters Gaza after 38-day-old girl dies of hypothermia">The Guardian</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">5</div>
+  <div class="body">
+    <h3><a href="https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781" target="_blank" rel="noopener">US lawmakers pass chip export restrictions aimed at China</a></h3>
+    <p class="bg">House lawmakers said passing the new measure - a combination of three bills - was crucial to maintaining Washington&#x27;s lead in the tech race.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781" target="_blank" rel="noopener" title="US lawmakers pass chip export restrictions aimed at China">CNA</a><a href="https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china" target="_blank" rel="noopener" title="US lawmakers pass bill tightening AI chip exports to China">France 24</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">6</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882411-20261222.htm" target="_blank" rel="noopener">《環看天下》：聯合國未選出新秘書長 波拉德獲推薦任代理秘書長</a></h3>
+    <p class="bg">聯合國秘書長古特雷斯將於年底卸任，基於安理會預計限期屆滿前，都未能推薦下任秘書長人選，同意推薦由主管管理戰略、政策和合規事務的現任副秘書長波拉德，明年起臨時擔任代理秘書長，任期兩個月。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief" target="_blank" rel="noopener" title="Security Council picks top official Pollard as interim UN chief">France 24</a><a href="https://news.un.org/feed/view/en/story/2026/12/1169042" target="_blank" rel="noopener" title="Security Council recommends Catherine Pollard as Caretaker UN Secretary-General">UN News</a><a href="https://hk.on.cc/hk/bkn/cnt/intnews/20261222/bkn-20261222070022662-1222_00992_001.html" target="_blank" rel="noopener" title="安理會推薦波拉德 擔任聯合國代理秘書長">東方日報／東網</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1882411-20261222.htm" target="_blank" rel="noopener" title="《環看天下》：聯合國未選出新秘書長 波拉德獲推薦任代理秘書長">香港電台</a><span class="cnt">4 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">7</div>
+  <div class="body">
+    <h3><a href="https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad" target="_blank" rel="noopener">朝鮮領導人金正恩翻新住所意味了什麼？</a></h3>
+    <p class="bg">專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal" target="_blank" rel="noopener" title="North Korea adopts new measures to strengthen nuclear arsenal">Al Jazeera</a><a href="https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad" target="_blank" rel="noopener" title="朝鮮領導人金正恩翻新住所意味了什麼？">BBC 中文</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">8</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72" target="_blank" rel="noopener">Egyptian music legend Mohamed Mounir dies at 72</a></h3>
+    <p class="bg">El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72" target="_blank" rel="noopener" title="Egyptian music legend Mohamed Mounir dies at 72">Al Jazeera</a><a href="https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies" target="_blank" rel="noopener" title="King of Egyptian pop Mohamed Mounir dies aged 72">The Guardian</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">9</div>
+  <div class="body">
+    <h3><a href="https://www.bbc.co.uk/news/articles/c5evvjwm0l7no" target="_blank" rel="noopener">Two polar bears killed in Iceland after rare sighting in country</a></h3>
+    <p class="bg">The animals, thought to be mother and cub, were shot as they were &quot;unpredictable predators&quot;, police said.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.co.uk/news/articles/c5evvjwm0l7no" target="_blank" rel="noopener" title="Two polar bears killed in Iceland after rare sighting in country">BBC</a><a href="https://www.channelnewsasia.com/world/two-polar-bears-shot-iceland-major-operation-6729771" target="_blank" rel="noopener" title="Two polar bears shot in Iceland after major operation: Reports">CNA</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">10</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882383-20261222.htm" target="_blank" rel="noopener">馬來西亞總理安華改組內閣 公布新內閣成員任命安排</a></h3>
+    <p class="bg">馬來西亞國民陣線表示不再支持團結政府後，馬來西亞總理安華宣布改組內閣，並公布新內閣成員任命安排。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.hk01.com/即時國際/60424449/馬來西亞政壇突變-總理安華改組內閣-公布新成員任命安排" target="_blank" rel="noopener" title="馬來西亞政壇突變｜總理安華改組內閣 公布新成員任命安排">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1882383-20261222.htm" target="_blank" rel="noopener" title="馬來西亞總理安華改組內閣 公布新內閣成員任命安排">香港電台</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+</ol>
+</section>
+<section id="src">
+  <h2>來源狀態（RSS ＋ 純文字）</h2>
+  <table><tr><th>來源</th><th>狀態</th><th>HTTP</th><th>條目</th><th>說明</th></tr>
+  <tr><td>香港電台（港聞）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>香港電台（國際）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>政府新聞網</td><td class="ok">成功</td><td>200</td><td>15</td><td></td></tr><tr><td>政府新聞公報</td><td class="ok">成功</td><td>200</td><td>100</td><td></td></tr><tr><td>南華早報 SCMP（Hong Kong）</td><td class="ok">成功</td><td>200</td><td>50</td><td></td></tr><tr><td>南華早報 SCMP（News）</td><td class="ok">成功</td><td>200</td><td>50</td><td></td></tr><tr><td>星島頭條</td><td class="ok">成功</td><td>200</td><td>100</td><td></td></tr><tr><td>巴士的報</td><td class="ok">成功</td><td>200</td><td>10</td><td></td></tr><tr><td>東方日報</td><td class="fail">失敗</td><td>200</td><td>20</td><td>RSS 已停止更新（最新條目 2020-07-11）</td></tr><tr><td>明報</td><td class="fail">失敗</td><td>403</td><td>0</td><td>HTTP 403；urllib 亦失敗（403）</td></tr><tr><td>香港01</td><td class="fail">失敗</td><td>404</td><td>0</td><td>HTTP 404；urllib 亦失敗（404）</td></tr><tr><td>BBC News（World）</td><td class="ok">成功</td><td>200</td><td>37</td><td></td></tr><tr><td>BBC 中文（繁體）</td><td class="ok">成功</td><td>200</td><td>38</td><td></td></tr><tr><td>The Guardian（World）</td><td class="ok">成功</td><td>200</td><td>45</td><td></td></tr><tr><td>Al Jazeera</td><td class="ok">成功</td><td>200</td><td>25</td><td></td></tr><tr><td>The New York Times（World）</td><td class="ok">成功</td><td>200</td><td>57</td><td></td></tr><tr><td>CNA（World）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>France 24</td><td class="ok">成功</td><td>200</td><td>24</td><td></td></tr><tr><td>UN News</td><td class="ok">成功</td><td>200</td><td>30</td><td></td></tr><tr><td>Reuters</td><td class="fail">失敗</td><td>404</td><td>0</td><td>HTTP 404；urllib 亦失敗（404）</td></tr><tr><td>AP</td><td class="fail">失敗</td><td>403</td><td>0</td><td>HTTP 403；urllib 亦失敗（403）</td></tr><tr><td>東方日報／東網（純文字：新聞 sitemap＋列表頁）</td><td class="ok">成功</td><td>200; 200; 200; 200</td><td>61</td><td>港聞 sitemap 0 條、國際 sitemap 61 條；列表頁補地區同摘要 11 條</td></tr><tr><td>香港01（純文字：新聞 sitemap＋首頁）</td><td class="ok">成功</td><td>200; 200</td><td>853</td><td>新聞 sitemap 853 條（只保留港聞／國際新聞版）；首頁內嵌摘要 18 條</td></tr><tr><td>明報（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://news.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://www.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://ol.mingpao.com/ldy/main.php → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/htm/News/20261214/index.htm → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/robots.txt → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容</td></tr><tr><td>Reuters（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://www.reuters.com/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/world/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/arc/outboundfeeds/news-sitemap/?outputType=xml → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；另外 https://www.reuters.com/robots.txt 寫明未經 Reuters 事先書面同意，禁止以自動方式收集 reuters.com 內容，而且 User-agent: * 係 Disallow: /</td></tr><tr><td>AP（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://apnews.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/hub/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/news-sitemap-content.xml → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容</td></tr>
+  </table>
+</section>
+</main>
+<footer>由 Python 腳本抓取 RSS 及公開網頁／新聞 sitemap 純文字並生成。背景句子摘自來源摘要，未經改寫內容；英文來源保留原文。</footer>
+<button type="button" id="backTop" aria-label="返回頂部" title="返回頂部">↑</button>
+<script id="ui-controls">
+(function(){
+  var KEY="mydaynews-theme";
+  var root=document.documentElement;
+  var btn=document.getElementById("themeToggle");
+  function cur(){return root.getAttribute("data-theme")==="dark"?"dark":"light";}
+  function label(){if(!btn)return;var d=cur()==="dark";btn.textContent=d?"☀️ 淺色":"🌙 深色";btn.setAttribute("aria-pressed",d?"true":"false");btn.title=d?"切換為淺色":"切換為深色";}
+  function setTheme(t,save){root.setAttribute("data-theme",t);if(save){try{localStorage.setItem(KEY,t);}catch(e){}}label();}
+  if(btn){btn.addEventListener("click",function(){setTheme(cur()==="dark"?"light":"dark",true);});}
+  window.addEventListener("storage",function(e){if(e.key===KEY&&(e.newValue==="dark"||e.newValue==="light")){setTheme(e.newValue,false);}});
+  label();
+  var top=document.getElementById("backTop");
+  function onScroll(){var y=window.pageYOffset||root.scrollTop||0;top.classList.toggle("show",y>300);}
+  top.addEventListener("click",function(){
+    var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    try{window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});}catch(e){window.scrollTo(0,0);}
+    var h=document.querySelector("header h1");if(h){h.setAttribute("tabindex","-1");try{h.focus({preventScroll:true});}catch(e){}}
+  });
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
