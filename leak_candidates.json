@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-22T21:20:19+08:00",
+ "scanned_at": "2026-12-23T09:05:46+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-22T21:19:20+08:00",
+ "rss_fetched_at": "2026-12-23T09:04:51+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,8 +52,71 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 10,
+ "candidate_count": 12,
  "candidates": [
+  {
+   "title": "Hong Kong sees 45m cyberattack attempts in 30 days. How are Asian firms faring in AI era?",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+   "source": "南華早報 SCMP（News）",
+   "published": "2026-12-23T06:00:13+08:00",
+   "summary": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults in recent weeks, as rapid advances in artificial intelligence have forced businesses worldwide to scramble to fortify their encry",
+   "keywords": [
+    "cyberattack"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-turnitin",
+     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
+     "date": "2026-12-09"
+    }
+   ],
+   "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
+  },
+  {
+   "title": "美亞保險香港客戶資料外洩 網上平台已恢復運作",
+   "link": "https://www.hk01.com/社會新聞/60424879/美亞保險香港客戶資料外洩-網上平台已恢復運作",
+   "source": "香港01",
+   "published": "2026-12-23T02:08:59+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "民政總署所發電郵不當顯示其他收件人電郵地址 就事件由衷致歉",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882505-20261222.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-22T23:40:16+08:00",
+   "summary": "正招聘非公務員合約制行政助理的民政事務總署，協助招聘工作的人員今日上午向申請者發出申請書覆函時，發出予部分申請人的電郵，不當地顯示其他收件人的電郵地址，有關電郵並無包含相關申請人的任何其他資料。 民政總署已即日知會涉及的收件人，並為事件由衷致歉，亦已於同日就事件，通報香港個人資料私隱專員公署。 民政總署高度重視保障個人資料，已即時檢視發送電郵的內部程序，以及加強員工指導，除了會按既定機制處理今次事件，亦會就涉事人員按紀律程序嚴肅跟進，並提醒所有同事必須謹慎處理涉及個人資料的檔案及通訊，防止同類事件再次發生。 編輯：羅宇光",
+   "keywords": [
+    "私隱專員",
+    "個人資料私隱"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "勞力士系統遭入侵 香港等多地客戶資料外洩",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261222/bkn-20261222220000458-1222_00822_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-22T22:00:00+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
   {
    "title": "Increasing data breaches in France",
    "link": "https://www.france24.com/en/increasing-data-breaches-in-france",
@@ -128,46 +191,34 @@
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
-   "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
-   "link": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
-   "source": "The Guardian（World）",
-   "published": "2026-12-22T15:12:12+08:00",
-   "summary": "State Trustees Victoria and JB Hi-Fi among latest organisations to report being affected by hacks Get our breaking news email , free app or daily news podcast The data of nearly 30,000 people and 6,900 businesses have been accessed in a hack involving Queensland Health as security agencies reveal cy",
-   "keywords": [
-    "cyber-attack"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "Data breach fines to depend on scale and precautions taken: privacy chief",
+   "title": "Boost cybersecurity before fines start, experts urge Hong Kong firms",
    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378953/data-breach-fines-depend-scale-and-precautions-taken-privacy-chief",
    "source": "南華早報 SCMP（Hong Kong）",
    "published": "2026-12-22T13:54:21+08:00",
-   "summary": "Hong Kong’s privacy watchdog will factor in the scale of a data breach and an organisation’s safeguards before imposing administrative fines under a proposed framework to counter a recent surge in leaks. Privacy Commissioner Ada Chung Lai-ling said on Tuesday that authorities would weigh several fac",
+   "summary": "Hong Kong companies and organisations should act quickly to strengthen their cybersecurity systems amid waves of hacking attacks, rather than wait, even though they have a window before facing fines for data breaches, experts have warned. They issued the reminder as planned government amendments to ",
    "keywords": [
     "data breach",
-    "personal data",
-    "privacy watchdog"
+    "personal data"
    ],
    "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-turnitin",
+     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
+     "date": "2026-12-09"
+    }
+   ],
+   "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
   },
   {
    "title": "資料外洩通報擬48小時為限 鍾麗玲：由得知事故後開始計",
    "link": "https://hk.on.cc/hk/bkn/cnt/news/20261222/bkn-20261222100609522-1222_00822_001.html",
    "source": "東方日報／東網",
    "published": "2026-12-22T10:06:09+08:00",
-   "summary": "因應近年個人資料外洩事故頻生及衍生「精準詐騙」風險，當局建議修訂《個人資料（私隱）條例》，設立48小時強制性個人資料外洩通報機制。個人資料私隱專員鍾麗玲表示，通報起算點是由機構察覺到有洩漏事故時開始計算，機構有合理懷疑的時候亦計算在內，例如發現系統有問題、開不到電腦、收到勒索通知等",
+   "summary": "",
    "keywords": [
-    "資料外洩",
-    "個人資料外",
-    "私隱專員",
-    "個人資料私隱"
+    "資料外洩"
    ],
    "hong_kong_related": true,
    "status": "可能新事件",
@@ -202,22 +253,6 @@
    "status": "可能新事件",
    "matched_records": [],
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "政制及內地事務局局長在立法會政制事務委員會會議就修訂《個人資料（私隱）條例》以應對個人資料私隱和安全挑戰開場發言（只有中文）",
-   "link": "https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm",
-   "source": "政府新聞公報",
-   "published": "2026-12-21T16:00:00+08:00",
-   "summary": "以下是政制及內地事務局局長謝小華今日（十二月二十一日）在立法會政制事務委員會會議就修訂《個人資料（私隱）條例》以應對個人資料私隱和安全挑戰的開場發言： 主席、各位委員： 政制局（政制及內地事務局）和私隱專員公署（個人資料私隱專員公署）非常高興能在此向委員簡介《私隱條例》（《個人資料（私隱）條例》）的建議修訂，並聽取各位委員的寶貴意見。 截至十一月底，私隱專員公署已接獲345宗資料外洩事故通報，按年上升超過五成。有別於以往，本輪的外洩事故不少都涉及大型企業或機構，個別個案影響數十萬甚至過百萬名市民，同時造成「精準詐騙」及實質金錢損失，以至市民身分被盜用的風險。 面對嚴峻的挑戰，政府已經即時行動，",
-   "keywords": [
-    "資料外洩",
-    "私隱專員",
-    "個人資料私隱"
-   ],
-   "hong_kong_related": true,
-   "status": "一般評論／趨勢，非個別事件",
-   "matched_records": [],
-   "note": "講資料外洩趨勢或工具風險，冇指明個別香港機構，一般唔需要加入專題庫。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"

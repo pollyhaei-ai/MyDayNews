@@ -9,7 +9,7 @@
             <link>https://www.bbc.com/zhongwen/trad</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 13:19:47 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 01:05:08 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[英國廣播公司 版權所有 ]]></copyright>
         <language><![CDATA[zh-hant]]></language>
@@ -23,14 +23,6 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg"/>
         </item>
         <item>
-            <title><![CDATA[BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高]]></title>
-            <description><![CDATA[據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad#0</guid>
-            <pubDate>Tue, 22 Dec 2026 08:47:17 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6269/live/54d3b4c0-fd44-11f1-83aa-1be806eb3ef7.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗]]></title>
             <description><![CDATA[這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&amp;at_campaign=rss</link>
@@ -39,18 +31,42 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg"/>
         </item>
         <item>
-            <title><![CDATA[日本男子虐殺55隻倉鼠拍攝「粉碎影片」被判監禁]]></title>
-            <description><![CDATA[該名36歲學校僱員被控在一處酒店房間內，與兩名女子合謀殺害該55隻倉鼠。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad#0</guid>
-            <pubDate>Tue, 22 Dec 2026 07:36:28 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f6b/live/ccfb9560-fdaf-11f1-ab39-9f464ff9aaaa.jpg"/>
+            <title><![CDATA[不滿前座乘客調低椅背，男子機上打人致航班折返終被判監]]></title>
+            <description><![CDATA[一名男子因不滿前座乘客將椅背向後調低而揮拳打人，導致原定飛往印度的酷航客機折返新加坡。他其後還襲擊了另一名乘客及一名警員。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cmd998jyeylno/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cmd998jyeylno/trad#0</guid>
+            <pubDate>Wed, 23 Dec 2026 00:21:34 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[「我無法停止吞雲吐霧」：吸一口電子煙如何影響你的身體]]></title>
+            <description><![CDATA[吸電子煙的危害比吸香煙小，但越來越多證據顯示，電子煙並非毫無風險。科學家仍在努力釐清其長期影響的完整程度。]]></description>
+            <link>https://www.bbc.com/zhongwen/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6#0</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83f2/live/2c47c970-fe10-11f1-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[聖誕節放假期間，飲食和健身習慣會受多大影響？]]></title>
+            <description><![CDATA[糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad#0</guid>
+            <pubDate>Wed, 23 Dec 2026 00:21:36 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f820/live/0239b890-fdf8-11f1-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高]]></title>
+            <description><![CDATA[據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad#1</guid>
+            <pubDate>Tue, 22 Dec 2026 13:57:59 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6269/live/54d3b4c0-fd44-11f1-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
             <title><![CDATA[「我在派對上感到恐慌」：如何應對聖誕節社交焦慮]]></title>
             <description><![CDATA[雖然聖誕節往往是令人興奮的時刻，但對有社交焦慮的人來說，應對節日期間的社交活動可能會帶來壓力。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad#0</guid>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad#1</guid>
             <pubDate>Tue, 22 Dec 2026 06:24:26 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e0d9/live/94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg"/>
         </item>
@@ -61,6 +77,14 @@
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad#1</guid>
             <pubDate>Tue, 22 Dec 2026 00:25:04 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f351/live/4a8adb10-fd49-11f1-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[日本男子虐殺55隻倉鼠拍攝「粉碎影片」被判監禁]]></title>
+            <description><![CDATA[該名36歲學校僱員被控在一處酒店房間內，與兩名女子合謀殺害該55隻倉鼠。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad#1</guid>
+            <pubDate>Tue, 22 Dec 2026 07:36:28 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4f6b/live/ccfb9560-fdaf-11f1-ab39-9f464ff9aaaa.jpg"/>
         </item>
         <item>
             <title><![CDATA[中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站]]></title>
@@ -79,14 +103,6 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg"/>
         </item>
         <item>
-            <title><![CDATA[在人工智能時代，還能公平地評核學生嗎？]]></title>
-            <description><![CDATA[隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad#1</guid>
-            <pubDate>Mon, 21 Dec 2026 04:49:45 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c3f/live/c13380b0-fcee-11f1-8146-b7058b3e0bf9.png"/>
-        </item>
-        <item>
             <title><![CDATA[我讓AI替我打電話，發現了什麼？]]></title>
             <description><![CDATA[數以百萬計的AI機械人正在代替人類打電話，但背後潛藏風險。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS&amp;at_campaign=rss</link>
@@ -101,22 +117,6 @@
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad#1</guid>
             <pubDate>Mon, 21 Dec 2026 13:35:40 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/60d9/live/27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[新疆報告三例MERS  一人死亡  我們都知道甚麼]]></title>
-            <description><![CDATA[聯合國世界衛生組織（WHO）確認中國報告三例發生在新疆烏魯木齊的中東呼吸綜合徵（MERS）確診病例，其中一人死亡。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad#1</guid>
-            <pubDate>Mon, 21 Dec 2026 10:45:13 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[日本批准大幅增加防衛開支　稱面臨「強烈危機感」]]></title>
-            <description><![CDATA[該計畫稱中國是日本「最大的戰略挑戰」，引發北京指責東京威脅區域和平。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad#1</guid>
-            <pubDate>Sun, 20 Dec 2026 08:30:36 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg"/>
         </item>
         <item>
             <title><![CDATA[從農民工到零零後派對：「殺馬特」為何在中國重新流行？]]></title>
@@ -207,12 +207,12 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png"/>
         </item>
         <item>
-            <title><![CDATA[G20峰會落幕：俄烏戰爭、黃仁勳、高市對華表態等六大看點]]></title>
-            <description><![CDATA[在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad#4</guid>
-            <pubDate>Wed, 16 Dec 2026 06:17:12 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"/>
+            <title><![CDATA[新疆報告三例MERS  一人死亡  我們都知道甚麼]]></title>
+            <description><![CDATA[聯合國世界衛生組織（WHO）確認中國報告三例發生在新疆烏魯木齊的中東呼吸綜合徵（MERS）確診病例，其中一人死亡。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad#4</guid>
+            <pubDate>Mon, 21 Dec 2026 10:45:13 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8404/live/a6e79f80-fd29-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
             <title><![CDATA[亞馬遜對決沃爾瑪：一場送貨速度的競賽]]></title>
@@ -287,6 +287,14 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e3a6/live/921c9890-fb02-11f1-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
+            <title><![CDATA[在人工智能時代，還能公平地評核學生嗎？]]></title>
+            <description><![CDATA[隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad#6</guid>
+            <pubDate>Mon, 21 Dec 2026 04:49:45 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c3f/live/c13380b0-fcee-11f1-8146-b7058b3e0bf9.png"/>
+        </item>
+        <item>
             <title><![CDATA[你身體內住著其他人的細胞，它們如何影響你的健康？]]></title>
             <description><![CDATA[我們很多人身體內藏著別人的細胞，可能來自媽媽、消失雙胞胎甚至性伴侶的「嵌合細胞」正悄悄影響傷口癒合、免疫與自體免疫疾病。這發現正重寫人類對遺傳的認知。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/cm0ev02wly1wo/trad?at_medium=RSS&amp;at_campaign=rss</link>
@@ -309,14 +317,6 @@
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c50md3xp88m8o/trad#6</guid>
             <pubDate>Tue, 15 Dec 2026 00:51:55 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[你常吃的解酒食品可能讓宿醉更糟糕 不妨試試這四種替代品]]></title>
-            <description><![CDATA[國際科學家團體「酒精宿醉研究小組」成員安德魯·斯科利博士就一夜豪飲後的早晨應該吃甚麼提供建議。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad#6</guid>
-            <pubDate>Fri, 11 Dec 2026 00:12:07 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d310/live/71c17ff0-f4c4-11f1-8195-9b194497d3ab.jpg"/>
         </item>
     </channel>
 </rss>
