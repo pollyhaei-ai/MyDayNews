@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-23T09:05:46+08:00",
+ "scanned_at": "2026-12-23T21:13:43+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-23T09:04:51+08:00",
+ "rss_fetched_at": "2026-12-23T21:12:43+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,27 +52,152 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 12,
+ "candidate_count": 15,
  "candidates": [
   {
-   "title": "Hong Kong sees 45m cyberattack attempts in 30 days. How are Asian firms faring in AI era?",
-   "link": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
-   "source": "南華早報 SCMP（News）",
-   "published": "2026-12-23T06:00:13+08:00",
-   "summary": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults in recent weeks, as rapid advances in artificial intelligence have forced businesses worldwide to scramble to fortify their encry",
+   "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+   "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+   "source": "The Guardian（World）",
+   "published": "2026-12-23T20:48:31+08:00",
+   "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live – latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by h",
    "keywords": [
-    "cyberattack"
+    "customer data",
+    "cyber-attack"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "香港網絡安全事故協調中心籲企業及機構慎防長假期間的網絡攻擊",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882628-20261223.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-23T20:35:36+08:00",
+   "summary": "聖誕及新年假期將至，香港網絡安全事故協調中心提醒，企業及機構慎防聖誕及新年長假期間的網絡攻擊。 中心提醒企業及機構，在假期期間應持續密切監察及妥善管理其資訊系統及網絡，保持高度警覺，檢視並加強現有的網絡保安措施，以及作出適當安排，確保在假期期間能及時偵測、調查及應對網絡安全事故，保障資訊系統安全並維持業務正常運作。 中心表示，有鑑於近期接連發生資料外洩事件，騙徒可能利用外洩的姓名、電話號碼、電郵地址、職位或交易紀錄等資料，冒充不同機構發送高度個人化的「精準釣魚」訊息，令騙局更具可信性，市民應慎防相關釣魚訊息。即使訊息載有真實的個人資料或訂單資料，也不代表發訊者可信。如訊息要求收件人點擊連結、開",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "Home Affairs Department under fire after ‘human-error blunder’ exposes 1,800 email addresses",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379128/home-affairs-department-under-fire-after-human-error-blunder-exposes-1800-email-addresses",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-23T17:30:28+08:00",
+   "summary": "Hong Kong’s Home Affairs Department is under fire over a “human-error blunder” in which recruitment messages exposed the email addresses of about 1,800 people, prompting the privacy watchdog to launch a compliance probe. The Office of the Privacy Commissioner for Personal Data (PCPD) on Wednesday al",
+   "keywords": [
+    "data breach",
+    "personal data",
+    "privacy watchdog"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "勞力士系統遭未授權存取 私隱署：涉15.7萬人身份證、財務資料等",
+   "link": "https://www.hk01.com/社會新聞/60425143/勞力士系統遭未授權存取-私隱署-涉15-7萬人身份證-財務資料等",
+   "source": "香港01",
+   "published": "2026-12-23T17:13:50+08:00",
+   "summary": "",
+   "keywords": [
+    "未授權存取"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "私隱公署：民政事務總署覆函不當顯示電郵地址或涉1800人",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882608-20261223.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-23T17:03:31+08:00",
+   "summary": "民政事務總署正招聘非公務員合約制行政助理，昨日有人員向申請者發出申請書覆函時，向部分申請人發的電郵不當地顯示其他收件人電郵地址。民政總署即日知會涉及的收件人，並由衷致歉。私隱專員公署表示接獲相關通報，公署初步資料顯示，有關事故可能影響約1800名人士的電郵地址，事故起因是人為錯誤。 公署說，相關機構已通知所有受影響人士並採取預防措施，包括減少招聘群發電郵的收件人數目，實施雙人覆核機制，並提醒員工妥善處理個人資料及重溫相關指引。 私隱專員公署已根據既定機制就事故展開循規審查。 編輯：任順熙",
+   "keywords": [
+    "私隱專員",
+    "私隱公署"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-had-recruitment-email",
+     "organization": "民政事務總署",
+     "date": "2026-12-22"
+    }
+   ],
+   "note": "提及已收錄機構：民政事務總署；專題庫已記錄到 2026-12-23 的報道，呢篇唔遲過該日期。"
+  },
+  {
+   "title": "勞力士系統遭入侵 涉逾15.7萬人資料",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223154539630-1223_00822_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-23T15:45:39+08:00",
+   "summary": "瑞士錶廠勞力士(Rolex S.A)系統近期遭受網絡攻擊，導致瑞士、英國及亞洲部分部分客戶個人資料外洩。而勞力士香港(Rolex HK)昨日(22日)亦發電郵指本月上旬得悉系統出現未經授權存取。私隱專員公署今日(23日)回覆查詢時表示，初步資料顯示，事故可能影響約157,050名人",
+   "keywords": [
+    "資料外洩",
+    "個人資料外",
+    "未經授權存取",
+    "私隱專員"
    ],
    "hong_kong_related": true,
    "status": "已收錄機構，可能有新進展",
    "matched_records": [
     {
-     "id": "2026-12-turnitin",
-     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
-     "date": "2026-12-09"
+     "id": "2026-12-rolex-hk",
+     "organization": "勞力士香港（Rolex HK）／勞力士（Rolex S.A）",
+     "date": "2026-12-22"
     }
    ],
-   "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
+   "note": "提及已收錄機構：勞力士香港；報道日期遲過專題庫已知最新日期 2026-12-22，請人手核實係咪新進展。"
+  },
+  {
+   "title": "資料外洩｜維特健靈：月初遭未經授權人士存取資料 涉及網店客戶",
+   "link": "https://www.hk01.com/財經快訊/60425095/資料外洩-維特健靈-月初遭未經授權人士存取資料-涉及網店客戶",
+   "source": "香港01",
+   "published": "2026-12-23T15:31:46+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "資料外泄衍生精準詐騙 私隱署收173宗投訴 損失最高逾150萬元",
+   "link": "https://www.hk01.com/社會新聞/60425052/資料外泄衍生精準詐騙-私隱署收173宗投訴-損失最高逾150萬元",
+   "source": "香港01",
+   "published": "2026-12-23T14:03:19+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外泄"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "外洩資料淪騙徒工具 議員冀修訂私隱例供保障",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223113001061-1223_00822_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-23T11:30:01+08:00",
+   "summary": "香港近期連番出現大型機構資料外洩事故，對於最近有騙徒利用資料，以退款為由行騙，令一名苦主損失約150萬港元。立法會議員吳傑莊今日(23日)表示，騙案中騙徒所掌握的資訊，應該只有事主及商戶知道，相信個案涉及公司資料外洩。他建議市民可保留與騙徒的溝通過程，再作下一步處理，並期望當局修訂",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
    "title": "美亞保險香港客戶資料外洩 網上平台已恢復運作",
@@ -84,24 +209,15 @@
     "資料外洩"
    ],
    "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "民政總署所發電郵不當顯示其他收件人電郵地址 就事件由衷致歉",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882505-20261222.htm",
-   "source": "香港電台（港聞）",
-   "published": "2026-12-22T23:40:16+08:00",
-   "summary": "正招聘非公務員合約制行政助理的民政事務總署，協助招聘工作的人員今日上午向申請者發出申請書覆函時，發出予部分申請人的電郵，不當地顯示其他收件人的電郵地址，有關電郵並無包含相關申請人的任何其他資料。 民政總署已即日知會涉及的收件人，並為事件由衷致歉，亦已於同日就事件，通報香港個人資料私隱專員公署。 民政總署高度重視保障個人資料，已即時檢視發送電郵的內部程序，以及加強員工指導，除了會按既定機制處理今次事件，亦會就涉事人員按紀律程序嚴肅跟進，並提醒所有同事必須謹慎處理涉及個人資料的檔案及通訊，防止同類事件再次發生。 編輯：羅宇光",
-   "keywords": [
-    "私隱專員",
-    "個人資料私隱"
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-aig-hk",
+     "organization": "美亞保險香港（AIG Hong Kong）",
+     "date": "2026-12-22"
+    }
    ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+   "note": "提及已收錄機構：美亞保險香港；專題庫已記錄到 2026-12-23 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "勞力士系統遭入侵 香港等多地客戶資料外洩",
@@ -116,28 +232,6 @@
    "status": "可能新事件",
    "matched_records": [],
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "Increasing data breaches in France",
-   "link": "https://www.france24.com/en/increasing-data-breaches-in-france",
-   "source": "France 24",
-   "published": "2026-12-22T21:02:20+08:00",
-   "summary": "Your name, date of birth and home address – just some of the personal information hackers have been getting their hands on in France. Cyberattacks have become increasingly common in 2026, while growing more sophisticated and difficult to prevent. Sophie Samaille and Jack Pownall report.",
-   "keywords": [
-    "data breach",
-    "personal information",
-    "cyberattack"
-   ],
-   "hong_kong_related": false,
-   "status": "已收錄機構，可能有新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-turnitin",
-     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
-     "date": "2026-12-09"
-    }
-   ],
-   "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
   },
   {
    "title": "Hong Kong braces for cyberattack surge over holidays as IT experts go offline",
@@ -159,36 +253,6 @@
     }
    ],
    "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
-  },
-  {
-   "title": "市民遇電騙損失逾150萬元 議員贊成盡快修例",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882490-20261222.htm",
-   "source": "香港電台（港聞）",
-   "published": "2026-12-22T19:36:32+08:00",
-   "summary": "有市民在大型家品店購物後，被騙徒以寄錯貨為由，誘騙他輸入銀行資料並轉帳，損失逾150萬元。 有立法會議員贊成盡快修訂《私隱條例》，強制機構在限定時間內通報資料外洩，減低其他人中招的機會。 編輯：梁家奇",
-   "keywords": [
-    "資料外洩"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "民間反詐騙大聯盟將助資料外洩苦主尋求私隱公署法律協助",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882475-20261222.htm",
-   "source": "香港電台（港聞）",
-   "published": "2026-12-22T16:57:34+08:00",
-   "summary": "本港近期接連發生不少機構被黑客非法存取個人資料並外洩事件，立法會議員吳傑莊表示，他與團隊深人研究法例，希望為公眾探尋一條可索償的途徑，認為循《私隱條例》第66B 條是可行方向。 吳傑莊聯同民間反詐騙大聯盟舉行記者會，有苦主講述受騙經歷，早前在傢俬店購入一張椅子，隨後接獲自稱客服及銀聯職員的來電，騙徒精準說出購物時間、地點及貨品細節，最終在對方引導下被騙去高達150萬港元的積蓄。 民間反詐騙大聯盟成員、大律師陳文煇說，根據現行《個人資料（私隱）條例》第66條，受害者有權就資料外洩造成的損失，包括感情創傷，提出民事索償；而第 66B 條更賦予私隱專員公署權力，可向受害者提供法律協助。聯盟將協助苦主",
-   "keywords": [
-    "資料外洩",
-    "私隱專員",
-    "私隱公署"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
    "title": "Boost cybersecurity before fines start, experts urge Hong Kong firms",
@@ -238,21 +302,6 @@
    "status": "非香港事件",
    "matched_records": [],
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "48-hour data breach reporting rule needed to counter AI attacks, official says",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378894/48-hour-data-breach-reporting-rule-needed-counter-ai-attacks-official-says",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-21T22:35:27+08:00",
-   "summary": "A 48-hour deadline for firms to report data breaches is necessary to ensure people are alerted to artificial intelligence-powered cyberattacks in the “shortest possible time”, a senior Hong Kong official has said, defending a proposed privacy law overhaul. Amid an ongoing wave of cyberattacks locall",
-   "keywords": [
-    "data breach",
-    "cyberattack"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"

@@ -8,7 +8,7 @@
 		<webMaster>apps.support@aljazeera.net (Apps Support)</webMaster>
 		<description>Breaking News, World News and Video from Al Jazeera</description>
 		<copyright>© 2026 Al Jazeera Media Network</copyright>
-		<lastBuildDate>Wed, 23 Dec 2026 00:36:09 +0000</lastBuildDate>
+		<lastBuildDate>Wed, 23 Dec 2026 12:42:18 +0000</lastBuildDate>
 		<language>en</language>
 		<image>
 			<url>https://www.aljazeera.com/images/logo_aje.png</url>
@@ -18,205 +18,204 @@
 		</image>
 		<generator>https://wordpress.org/?v=7.0.9</generator>
 <site xmlns="com-wordpress:feed-additions:1">213497099</site>			<item>
-				<link>https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss</link>
-				<title>SpaceX completes historic double-catch of orbital rocket</title>
-				<description><![CDATA[SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.]]></description>
-				<pubDate>Wed, 23 Dec 2026 00:47:26 +0000</pubDate>
+				<link>https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss</link>
+				<title>Israeli forces intensify occupied West Bank raids, arrest dozens</title>
+				<description><![CDATA[Palestinian Prisoners Club says the arrest campaign targeted released prisoners and other citizens.]]></description>
+				<pubDate>Wed, 23 Dec 2026 12:42:18 +0000</pubDate>
+				<category>News</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798022534</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss</link>
+				<title>Why sale of the US Red Cross building to Trump foundation prompted backlash</title>
+				<description><![CDATA[The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.]]></description>
+				<pubDate>Wed, 23 Dec 2026 11:45:11 +0000</pubDate>
+				<category>News</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798014646</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss</link>
+				<title>Israeli attacks kill at least five people in Gaza</title>
+				<description><![CDATA[Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.]]></description>
+				<pubDate>Wed, 23 Dec 2026 10:39:05 +0000</pubDate>
+				<category>News</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798019561</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss</link>
+				<title>Children killed in Pakistani attack on Afghanistan, says Taliban</title>
+				<description><![CDATA[A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.]]></description>
+				<pubDate>Wed, 23 Dec 2026 10:27:45 +0000</pubDate>
 				<category>Show Types</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797986516</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798020399</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
 					<item>
-				<link>https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss</link>
-				<title>IMF approves $2bn loan for Senegal as Olympic workers await pay</title>
-				<description><![CDATA[More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.]]></description>
-				<pubDate>Wed, 23 Dec 2026 00:33:28 +0000</pubDate>
+				<link>https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss</link>
+				<title>First commercial flight departs from Rene Mouawad airport in Lebanon</title>
+				<description><![CDATA[The airport becomes a second hub for international flights from Lebanon.]]></description>
+				<pubDate>Wed, 23 Dec 2026 10:26:58 +0000</pubDate>
 				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797949213</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798012662</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
 					<item>
-				<link>https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss</link>
-				<title>Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire</title>
-				<description><![CDATA[Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.]]></description>
-				<pubDate>Wed, 23 Dec 2026 00:18:25 +0000</pubDate>
+				<link>https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss</link>
+				<title>Are the US and Israel shifting strategy in the war on Iran?</title>
+				<description><![CDATA[Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.]]></description>
+				<pubDate>Wed, 23 Dec 2026 10:07:28 +0000</pubDate>
 				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797974493</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798013226</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
 					<item>
-				<link>https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss</link>
-				<title>Iran war live: IRGC says four Iranians killed in Iraq attack, vows response</title>
-				<description><![CDATA[Iran&#039;s IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a &#039;harsh response&#039;.]]></description>
-				<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+				<link>https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss</link>
+				<title>US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting</title>
+				<description><![CDATA[The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.]]></description>
+				<pubDate>Wed, 23 Dec 2026 10:06:54 +0000</pubDate>
 				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797975763</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798009786</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
 					<item>
-				<link>https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss</link>
-				<title>Eisenkot arrives at Mar-a-Lago for first meeting with Trump</title>
-				<description><![CDATA[Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.]]></description>
-				<pubDate>Tue, 22 Dec 2026 22:55:17 +0000</pubDate>
+				<link>https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss</link>
+				<title>Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire</title>
+				<description><![CDATA[Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas ]]></description>
+				<pubDate>Wed, 23 Dec 2026 09:22:23 +0000</pubDate>
 				<category>Show Types</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797978899</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798015816</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
 					<item>
-				<link>https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss</link>
-				<title>US approves $12bn ballistic warning system for Saudi Arabia: What we know</title>
-				<description><![CDATA[The State Department said the proposed sale would advance US foreign policy and national security goals.]]></description>
-				<pubDate>Tue, 22 Dec 2026 22:36:31 +0000</pubDate>
+				<link>https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss</link>
+				<title>Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash</title>
+				<description><![CDATA[The bout will be Paul’s first since his sixth-round knockout loss to former heavyweight champion Anthony Joshua.]]></description>
+				<pubDate>Wed, 23 Dec 2026 09:11:30 +0000</pubDate>
+				<category>Sport</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798004867</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss</link>
+				<title>‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs</title>
+				<description><![CDATA[The expansion of anti-boycott legislation has been pushed by the Israeli government.]]></description>
+				<pubDate>Wed, 23 Dec 2026 08:42:43 +0000</pubDate>
+				<category>News Analysis</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797944024</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss</link>
+				<title>Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza</title>
+				<description><![CDATA[Holy Family Church offers refuge and traditions for Gaza Christians facing war&#039;s devastation this Christmas season.]]></description>
+				<pubDate>Wed, 23 Dec 2026 08:33:21 +0000</pubDate>
 				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797955768</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797968899</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
 					<item>
-				<link>https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss</link>
-				<title>Crane falls onto six-storey apartment building in Istanbul</title>
-				<description><![CDATA[A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district. ]]></description>
-				<pubDate>Tue, 22 Dec 2026 22:17:06 +0000</pubDate>
+				<link>https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss</link>
+				<title>Christmas tree in Beirut’s Martyrs’ Square set ablaze</title>
+				<description><![CDATA[The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response ]]></description>
+				<pubDate>Wed, 23 Dec 2026 07:55:34 +0000</pubDate>
 				<category>Show Types</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797977695</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798011558</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
 					<item>
-				<link>https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss</link>
-				<title>Mexico’s president condemns death of another Mexican in US ICE custody</title>
-				<description><![CDATA[‘It is outrageous’
-Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.]]></description>
-				<pubDate>Tue, 22 Dec 2026 22:13:39 +0000</pubDate>
+				<link>https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss</link>
+				<title>Did Trump and Eisenkot strike a chord on Iran war in first meeting?</title>
+				<description><![CDATA[Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.]]></description>
+				<pubDate>Wed, 23 Dec 2026 07:55:25 +0000</pubDate>
 				<category>Show Types</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797977506</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798011733</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
 					<item>
-				<link>https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss</link>
-				<title>More than 70 quarantined in Swiss border city after measles outbreak</title>
-				<description><![CDATA[More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.]]></description>
-				<pubDate>Tue, 22 Dec 2026 22:06:12 +0000</pubDate>
+				<link>https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss</link>
+				<title>Qatar’s hedge against Hormuz, and the opportunity beyond it</title>
+				<description><![CDATA[Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.]]></description>
+				<pubDate>Wed, 23 Dec 2026 07:23:19 +0000</pubDate>
+				<category>Opinions</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797929164</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss</link>
+				<title>Pakistan launches deadly air raids on Afghanistan</title>
+				<description><![CDATA[Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.]]></description>
+				<pubDate>Wed, 23 Dec 2026 07:05:53 +0000</pubDate>
 				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797969778</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798003967</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
 					<item>
-				<link>https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss</link>
-				<title>Maradona’s medical team sentenced over football legend’s death</title>
-				<description><![CDATA[A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.]]></description>
-				<pubDate>Tue, 22 Dec 2026 21:34:26 +0000</pubDate>
+				<link>https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss</link>
+				<title>US military kills two people in strike on alleged drug boat in Caribbean</title>
+				<description><![CDATA[Rights groups say US&#039;s continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.]]></description>
+				<pubDate>Wed, 23 Dec 2026 06:49:52 +0000</pubDate>
+				<category>News</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798003324</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss</link>
+				<title>Mexican fisherman says SpaceX is hurting his catch</title>
+				<description><![CDATA[A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.]]></description>
+				<pubDate>Wed, 23 Dec 2026 06:43:04 +0000</pubDate>
 				<category>Show Types</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797974360</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798006648</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
 					<item>
-				<link>https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss</link>
-				<title>Father tries to build a life in Spain after Israel killed his wife and son</title>
-				<description><![CDATA[Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.]]></description>
-				<pubDate>Tue, 22 Dec 2026 21:31:52 +0000</pubDate>
+				<link>https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss</link>
+				<title>Syria wants Assad regime to face justice, but returns from Russia unlikely</title>
+				<description><![CDATA[Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.]]></description>
+				<pubDate>Wed, 23 Dec 2026 06:18:09 +0000</pubDate>
+				<category>News Analysis</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797942576</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss</link>
+				<title>Why ancient Greece and Rome still matter to the European far right</title>
+				<description><![CDATA[Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.]]></description>
+				<pubDate>Wed, 23 Dec 2026 06:14:47 +0000</pubDate>
+				<category>Features</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797980547</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss</link>
+				<title>Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut</title>
+				<description><![CDATA[Coordinated roadblocks lead to near-total paralysis of traffic in the capital, shutting bridges and highways.]]></description>
+				<pubDate>Wed, 23 Dec 2026 06:07:12 +0000</pubDate>
+				<category>News</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798005349</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss</link>
+				<title>Clint Eastwood, Oscar-winning Hollywood director, dies aged 96</title>
+				<description><![CDATA[The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.]]></description>
+				<pubDate>Wed, 23 Dec 2026 05:32:08 +0000</pubDate>
+				<category>News</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797996814</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss</link>
+				<title>Germany arrests 2 Latvians over alleged arson plot against drone parts firm</title>
+				<description><![CDATA[Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.]]></description>
+				<pubDate>Wed, 23 Dec 2026 05:14:58 +0000</pubDate>
+				<category>News</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797992734</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss</link>
+				<title>US says all Somali refugees must leave by February 15 or face deportation</title>
+				<description><![CDATA[Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.]]></description>
+				<pubDate>Wed, 23 Dec 2026 04:54:18 +0000</pubDate>
+				<category>News</category>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797985143</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
+					<item>
+				<link>https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss</link>
+				<title>UK man filmed threatening to ‘go to mosque and kill’</title>
+				<description><![CDATA[UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.]]></description>
+				<pubDate>Wed, 23 Dec 2026 04:38:18 +0000</pubDate>
 				<category>Show Types</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797974711</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797999784</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
 					<item>
-				<link>https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss</link>
-				<title>Are Hezbollah protests an existential fight?</title>
-				<description><![CDATA[“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.]]></description>
-				<pubDate>Tue, 22 Dec 2026 21:26:19 +0000</pubDate>
+				<link>https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss</link>
+				<title>Clint Eastwood dead at 96</title>
+				<description><![CDATA[Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.]]></description>
+				<pubDate>Wed, 23 Dec 2026 04:34:14 +0000</pubDate>
 				<category>Show Types</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797974536</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss</link>
-				<title>Blackouts and high prices dim Christmas in Cuba</title>
-				<description><![CDATA[Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.]]></description>
-				<pubDate>Tue, 22 Dec 2026 21:21:46 +0000</pubDate>
-				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797974385</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss</link>
-				<title>Ethiopia seeks $22.5bn compensation from Egypt over Nile projects</title>
-				<description><![CDATA[Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.]]></description>
-				<pubDate>Tue, 22 Dec 2026 21:19:02 +0000</pubDate>
-				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797968297</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss</link>
-				<title>UN raises Palestinian aid appeal as Israeli barriers hike costs</title>
-				<description><![CDATA[UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.]]></description>
-				<pubDate>Tue, 22 Dec 2026 21:09:30 +0000</pubDate>
-				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797966661</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss</link>
-				<title>Hegseth summoned to answer for Iran war when Democrats take Senate control</title>
-				<description><![CDATA[Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.]]></description>
-				<pubDate>Tue, 22 Dec 2026 20:57:23 +0000</pubDate>
-				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797968676</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss</link>
-				<title>Trump picks energy official Jarrod Agen as new White House comms director</title>
-				<description><![CDATA[White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.]]></description>
-				<pubDate>Tue, 22 Dec 2026 20:57:10 +0000</pubDate>
-				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797972051</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss</link>
-				<title>Eisenkot lands in Florida as Netanyahu takes to Fox News</title>
-				<description><![CDATA[Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.]]></description>
-				<pubDate>Tue, 22 Dec 2026 20:27:52 +0000</pubDate>
-				<category>Show Types</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797971137</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss</link>
-				<title>Live: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran</title>
-				<description><![CDATA[Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US. ]]></description>
-				<pubDate>Tue, 22 Dec 2026 20:01:27 +0000</pubDate>
-				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797964152</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss</link>
-				<title>At least 23 killed after a landslide in Peru sweeps vehicles into a river</title>
-				<description><![CDATA[This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.]]></description>
-				<pubDate>Tue, 22 Dec 2026 19:57:51 +0000</pubDate>
-				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797962933</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss</link>
-				<title>Can the war in Sudan widen into a regional conflict?</title>
-				<description><![CDATA[Fighting spreads across the country causing more deaths and displacement.]]></description>
-				<pubDate>Tue, 22 Dec 2026 19:40:30 +0000</pubDate>
-				<category>TV News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797965763</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss</link>
-				<title>Jerusalem Daily: French FM visits Gaza crossing</title>
-				<description><![CDATA[France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.]]></description>
-				<pubDate>Tue, 22 Dec 2026 19:39:23 +0000</pubDate>
-				<category>Show Types</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797968273</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss</link>
-				<title>Israeli student says he’d rather be a Nazi than an Arab in school debate</title>
-				<description><![CDATA[A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.]]></description>
-				<pubDate>Tue, 22 Dec 2026 19:30:41 +0000</pubDate>
-				<category>Show Types</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797967604</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss</link>
-				<title>US FCC appeals a court ruling in Disney licence renewal dispute</title>
-				<description><![CDATA[The appeal marks the latest jab in a broader battle over press freedom in the US.]]></description>
-				<pubDate>Tue, 22 Dec 2026 19:25:15 +0000</pubDate>
-				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797962762</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
-					<item>
-				<link>https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss</link>
-				<title>Top ICC official says states must act ‘now’ to protect against US sanctions</title>
-				<description><![CDATA[The ICC pushes to shift financial systems away from the US dollar to protect the court&#039;s work.]]></description>
-				<pubDate>Tue, 22 Dec 2026 19:15:10 +0000</pubDate>
-				<category>News</category>
-				<guid isPermaLink="false">https://www.aljazeera.com/?t=1797957732</guid>
-				<post-id xmlns="com-wordpress:feed-additions:1">5268467</post-id>			</item>
+				<guid isPermaLink="false">https://www.aljazeera.com/?t=1798000337</guid>
+				<post-id xmlns="com-wordpress:feed-additions:1">5271025</post-id>			</item>
 			</channel>
 </rss>
