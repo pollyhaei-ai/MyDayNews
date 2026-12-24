@@ -4,7 +4,7 @@
   "compiled_date": "2026-12-14",
   "generated_at": "2026-12-24T09:10:06+08:00",
   "timezone": "Asia/Taipei",
-  "count": 92,
+  "count": 93,
   "sort": "按公開報道日期（date）倒序，最新排最上",
   "field_notes": {
     "date": "最早公開報道日期（YYYY-MM-DD）",
@@ -22,6 +22,52 @@
     "二手整理頁（例如研究社列表）只用作線索，每宗均另以新聞、政府公報或公署資料核實；數字有分歧則並列。"
   ],
   "records": [
+    {
+      "id": "2026-12-ikea-hk-logistics",
+      "date": "2026-12-24",
+      "organization": "香港宜家家居 IKEA（第三方物流服務供應商的送貨及車隊管理系統）",
+      "organization_short": "香港宜家家居 IKEA",
+      "category": "私營",
+      "data_types": [
+        "姓名",
+        "電話",
+        "地址",
+        "訂單／購物資料"
+      ],
+      "data_types_text": "可能涉及的資料包括顧客姓名、電話號碼、送貨地址、訂單編號及所購買的產品資料；公司指事件不涉及銀行帳戶或信用卡資料",
+      "summary": "香港宜家家居表示，其第三方物流服務供應商的送貨及車隊管理系統曾遭未經授權存取，可能影響約 16,328 名於 11 月 30 日至 12 月 15 日期間下單並安排送貨的顧客。公司指早前收到顧客反映，有人懷疑冒充 IKEA 職員，在可疑來電或訊息中提及顧客的訂單資料，遂展開調查，並於 12 月 15 日確認該供應商系統曾遭未經授權存取；目前沒有發現香港 IKEA 自身系統曾遭未經授權存取或出現資料外洩的證據。公司已於 12 月 16 日起暫停使用該供應商的服務，並一直配合有關當局的調查。",
+      "links": [
+        {
+          "title": "陳兩儀受騙｜IKEA：物流供應商系統遭未經授權存取 涉1.6萬顧客（香港01）",
+          "url": "https://www.hk01.com/社會新聞/60425436/陳兩儀受騙-ikea-物流供應商系統遭未經授權存取-涉1-6萬顧客",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "IKEA物流供應商資料外洩 顧客11‧30至12‧15下單送貨需留神（東方日報／東網）",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224132532363-1224_00822_001.html",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "IKEA：送貨及車隊管理系統遭未經授權存取或涉1.6萬名顧客（香港電台）",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882720-20261224.htm",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Data breach at logistics firm serving Ikea led to scams, over 16,000 customers affected（南華早報 SCMP）",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379236/data-breach-logistics-firm-serving-ikea-led-scams-over-16000-customers-affected",
+          "date": "2026-12-24"
+        }
+      ],
+      "news_date": "2026-12-24",
+      "news_date_note": "香港01 2026-12-24 12:51、東網 13:25、香港電台 15:25、SCMP 15:03 報道公司 12 月 24 日公布",
+      "incident_date": "公司稱 12 月 15 日確認第三方物流服務供應商的送貨及車隊管理系統曾遭未經授權存取",
+      "affected": "約 16,328 名顧客（2026 年 11 月 30 日至 12 月 15 日期間下單並安排送貨）",
+      "affected_note": "公司稱截至目前未再收到涉及新訂單的懷疑詐騙報告，會繼續密切留意情況，並檢視及加強資訊安全和個人資料保障措施。部分媒體報道受影響人數為 16,238 名。",
+      "suspected": false,
+      "suspected_note": "",
+      "related_ids": [],
+      "updates": []
+    },
     {
       "id": "2026-12-vita-green",
       "date": "2026-12-23",
