@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<script id="theme-boot">
+/* 喺畫面繪製前先套用上次揀嘅主題，避免閃白 */
+(function(){var t="light";try{var s=localStorage.getItem("mydaynews-theme");if(s==="dark"||s==="light"){t=s;}}catch(e){}document.documentElement.setAttribute("data-theme",t);})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日新聞導航 2026-12-24</title>
+<style>
+body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;margin:0;background:#f5f6f8;color:#1f2328;line-height:1.55}
+header{background:#1f3a5f;color:#fff;padding:20px 16px}
+header h1{margin:0 0 6px;font-size:24px}
+header p{margin:2px 0;font-size:14px;opacity:.9}
+nav{margin-top:10px}
+.topbtns{margin:12px 0 4px!important}
+.btn-leaks{display:inline-block;background:#ffb703;color:#1f2328;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.btn-leaks:hover{background:#ffc933}
+.btn-archive{display:inline-block;background:#fff;color:#1f3a5f;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25);margin-left:8px}
+.btn-archive:hover{background:#e8eef6}
+nav a{color:#fff;margin-right:14px;text-decoration:underline}
+main{max-width:980px;margin:0 auto;padding:16px}
+section{background:#fff;border-radius:10px;padding:14px 18px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h2{font-size:20px;margin:4px 0 12px;border-left:5px solid #1f3a5f;padding-left:10px}
+.badge{font-size:13px;background:#e8eef6;color:#1f3a5f;border-radius:10px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+ol.list{list-style:none;padding:0;margin:0}
+.item{display:flex;gap:12px;padding:12px 0;border-top:1px solid #eee}
+.num{flex:0 0 28px;height:28px;border-radius:50%;background:#1f3a5f;color:#fff;text-align:center;line-height:28px;font-size:14px}
+h3{margin:0 0 4px;font-size:17px}
+h3 a{color:#0b3d91;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.bg{margin:2px 0 6px;color:#444;font-size:15px}
+.links{font-size:13px;color:#666}
+.links a{display:inline-block;margin:2px 6px 2px 0;padding:1px 8px;border:1px solid #c9d4e5;border-radius:12px;color:#1f3a5f;text-decoration:none;background:#f7f9fc}
+.links a:hover{background:#e8eef6}
+.cnt{margin-left:4px;color:#888}
+.warn{color:#a15c00}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{border-bottom:1px solid #eee;padding:5px 6px;text-align:left}
+.ok{color:#1a7f37} .fail{color:#b42318}
+footer{max-width:980px;margin:0 auto;padding:8px 16px 30px;color:#666;font-size:13px}
+
+/* ===== 共用介面：主題切換＋返回頂部（page_ui.py） ===== */
+html{scroll-behavior:smooth}
+header{position:relative}
+.theme-toggle{position:absolute;top:14px;right:14px;z-index:6;cursor:pointer;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:6px 14px;font-size:14px;font-family:inherit;line-height:1.3}
+.theme-toggle:hover{background:rgba(255,255,255,.3)}
+header h1{padding-right:110px}
+#backTop{position:fixed;right:18px;bottom:22px;z-index:50;width:48px;height:48px;border-radius:50%;border:none;cursor:pointer;background:#1f3a5f;color:#fff;font-size:24px;line-height:48px;text-align:center;padding:0;box-shadow:0 3px 10px rgba(0,0,0,.3);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s}
+#backTop.show{opacity:1;visibility:visible;transform:none}
+#backTop:hover{filter:brightness(1.15)}
+#backTop:focus-visible,.theme-toggle:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#backTop{transition:none}}
+.topbtns a{margin-bottom:6px}
+@media (max-width:520px){#backTop{right:12px;bottom:14px;width:44px;height:44px;line-height:44px}.theme-toggle{top:10px;right:10px;padding:5px 10px;font-size:13px}}
+/* ---- 深色主題 ---- */
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] body{background:#12151a;color:#e4e7eb}
+html[data-theme="dark"] header{background:#16283f}
+html[data-theme="dark"] section,html[data-theme="dark"] .card,html[data-theme="dark"] .controls{background:#1c2129;box-shadow:0 1px 3px rgba(0,0,0,.5)}
+html[data-theme="dark"] h2{border-left-color:#6ea8fe}
+html[data-theme="dark"] .badge{background:#243247;color:#bcd4ff}
+html[data-theme="dark"] .num{background:#2f5590}
+html[data-theme="dark"] .item{border-top-color:#2c333d}
+html[data-theme="dark"] h3 a{color:#8cb4ff}
+html[data-theme="dark"] .bg{color:#c3c8cf}
+html[data-theme="dark"] .links{color:#aab1ba}
+html[data-theme="dark"] .links a{border-color:#3a4554;color:#bcd4ff;background:#232b36}
+html[data-theme="dark"] .links a:hover{background:#2c3848}
+html[data-theme="dark"] .cnt{color:#9aa3ad}
+html[data-theme="dark"] .warn{color:#f0b35a}
+html[data-theme="dark"] td,html[data-theme="dark"] th{border-bottom-color:#2c333d}
+html[data-theme="dark"] .ok{color:#56d364}
+html[data-theme="dark"] .fail{color:#ff7b72}
+html[data-theme="dark"] footer{color:#aab1ba}
+html[data-theme="dark"] a{color:#8cb4ff}
+html[data-theme="dark"] nav a,html[data-theme="dark"] header a{color:#fff}
+html[data-theme="dark"] .btn-leaks{background:#e0a400;color:#1a1a1a}
+html[data-theme="dark"] .btn-leaks:hover{background:#f0b820}
+html[data-theme="dark"] .btn-archive{background:#dbe4f0;color:#16283f}
+html[data-theme="dark"] .btn-archive:hover{background:#eef3fa}
+/* 外洩專題庫 */
+html[data-theme="dark"] .controls input[type=search],html[data-theme="dark"] .controls select,html[data-theme="dark"] .controls button{background:#12161c;color:#e4e7eb;border-color:#3a4554}
+html[data-theme="dark"] .controls button.active{background:#8d3d52;color:#fff;border-color:#8d3d52}
+html[data-theme="dark"] #stat{color:#b8bec6}
+html[data-theme="dark"] .meta,html[data-theme="dark"] .group .gcount,html[data-theme="dark"] details{color:#aab1ba}
+html[data-theme="dark"] .tag{background:#2a313b;color:#d5dae0}
+html[data-theme="dark"] .tag.type{background:#3a2730;color:#f0b8c6}
+html[data-theme="dark"] .tag.sus{background:#3d3118;color:#f0c36d;border-color:#7a6230}
+html[data-theme="dark"] .group>h2{border-left-color:#d98aa0}
+html[data-theme="dark"] .empty{color:#aab1ba}
+html[data-theme="dark"] mark{background:#8a6d00;color:#fff}
+html[data-theme="dark"] #backTop{background:#3b6cb5}
+</style>
+</head>
+<body>
+<header>
+<button type="button" id="themeToggle" class="theme-toggle" aria-pressed="false" title="切換深色／淺色">🌙 深色</button>
+  <h1>每日新聞導航</h1>
+  <p>日期：2026-12-24　｜　整理時間：2026-12-24 09:08（Asia/Taipei）　｜　RSS 抓取時間：2026-12-24 09:07（Asia/Taipei）　｜　純文字來源抓取時間：2026-12-24 09:08（Asia/Taipei）</p>
+  <p>標題、一句背景同連結取自各媒體 RSS，以及東方日報／東網、香港01 嘅公開新聞 sitemap 同列表頁（純文字抓取）；同一單新聞已合併，並列唔同媒體原文連結。</p>
+  <p class="topbtns"><a class="btn-leaks" href="leaks.html">🔒 香港個人資料外洩專題庫 →</a> <a class="btn-archive" href="archive.html">🗂️ 往日新聞存檔 →</a></p>
+  <nav><a href="#hk">香港焦點</a><a href="#intl">國際大事</a><a href="leaks.html">個人資料外洩專題庫</a><a href="#src">來源狀態</a></nav>
+</header>
+<main>
+<section id="hk">
+  <h2>香港焦點<span class="badge">10 條</span></h2>
+  
+  <ol class="list">
+<li class="item">
+  <div class="num">1</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882639-20261224.htm" target="_blank" rel="noopener">運輸署稱有恆常向各的士營辦商發通知提醒司機駕駛安全事宜</a></h3>
+    <p class="bg">港島半山日前發生電動車飛墮的致命意外，涉事的是MIFA 7型號電動七人車。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bastillepost.com/hongkong/article/17458116-%e9%81%8b%e8%bc%b8%e7%bd%b2%e6%81%86%e5%b8%b8%e5%90%91%e7%9a%84%e5%a3%ab%e7%87%9f%e8%be%a6%e5%95%86%e7%99%bc%e9%80%9a%e7%9f%a5-%e6%8f%90%e9%86%92%e5%8f%b8%e6%a9%9f%e6%b3%a8%e6%84%8f%e9%a7%95%e9%a7%9b" target="_blank" rel="noopener" title="運輸署恆常向的士營辦商發通知 提醒司機注意駕駛安全">巴士的報</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1882639-20261224.htm" target="_blank" rel="noopener" title="運輸署稱有恆常向各的士營辦商發通知提醒司機駕駛安全事宜">香港電台</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">2</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/突發/60425281/警深水埗搗破2個非法釣魚機賭場-12人被捕-包括4名通緝犯" target="_blank" rel="noopener">警深水埗搗破2個非法釣魚機賭場 12人被捕 包括4名通緝犯</a></h3>
+    <p class="bg">食物環境衞生署（食環署）今日（十二月二十二日）於深水埗南山邨拘捕一名涉嫌違反《食物業規例》中「不得有活家禽在零售處所過夜」規定的新鮮糧食店持牌人。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223230526066-1223_00822_001.html" target="_blank" rel="noopener" title="搗深水埗兩釣魚機賭場 兩女主持及10賭客被捕">東方日報／東網</a><a href="https://www.hk01.com/突發/60425281/警深水埗搗破2個非法釣魚機賭場-12人被捕-包括4名通緝犯" target="_blank" rel="noopener" title="警深水埗搗破2個非法釣魚機賭場 12人被捕 包括4名通緝犯">香港01</a><a href="https://www.info.gov.hk/gia/general/202612/22/P2026122200603.htm" target="_blank" rel="noopener" title="食環署深水埗南山邨搜獲過夜活家禽">政府新聞公報（官方）</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">3</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882620-20261223.htm" target="_blank" rel="noopener">將軍澳工業意外地盤為公營房屋項目 署方要求承建商停止相關工序</a></h3>
+    <p class="bg">將軍澳百勝角路一個地盤，發生致命工業意外，一名男工人死亡。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.hk01.com/突發/60425207/百勝角奪命工傷-房署證實涉公屋項目-勞工處發暫時停工通知書" target="_blank" rel="noopener" title="百勝角奪命工傷｜房署證實涉公屋項目 勞工處發暫時停工通知書">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1882620-20261223.htm" target="_blank" rel="noopener" title="將軍澳工業意外地盤為公營房屋項目 署方要求承建商停止相關工序">香港電台</a><a href="https://www.info.gov.hk/gia/general/202612/23/P2026122300422.htm" target="_blank" rel="noopener" title="勞工處調查將軍澳致命工作意外">政府新聞公報（官方）</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">4</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224003639356-1224_00822_001.html" target="_blank" rel="noopener">跨部門元朗打擊賣淫活動 拘16內地女子年齡最細16歲</a></h3>
+    <p class="bg">元朗區警員聯同相關部門人員昨日（23日）於區內展開代號「火石」的打擊非法賣淫活動行動。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224003639356-1224_00822_001.html" target="_blank" rel="noopener" title="跨部門元朗打擊賣淫活動 拘16內地女子年齡最細16歲">東方日報／東網</a><a href="https://www.hk01.com/突發/60425280/跨部門元朗掃黃-16名內地女被捕-年紀最細16歲" target="_blank" rel="noopener" title="跨部門元朗掃黃 16名內地女被捕 年紀最細16歲">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">5</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224000929600-1224_00822_001.html" target="_blank" rel="noopener">翠林邨男子房間藏值2萬冰毒 家人大義滅親舉報</a></h3>
+    <p class="bg">將軍澳揭發一宗藏毒案，執法部門昨日（23日）下午5時38分接獲報案，報案人指其家人在翠林邨輝林樓一單位內藏有懷疑毒品。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224000929600-1224_00822_001.html" target="_blank" rel="noopener" title="翠林邨男子房間藏值2萬冰毒 家人大義滅親舉報">東方日報／東網</a><a href="https://www.hk01.com/突發/60425272/將軍澳翠林邨38歲男販毒-家人大義滅親報案-警檢-2萬冰毒拉人" target="_blank" rel="noopener" title="將軍澳翠林邨38歲男販毒 家人大義滅親報案 警檢$2萬冰毒拉人">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">6</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/社會新聞/60425155/國泰航空燃油附加費-明年1-1起減18-日韓台航班-210-長途-975" target="_blank" rel="noopener">國泰航空燃油附加費｜明年1.1起減18% 日韓台航班$210、長途$975</a></h3>
+    <p class="bg">Hong Kong flag carrier Cathay Pacific Airways will cut its fuel surcharges on international routes by about…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.scmp.com/news/hong-kong/transport/article/3379137/hong-kongs-cathay-pacific-further-cut-fuel-surcharges-18-january-1" target="_blank" rel="noopener" title="Hong Kong’s Cathay Pacific to further cut fuel surcharges by 18% from January 1">SCMP 南華早報</a><a href="https://www.hk01.com/社會新聞/60425155/國泰航空燃油附加費-明年1-1起減18-日韓台航班-210-長途-975" target="_blank" rel="noopener" title="國泰航空燃油附加費｜明年1.1起減18% 日韓台航班$210、長途$975">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">7</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/社會新聞/60425212/九龍塘無牌學生宿舍-酷點-被定罪-罰款4-2萬元" target="_blank" rel="noopener">九龍塘無牌學生宿舍「酷點」被定罪 罰款4.2萬元</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223220158952-1223_00822_001.html" target="_blank" rel="noopener" title="九龍塘無牌學生宿舍兼消防裝置失效 「酷點管理」認罪罰款4.2萬元">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60425212/九龍塘無牌學生宿舍-酷點-被定罪-罰款4-2萬元" target="_blank" rel="noopener" title="九龍塘無牌學生宿舍「酷點」被定罪 罰款4.2萬元">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">8</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223123038212-1223_00822_001.html" target="_blank" rel="noopener">打擊跨境轉運冒牌電子產品 涉8宗案件檢逾720萬元貨</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223123038212-1223_00822_001.html" target="_blank" rel="noopener" title="打擊跨境轉運冒牌電子產品 涉8宗案件檢逾720萬元貨">東方日報／東網</a><a href="https://www.hk01.com/突發/60425226/海關打擊跨境冒牌電子產品-3周破8案-檢2-5萬件貨值-720萬" target="_blank" rel="noopener" title="海關打擊跨境冒牌電子產品 3周破8案 檢2.5萬件貨值$720萬">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">9</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223173000338-1223_00822_001.html" target="_blank" rel="noopener">機場拘泰國抵港內地漢 手提行李檢150萬元大麻花</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223173000338-1223_00822_001.html" target="_blank" rel="noopener" title="機場拘泰國抵港內地漢 手提行李檢150萬元大麻花">東方日報／東網</a><a href="https://www.hk01.com/突發/60425201/海關機場拘控曼谷抵港內地男-手提行李起獲-150萬大麻花" target="_blank" rel="noopener" title="海關機場拘控曼谷抵港內地男 手提行李起獲$150萬大麻花">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">10</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223171519625-1223_00822_001.html" target="_blank" rel="noopener">受賄轉介客戶予競爭對手 秘書公司前總監判囚16周</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223171519625-1223_00822_001.html" target="_blank" rel="noopener" title="受賄轉介客戶予競爭對手 秘書公司前總監判囚16周">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60425137/收賄款把客戶轉介予競爭對手-秘書公司前總監認罪被判囚16周" target="_blank" rel="noopener" title="收賄款把客戶轉介予競爭對手 秘書公司前總監認罪被判囚16周">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+  </ol>
+</section>
+<section id="intl">
+  <h2>國際大事<span class="badge">10 條</span></h2>
+  
+  <ol class="list">
+<li class="item">
+  <div class="num">1</div>
+  <div class="body">
+    <h3><a href="https://www.channelnewsasia.com/world/russian-attacks-ukraine-hours-christmas-truce-6733061" target="_blank" rel="noopener">Russian attacks kill 10 in Ukraine hours before Christmas truce</a></h3>
+    <p class="bg">The attacks came the night before Russia and Ukraine were set to begin the first of three ceasefires to coincide with Christmas and New Year.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire" target="_blank" rel="noopener" title="Russian strikes kill at least 20 across Ukraine before Christmas ceasefire">Al Jazeera</a><a href="https://www.bbc.co.uk/news/articles/cqgkk722013zo" target="_blank" rel="noopener" title="Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches">BBC</a><a href="https://www.channelnewsasia.com/world/russian-attacks-ukraine-hours-christmas-truce-6733061" target="_blank" rel="noopener" title="Russian attacks kill 10 in Ukraine hours before Christmas truce">CNA</a><a href="https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes" target="_blank" rel="noopener" title="Fragile Christmas truce begins in Ukraine after deadly Russian strikes">France 24</a><a href="https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire" target="_blank" rel="noopener" title="Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire">SCMP 南華早報</a><a href="https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit" target="_blank" rel="noopener" title="Russian attacks on Ukraine kill at least 19 people before Christmas truce">The Guardian</a><span class="cnt">6 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">2</div>
+  <div class="body">
+    <h3><a href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o" target="_blank" rel="noopener">US-China trade truce extended by six months</a></h3>
+    <p class="bg">The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says" target="_blank" rel="noopener" title="US and China extend trade truce by 6 months, Trump administration says">Al Jazeera</a><a href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o" target="_blank" rel="noopener" title="US-China trade truce extended by six months">BBC</a><a href="https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july" target="_blank" rel="noopener" title="US and China extend trade truce by six months, freezing tariffs until July">France 24</a><a href="https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting" target="_blank" rel="noopener" title="US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting">SCMP 南華早報</a><a href="https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce" target="_blank" rel="noopener" title="US and China agree to extend trade truce for another six months">The Guardian</a><span class="cnt">5 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">3</div>
+  <div class="body">
+    <h3><a href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo" target="_blank" rel="noopener">Musk&#x27;s SpaceX says it restricted Starlink in Ukraine over drone use</a></h3>
+    <p class="bg">In a statement, the company justified its decision by claiming Ukraine had engaged in &quot;extensive&quot; unauthorised drone activity.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo" target="_blank" rel="noopener" title="Musk&#x27;s SpaceX says it restricted Starlink in Ukraine over drone use">BBC</a><a href="https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use" target="_blank" rel="noopener" title="SpaceX says it slowed Starlink in Ukraine over unauthorised drone use">SCMP 南華早報</a><a href="https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use" target="_blank" rel="noopener" title="SpaceX says it slowed Starlink in Ukraine over unauthorised drone use">The Guardian</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">4</div>
+  <div class="body">
+    <h3><a href="https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad" target="_blank" rel="noopener">BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高</a></h3>
+    <p class="bg">據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz" target="_blank" rel="noopener" title="Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz">Al Jazeera</a><a href="https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad" target="_blank" rel="noopener" title="BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高">BBC 中文</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">5</div>
+  <div class="body">
+    <h3><a href="https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce" target="_blank" rel="noopener">Russia strikes Ukraine ahead of truce</a></h3>
+    <p class="bg">Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire" target="_blank" rel="noopener" title="Russia refuses to compromise ahead of Ukraine Christmas ceasefire">Al Jazeera</a><a href="https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce" target="_blank" rel="noopener" title="Russia strikes Ukraine ahead of truce">France 24</a><a href="https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html" target="_blank" rel="noopener" title="Russia Attacks Ukraine Ahead of Christmas Truce">New York Times</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">6</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882641-20261224.htm" target="_blank" rel="noopener">法國明年總統選舉投票將提前一星期舉行</a></h3>
+    <p class="bg">法國總統府愛麗舍宮宣布，2027年總統選舉投票將提前一星期舉行。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/intnews/20261224/bkn-20261224020718318-1224_00992_001.html" target="_blank" rel="noopener" title="明年總統選舉 將提前一周舉行">東方日報／東網</a><a href="https://www.hk01.com/即時國際/60425283/法國明年總統大選提前一周舉行-4月11日首輪投票" target="_blank" rel="noopener" title="法國明年總統大選提前一周舉行 4月11日首輪投票">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1882641-20261224.htm" target="_blank" rel="noopener" title="法國明年總統選舉投票將提前一星期舉行">香港電台</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">7</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882632-20261223.htm" target="_blank" rel="noopener">中國據報考慮擴大稀土出口管制 報復美國晶片法案</a></h3>
+    <p class="bg">路透社引述兩名消息人士報道，中國正考慮擴大稀土出口限制，甚至可能全面禁止出口，以報復美國限制中國取得先進人工智能（AI）晶片及晶片製造設備的法案。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224011148856-1224_00822_001.html" target="_blank" rel="noopener" title="傳中國考慮擴大稀土出口限制 報復美國限制晶片出口法案">東方日報／東網</a><a href="https://www.hk01.com/即時國際/60425216/路透社-中國考慮擴大稀土出口管制-包括全面禁令反制美晶片法案" target="_blank" rel="noopener" title="路透社：中國考慮擴大稀土出口管制 包括全面禁令反制美晶片法案">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1882632-20261223.htm" target="_blank" rel="noopener" title="中國據報考慮擴大稀土出口管制 報復美國晶片法案">香港電台</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">8</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/intnews/20261223/bkn-20261223050008281-1223_00992_001.html" target="_blank" rel="noopener">被指涉及塞爾維亞軍工廠爆炸 俄斥毫無依據</a></h3>
+    <p class="bg">Allegations of Russian involvement in the blast that killed at least 20 people at a Serbian explosives…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia" target="_blank" rel="noopener" title="Deadly factory blast in Serbia puts spotlight on complex relations with Russia">France 24</a><a href="https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html" target="_blank" rel="noopener" title="Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders">New York Times</a><a href="https://hk.on.cc/hk/bkn/cnt/intnews/20261223/bkn-20261223050008281-1223_00992_001.html" target="_blank" rel="noopener" title="被指涉及塞爾維亞軍工廠爆炸 俄斥毫無依據">東方日報／東網</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">9</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882642-20261224.htm" target="_blank" rel="noopener">微短劇成為內地用戶規模增長最快互聯網應用 海外影響力續提升</a></h3>
+    <p class="bg">微短劇在內地成為用戶規模增長最快的互聯網應用。中國互聯網絡信息中心昨日在北京發表統計報告，顯示截至今年9月，中國微短劇用戶規模達7億7千萬人，較去年12月增長1億6百萬人。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bastillepost.com/hongkong/article/17458150-%e5%85%a7%e5%9c%b0%e5%be%ae%e7%9f%ad%e5%8a%87%e7%94%a8%e6%88%b6%e9%81%947-7%e5%84%84-%e6%88%90%e7%94%a8%e6%88%b6%e8%a6%8f%e6%a8%a1%e5%a2%9e%e9%95%b7%e6%9c%80%e5%bf%ab%e4%ba%92%e8%81%af%e7%b6%b2" target="_blank" rel="noopener" title="內地微短劇用戶達7.7億 成用戶規模增長最快互聯網應用">巴士的報</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1882642-20261224.htm" target="_blank" rel="noopener" title="微短劇成為內地用戶規模增長最快互聯網應用 海外影響力續提升">香港電台</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">10</div>
+  <div class="body">
+    <h3><a href="https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo" target="_blank" rel="noopener">Inside Trump&#x27;s $25m deal to buy American Red Cross building</a></h3>
+    <p class="bg">The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal" target="_blank" rel="noopener" title="Why are Democrats calling out Trump’s $25m Red Cross building deal?">Al Jazeera</a><a href="https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo" target="_blank" rel="noopener" title="Inside Trump&#x27;s $25m deal to buy American Red Cross building">BBC</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+  </ol>
+</section>
+<section id="src">
+  <h2>來源狀態（RSS ＋ 純文字）</h2>
+  <table><tr><th>來源</th><th>狀態</th><th>HTTP</th><th>條目</th><th>說明</th></tr>
+  <tr><td>香港電台（港聞）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>香港電台（國際）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>政府新聞網</td><td class="ok">成功</td><td>200</td><td>15</td><td></td></tr><tr><td>政府新聞公報</td><td class="ok">成功</td><td>200</td><td>100</td><td></td></tr><tr><td>南華早報 SCMP（Hong Kong）</td><td class="ok">成功</td><td>200</td><td>50</td><td></td></tr><tr><td>南華早報 SCMP（News）</td><td class="ok">成功</td><td>200</td><td>50</td><td></td></tr><tr><td>星島頭條</td><td class="ok">成功</td><td>200</td><td>100</td><td></td></tr><tr><td>巴士的報</td><td class="ok">成功</td><td>200</td><td>10</td><td></td></tr><tr><td>東方日報</td><td class="fail">失敗</td><td>200</td><td>20</td><td>RSS 已停止更新（最新條目 2020-07-11）</td></tr><tr><td>明報</td><td class="fail">失敗</td><td>403</td><td>0</td><td>HTTP 403；urllib 亦失敗（403）</td></tr><tr><td>香港01</td><td class="fail">失敗</td><td>404</td><td>0</td><td>HTTP 404；urllib 亦失敗（404）</td></tr><tr><td>BBC News（World）</td><td class="ok">成功</td><td>200</td><td>28</td><td></td></tr><tr><td>BBC 中文（繁體）</td><td class="ok">成功</td><td>200</td><td>38</td><td></td></tr><tr><td>The Guardian（World）</td><td class="ok">成功</td><td>200</td><td>45</td><td></td></tr><tr><td>Al Jazeera</td><td class="ok">成功</td><td>200</td><td>25</td><td></td></tr><tr><td>The New York Times（World）</td><td class="ok">成功</td><td>200</td><td>55</td><td></td></tr><tr><td>CNA（World）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>France 24</td><td class="ok">成功</td><td>200</td><td>24</td><td></td></tr><tr><td>UN News</td><td class="ok">成功</td><td>200</td><td>30</td><td></td></tr><tr><td>Reuters</td><td class="fail">失敗</td><td>404</td><td>0</td><td>HTTP 404；urllib 亦失敗（404）</td></tr><tr><td>AP</td><td class="fail">失敗</td><td>403</td><td>0</td><td>HTTP 403；urllib 亦失敗（403）</td></tr><tr><td>東方日報／東網（純文字：新聞 sitemap＋列表頁）</td><td class="ok">成功</td><td>200; 200; 200; 200</td><td>167</td><td>港聞 sitemap 116 條、國際 sitemap 66 條；列表頁補地區同摘要 18 條</td></tr><tr><td>香港01（純文字：新聞 sitemap＋首頁）</td><td class="ok">成功</td><td>200; 200</td><td>837</td><td>新聞 sitemap 837 條（只保留港聞／國際新聞版）；首頁內嵌摘要 18 條</td></tr><tr><td>明報（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://news.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://www.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://ol.mingpao.com/ldy/main.php → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/htm/News/20261214/index.htm → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/robots.txt → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容</td></tr><tr><td>Reuters（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://www.reuters.com/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/world/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/arc/outboundfeeds/news-sitemap/?outputType=xml → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；另外 https://www.reuters.com/robots.txt 寫明未經 Reuters 事先書面同意，禁止以自動方式收集 reuters.com 內容，而且 User-agent: * 係 Disallow: /</td></tr><tr><td>AP（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://apnews.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/hub/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/news-sitemap-content.xml → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容</td></tr>
+  </table>
+</section>
+</main>
+<footer>由 Python 腳本抓取 RSS 及公開網頁／新聞 sitemap 純文字並生成。背景句子摘自來源摘要，未經改寫內容；英文來源保留原文。</footer>
+<button type="button" id="backTop" aria-label="返回頂部" title="返回頂部">↑</button>
+<script id="ui-controls">
+(function(){
+  var KEY="mydaynews-theme";
+  var root=document.documentElement;
+  var btn=document.getElementById("themeToggle");
+  function cur(){return root.getAttribute("data-theme")==="dark"?"dark":"light";}
+  function label(){if(!btn)return;var d=cur()==="dark";btn.textContent=d?"☀️ 淺色":"🌙 深色";btn.setAttribute("aria-pressed",d?"true":"false");btn.title=d?"切換為淺色":"切換為深色";}
+  function setTheme(t,save){root.setAttribute("data-theme",t);if(save){try{localStorage.setItem(KEY,t);}catch(e){}}label();}
+  if(btn){btn.addEventListener("click",function(){setTheme(cur()==="dark"?"light":"dark",true);});}
+  window.addEventListener("storage",function(e){if(e.key===KEY&&(e.newValue==="dark"||e.newValue==="light")){setTheme(e.newValue,false);}});
+  label();
+  var top=document.getElementById("backTop");
+  function onScroll(){var y=window.pageYOffset||root.scrollTop||0;top.classList.toggle("show",y>300);}
+  top.addEventListener("click",function(){
+    var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    try{window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});}catch(e){window.scrollTo(0,0);}
+    var h=document.querySelector("header h1");if(h){h.setAttribute("tabindex","-1");try{h.focus({preventScroll:true});}catch(e){}}
+  });
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>

@@ -12,6 +12,32 @@
     </image>
     <atom:link href="https://www.scmp.com/rss/2/feed" rel="self" type="application/rss+xml"/>
     <item>
+      <author>Leopold Chen</author>
+      <dc:creator>Leopold Chen</dc:creator>
+      <description>Standard Chartered customers in Hong Kong woke up one weekend morning this month to a dead mobile banking app – and a nagging question: is cash under the bed now a safer option?
+Combined with a recent string of breaches that compromised the databases of Hong Kong’s ubiquitous payment networks, Octopus and the Faster Payment System, the bank’s online shutdown for cybersecurity improvements fuelled widespread fears about the safety of the city’s digital financial architecture.
+“With Octopus and...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead</guid>
+      <link>https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead</link>
+      <pubDate>Thu, 24 Dec 2026 00:30:06 +0000</pubDate>
+      <title>Savings are safe from AI for now, but Hong Kong banks race to stay ahead</title>
+      <enclosure length="2756" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/5b5e8ece-befd-4784-a77b-2dc6fda802ff_2d7d1a39.jpg?itok=amtwJ9sE&amp;v=1798035869"/>
+      <media:content height="1838" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/5b5e8ece-befd-4784-a77b-2dc6fda802ff_2d7d1a39.jpg?itok=amtwJ9sE&amp;v=1798035869" width="2756"/>
+    </item>
+    <item>
+      <author>Kristen Cheung</author>
+      <dc:creator>Kristen Cheung</dc:creator>
+      <description>Hong Kong police have found 55 human bones, including a skull, in silt cleared from a manhole in Tsuen Wan, along with a wallet believed to belong to a 58-year-old man missing since September 2024.
+A contractor reported finding a skull at about 3pm on Tuesday while hosing down silt at a maintenance centre in Tai Lam. The silt had been taken from a manhole on Tuen Mun Road, near Summit Terrace, said Ruby Lo Chi-lik, assistant district commander for crime in Tsuen Wan.
+Police recovered 53 bones...</description>
+      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/law-and-crime/article/3379169/skull-and-bones-found-hong-kong-manhole-believed-be-man-missing-2024</guid>
+      <link>https://www.scmp.com/news/hong-kong/law-and-crime/article/3379169/skull-and-bones-found-hong-kong-manhole-believed-be-man-missing-2024</link>
+      <pubDate>Wed, 23 Dec 2026 14:29:20 +0000</pubDate>
+      <title>Skull and bones found in Hong Kong manhole believed to be man missing since 2024</title>
+      <enclosure length="4000" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/223555e0-0506-4c0d-bd5c-2bf41096f7ab_a443f7d9.jpg?itok=_UgBFeyI&amp;v=1798036158"/>
+      <media:content height="2667" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/223555e0-0506-4c0d-bd5c-2bf41096f7ab_a443f7d9.jpg?itok=_UgBFeyI&amp;v=1798036158" width="4000"/>
+    </item>
+    <item>
       <author>Theodora Yu</author>
       <dc:creator>Theodora Yu</dc:creator>
       <description>Proposed government revisions to the code of practice for registered social workers have drawn criticism from the sector for removing clauses on helping clients secure social resources and on policy advocacy, with a major union calling for a longer consultation.
@@ -39,9 +65,9 @@ The payload specialist formally met the press on Wednesday for the first time si
     <item>
       <author>Roetta Wang</author>
       <dc:creator>Roetta Wang</dc:creator>
-      <description>Hong Kong’s flagship carrier Cathay Pacific Airways will cut its fuel surcharges on international routes by about 18 per cent from January 1, following a reduction of up to 30 per cent last week.
+      <description>Hong Kong flag carrier Cathay Pacific Airways will cut its fuel surcharges on international routes by about 18 per cent from January 1, following a reduction of up to 30 per cent last week.
 The airline announced on Wednesday that the cut would apply to all routes except those to mainland China.
-Under the new rates, surcharges on long-haul flights between Hong Kong and the South West Pacific, North America, Europe, the Middle East and Africa will fall from HK$1,191 to HK$975 (US$152 to...</description>
+Under the new rates, surcharges on long-haul flights between Hong Kong and the South West Pacific, North America, Europe, the Middle East and Africa will fall from HK$1,191 to HK$975 (US$152 to US$124)...</description>
       <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/transport/article/3379137/hong-kongs-cathay-pacific-further-cut-fuel-surcharges-18-january-1</guid>
       <link>https://www.scmp.com/news/hong-kong/transport/article/3379137/hong-kongs-cathay-pacific-further-cut-fuel-surcharges-18-january-1</link>
       <pubDate>Wed, 23 Dec 2026 10:01:53 +0000</pubDate>
@@ -65,12 +91,12 @@ The group found that 43 deaths were in the construction sector, 12 of them invol
     <item>
       <author>Vivian Au</author>
       <dc:creator>Vivian Au</dc:creator>
-      <description>Hong Kong’s Home Affairs Department is under fire over a “human-error blunder” in which recruitment messages exposed the email addresses of about 1,800 people, prompting the privacy watchdog to launch a compliance probe.
-The Office of the Privacy Commissioner for Personal Data (PCPD) on Wednesday also confirmed two more data breaches at Rolex Hong Kong, which compromised personal data of 157,050 individuals, and another at insurance giant American International Group (AIG) Hong Kong, with an...</description>
+      <description>A Hong Kong government department is under fire over a “human-error blunder” in which recruitment messages exposed the email addresses of about 1,800 people, prompting the privacy watchdog to launch a compliance probe.
+The Office of the Privacy Commissioner for Personal Data (PCPD) on Wednesday also confirmed two more data breaches – one at Rolex Hong Kong, which compromised personal data of 157,050 individuals, and another at insurance giant American International Group (AIG) Hong Kong, with an...</description>
       <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/law-and-crime/article/3379128/home-affairs-department-under-fire-after-human-error-blunder-exposes-1800-email-addresses</guid>
       <link>https://www.scmp.com/news/hong-kong/law-and-crime/article/3379128/home-affairs-department-under-fire-after-human-error-blunder-exposes-1800-email-addresses</link>
       <pubDate>Wed, 23 Dec 2026 09:30:28 +0000</pubDate>
-      <title>Home Affairs Department under fire after ‘human-error blunder’ exposes 1,800 email addresses</title>
+      <title>Department under fire after ‘human-error blunder’ exposes 1,800 email addresses</title>
       <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/31c3de42-12d2-459a-bb0f-c8b875d6d854_091dc1ba.jpg?itok=ygBdYWjz&amp;v=1798018228"/>
       <media:content height="2732" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/31c3de42-12d2-459a-bb0f-c8b875d6d854_091dc1ba.jpg?itok=ygBdYWjz&amp;v=1798018228" width="4096"/>
     </item>
@@ -88,8 +114,8 @@ Fay Siu Sin-man, chief executive of the Association for the Rights of Industrial
       <media:content height="2730" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/667608b6-2260-42ea-9771-8d8eb4978eb5_054dcf52.jpg?itok=1b2G_90D&amp;v=1798014669" width="4095"/>
     </item>
     <item>
-      <author>Jim Au Yeung</author>
-      <dc:creator>Jim Au Yeung</dc:creator>
+      <author>Jim Au Yeung,Cannix Yau</author>
+      <dc:creator>Jim Au Yeung,Cannix Yau</dc:creator>
       <description>Hong Kong is set to introduce a licensing regime covering both claw machines and the premises that operate them, with an amendment bill to be gazetted on Thursday before its first reading in the Legislative Council next month.
 More than half a year after its consultation paper proposed licensing only the devices, the Home and Youth Affairs Bureau has widened the framework in the final bill.
 Under the proposed overhaul, shops operating claw or pinball machines in public venues will need both a...</description>
@@ -626,34 +652,6 @@ The University of Hong Kong (HKU) confirmed to the South China Morning Post on M
       <title>Mainland Chinese applicants cry foul over HKU’s ‘last-minute’ online admission test</title>
       <enclosure length="4095" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/fed4647f-7f68-4094-b768-d3a9e8728b58_5a0f670c.jpg?itok=NypmwLM5&amp;v=1797836502"/>
       <media:content height="2768" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/fed4647f-7f68-4094-b768-d3a9e8728b58_5a0f670c.jpg?itok=NypmwLM5&amp;v=1797836502" width="4095"/>
-    </item>
-    <item>
-      <author>Brian Wong</author>
-      <dc:creator>Brian Wong</dc:creator>
-      <description>A Hong Kong Jockey Club nurse has been given two months to consider his plea on 13 counts of deception for allegedly using fake receipts to apply for reimbursements on medical and electronic equipment worth a total of HK$27,588 (US$3,521).
-Tsang Yu-chun, 42, appeared in Sha Tin Court on Monday for the offences he allegedly committed while he was a leader of the stables medical team between September 21, 2023 and July 9, 2024.
-The court extended the defendant’s HK$10,000 bail until the next...</description>
-      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/law-and-crime/article/3378819/hong-kong-jockey-club-nurses-bail-extended-13-counts-deception</guid>
-      <link>https://www.scmp.com/news/hong-kong/law-and-crime/article/3378819/hong-kong-jockey-club-nurses-bail-extended-13-counts-deception</link>
-      <pubDate>Mon, 21 Dec 2026 05:55:31 +0000</pubDate>
-      <title>Hong Kong Jockey Club nurse given 2 months to consider plea on 13 deception counts</title>
-      <enclosure length="4096" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/d5662bd9-629c-42b7-bfea-89c4a8de465b_53f2ab85.jpg?itok=JOffL4Mi&amp;v=1797832523"/>
-      <media:content height="2543" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/d5662bd9-629c-42b7-bfea-89c4a8de465b_53f2ab85.jpg?itok=JOffL4Mi&amp;v=1797832523" width="4096"/>
-    </item>
-    <item>
-      <author>Zettie Wang</author>
-      <dc:creator>Zettie Wang</dc:creator>
-      <description>Hong Kong police are searching for four men suspected of attacking a couple with knives in Yuen Long in the early hours of Monday.
-Police said the couple were waiting for a friend in their car outside a convenience store in Hung Shui Kiu when another vehicle pulled up alongside them.
-Four men armed with knives attacked the pair before getting back into their vehicle and fleeing.
-The man was cut on the forearm, while the woman sustained cuts to her fingers and arm.
-By the time officers arrived,...</description>
-      <guid isPermaLink="true">https://www.scmp.com/news/hong-kong/law-and-crime/article/3378816/hong-kong-police-hunt-4-men-suspected-attacking-couple-knives</guid>
-      <link>https://www.scmp.com/news/hong-kong/law-and-crime/article/3378816/hong-kong-police-hunt-4-men-suspected-attacking-couple-knives</link>
-      <pubDate>Mon, 21 Dec 2026 05:36:10 +0000</pubDate>
-      <title>Hong Kong police on the hunt for 4 men suspected of attacking couple with knives</title>
-      <enclosure length="3571" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/eb3b4b05-8e72-470f-ba0f-aaf523f355b7_72e22576.jpg?itok=6LEQ79Qo&amp;v=1797831362"/>
-      <media:content height="2393" medium="image" type="image/jpeg" url="https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/eb3b4b05-8e72-470f-ba0f-aaf523f355b7_72e22576.jpg?itok=6LEQ79Qo&amp;v=1797831362" width="3571"/>
     </item>
   </channel>
 </rss>
