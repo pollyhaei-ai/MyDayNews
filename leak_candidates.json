@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-24T21:16:07+08:00",
+ "scanned_at": "2026-12-25T09:09:55+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-24T21:15:08+08:00",
+ "rss_fetched_at": "2026-12-25T09:09:02+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,8 +52,52 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 18,
+ "candidate_count": 14,
  "candidates": [
+  {
+   "title": "東方日報A1：機構洩個資告急 騙徒收聖誕禮物 精準劇本大呃一筆",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225033022653-1225_00822_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-25T03:30:22+08:00",
+   "summary": "今日為聖誕節，不少市民會透過網購揀選禮品贈予親友，惟本港近期接連發生多宗機構資料外洩事故，引發新一輪「精準詐騙」危機，市民人心惶惶，專家亦提醒當收到物流訊息時要深思熟慮。個人資料私隱專員公署由今年10月1日至12月18日期間，共接獲173宗涉及「精準詐騙」的投訴及141宗查詢，受害",
+   "keywords": [
+    "資料外洩",
+    "私隱專員",
+    "個人資料私隱"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "黑客入侵醫療系統 110萬居民個人資料或外洩",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20261225/bkn-20261225033022811-1225_00992_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-25T03:30:22+08:00",
+   "summary": "",
+   "keywords": [
+    "黑客入侵"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "資料外洩頻生 金管局聖誕推新防騙宣傳 籲市民慎防「精準詐騙」",
+   "link": "https://www.hk01.com/財經快訊/60425631/資料外洩頻生-金管局聖誕推新防騙宣傳-籲市民慎防-精準詐騙",
+   "source": "香港01",
+   "published": "2026-12-24T20:00:24+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
   {
    "title": "金管局節日推出新一輪防騙宣傳 多管齊下提醒市民慎防「精準詐騙」",
    "link": "https://www.info.gov.hk/gia/general/202612/24/P2026122400558.htm",
@@ -128,35 +172,6 @@
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   },
   {
-   "title": "IKEA：送貨及車隊管理系統遭未經授權存取或涉1.6萬名顧客",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882720-20261224.htm",
-   "source": "香港電台（港聞）",
-   "published": "2026-12-24T15:25:11+08:00",
-   "summary": "香港宜家家居的第三方物流服務供應商系統曾遭未經授權存取，可能涉及的資料包括顧客姓名、電話號碼、送貨地址、訂單編號及所購買的產品資料。根據公司目前調查結果，事件並不涉及銀行帳戶或信用卡資料。 公司說，事件可能影響約16328名上月30日至本月15日期間下單並安排送貨的顧客，又說明白有關消息可能令顧客感到不安，對此深感抱歉。 香港宜家家居向客戶發出電郵，表示近日收到顧客反映，有人懷疑冒充IKEA職員，並在可疑來電或訊息中提及顧客的訂單資料。公司隨即展開調查，目前沒有發現香港 IKEA 自身系統曾遭未經授權存取或出現資料外洩的證據。 而在進一步調查第三方物流服務供應商的系統，本月15日確認，該供應商",
-   "keywords": [
-    "資料外洩",
-    "未經授權存取"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "鴻昇證券獲延強制令 另批披露令 五券商須提供涉案者資料",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224151957591-1224_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-24T15:19:57+08:00",
-   "summary": "香港金融機構近期連番發生黑客入侵事件，有黑客被指成功繞過授權驗證碼進行未經授權交易，買入環球戰略的股票。涉事的其中一間券商鴻昇證券早前入稟高院，要求發出沽盤及操控未經授權交易的不明身份黑客賠償涉款1,236萬元，及要5間涉案券商歸還欠款。高院暫委法官周昭雯今日(24日)經開庭後批准",
-   "keywords": [
-    "黑客入侵"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
    "title": "Data breach at logistics firm serving Ikea led to scams, over 16,000 customers affected",
    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379236/data-breach-logistics-firm-serving-ikea-led-scams-over-16000-customers-affected",
    "source": "南華早報 SCMP（Hong Kong）",
@@ -167,9 +182,15 @@
     "data leak"
    ],
    "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-ikea-hk-logistics",
+     "organization": "香港宜家家居 IKEA（第三方物流服務供應商的送貨及車隊管理系統）",
+     "date": "2026-12-24"
+    }
+   ],
+   "note": "提及已收錄機構：香港宜家家居 IKEA；專題庫已記錄到 2026-12-24 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "Interpol to target cybercrime tools as global data breaches mount",
@@ -190,31 +211,20 @@
    "link": "https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224132532363-1224_00822_001.html",
    "source": "東方日報／東網",
    "published": "2026-12-24T13:25:32+08:00",
-   "summary": "本港接連發生多宗大型機構個人資料外洩事故，有苦主因購買傢俬遭精準詐騙，損失150萬港元積蓄。香港宜家家居今日(24日)在官網公布，第三方物流服務供應商的送貨及車隊管理系統曾遭未經授權存取，可能涉及的資料包括顧客姓名、電話號碼、送貨地址、訂單編號及所購買的產品資料，可能影響約16,3",
+   "summary": "",
    "keywords": [
-    "資料外洩",
-    "個人資料外",
-    "未經授權存取"
+    "資料外洩"
    ],
    "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "騙徒度身訂造「劇本」精準詐騙 專家指聖誕新年網購增 需提高警覺",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224105858477-1224_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-24T10:58:58+08:00",
-   "summary": "近期環球網絡攻擊風險升溫，多間機構接連爆出資料外洩事故，不法分子乘機利用外洩資料進行「精準詐騙」，電器零售、家品零售、航空及超級市場等行業均受波及。私隱專員公署過去近兩個月接獲173宗「精準詐騙」個案的投訴，損失金額高達150萬港元。網絡安全事故協調中心主管李子圖表示，騙徒利用外洩",
-   "keywords": [
-    "資料外洩",
-    "私隱專員"
+   "status": "已收錄事件，未見新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-ikea-hk-logistics",
+     "organization": "香港宜家家居 IKEA（第三方物流服務供應商的送貨及車隊管理系統）",
+     "date": "2026-12-24"
+    }
    ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+   "note": "提及已收錄機構：香港宜家家居 IKEA；專題庫已記錄到 2026-12-24 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "Are your savings safe and can Hong Kong banks stay ahead of AI cyberattacks?",
@@ -280,70 +290,6 @@
     }
    ],
    "note": "提及已收錄機構：維特健靈；專題庫已記錄到 2026-12-23 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "Department under fire after ‘human-error blunder’ exposes 1,800 email addresses",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379128/home-affairs-department-under-fire-after-human-error-blunder-exposes-1800-email-addresses",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-23T17:30:28+08:00",
-   "summary": "A Hong Kong government department is under fire over a “human-error blunder” in which recruitment messages exposed the email addresses of about 1,800 people, prompting the privacy watchdog to launch a compliance probe. The Office of the Privacy Commissioner for Personal Data (PCPD) on Wednesday also",
-   "keywords": [
-    "data breach",
-    "personal data",
-    "privacy watchdog"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "勞力士系統遭未授權存取 私隱署：涉15.7萬人身份證、財務資料等",
-   "link": "https://www.hk01.com/社會新聞/60425143/勞力士系統遭未授權存取-私隱署-涉15-7萬人身份證-財務資料等",
-   "source": "香港01",
-   "published": "2026-12-23T17:13:50+08:00",
-   "summary": "",
-   "keywords": [
-    "未授權存取"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "資料外洩｜維特健靈：月初遭未經授權人士存取資料 涉及網店客戶",
-   "link": "https://www.hk01.com/財經快訊/60425095/資料外洩-維特健靈-月初遭未經授權人士存取資料-涉及網店客戶",
-   "source": "香港01",
-   "published": "2026-12-23T15:31:46+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外洩"
-   ],
-   "hong_kong_related": false,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-vita-green",
-     "organization": "維特健靈（Vita Green）",
-     "date": "2026-12-23"
-    }
-   ],
-   "note": "提及已收錄機構：維特健靈；專題庫已記錄到 2026-12-23 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "資料外泄衍生精準詐騙 私隱署收173宗投訴 損失最高逾150萬元",
-   "link": "https://www.hk01.com/社會新聞/60425052/資料外泄衍生精準詐騙-私隱署收173宗投訴-損失最高逾150萬元",
-   "source": "香港01",
-   "published": "2026-12-23T14:03:19+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外泄"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"
