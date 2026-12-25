@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-25T09:09:55+08:00",
+ "scanned_at": "2026-12-25T21:16:32+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-25T09:09:02+08:00",
+ "rss_fetched_at": "2026-12-25T21:15:33+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -55,6 +55,79 @@
  "candidate_count": 14,
  "candidates": [
   {
+   "title": "樂天證券資料外洩惹恐慌 日本人紛搶購日本刀防劫匪 一度賣斷市",
+   "link": "https://www.hk01.com/熱爆話題/60420516/樂天證券資料外洩惹恐慌-日本人紛搶購日本刀防劫匪-一度賣斷市",
+   "source": "香港01",
+   "published": "2026-12-25T17:30:34+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "Insurer AIA files police report over alleged dark web sale of 3m customers’ data",
+   "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379338/insurer-aia-files-police-report-over-alleged-dark-web-sale-3m-customers-data",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-25T17:04:24+08:00",
+   "summary": "Insurance provider AIA Hong Kong has said it filed a police report over claims circulating online that the data of as many as three million of its customers are being sold on the dark web, saying it has found no evidence to substantiate the allegations. “We are aware of recent online reports claimin",
+   "keywords": [
+    "customer data",
+    "dark web"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+   "link": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+   "source": "南華早報 SCMP（News）",
+   "published": "2026-12-25T15:14:47+08:00",
+   "summary": "South ⁠Korea’s customs agency ⁠said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated ‌860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks ",
+   "keywords": [
+    "personal data",
+    "cyberattack"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "網傳客戶資料暗網有售 友邦保險AIA澄清沒發現任何證據 已報警",
+   "link": "https://www.hk01.com/社會新聞/60425786/網傳客戶資料暗網有售-友邦保險aia澄清沒發現任何證據-已報警",
+   "source": "香港01",
+   "published": "2026-12-25T14:56:11+08:00",
+   "summary": "",
+   "keywords": [
+    "暗網"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "韓國海關旅客網上申報系統疑遭攻擊 或致86萬名旅客資料外洩",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882828-20261225.htm",
+   "source": "香港電台（國際）",
+   "published": "2026-12-25T14:39:32+08:00",
+   "summary": "韓國海關一個旅客網上申報系統，懷疑遭受網絡攻擊，可能導致86萬名旅客的個人資料，包括姓名、出生日期、護照號碼前三位數字等外洩。 韓國關稅廳說，星期二發現系統有異常情況，懷疑黑客利用人工智能技術攻擊網上申報系統，已即時採取緊急安全措施予以阻止，正調查事故原因及實際影響範圍。 另外，日本數字相古川俊治表示，政府面向「個人編號卡」持有人設立的網站系統，遭到未經授權存取，大約30萬人的個人資料，包括個人編號可能外洩。 他說，相關部門本月19日檢測到有關系統遭到非法訪問，當日起切斷與外部的通信，並展開調查。作為預防措施，系統已暫停運作，遷居申報等部分服務目前無法使用。 編輯：許敬軒",
+   "keywords": [
+    "資料外洩",
+    "未經授權存取"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
    "title": "東方日報A1：機構洩個資告急 騙徒收聖誕禮物 精準劇本大呃一筆",
    "link": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225033022653-1225_00822_001.html",
    "source": "東方日報／東網",
@@ -75,8 +148,9 @@
    "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20261225/bkn-20261225033022811-1225_00992_001.html",
    "source": "東方日報／東網",
    "published": "2026-12-25T03:30:22+08:00",
-   "summary": "",
+   "summary": "新加坡保健衞生部長王乙康周四（24日）證實，日前發現國立健保集團的客戶關係管理系統在8月和9月遭未經授權訪問，約110萬居民個人資料可能外洩，目前未收到任何勒索要求。 王乙康說，系統託管在外部雲端環境中，入侵者通過系統內一個意見反饋調查應用",
    "keywords": [
+    "未經授權訪問",
     "黑客入侵"
    ],
    "hong_kong_related": false,
@@ -114,20 +188,6 @@
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
-   "title": "騙徒以外洩資料度身訂造詐騙劇本 專家籲提高警覺",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882747-20261224.htm",
-   "source": "香港電台（港聞）",
-   "published": "2026-12-24T18:52:42+08:00",
-   "summary": "本港近期接連有機構或企業資料外洩，香港網絡安全事故協調中心主管李子圖表示，當市民的身份證號碼及訂單資料等流出，騙徒就會度身訂造「詐騙劇本」。 李子圖又表示，聖誕新年期間網購增加，真假訊息混雜下，市民一時「手快」，就很容易「中招」，呼籲市民提高警覺。 編輯：劉景輝",
-   "keywords": [
-    "資料外洩"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
    "title": "iOS／Android防詐設定 | 免裝App封鎖垃圾來電、短訊 防私隱外洩",
    "link": "https://www.hk01.com/數碼生活/60425359/ios-android防詐設定-免裝app封鎖垃圾來電-短訊-防私隱外洩",
    "source": "香港01",
@@ -135,21 +195,6 @@
    "summary": "",
    "keywords": [
     "私隱外洩"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "Suspected AI hack hits Singapore health group, 1.1m residents’ data exposed",
-   "link": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed",
-   "source": "南華早報 SCMP（News）",
-   "published": "2026-12-24T17:29:08+08:00",
-   "summary": "Singapore public healthcare group NHG Health ⁠was the ⁠target of a suspected ⁠cyberattack perpetrated using AI tools, and could potentially have leaked the personal data of more than 1 million residents, it said in a joint press release with the ‌national health tech agency Synapxe. In the press rel",
-   "keywords": [
-    "personal data",
-    "cyberattack"
    ],
    "hong_kong_related": false,
    "status": "非香港事件",
@@ -225,71 +270,6 @@
     }
    ],
    "note": "提及已收錄機構：香港宜家家居 IKEA；專題庫已記錄到 2026-12-24 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "Are your savings safe and can Hong Kong banks stay ahead of AI cyberattacks?",
-   "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-24T08:30:06+08:00",
-   "summary": "Standard Chartered customers in Hong Kong woke up one weekend morning this month to a dead mobile banking app – and a nagging question: is cash under the bed now a safer option? Combined with a recent string of breaches that compromised the databases of Hong Kong’s ubiquitous payment networks, Octop",
-   "keywords": [
-    "cyberattack"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄機構，可能有新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-cash",
-     "organization": "CASH 香港作曲家及作詞家協會",
-     "date": "2026-12-15"
-    },
-    {
-     "id": "2026-11-octopus-cyber",
-     "organization": "八達通卡有限公司",
-     "date": "2026-11-28"
-    },
-    {
-     "id": "2010-07-octopus-data-sale",
-     "organization": "八達通卡有限公司（日日賞／相關子公司）",
-     "date": "2010-07-27"
-    }
-   ],
-   "note": "提及已收錄機構：CASH、八達通卡有限公司；報道日期遲過專題庫已知最新日期 2026-12-15，請人手核實係咪新進展。"
-  },
-  {
-   "title": "忠意保險部份客戶資料外泄 停用兩個網上平台 保單服務運作如常",
-   "link": "https://www.hk01.com/社會新聞/60425241/忠意保險部份客戶資料外泄-停用兩個網上平台-保單服務運作如常",
-   "source": "香港01",
-   "published": "2026-12-23T22:05:40+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外泄"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "維特健靈資料外泄 私隱公署︰涉14.5萬客戶姓名、電話及消費額等",
-   "link": "https://www.hk01.com/社會新聞/60425242/維特健靈資料外泄-私隱公署-涉14-5萬客戶姓名-電話及消費額等",
-   "source": "香港01",
-   "published": "2026-12-23T21:55:52+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外泄",
-    "私隱公署"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-vita-green",
-     "organization": "維特健靈（Vita Green）",
-     "date": "2026-12-23"
-    }
-   ],
-   "note": "提及已收錄機構：維特健靈；專題庫已記錄到 2026-12-23 的報道，呢篇唔遲過該日期。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"
