@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-26T09:06:04+08:00",
+ "scanned_at": "2026-12-26T21:11:12+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-26T09:05:10+08:00",
+ "rss_fetched_at": "2026-12-26T21:10:16+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,21 +52,108 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 9,
+ "candidate_count": 12,
  "candidates": [
   {
-   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-   "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
-   "source": "Al Jazeera",
-   "published": "2026-12-26T00:09:27+08:00",
-   "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+   "title": "立法會議員同意修訂私隱條例方向",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882917-20261226.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-26T19:14:00+08:00",
+   "summary": "政府建議修訂《個人資料（私隱）條例》，加強規管網絡安全。立法會議員邱達根在本台節目表示，如果罰則不夠強，部分企業可能心存僥倖，但認為可視乎個案情況，不應對所有發生資料外洩的機構，以劃一方式處理。 另一位立法會議員邵家輝認為，商戶要在網絡安全方面投放資源，以保障客戶資料，他同時呼籲商戶不應收集過多不必要的個人資料，可以不拿取資料的，就盡量不要拿。 編輯：劉景輝",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "一般評論／趨勢，非個別事件",
+   "matched_records": [],
+   "note": "講資料外洩趨勢或工具風險，冇指明個別香港機構，一般唔需要加入專題庫。"
+  },
+  {
+   "title": "盧金榮︰市況轉趨熱鬧 市民消費仍較審慎",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882910-20261226.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-26T16:02:49+08:00",
+   "summary": "廠商會會長盧金榮表示，最近市況轉趨熱鬧，街上人流增加，人民幣匯率上升亦令港人北上消費的意欲減低，但市民消費時仍然較為審慎，人均消費較以往減少，商戶需要保持創新或改變營運模式，提高產品和服務質素，加強市民的消費體驗。 政府正就新一份財政預算案進行公眾諮詢，盧金榮出席一個電視節目時說，中小企要升級轉型、數碼轉型、加強人工智能應用，隨著政府財政逐漸回穩和赤字減少，希望當局提升「BUD專項基金」的資助金額，協助中小企做市場推廣和拓展新興市場。 對於政府提出修訂《個人資料私隱條例》，企業和機構發生資料外洩事故後，須於48小時內強制通報個人資料私隱專員公署並通知受影響市民。盧金榮認同需要加強事故披露要求，",
+   "keywords": [
+    "資料外洩",
+    "私隱專員",
+    "個人資料私隱"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "Consider firms’ capacity to handle heightened cybersecurity measures, lawmakers urge",
+   "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379384/consider-firms-capacity-handle-heightened-cybersecurity-measures-lawmakers-urge",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-26T14:03:55+08:00",
+   "summary": "Hong Kong lawmakers and a business association have urged authorities to consider firms’ capacity to cope with the requirements and fines under a proposal to tighten cybersecurity systems, as organisations could need more than the suggested 48-hour mandatory reporting time to identify clients affect",
    "keywords": [
     "data breach"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "政府行政服務網站遭網攻 30萬人個資恐外洩",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20261226/bkn-20261226120419007-1226_00992_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-26T12:04:19+08:00",
+   "summary": "日本數位大臣古川俊治周五（25日）公布，政府的行政服務網站「My Number Portal」遭未經授權訪問，約30萬人姓名和住址等個人資料可能外洩，部分涉及個人編號、銀行帳戶資訊等。 數位廳上周六（19日）在「My Number Port",
+   "keywords": [
+    "未經授權訪問"
    ],
    "hong_kong_related": false,
    "status": "非香港事件",
    "matched_records": [],
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "資料外泄擬強制48小時通報 邱達根稱合適 邵家輝關注中小企能力",
+   "link": "https://www.hk01.com/社會新聞/60425943/資料外泄擬強制48小時通報-邱達根稱合適-邵家輝關注中小企能力",
+   "source": "香港01",
+   "published": "2026-12-26T11:43:32+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外泄"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "網傳2.3億條客戶資料被放暗網出售 招行否認存在訊息洩露情況",
+   "link": "https://www.hk01.com/財經快訊/60425947/網傳2-3億條客戶資料被放暗網出售-招行否認存在訊息洩露情況",
+   "source": "香港01",
+   "published": "2026-12-26T10:09:36+08:00",
+   "summary": "",
+   "keywords": [
+    "暗網"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "網絡安全修例 議員指第三方外判商權責未清",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226095735784-1226_00822_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-26T09:57:35+08:00",
+   "summary": "資料外洩風波持續擴大。政府擬修訂《私隱條例》，建議機構在發生個人資料外洩事故後48小時內必須通報並通知受影響市民。違反強制通報機制的機構最高可罰款800萬港元，或者上一財年本地全年營業額高於8,000萬港元的機構，可最高罰款為該機構營業額1成。科技創新界立法會議員邱達根今日(26日",
+   "keywords": [
+    "資料外洩",
+    "個人資料外"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
    "title": "日本政府行政服務網站遭未經授權訪問 約30萬人個人資料或外泄",
@@ -126,21 +213,6 @@
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
-   "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
-   "link": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
-   "source": "南華早報 SCMP（News）",
-   "published": "2026-12-25T15:14:47+08:00",
-   "summary": "South ⁠Korea’s customs agency ⁠said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated ‌860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks ",
-   "keywords": [
-    "personal data",
-    "cyberattack"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
    "title": "網傳客戶資料暗網有售 友邦保險AIA澄清沒發現任何證據 已報警",
    "link": "https://www.hk01.com/社會新聞/60425786/網傳客戶資料暗網有售-友邦保險aia澄清沒發現任何證據-已報警",
    "source": "香港01",
@@ -153,35 +225,6 @@
    "status": "可能新事件",
    "matched_records": [],
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "韓國海關旅客網上申報系統疑遭攻擊 或致86萬名旅客資料外洩",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882828-20261225.htm",
-   "source": "香港電台（國際）",
-   "published": "2026-12-25T14:39:32+08:00",
-   "summary": "韓國海關一個旅客網上申報系統，懷疑遭受網絡攻擊，可能導致86萬名旅客的個人資料，包括姓名、出生日期、護照號碼前三位數字等外洩。 韓國關稅廳說，星期二發現系統有異常情況，懷疑黑客利用人工智能技術攻擊網上申報系統，已即時採取緊急安全措施予以阻止，正調查事故原因及實際影響範圍。 另外，日本數字相古川俊治表示，政府面向「個人編號卡」持有人設立的網站系統，遭到未經授權存取，大約30萬人的個人資料，包括個人編號可能外洩。 他說，相關部門本月19日檢測到有關系統遭到非法訪問，當日起切斷與外部的通信，並展開調查。作為預防措施，系統已暫停運作，遷居申報等部分服務目前無法使用。 編輯：許敬軒",
-   "keywords": [
-    "資料外洩",
-    "未經授權存取"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "黑客入侵醫療系統 110萬居民個人資料或外洩",
-   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20261225/bkn-20261225033022811-1225_00992_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-25T03:30:22+08:00",
-   "summary": "",
-   "keywords": [
-    "黑客入侵"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"
