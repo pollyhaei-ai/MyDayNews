@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-25T21:16:32+08:00",
+ "scanned_at": "2026-12-26T09:06:04+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-25T21:15:33+08:00",
+ "rss_fetched_at": "2026-12-26T09:05:10+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,8 +52,50 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 14,
+ "candidate_count": 9,
  "candidates": [
+  {
+   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T00:09:27+08:00",
+   "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+   "keywords": [
+    "data breach"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "日本政府行政服務網站遭未經授權訪問 約30萬人個人資料或外泄",
+   "link": "https://www.hk01.com/即時國際/60425912/日本政府行政服務網站遭未經授權訪問-約30萬人個人資料或外泄",
+   "source": "香港01",
+   "published": "2026-12-25T23:55:12+08:00",
+   "summary": "",
+   "keywords": [
+    "未經授權訪問"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+   "source": "The Guardian（World）",
+   "published": "2026-12-25T22:00:54+08:00",
+   "summary": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the under 16s social me",
+   "keywords": [
+    "cyber-attack"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
   {
    "title": "樂天證券資料外洩惹恐慌 日本人紛搶購日本刀防劫匪 一度賣斷市",
    "link": "https://www.hk01.com/熱爆話題/60420516/樂天證券資料外洩惹恐慌-日本人紛搶購日本刀防劫匪-一度賣斷市",
@@ -128,148 +170,18 @@
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   },
   {
-   "title": "東方日報A1：機構洩個資告急 騙徒收聖誕禮物 精準劇本大呃一筆",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225033022653-1225_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-25T03:30:22+08:00",
-   "summary": "今日為聖誕節，不少市民會透過網購揀選禮品贈予親友，惟本港近期接連發生多宗機構資料外洩事故，引發新一輪「精準詐騙」危機，市民人心惶惶，專家亦提醒當收到物流訊息時要深思熟慮。個人資料私隱專員公署由今年10月1日至12月18日期間，共接獲173宗涉及「精準詐騙」的投訴及141宗查詢，受害",
-   "keywords": [
-    "資料外洩",
-    "私隱專員",
-    "個人資料私隱"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
    "title": "黑客入侵醫療系統 110萬居民個人資料或外洩",
    "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20261225/bkn-20261225033022811-1225_00992_001.html",
    "source": "東方日報／東網",
    "published": "2026-12-25T03:30:22+08:00",
-   "summary": "新加坡保健衞生部長王乙康周四（24日）證實，日前發現國立健保集團的客戶關係管理系統在8月和9月遭未經授權訪問，約110萬居民個人資料可能外洩，目前未收到任何勒索要求。 王乙康說，系統託管在外部雲端環境中，入侵者通過系統內一個意見反饋調查應用",
+   "summary": "",
    "keywords": [
-    "未經授權訪問",
     "黑客入侵"
    ],
    "hong_kong_related": false,
    "status": "非香港事件",
    "matched_records": [],
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "資料外洩頻生 金管局聖誕推新防騙宣傳 籲市民慎防「精準詐騙」",
-   "link": "https://www.hk01.com/財經快訊/60425631/資料外洩頻生-金管局聖誕推新防騙宣傳-籲市民慎防-精準詐騙",
-   "source": "香港01",
-   "published": "2026-12-24T20:00:24+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外洩"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "金管局節日推出新一輪防騙宣傳 多管齊下提醒市民慎防「精準詐騙」",
-   "link": "https://www.info.gov.hk/gia/general/202612/24/P2026122400558.htm",
-   "source": "政府新聞公報",
-   "published": "2026-12-24T19:45:00+08:00",
-   "summary": "下稿代香港金融管理局發出︰ 香港金融管理局（金管局）今日（十二月二十四日）宣布，就節日推出一系列預防「精準詐騙」公眾教育信息，涵蓋最新社交媒體帖文、即時通訊軟件節日貼圖及電台宣傳聲帶，提醒市民在歡度佳節之際，仍須時刻保持警覺，慎防騙徒利用外洩的個人資料行騙。 因應自十一月底發生的連串資料外洩事件，金管局隨即在社交媒體推出多則防騙帖文，提醒市民騙徒會利用外洩資料度身訂造更具說服力的騙局，市民應時刻保持警惕，遇到可疑信息切記「唔撳、唔講、唔過數」。金管局於十二月起推出一連三集的《如果世界》防騙短片系列，借鑑近期社交媒體流行的「如果……」短片製作手法，以誇張情節展示騙徒如何利用外洩資料編造虛假情節行",
-   "keywords": [
-    "資料外洩",
-    "資料被盜"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "iOS／Android防詐設定 | 免裝App封鎖垃圾來電、短訊 防私隱外洩",
-   "link": "https://www.hk01.com/數碼生活/60425359/ios-android防詐設定-免裝app封鎖垃圾來電-短訊-防私隱外洩",
-   "source": "香港01",
-   "published": "2026-12-24T18:35:20+08:00",
-   "summary": "",
-   "keywords": [
-    "私隱外洩"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "法國記者個人資料外洩近15.7萬人 19歲疑犯落網",
-   "link": "https://www.hk01.com/即時國際/60425525/法國記者個人資料外洩近15-7萬人-19歲疑犯落網",
-   "source": "香港01",
-   "published": "2026-12-24T15:44:05+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外洩",
-    "個人資料外"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "Data breach at logistics firm serving Ikea led to scams, over 16,000 customers affected",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379236/data-breach-logistics-firm-serving-ikea-led-scams-over-16000-customers-affected",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-24T15:03:22+08:00",
-   "summary": "A data breach at a logistics company serving Ikea in Hong Kong led to tailored scams targeting its customers and affected more than 16,000 people, an internal investigation by the furniture giant has found. Ikea suspended the logistics company’s services last Wednesday after the incident came to lig",
-   "keywords": [
-    "data breach",
-    "data leak"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-ikea-hk-logistics",
-     "organization": "香港宜家家居 IKEA（第三方物流服務供應商的送貨及車隊管理系統）",
-     "date": "2026-12-24"
-    }
-   ],
-   "note": "提及已收錄機構：香港宜家家居 IKEA；專題庫已記錄到 2026-12-24 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "Interpol to target cybercrime tools as global data breaches mount",
-   "link": "https://www.channelnewsasia.com/world/interpol-cybercrime-director-neal-jetton-interview-target-hacking-tools-6735551",
-   "source": "CNA（World）",
-   "published": "2026-12-24T13:48:52+08:00",
-   "summary": "The international police organisation is also stepping up efforts to combat scam centres in Southeast Asia, with a multinational task force set to convene in Singapore in January.",
-   "keywords": [
-    "data breach"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "IKEA物流供應商資料外洩 顧客11‧30至12‧15下單送貨需留神",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261224/bkn-20261224132532363-1224_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-24T13:25:32+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外洩"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-ikea-hk-logistics",
-     "organization": "香港宜家家居 IKEA（第三方物流服務供應商的送貨及車隊管理系統）",
-     "date": "2026-12-24"
-    }
-   ],
-   "note": "提及已收錄機構：香港宜家家居 IKEA；專題庫已記錄到 2026-12-24 的報道，呢篇唔遲過該日期。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"

@@ -1,71 +1,84 @@
 {
- "date": "2026-12-16",
- "note": "朝早自動精選結果，另將同一單俄烏交換戰俘新聞合併，並補回下一條候選。",
- "hk": [
-  {
-   "match": "深水埗運動場猝死｜追問康文署職員有否巡查簽名 署方：正調查"
-  },
-  {
-   "match": "珍惜生命｜沙田乙明邨財困男墮樓 當場不治"
-  },
-  {
-   "match": "九龍城廣場附近驚現鼠群 巨鼠爬垃圾袋通風口出入 拍攝者：旁若無人"
-  },
-  {
-   "match": "兩名中央宣講團成員到深水埗東社區客廳調研交流"
-  },
-  {
-   "match": "警竹園南停車場掃毒 檢值89萬元可卡因及K仔 55歲男被捕"
-  },
-  {
-   "match": "珍惜生命｜香港仔田灣邨六旬婦膠袋笠頭輕生 胞妹揭發惜太遲"
-  },
-  {
-   "match": "跨部門荃灣掃黃拘捕6內地女 年齡介乎22至59歲"
-  },
-  {
-   "match": "eClass暫定本周五恢復服務 事故涉及約50間學校"
-  },
-  {
-   "match": "九巴及龍運宣布全體員工本年度加薪1.5%"
-  },
-  {
-   "match": "54歲男子劉偉民荃灣失蹤 西樓角路最後露面"
-  }
- ],
- "intl": [
-  {
-   "match": "塞爾維亞炸藥廠爆炸事故據報一名傷者留院多日後不治"
-  },
-  {
-   "match": "甘肅5.8級地震｜災區所有道路全部搶通 電力及通信基本恢復"
-  },
-  {
-   "match": "US Border Patrol agent charged with murder in Alex Pretti killing"
-  },
-  {
-   "match": "Russia and Ukraine Swap Record Number of POWs",
-   "merge": [
-    "Russia and Ukraine free 1,000 prisoners of war"
-   ]
-  },
-  {
-   "match": "紐約甘迺迪機場兩客機尾輕微碰撞 3人傷毋須送院"
-  },
-  {
-   "match": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners"
-  },
-  {
-   "match": "Trump tells G20 US 'totally rejects' global AI oversight"
-  },
-  {
-   "match": "梁傑財案｜捐款破9800萬創GoFundMe年度最高 內地作家籲「適可而止」掀論戰"
-  },
-  {
-   "match": "古巴譴責哥倫比亞斷交決定 指屈從於美國孤立古巴政策"
-  },
-  {
-   "match": "G20峰會結束 習近平與特朗普舉行會晤"
-  }
- ]
+  "date": "2026-12-26",
+  "note": "朝早自動精選後，合併同一單新聞嘅中英文報道，並換走專訪同體育等非香港焦點條目。",
+  "hk": [
+    {
+      "match": "李家超與家長及幼兒慶祝聖誕 祝願市民聖誕快樂"
+    },
+    {
+      "match": "11歲男童染甲型流感併發腦病變 留醫兒童深切治療部情況嚴重"
+    },
+    {
+      "match": "天文台料明日早晚市區最低約11度 周日早上市區最低約9度"
+    },
+    {
+      "match": "截至晚上9時逾114萬人次出入境 出境香港居民逾62萬人次"
+    },
+    {
+      "match": "何文田護老院七旬翁 疑食橙時鯁喉昏迷 留醫4日不治"
+    },
+    {
+      "match": "國際騎術中心結業 大棠騎術學校接收4匹馬"
+    },
+    {
+      "match": "秀茂坪七旬翁疑橫過4行車線 遭的士撞飛昏迷 司機涉危駕被捕",
+      "merge": [
+        "秀茂坪七旬男棄用行人天橋 捱的士撞頭傷昏迷送院搶救"
+      ]
+    },
+    {
+      "match": "青朗公路私家車自炒撞壆 司機昏迷送院搶救不治"
+    },
+    {
+      "match": "港男泰國醫院治療期間 醫護宿舍墮樓亡 入境處接家屬求助"
+    },
+    {
+      "match": "竊匪撬門闖元朗村屋 掠走共值逾13萬珠寶首飾現金"
+    }
+  ],
+  "intl": [
+    {
+      "match": "King Charles Warns of A.I. Dangers in Christmas Address",
+      "merge": [
+        "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
+        "英王查理斯三世聖誕文告 籲世界保留真誠善良寬恕價值觀"
+      ]
+    },
+    {
+      "match": "Finland says it likely shot down an armed Russian cruise missile",
+      "merge": [
+        "芬蘭總統指日前被擊落飛行物很可能是攜帶爆炸品俄羅斯巡航導彈"
+      ]
+    },
+    {
+      "match": "Stampede at Nigeria Christmas charity event kills 19",
+      "merge": [
+        "尼日利亞派米慈善活動人踩人最少19死"
+      ]
+    },
+    {
+      "match": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing"
+    },
+    {
+      "match": "特朗普：塞國炸藥廠爆炸事故原因即將公開"
+    },
+    {
+      "match": "冬季風暴續肆虐美國影響節慶活動及出行 約廿萬戶停電集中東岸"
+    },
+    {
+      "match": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh"
+    },
+    {
+      "match": "Suspected AI hack compromises data of 860,000 travellers to South Korea"
+    },
+    {
+      "match": "DR Congo floods kill at least 115 in Kinshasa"
+    },
+    {
+      "match": "Why talk of US military action against Cuba is growing",
+      "merge": [
+        "特朗普指未來數周決定是否對古巴採取軍事行動"
+      ]
+    }
+  ]
 }

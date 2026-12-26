@@ -1,7 +1,55 @@
 {
- "fetched_at": "2026-12-25T21:15:33+08:00",
+ "fetched_at": "2026-12-26T09:05:10+08:00",
  "timezone": "Asia/Taipei",
  "items": [
+  {
+   "source_id": "rthk_local",
+   "source": "香港電台（港聞）",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "本港今早各區氣溫普遍下降至12度或以下",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882878-20261226.htm",
+   "summary": "寒冷天氣警告及強烈季候風信號現正生效。 天文台表示，本港今早各區氣溫，普遍下降至12度或以下；預測今日早晚寒冷，新界部分地區嚴寒，高地有可能結冰。日間漸轉天晴乾燥，最高氣溫約14度；展望明日早上，市區最低氣溫在9度左右。 編輯：羅宇光",
+   "published": "2026-12-26T06:57:56+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "rthk_local",
+   "source": "香港電台（港聞）",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "強烈季候風信號生效",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882873-20261226.htm",
+   "summary": "天文台在上午4時45分，發出強烈季候風信號。 天文台預料，本港吹偏北強風，平均風速每小時超過四十公里。陣風間中達烈風程度。 編輯：羅宇光",
+   "published": "2026-12-26T04:57:27+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "rthk_local",
+   "source": "香港電台（港聞）",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "截至晚上9時逾114萬人次出入境 出境香港居民逾62萬人次",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882864-20261225.htm",
+   "summary": "聖誕節假期長周末首日，截至晚上9時，本港有超過114萬5000人次出入境，出境人次有近74萬6000人次，入境有39萬9000多人次。 出境的香港居民有62萬6800多人次，入境的訪客有15萬3000多人次。 羅湖為最繁忙管制站，有超過20萬人次出入境。 編輯：任順熙",
+   "published": "2026-12-25T22:30:12+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "rthk_local",
+   "source": "香港電台（港聞）",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "天文台料明日早晚市區最低約11度 周日早上市區最低約9度",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882862-20261225.htm",
+   "summary": "本港天氣轉冷。天文台預測，明日早晚市區最低氣溫約11度，新界部分地區及高地嚴寒。初時大致多雲，有一兩陣雨，日間漸轉天晴乾燥，最高氣溫約14度。 星期日早上市區最低氣溫在9度左右，新界及高地嚴寒。星期一早上仍然寒冷。下周中期氣溫回升。 編輯：任順熙",
+   "published": "2026-12-25T21:53:27+08:00",
+   "categories": []
+  },
   {
    "source_id": "rthk_local",
    "source": "香港電台（港聞）",
@@ -195,51 +243,111 @@
    "categories": []
   },
   {
-   "source_id": "rthk_local",
-   "source": "香港電台（港聞）",
-   "region": "hk",
+   "source_id": "rthk_intl",
+   "source": "香港電台（國際）",
+   "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "發展局與建造業議會於九龍灣設「聖誕精靈村」供市民打卡",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882825-20261225.htm",
-   "summary": "今日是聖誕節，發展局在社交網頁表示，局方與建造業議會在九龍灣的建造業零碳天地合辦「聖誕精靈村」，即日起至下月3日，市民可到場「打卡」，了解建造業工藝與創新科技。 發展局常任秘書長劉俊傑日前聯同建造業議會主席何安誠，以及過百名業界代表及市民參觀「聖誕精靈村」。劉俊傑表示，香港建造業團隊有如為城市創造奇蹟的「精靈」，為市民搭建日常住房及各項大型基建工程。舉辦「聖誕精靈村」是希望將建造業的專業與工藝，在下一代的心中播下建造業的種子。 編輯：譚佩貞",
-   "published": "2026-12-25T13:33:37+08:00",
+   "title": "英王查理斯三世聖誕文告 籲世界保留真誠善良寬恕價值觀",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882884-20261226.htm",
+   "summary": "英王查理斯三世發表聖誕文告，說科技發展徹底改變世界，所帶來的好處與壞處都幾乎是無限大的，祝願世界在新的一年，能夠保留真誠、善良與寬恕的價值觀。 查理斯三世在聖誕文告當中，先回顧他的曾祖父喬治五世，在接近一個世紀前發表的聖誕文告，說自此之後，世界發生了顯著變化，但就算跨越世代，很多事物依然沒有改變，例如將人與人之間連結起來的精神。 查理斯三世說，新科技正以驚人速度發展，有潛力徹底改變世界，影響力遠超以往所見。他提到，新科技潛力無窮，既能造福人類，但也可能帶來危害。但他說，自己走訪英國以至世界各地時，見到人類擁有的一些特質是機器無法取代，例如對於創造更美好未來的渴望。 他說，在現今複雜而且充滿紛擾的世界裡，真誠、善良與寬恕等價值觀可能顯得匱乏，期望世界將這些價值觀，視為邁向新一年的指引。 編輯：盧曉珊",
+   "published": "2026-12-26T08:59:13+08:00",
    "categories": []
   },
   {
-   "source_id": "rthk_local",
-   "source": "香港電台（港聞）",
-   "region": "hk",
+   "source_id": "rthk_intl",
+   "source": "香港電台（國際）",
+   "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "黃偉綸探訪啟德簡約公屋居民 有住戶分享女兒有更多空間學習",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882824-20261225.htm",
-   "summary": "財政司副司長兼署理房屋局局長黃偉綸日前探訪啟德世運道簡約公屋的居民，送上聖誕節日祝福。 房局屋在社交網頁表示，黃偉綸先探訪一個三口之家，住戶分享說，以往住劏房只有約100呎，租金4000多元，天花不斷「甩灰」，吃飯被「加料」，下雨還會滲水，出現霉菌，影響7歲女兒的健康。搬入簡約公屋後，租金較便宜，生活環境即時改善，女兒有更多空間成長和學習。 黃偉綸之後探訪一名獨居長者，對方說住在劏房要與其他租客共用廚房和洗手間，現時住在獨立單位，生活環境改善很多，參與社區中心活動亦認識不少街坊，擴闊社交圈子。 另外，黃偉綸視察簡約公屋的設施，包括自助洗衣店、理髮店、閱讀室及超市等。有居民在活動室參與聖誕遊戲，黃偉綸與擔任攤位義工的居民交流，了解他們的日常生活。 編輯：譚佩貞",
-   "published": "2026-12-25T13:31:14+08:00",
+   "title": "《環看天下》：韓國政府為解決發展不均 擬把央行遷出首爾惹反對",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882879-20261226.htm",
+   "summary": "韓國政府近日公布，打算將中央銀行在內的174個公共機構遷出首爾，希望解決區域發展不均的問題。 不過，計劃引發央行員工強烈反彈，央行總裁表明，遷移計劃會削弱國際社會對韓國央行體系的信心，並對國家的信譽造成負面影響。 總統李在明認為，公共機構選址應該從國家發展的角度出發，強調公共機構的業務獨立性，會通過法律、制度和決策結構得到保障，與所在地區無關。 編輯：盧曉珊",
+   "published": "2026-12-26T07:16:27+08:00",
    "categories": []
   },
   {
-   "source_id": "rthk_local",
-   "source": "香港電台（港聞）",
-   "region": "hk",
+   "source_id": "rthk_intl",
+   "source": "香港電台（國際）",
+   "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "海關於美國進口報稱兒童玩具包裹檢獲6隻懷疑瀕危活龜",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882820-20261225.htm",
-   "summary": "海關昨日在機場檢獲6隻懷疑受管制屬瀕危物種的活龜，估計市值共約3000元。 海關人員透過風險評估，檢查一個由美國進口至香港，報稱載有兒童玩具的包裹。經檢查後，於包裹中發現該批懷疑受管制屬瀕危物種的活龜。 案件已轉交漁護署跟進。 編輯：譚佩貞",
-   "published": "2026-12-25T12:53:03+08:00",
+   "title": "普京簽總統令徵召28萬6千名公民參軍服役",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882877-20261226.htm",
+   "summary": "俄羅斯總統普京於當地星期五簽署總統令，徵召28萬6千名公民參軍服役，同時安排服役期滿的一些軍人退役。 根據俄羅斯法律信息網公布，聯邦政府、聯邦各主體的執行機關及徵兵委員會，須於明年全年確保完成徵召28萬6千名年齡18歲至30歲、未列入預備役的俄羅斯公民，參軍服役，並為服役期滿的士兵、中士和軍士長，辦理退役。 總統令自簽署之日起生效。 編輯：羅宇光",
+   "published": "2026-12-26T06:20:36+08:00",
    "categories": []
   },
   {
-   "source_id": "rthk_local",
-   "source": "香港電台（港聞）",
-   "region": "hk",
+   "source_id": "rthk_intl",
+   "source": "香港電台（國際）",
+   "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "天文台稱北風增強天氣轉冷 今明兩晚沿岸水位較正常稍高",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882816-20261225.htm",
-   "summary": "強烈季候風信號生效。天文台說，受冷鋒相關的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫9度左右，新界及高地嚴寒，星期一早上輻射冷卻較明顯，天氣仍然寒冷，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台在特別天氣提示中說，由於風勢頗大，空曠地方、特別是高地風寒效應明顯，明日稍後至星期日高地氣溫更有機會接近冰點，市民尤其是計劃進行戶外活動人士應留意天氣變化，做足禦寒準備。 此外，受天文大潮及季候風的共同影響，預料本港今明兩晚沿岸水位較正常稍高，部分低窪地區可能出現輕微水浸。 編輯：許敬軒",
-   "published": "2026-12-25T11:43:51+08:00",
+   "title": "尼日利亞派米慈善活動人踩人最少19死",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882872-20261226.htm",
+   "summary": "尼日利亞發生人踩人事故，最少19人死亡，12人受傷。 克羅斯河州警方發言人在當地星期五表示，該州首府卡拉巴爾市當日舉行一場聖誕慈善活動，向民眾發放大米等物資，由於參與人數超過預期，民眾領取物資時互相踐踏，警方已派人到事發地區控制局勢。 編輯：羅宇光",
+   "published": "2026-12-26T03:14:30+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "rthk_intl",
+   "source": "香港電台（國際）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "冬季風暴續肆虐美國影響節慶活動及出行 約廿萬戶停電集中東岸",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882871-20261226.htm",
+   "summary": "冬季風暴繼續肆虐美國各地，影響聖誕慶祝活動。 報道指強風、暴雪及大雨導致廣泛停電。根據電力監測網站，截至美國東岸時間聖誕日中午，全美約20萬戶停電，集中在東岸。 電力公司增派工程人員應對紐約州與新澤西州各地的停電事故。當局呼籲民眾保持手機電量充足，並將電筒放在隨手可及的地方，以防隨時停電。 美國當局之前預計，本月21日至27日期間有超過30萬5千班航機升降，但惡劣天氣打亂民眾的出行計劃。根據航班追蹤網站，聖誕日超過2千班往返美國的航班受影響，當中約360班取消，1800多班延誤。在平安夜當日，全美有近800班航班取消，數以千計航班延誤。 在當地星期四，達美航空一架載有190名乘客的客機，在暴風雪之下於明尼阿波利斯聖保羅國際機場滑出滑行道。事件中無人受傷，機場發言人說機場維持正常運作。 美國國家氣象局表示，五大湖區及美國東部在整個聖誕節期間，持續受強烈雷暴影響，已發出多項洪水警報。新澤西州的洪水警報將維持至星期六夜間，加州北部沿海部分地區，亦發出沿海洪水警報，將在整個周末持續。 天氣警報亦向北延伸至加拿大，部分地區落大雪。加拿大環境部已向安大略省、紐芬蘭與拉布拉多省及魁北克省等，發出代表相關天氣極可能造成財物損毀或破壞的橙色預警，涵蓋冬季風暴、暴風雪及強風警報。 編輯：羅宇光",
+   "published": "2026-12-26T02:43:13+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "rthk_intl",
+   "source": "香港電台（國際）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "法國內政部信息系統遭網攻 司法部門展開調查",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882868-20261226.htm",
+   "summary": "法國內政部一個用於管理公務手機的信息系統遭受網絡攻擊，要暫停運作，司法部門展開調查。 法國內政部網絡防禦中心，正聯同法國國家信息系統安全局合作，調查攻擊來源、具體影響範圍及可能被非法存取的數據類型。除了暫停相關系統運作，內政部亦更新所有相關賬戶的安全證書，並採取措施遏制事態發展。 當地電視台報道，遇襲信息系統涉及約1萬5千個賬戶，目前確認受影響的賬戶不足20個。 編輯：羅宇光",
+   "published": "2026-12-26T00:45:12+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "rthk_intl",
+   "source": "香港電台（國際）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "妙瓦底犯罪近期有所抬頭 中緬泰持續清剿拘逾4百人並解救失聯者",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882867-20261226.htm",
+   "summary": "中國、緬甸、泰國警方近日密切合作，持續打擊清剿緬甸妙瓦底地區的電詐園區，成功抓獲478名疑犯。 行動在國際打擊電信網絡詐騙聯盟框架下進行。新華社報道，去年以來三國警方協力打擊妙瓦底的電詐園區，但受不法利益驅動，近期妙瓦底的犯罪有所抬頭。公安部高度重視，立即派工作組到緬甸及泰國，展開執法合作。 報道說三國進一步深化聯合打擊清剿行動，抓獲一批疑犯，解救多名失聯人員。在本月8日至9日，公安部組織江西、廣西公安機關，押解相關嫌犯回國。 編輯：羅宇光",
+   "published": "2026-12-26T00:37:48+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "rthk_intl",
+   "source": "香港電台（國際）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "芬蘭總統指日前被擊落飛行物很可能是攜帶爆炸品俄羅斯巡航導彈",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882866-20261226.htm",
+   "summary": "芬蘭總統斯圖布說，空軍於過去的星期三擊落的飛行物，很可能是一枚攜帶爆炸品的俄羅斯巡航導彈，但目前無憑據認為是一宗針對芬蘭的蓄意行動。 斯圖布於聖誕日在首都赫爾辛基與芬蘭總理奧爾波共同舉行新聞發布會。斯圖布指這宗事件極其嚴重，而且不尋常，表明俄烏戰事意外升級的風險確實存在。他同時強調，芬蘭目前不面臨直接軍事威脅，亦未因這宗事件提高戰備等級。 另外，塔斯社報道，俄羅斯克里姆林宮發言人佩斯科夫說，在相關調查完成之前，俄方暫時不就事件發表評論。 編輯：羅宇光",
+   "published": "2026-12-26T00:23:07+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "rthk_intl",
+   "source": "香港電台（國際）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "天文台料明日市區最低氣溫9度左右 新界及高地嚴寒",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882865-20261226.htm",
+   "summary": "天文台在午夜12時，更新特別天氣提示，指出受強烈冬季季候風影響，本港風勢頗大，早晚寒冷，明日市區最低氣溫在9度左右，新界及高地嚴寒。 天文台預測星期一早上輻射冷卻較明顯，天氣仍然寒冷，提醒市民注意保暖，並關顧長者及慢性病患者。由於風勢頗大，空曠地方、特別是高地風寒效應明顯，今明兩日高地有可能結冰，市民尤其是計劃進行戶外活動的人士，應留意天氣變化，做足禦寒準備。 天文台又說，受天文大潮及季候風的共同影響，預料本港明晚沿岸水位較正常稍高，部分低窪地區可能出現輕微水浸。 編輯：羅宇光",
+   "published": "2026-12-26T00:16:00+08:00",
    "categories": []
   },
   {
@@ -372,114 +480,6 @@
    "link": "https://news.rthk.hk/rthk/ch/component/k2/1882795-20261225.htm",
    "summary": "美國總統特朗普說，將於未來幾星期決定是否對古巴採取軍事行動。 特朗普接受美國全國廣播公司訪問時，被問到美國軍事介入古巴的可能性，他說目前無法評估，美方亦不清楚古巴是否正在製造武器，但未來幾星期內就會知道。 至於如果美國對古巴採取軍事行動，會否促使古巴領導層更迭，特朗普說這個議題無人能夠預知。 美國傳媒日前透露，美國政府正在加緊策劃對古巴實施軍事行動或秘密襲擊。美軍南方司令部日前亦表示，美軍在加勒比海地區舉行演習，地點包括位於古巴關塔那摩的美國海軍基地附近。 編輯：盧曉珊",
    "published": "2026-12-25T09:06:04+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "rthk_intl",
-   "source": "香港電台（國際）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "日本神奈川縣早上發生4.3級地震 震源深度約100公里",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882793-20261225.htm",
-   "summary": "日本神奈川縣東部地區早上發生4.3級地震，據報首都東京有震感。 新華社引述日本氣象廳報道，地震發生在當地時間早上8時、即本港時間早上7時左右，震源深度約100公里。 編輯：盧曉珊",
-   "published": "2026-12-25T08:24:33+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "rthk_intl",
-   "source": "香港電台（國際）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "《環看天下》：以色列新總理訪美冀修補關係 惟仍有不確定",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882790-20261225.htm",
-   "summary": "以色列新任總理艾森科特就職後，以美國作為首次外訪的目的地。分析指他此行主要目的，是希望修復以色列前總理內塔尼亞胡執政期間受損的以美關係，期望兩國關係迎來新起點。 分析又指，艾森科特在伊朗及加沙等問題上，立場更謹慎及務實，亦更注重與美國保持戰略協調。不過，艾森科特不單止要處理好與特朗普政府的關係，亦要著手修復與美國民主黨的關係，尤其是立場傾向同情巴勒斯坦的民主黨「進步派」。 編輯：羅宇光",
-   "published": "2026-12-25T07:53:28+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "rthk_intl",
-   "source": "香港電台（國際）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "荷蘭有法庭裁定Meta須停售旗下智能眼鏡 Meta表明上訴",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882780-20261225.htm",
-   "summary": "荷蘭有法院裁定，美國科企Meta必須即時停止在荷蘭銷售旗下智能眼鏡。 設於阿姆斯特丹的地方法庭指出，Meta在未有提供足夠及有效措施保護私隱之下，銷售涉訟眼鏡，必須承擔責任。裁決同時禁止Meta使用荷蘭民眾的影片訓練人工智能。 Meta表明上訴。聲明指裁決是基於對旗下產品及私隱保護方式的錯誤評估，強調旗下智能眼鏡配備的私隱保障措施遠超任何智能手機，符合包括歐盟條例在內的適用法規。 報道指涉訟人工智能眼鏡配備鏡頭，一直備受全球各地消費者團體的私隱關注，今次荷蘭的禁令是該產品至今面臨的最嚴厲限制之一。 編輯：羅宇光",
-   "published": "2026-12-25T04:35:25+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "rthk_intl",
-   "source": "香港電台（國際）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "剛果民主共和國暴雨成災造成過百人遇難",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882779-20261225.htm",
-   "summary": "剛果民主共和國首都金沙薩近日因強降雨引發洪災，已造成最少115人死亡。 金沙薩省省長本巴說災情仍在發展，相關數據只屬初步統計，又指建築物倒塌及洪水泛濫是今次災害損失嚴重的主要原因。 自當地過去的星期一起，金沙薩連續遭遇強降雨。在星期三晚，暴雨更導致多個社區的道路被淹浸，有車輛被洪水沖走，部分住宅入水。氣象部門指受厄爾尼諾氣候現象影響，金沙薩及剛果民主共和國南部地區的降雨量高於正常水平，情況可能持續至明年3月。 編輯：羅宇光",
-   "published": "2026-12-25T04:17:25+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "rthk_intl",
-   "source": "香港電台（國際）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "特朗普稱出口管制法案或引發很多問題但會簽署成法",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882776-20261225.htm",
-   "summary": "美國總統特朗普於當地星期四接受當地傳媒電話訪問時說，他將批准採取行動，限制中國獲取美國的敏感晶片技術，並會簽署改革美國出口管制的法案。他指這項法案可能會引發許多問題，但他不會行使否決權，將於法案送抵後簽署成法。 美國國會兩院早前分別通過一項出口管制法案，賦予國會對先進晶片出口的監督權，並對企業追蹤晶片流向提出新要求，以打擊走私，同時要求美國政府施壓盟友進一步限制向中國銷售晶片製造設備。 在北京，外交部昨日回應有關美國的晶片出口管制法案時指出，有關法案嚴重背離兩國元首重要共識及雙方經貿磋商安排，嚴重損害兩國關係，一旦落地實施將嚴重破壞國際經貿秩序，嚴重衝擊全球半導體產供鏈穩定，嚴重影響國際人工智能合作向上向善發展。 發言人又說，中方再次敦促美方停止將經貿與科技問題政治化、武器化，不得推動法案落地實施，否則中方必將堅決反制。 編輯：羅宇光",
-   "published": "2026-12-25T02:39:43+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "rthk_intl",
-   "source": "香港電台（國際）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "澤連斯基稱已向俄方提議從天主教聖誕至東正教聖誕不間斷停火",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882774-20261225.htm",
-   "summary": "烏克蘭總統澤連斯基說，烏方已提議烏俄達成的新一輪停火，應該從天主教聖誕節，不間斷延續至東正教聖誕節。 澤連斯基於當地星期四在社交媒體發文說，停火意義重大，將挽救很多生命，最好能於本次停火結束後不重啟戰爭。烏克蘭已準備好結束戰爭，俄方亦必須作好準備。他又說烏方正推進落實新一輪交換戰俘行動。 澤連斯基在另一則帖文中就說，自星期四停火以來，前線多地局勢平穩，暫未記錄到俄方實施導彈、航空炸彈及大規模無人機攻擊，但俄方有出動無人機打擊，亦有炮擊及輕武器射擊等違規行為，烏方已請求美方對此與俄方適當溝通。 俄羅斯克里姆林宮發言人佩斯科夫說，俄方注意到烏方關於不間斷停火的表態，但俄烏雙方暫未討論有關安排。 編輯：羅宇光",
-   "published": "2026-12-25T01:39:42+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "rthk_intl",
-   "source": "香港電台（國際）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "俄羅斯指烏克蘭武裝部隊違反停火規定",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882773-20261225.htm",
-   "summary": "俄羅斯國防部在當地星期四通報，俄軍自當日零時1分起，按停火規定駐守在戰線及陣地，但烏克蘭武裝部隊繼續炮擊俄軍陣地，並實施無人機攻擊，俄方共記錄了346宗烏軍違反停火規定的行為。 通報指停火期間，烏方使用337架無人機攻擊俄軍陣地，並實施了9次火炮及迫擊炮射擊。 根據俄方之前通報，今次停火時間為莫斯科時間本月24日零時1分至26日零時1分。俄羅斯國防部較早時說，如果烏方在有關區域違反停火規定，或試圖攻擊俄羅斯境內住宅區與設施，俄羅斯武裝力量將予以回應。 編輯：羅宇光",
-   "published": "2026-12-25T01:30:24+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "rthk_intl",
-   "source": "香港電台（國際）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "俄羅斯大幅擴大禁止入境名單 回應歐盟對俄制裁",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882772-20261225.htm",
-   "summary": "俄羅斯外交部發言人扎哈羅娃說，為回應歐盟對俄制裁，俄方已大幅擴大禁止入境俄羅斯的人員名單。歐洲機構、歐盟成員國及部分支持歐盟非法反俄政策的歐洲國家代表，被列入名單。 扎哈羅娃說，名單上所列出的人，包括參與向烏克蘭提供軍事援助決定、推行對俄制裁的人，以及從事破壞俄羅斯領土完整、損害俄羅斯與第三國關係、阻礙俄羅斯海上航運等活動的人。主張沒收俄羅斯國家資產並使用有關收益者，亦在名單上。 扎哈羅娃又說，歐盟通過新一輪對俄制裁，表明歐盟不準備尋求以和平方式解決俄烏戰事，俄方將繼續以政治和經濟手段回應歐盟的不友好行為。 編輯：羅宇光",
-   "published": "2026-12-25T01:20:16+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "rthk_intl",
-   "source": "香港電台（國際）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "馬來西亞將網絡安全威脅由「中等」上調至「警戒」",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1882771-20261225.htm",
-   "summary": "馬來西亞將國家網絡安全威脅等級，由「中等」上調至「警戒」，呼籲各方提高警惕，加強個人數據保護，同時宣布實施針對社交媒體平台未成年用戶的年齡驗證機制。 馬來西亞個人數據保護專員發聲明說，當前全球網絡安全形勢日趨複雜，人工智能技術濫用等問題，可能加劇個人數據洩露和濫用風險，導致身份被盜用、冒名頂替、金融欺詐等。 聲明提醒公眾謹慎分享個人數據，警惕通過各類平台和手段非法獲取或濫用個人信息的行為。 編輯：羅宇光",
-   "published": "2026-12-25T01:15:11+08:00",
    "categories": []
   },
   {
@@ -660,6 +660,42 @@
    "link": "https://www.news.gov.hk/chi/2026/12/20261221/20261221_181214_937.html",
    "summary": "署理行政長官陳國基今日為2026年 公務員優質服務獎勵計劃 頒獎典禮主禮，表揚竭誠為市民提供傑出服務的部門。 陳國基在典禮上致開幕辭，讚揚本屆120份參賽項目中，不少公務員勇於突破，主動發掘問題、積極創新，發揮以結果為目標和「同一個政府」的團隊精神，結合創新科技提升效率，展現守護香港的使命感與服務溫度。 他又指出，公務員隊伍整體優秀、專業和盡責，本屆政府致力推動政府治理體系改革，推進獎罰分明制度，以嚴明紀律維護公務員隊伍的聲譽，維持公眾對公務員隊伍的信心。他勉勵每名公務員事時刻把市民的需要放在首位，務實做好有利市民的工作。 公務員事務局局長楊何蓓茵致閉幕辭時表示，獲獎團隊展現「多行一步」、敢於擔當、求新求變的精神。她指出，市民的實際得益和獲得感是衡量政府工作的最高標準，對於積極有為、表現出色的公務員，政府會給予肯定和支持。 房屋局2022年成立跨部門公營房屋項目統籌專隊，協調不同政府部門，包括土木工程拓展署、屋宇署、消防處、運輸署等，精簡建造流程，及早識別並解決問題。團隊獲頒公務員優質服務獎勵計劃「同一個政府」卓越獎金獎。 房屋署助理署長（工務）（一）王國興說，團隊會站在市民立場，考慮有哪些地方可以拆牆鬆綁、打破框框，做到以「同一個政府」思考。 「我們不是鐵板一塊，大家無分彼此，一條心為市民做事。」 團隊推行的服務成效包括提高變質沉積岩的容許承載力。王國興指出，部門與土拓署結合科研，超前考慮如何將變質沉積岩的承載力提升，從而將地基工程的樁柱數目減少，令工程加快，並節省成本。 團隊也優化消防驗收流程。消防處助理處長（機構策略）趙汝珏表示，消防處和房屋署合作無間，透過創新科技超前協調和精簡流程，將驗收公營房屋的目標時間由過往52日大幅縮短至22日。 此外，懲教署2023年年底在懲教院所全面落實綜合懲教及更生管理系統，包括利用職員電子手帳執勤，令人數點核時間由15分鐘縮短至三分鐘，又配合射頻識別技術，將借還鑰匙和裝備所需的時間由兩、三分鐘減至數秒，更在院所內設置在囚人士自助服務站，發展以數據為本的智慧監獄管理模式，獲得部門卓越獎---創新及科技金獎。 懲教署總懲教主任潘佩旋指出，懲教工作面對不少實際挑戰，例如地點偏遠，以及基於保安要求，職員不可隨時使用手提電話等，令資訊的運用受到一定局限，這些挑戰正是團隊決心以科技推動改變的原因。 為表揚本屆得獎部門和隊伍的努力和亮麗成績，政府特別製作一套五集的 電視特輯 ，介紹 獲獎項目 。",
    "published": "2026-12-21T00:00:00+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "gia",
+   "source": "政府新聞公報",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "荃灣致命交通意外",
+   "link": "https://www.info.gov.hk/gia/general/202612/26/P2026122600196.htm",
+   "summary": "警方正調查昨晚（十二月二十五日）在荃灣發生的一宗致命交通意外，意外中一名男子死亡。 晚上約八時二十二分，一名男子駕駛一輛私家車沿青朗公路往元朗方向行駛，其間懷疑失控撞壆。 該名五十二歲司機沒有表面傷痕，昏迷被送往仁濟醫院治理，於晚上九時三十三分被證實死亡。 新界南總區交通部特別調查隊正跟進調查案件。 任何人如目睹意外發生或有資料提供，請致電三六六一 一三四五與調查人員聯絡。",
+   "published": "2026-12-26T08:16:32+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "gia",
+   "source": "政府新聞公報",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "僱主及僱員在寒冷天氣應採取預防措施",
+   "link": "https://www.info.gov.hk/gia/general/202612/26/P2026122500681.htm",
+   "summary": "電台及電視台當值宣布員注意： 請立即播出下列特別報告，並在寒冷天氣警告生效時多次重播： 勞工處提醒僱主，由於寒冷天氣警告生效，僱主應採取適當的預防措施，例如提醒須在戶外或偏遠地方工作的僱員穿着合適的禦寒衣物，及盡量安排僱員交替在戶外及戶內或有遮蔽的地方工作。僱員要留意天氣報告、穿着合適的禦寒衣物和留意身體狀況，如有不適，例如手腳冰冷和全身震顫，應盡快通知主管和看醫生。",
+   "published": "2026-12-26T06:45:48+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "gia",
+   "source": "政府新聞公報",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "紅色火災危險警告",
+   "link": "https://www.info.gov.hk/gia/general/202612/26/P2026122600141.htm",
+   "summary": "電台、電視台當值宣布員注意： 為大眾安全起見，請播放下列警告： 火災危險警告 天文台已於今日（十二月二十六日）發出紅色火災危險警告，表示火警極易發生，市民應小心防火。 市民前往郊野旅行，最好帶備乾糧或已經煮熟的食物，並應小心防止山火。在郊野非法生火的人士，可被罰款二萬五千元及入獄一年。",
+   "published": "2026-12-26T06:03:22+08:00",
    "categories": []
   },
   {
@@ -1827,39 +1863,15 @@
    "categories": []
   },
   {
-   "source_id": "gia",
-   "source": "政府新聞公報",
+   "source_id": "scmp_hk",
+   "source": "南華早報 SCMP（Hong Kong）",
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "行政長官在北京向國家主席述職後會見傳媒開場發言（只有中文）（附圖／短片）",
-   "link": "https://www.info.gov.hk/gia/general/202612/21/P2026122100777.htm",
-   "summary": "以下是行政長官李家超今日（十二月二十一日）在北京向國家主席述職後會見傳媒的開場發言： 行政長官：大家好。首先多謝各位傳媒朋友來到駐京辦（香港特別行政區政府駐北京辦事處）。今日下午，我向國家主席習近平先生述職。 衷心感謝習主席對我和特區政府的工作充分肯定，並表示，一年來，我帶領特區政府全面貫徹「一國兩制」方針，堅定維護國家主權、安全、發展利益，堅持和完善行政主導，提升依法治理效能，舉行選舉委員會選舉，編制發布《香港第一個五年規劃》，着力破解經濟民生難題，不斷增強香港國際競爭力，香港「由治及興」的良好局面進一步鞏固。習主席提到，前段時間，我帶團參加亞太區經濟合作組織會議，香港還承辦了亞太經合組織財政部長會。 習主席指出，二○二七年，香港將迎來回歸祖國三十週年，特區政府要堅持愛國者治港原則，更好統籌發展和安全，保持香港大局穩定，落實好《五年規劃》，鞏固提升傳統優勢，增強發展新動力，為中國式現代化全面推進，中華民族偉大復興作出新貢獻。 我向習主席匯報了香港的整體情況，包括政府工作的六個重點。 第一，制定了《香港第一個五年規劃》。這是特區主動對接國家「十五五」規劃戰略部署的重要舉措，為更好融入和服務國家發展大局，長遠提升香港經濟發展、改善民生福祉奠下堅實基礎。我已成立了「香港五年規劃督導委員會」，並召開了第一次會議，設立「香港五年規劃辦公室」，委任政制及內地事務局局長為主任，協助我監察落實工作。 第二，推動經濟持續發展。二○二六年年香港經濟增長強勁，首三季實質經濟按年增長5.1%，創五年同期最高；全年經濟增長預測由原先的3.5%至4.5%上調為4.8%。香港亦成功舉辦多場國際會議和盛事，首十一個月訪港旅客人次累計超越5 050萬人次，按年增加約12%。 外地企業在香港註冊成立的公司和香港初創企業的數目雙雙創新高，分別是7%及8%，反映香港發展機遇和對香港的信心。香港在多項國際排名保持前列。 第三，全力建設「四中心、一高地」。我們鞏固提升國際金融、航運、貿易中心地位，全力建設創科中心，發展綠色金融、資產管理、家族辦公室、知識產權、國際爭議解決服務等。政府全力打造國際高端人才集聚高地，加快北都大學城建設，並主動推出各項稅務優惠和人才計劃，積極招攬世界各地人才。 香港全速發展北部都會區（北都），我們已把北都由原先的土地房屋項目，提升為以大學城、創科、產業發展和宜居宜業宜遊的四大發展目標。我們完成了訂立北都發展專屬法例（《北部都會區發展條例》）；北都九個新發展區已全數啓動，大學城及產業園土地已陸續推出發展，其中河套深港科技創新合作區香港園區已吸引超過130家企業、大學及科研機構陸續進駐，而香港微電子研發院、香港人工智能研發院及生命健康研發院在年內完成建設。沙嶺數據園區亦將於明年開始作首階段運作。 第四，提升民生福祉。我的施政目標是以民為本，一直推動改革，破除利益固化藩籬，解決累積多年未處理的老大難問題，持續提升民生福祉，包括公共房屋綜合輪候時間由6.1年縮短至4.4年，縮短一年零八個月，是10年最低；制定了簡樸房條例，有序取締劣質劏房；制定了網約車服務條例，填補多年的法律真空等。 第五，宏福苑大火的善後工作。政府繼續積極支援災民的經濟和生活需要，並推出長遠住宿安排，讓他們盡快回復正常生活。在防範和改革方面，政府成立了獨立委員會，審視成因並提出改革建議。我們認真追究責任，並全流程檢視了樓宇維修制度，正進行系統性改革，同時修改六條有關法例，打擊圍標腐敗罪行，強化消防管控制度。政府會不斷排查各類風險隱患，提高治理水平。 第六，統籌發展和安全。政府深知社會現時安定局面來之不易，國家安全風險、外部勢力干預和軟對抗不容忽視，我們會提高警覺，時刻警惕。政府會繼續完善維護國家安全的法律制度和執行機制，同時大力推動國家安全教育和宣傳，特別做好青年工作。 明年是香港回歸祖國和特區成立30周年的大日子，這是一個歷史性的重要時刻，我匯報了政府在這方面的準備工作，確保辦好慶祝活動，並會利用這個機會說好「一國兩制」成功實踐的故事。 我明日會返香港。明日是冬至，我在此祝大家冬至快樂。多謝大家。",
-   "published": "2026-12-21T22:14:00+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "gia",
-   "source": "政府新聞公報",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "升旗及降旗儀式取消",
-   "link": "https://www.info.gov.hk/gia/general/202612/21/P2026122100730.htm",
-   "summary": "由於灣仔金紫荊廣場的旗桿需要進行維修工程，原定於明日（十二月二十二日）舉行的升旗及降旗儀式將告取消。",
-   "published": "2026-12-21T21:05:00+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "gia",
-   "source": "政府新聞公報",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "東華三院黃大仙醫院甲型流感病毒個案組群最新公布",
-   "link": "https://www.info.gov.hk/gia/general/202612/21/P2026122100573.htm",
-   "summary": "下稿代醫院管理局發出： 東華三院黃大仙醫院發言人就早前公布一個甲型流感病毒個案組群，今日（十二月二十一日）有以下最新公布： 本院經接觸追蹤調查，在同一療養病房再發現多兩名女病人（分別48歲及76歲）出現發燒或呼吸道感染徵狀，經病毒測試後，兩人均對甲型流感病毒呈陽性反應。有關病人現正接受隔離治療，其中一人因自身疾病情況嚴重，另一名病人情況穩定。 本院會按既定指引加強執行下列各項感染控制措施： 徹底清潔及消毒相關病房； 加強員工及病人手部衞生；及 嚴格執行飛沫防護措施。 醫院會繼續緊密監察病人的情況，並已將有關個案呈報醫院管理局總辦事處及衞生防護中心作出跟進。",
-   "published": "2026-12-21T20:00:00+08:00",
+   "title": "Why young Hongkongers are hiking hundreds of kilometres on the Camino de Santiago",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3379368/why-young-hongkongers-are-hiking-hundreds-kilometres-camino-de-santiago",
+   "summary": "Hongkonger Joslyn Pang Kwan-yi was on her third day on the Camino de Santiago, a medieval pilgrimage ending in Spain, when the boardwalk she was strolling along in northern Portugal came to an abrupt end. Her map directed the 25-year-old towards the sea, leaving her puzzled. “We looked around to see why, thinking we had missed a sign on the path or wondering if we were expected to swim,” she said. “At that moment you feel like you have been driven to a dead end.” Looking ahead, she saw two other...",
+   "published": "2026-12-26T08:30:07+08:00",
    "categories": []
   },
   {
@@ -1870,7 +1882,7 @@
    "drop_reason": "",
    "title": "Hong Kong’s catering sector set to earn HK$670m over Christmas Eve, Christmas Day",
    "link": "https://www.scmp.com/news/hong-kong/society/article/3379364/hong-kongs-catering-sector-set-earn-hk670m-over-christmas-eve-christmas-day",
-   "summary": "Hong Kong’s catering sector is forecast to net HK$670 million (US$85.50 million) over Christmas Eve and Christmas Day this year, as crowds of revellers braved a cold snap and packed the festive hotspots on Friday. Simon Wong Ka-wo, president of the Hong Kong Federation of Restaurants and Related Trades, said business turnover on Christmas Eve grew roughly 10 per cent year on year to about HK$350 million. “Definitely, the figure has yet to break the record. Before the Covid-19 pandemic, turnover...",
+   "summary": "Hong Kong’s catering sector is forecast to net HK$670 million (US$85.5 million) over Christmas Eve and Christmas Day this year, as crowds of revellers braved a cold snap and packed the festive hotspots on Friday. Simon Wong Ka-wo, president of the Hong Kong Federation of Restaurants and Related Trades, said business turnover on Christmas Eve grew roughly 10 per cent year on year to about HK$350 million. “Definitely, the figure has yet to break the record. Before the Covid-19 pandemic, turnover...",
    "published": "2026-12-25T20:52:44+08:00",
    "categories": []
   },
@@ -1906,7 +1918,7 @@
    "drop_reason": "",
    "title": "Hong Kong shivers on Christmas Day as cold weather warning issued",
    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379346/hong-kong-shivers-christmas-day-cold-weather-warning-issued",
-   "summary": "Hong Kong’s forecaster issued a cold weather warning on Christmas Day and said temperatures in urban areas could drop to 9 degrees Celsius (48 Fahrenheit) on Sunday. The warning took effect at 4.20pm on Friday as an intense winter monsoon affected the Guangdong coast. Temperatures in the city “fell appreciably” during the afternoon, the Observatory said, with most parts of the area eight to 10 degrees lower than on Thursday. It added that a band of clouds was covering Guangdong. Temperatures on...",
+   "summary": "Hong Kong’s forecaster issued a cold weather warning on Christmas Day and said temperatures in urban areas could drop to 9 degrees Celsius (48 Fahrenheit) on Sunday. The warning took effect at 4.20pm on Friday as an intense winter monsoon affected the Guangdong coast. Temperatures in the city “fell appreciably” during the afternoon, the Observatory said, with most parts of the area eight to 10 degrees lower than on Thursday. It added that a band of clouds was covering Guangdong...",
    "published": "2026-12-25T17:42:54+08:00",
    "categories": []
   },
@@ -1940,9 +1952,9 @@
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "Hong Kong hikers welcome Po Pin Chau no-show ban but urge weather flexibility",
+   "title": "550 no-shows at Po Pin Chau as Hong Kong’s booking ban begins on Christmas Day",
    "link": "https://www.scmp.com/news/hong-kong/society/article/3379328/hong-kong-hikers-welcome-po-pin-chau-no-show-ban-urge-weather-flexibility",
-   "summary": "Some hikers have welcomed a Hong Kong government policy to penalise no-shows at a popular Unesco geological site, but called for more flexible cancellation rules in bad weather. At about 10.30am on Christmas Day, the first day of a six-month no-show booking ban, some 300 tourists turned up at the Po Pin Chau section of the High Island Geo Trail in Sai Kung. Intense winter monsoon winds and rain meant fewer hikers than on previous holidays, as the Hong Kong Observatory issued the strong monsoon...",
+   "summary": "About one-third of visitors failed to turn up for their reserved slots on Christmas Day at a popular Unesco geological site in Hong Kong, while some hikers welcomed the new policy but called for more flexible weather-related cancellation rules. The Agriculture, Fisheries and Conservation Department said on Friday, the first day of a six-month no-show booking ban, that about 1,740 hikers had reserved slots to visit the Po Pin Chau section of the High Island Geo Trail in Sai Kung. Including...",
    "published": "2026-12-25T15:04:01+08:00",
    "categories": []
   },
@@ -1952,9 +1964,9 @@
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "Hongkongers make more than 1.1 million outbound trips as Christmas rush starts",
+   "title": "Hongkongers make more than 1.2 million outbound trips as Christmas rush starts",
    "link": "https://www.scmp.com/news/hong-kong/society/article/3379327/hongkongers-make-more-800000-outbound-trips-christmas-rush-starts",
-   "summary": "Hongkongers have made more than 1.1 million outbound trips over the start of the Christmas holiday, with about 540,000 departing as of Friday afternoon alone as residents surged to mainland China border crossings. Immigration statistics showed Hong Kong residents made 600,065 outbound trips on Christmas Eve on Thursday, while 167,192 visitors from the mainland and elsewhere entered the city. As of 4pm on Friday, the Immigration Department said, 540,283 journeys had been made by Hongkongers...",
+   "summary": "Hongkongers have made more than 1.2 million outbound trips over the start of the Christmas holiday, with about 626,800 departing as of Friday evening alone as residents surged to mainland China border crossings. Immigration statistics showed Hong Kong residents made 600,065 outbound trips on Christmas Eve on Thursday, while 167,192 visitors from the mainland and elsewhere entered the city. As of 9pm on Friday, the Immigration Department said, 626,868 journeys had been made by Hongkongers...",
    "published": "2026-12-25T14:56:32+08:00",
    "categories": []
   },
@@ -2451,15 +2463,87 @@
    "categories": []
   },
   {
-   "source_id": "scmp_hk",
-   "source": "南華早報 SCMP（Hong Kong）",
+   "source_id": "scmp_news",
+   "source": "南華早報 SCMP（News）",
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "‘Rest in peace, Manong’: Filipino driver, 62, mourned after tragic car park plunge",
-   "link": "https://www.scmp.com/news/hong-kong/society/article/3379036/rest-peace-manong-filipino-driver-62-mourned-after-tragic-car-park-plunge",
-   "summary": "Friends and acquaintances have paid tribute to a Filipino man who died after the seven-seater he was driving crashed through a car park barrier and plunged onto a street in Hong Kong’s Mid-Levels on Tuesday. Online messages of condolence followed news of the crash, with users sharing reports and dashcam footage from the Old Peak Mansion car park on Old Peak Road. The vehicle, a Maxus MIFA 7 electric car identified by its badging and wheel rims, plunged about 20 metres onto Robinson Road at about...",
-   "published": "2026-12-22T21:49:35+08:00",
+   "title": "Why young Hongkongers are hiking hundreds of kilometres on the Camino de Santiago",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3379368/why-young-hongkongers-are-hiking-hundreds-kilometres-camino-de-santiago",
+   "summary": "Hongkonger Joslyn Pang Kwan-yi was on her third day on the Camino de Santiago, a medieval pilgrimage ending in Spain, when the boardwalk she was strolling along in northern Portugal came to an abrupt end. Her map directed the 25-year-old towards the sea, leaving her puzzled. “We looked around to see why, thinking we had missed a sign on the path or wondering if we were expected to swim,” she said. “At that moment you feel like you have been driven to a dead end.” Looking ahead, she saw two other...",
+   "published": "2026-12-26T08:30:07+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "scmp_news",
+   "source": "南華早報 SCMP（News）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "China ramps up studies of Goguryeo and Balhae kingdoms amid ‘cultural security’ push",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379343/china-ramps-studies-goguryeo-and-balhae-kingdoms-amid-cultural-security-push",
+   "summary": "Two universities in northeastern China have opened research centres dedicated to Goguryeo and Balhae, ancient kingdoms at the centre of a historical dispute between China and the Koreas. Yanbian University, in the city of Yanji in Jilin province’s Yanbian Korean autonomous prefecture bordering North Korea, unveiled its Goguryeo Balhae Research Institute earlier this month, alongside a national forum attended by more than 100 scholars from over 30 universities, research institutes and museums. In...",
+   "published": "2026-12-26T08:00:12+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "scmp_news",
+   "source": "南華早報 SCMP（News）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "AirAsia hinted the worst was over. A day later it cut 250 jobs",
+   "link": "https://www.scmp.com/week-asia/economics/article/3379082/airasia-hinted-worst-was-over-day-later-it-cut-250-jobs",
+   "summary": "Oscar Joseph Ramos Jnr’s first inkling that he had lost his job as an AirAsia Philippines pilot came when he returned home from a flight to find he was locked out of the company intranet. It was November 24 and just a few hours earlier, the management of the regional airline’s Philippine subsidiary had held an all-hands meeting and warned staff cuts were coming. Low-cost carriers across Southeast Asia have endured a blizzard of bad news in recent months, as soaring fuel prices, currency...",
+   "published": "2026-12-26T08:00:09+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "scmp_news",
+   "source": "南華早報 SCMP（News）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+   "link": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
+   "summary": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the City Boy Movement secretariat in Calabar, the capital of Cross River state, police spokesman Sunday Eitokpah said. City Boy Movement is a youth-led group seeking the re-election of President Bola Tinubu in January’s election. The group said that although its...",
+   "published": "2026-12-26T07:26:01+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "scmp_news",
+   "source": "南華早報 SCMP（News）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+   "link": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
+   "summary": "Britain’s King Charles used his annual Christmas message on Friday to deliver another warning about the rise of artificial intelligence, saying the “white heat of technology” should never be allowed to burn brighter than the light of humanity. Charles has also been prominent in British moves to bring in safeguards for AI development this year, hosting summits of senior figures from global companies to discuss the issue and telling them that the technology posed existential ‌dangers. Earlier on...",
+   "published": "2026-12-26T00:56:47+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "scmp_news",
+   "source": "南華早報 SCMP（News）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+   "link": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
+   "summary": "Sheikh Hasina, ⁠who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She is now planning to embark on another risky gamble: returning from exile in India to a country that has sentenced her to death. A successful return – one that Bangladesh’s government has opposed unless she is extradited by India – would test whether Hasina, 79, and her now-banned Awami League party can stage a comeback, while threatening fresh unrest in a...",
+   "published": "2026-12-25T22:46:57+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "scmp_news",
+   "source": "南華早報 SCMP（News）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Can China-Russia ties survive a shifting balance of power?",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power",
+   "summary": "China and Russia’s celebrated strategic partnership could be put to the test by Beijing’s rising clout and a shrinking military gap, a Chinese observer has warned. Still, that shifting dynamic made a repeat of Cold War patterns unlikely, the observer and a second analyst said, pointing instead to a three-way relationship with the United States shaped by mutual restraint. Li Xing, a professor of history at Beijing Normal University, said China-Russia ties remained cooperative, supported by mature...",
+   "published": "2026-12-25T22:00:08+08:00",
    "categories": []
   },
   {
@@ -2470,7 +2554,7 @@
    "drop_reason": "",
    "title": "Hong Kong’s catering sector set to earn HK$670m over Christmas Eve, Christmas Day",
    "link": "https://www.scmp.com/news/hong-kong/society/article/3379364/hong-kongs-catering-sector-set-earn-hk670m-over-christmas-eve-christmas-day",
-   "summary": "Hong Kong’s catering sector is forecast to net HK$670 million (US$85.50 million) over Christmas Eve and Christmas Day this year, as crowds of revellers braved a cold snap and packed the festive hotspots on Friday. Simon Wong Ka-wo, president of the Hong Kong Federation of Restaurants and Related Trades, said business turnover on Christmas Eve grew roughly 10 per cent year on year to about HK$350 million. “Definitely, the figure has yet to break the record. Before the Covid-19 pandemic, turnover...",
+   "summary": "Hong Kong’s catering sector is forecast to net HK$670 million (US$85.5 million) over Christmas Eve and Christmas Day this year, as crowds of revellers braved a cold snap and packed the festive hotspots on Friday. Simon Wong Ka-wo, president of the Hong Kong Federation of Restaurants and Related Trades, said business turnover on Christmas Eve grew roughly 10 per cent year on year to about HK$350 million. “Definitely, the figure has yet to break the record. Before the Covid-19 pandemic, turnover...",
    "published": "2026-12-25T20:52:44+08:00",
    "categories": []
   },
@@ -2614,7 +2698,7 @@
    "drop_reason": "",
    "title": "Hong Kong shivers on Christmas Day as cold weather warning issued",
    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379346/hong-kong-shivers-christmas-day-cold-weather-warning-issued",
-   "summary": "Hong Kong’s forecaster issued a cold weather warning on Christmas Day and said temperatures in urban areas could drop to 9 degrees Celsius (48 Fahrenheit) on Sunday. The warning took effect at 4.20pm on Friday as an intense winter monsoon affected the Guangdong coast. Temperatures in the city “fell appreciably” during the afternoon, the Observatory said, with most parts of the area eight to 10 degrees lower than on Thursday. It added that a band of clouds was covering Guangdong. Temperatures on...",
+   "summary": "Hong Kong’s forecaster issued a cold weather warning on Christmas Day and said temperatures in urban areas could drop to 9 degrees Celsius (48 Fahrenheit) on Sunday. The warning took effect at 4.20pm on Friday as an intense winter monsoon affected the Guangdong coast. Temperatures in the city “fell appreciably” during the afternoon, the Observatory said, with most parts of the area eight to 10 degrees lower than on Thursday. It added that a band of clouds was covering Guangdong...",
    "published": "2026-12-25T17:42:54+08:00",
    "categories": []
   },
@@ -2684,9 +2768,9 @@
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "Hong Kong hikers welcome Po Pin Chau no-show ban but urge weather flexibility",
+   "title": "550 no-shows at Po Pin Chau as Hong Kong’s booking ban begins on Christmas Day",
    "link": "https://www.scmp.com/news/hong-kong/society/article/3379328/hong-kong-hikers-welcome-po-pin-chau-no-show-ban-urge-weather-flexibility",
-   "summary": "Some hikers have welcomed a Hong Kong government policy to penalise no-shows at a popular Unesco geological site, but called for more flexible cancellation rules in bad weather. At about 10.30am on Christmas Day, the first day of a six-month no-show booking ban, some 300 tourists turned up at the Po Pin Chau section of the High Island Geo Trail in Sai Kung. Intense winter monsoon winds and rain meant fewer hikers than on previous holidays, as the Hong Kong Observatory issued the strong monsoon...",
+   "summary": "About one-third of visitors failed to turn up for their reserved slots on Christmas Day at a popular Unesco geological site in Hong Kong, while some hikers welcomed the new policy but called for more flexible weather-related cancellation rules. The Agriculture, Fisheries and Conservation Department said on Friday, the first day of a six-month no-show booking ban, that about 1,740 hikers had reserved slots to visit the Po Pin Chau section of the High Island Geo Trail in Sai Kung. Including...",
    "published": "2026-12-25T15:04:01+08:00",
    "categories": []
   },
@@ -2720,9 +2804,9 @@
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "Hongkongers make more than 1.1 million outbound trips as Christmas rush starts",
+   "title": "Hongkongers make more than 1.2 million outbound trips as Christmas rush starts",
    "link": "https://www.scmp.com/news/hong-kong/society/article/3379327/hongkongers-make-more-800000-outbound-trips-christmas-rush-starts",
-   "summary": "Hongkongers have made more than 1.1 million outbound trips over the start of the Christmas holiday, with about 540,000 departing as of Friday afternoon alone as residents surged to mainland China border crossings. Immigration statistics showed Hong Kong residents made 600,065 outbound trips on Christmas Eve on Thursday, while 167,192 visitors from the mainland and elsewhere entered the city. As of 4pm on Friday, the Immigration Department said, 540,283 journeys had been made by Hongkongers...",
+   "summary": "Hongkongers have made more than 1.2 million outbound trips over the start of the Christmas holiday, with about 626,800 departing as of Friday evening alone as residents surged to mainland China border crossings. Immigration statistics showed Hong Kong residents made 600,065 outbound trips on Christmas Eve on Thursday, while 167,192 visitors from the mainland and elsewhere entered the city. As of 9pm on Friday, the Immigration Department said, 626,868 journeys had been made by Hongkongers...",
    "published": "2026-12-25T14:56:32+08:00",
    "categories": []
   },
@@ -2976,90 +3060,6 @@
    "link": "https://www.scmp.com/week-asia/politics/article/3379284/why-japans-nuclear-submarine-push-stirs-fears-underwater-arms-race-northeast-asia",
    "summary": "Japan’s move to consider acquiring nuclear-powered submarines could intensify an emerging underwater arms race with North and South Korea, as each country’s efforts to strengthen its defences fuel insecurity among its neighbours, according to analysts. While Pyongyang is aiming to make its nuclear arsenal less vulnerable to a US attack, observers say its ambitions are also reinforcing Seoul’s determination to acquire vessels capable of hunting down the North’s submarines, even as Tokyo weighs...",
    "published": "2026-12-25T08:00:08+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "scmp_news",
-   "source": "南華早報 SCMP（News）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
-   "link": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
-   "summary": "Pope Leo on Thursday lamented the “tangled ⁠threads” of world ⁠affairs as he compared current geopolitical ⁠tensions to those at the height of the Cold War in the 1960s, and urged people in a Christmas Eve sermon to serve God by helping others. Leo, who has decried the direction of global leadership ‌over his 19-month papacy and pleaded for an end to conflicts in Ukraine, Iran and Gaza, said Jesus’ birth showed God’s presence in every person and the need to care for one another. “[God] has shown...",
-   "published": "2026-12-25T07:02:08+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "scmp_news",
-   "source": "南華早報 SCMP（News）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "US military to support deportation efforts with planes and National Guard, memos say",
-   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379295/us-military-support-deportation-efforts-planes-and-national-guard-memos-say",
-   "summary": "The US military agreed this week to provide planes for hundreds of hours to support the Trump administration’s deportation efforts, with the Defence Department authorising nine flights a week to transport immigrants in the country illegally, according to a memorandum of understanding obtained by Associated Press. It appears to be the latest in a series of agreements made between the military and Department of Homeland Security in 2026 that have granted DHS the use of military planes and...",
-   "published": "2026-12-25T06:33:11+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "scmp_news",
-   "source": "南華早報 SCMP（News）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "China must build up home-grown AI for ethnic minority languages: expert",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert",
-   "summary": "Beijing must build up its own AI language models to bolster border security and counter biased foreign narratives, according to a leading academic at China’s top military university. The call by Liang Xiaobo, a professor at the National University of Defence Technology in Changsha, comes as generative AI reshapes information security in China and the rest of the world. Writing in the latest issue of the journal Applied Linguistics, Liang said low-resource languages, such as those spoken by small...",
-   "published": "2026-12-25T06:00:11+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "scmp_news",
-   "source": "南華早報 SCMP（News）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Fragile Christmas truce largely holds in Ukraine as Kyiv and Moscow trade blame",
-   "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
-   "summary": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuffed a call from Kyiv for the truce to be extended. Ukrainian President Volodymyr Zelensky said most of the battlefield remained “calm” but a number of civilians had died in Russian attacks on the front line, without going into more details on casualties. He said the Russian violations included attacks by...",
-   "published": "2026-12-25T05:52:08+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "scmp_news",
-   "source": "南華早報 SCMP（News）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
-   "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News. “I’m not going to do a veto,” Trump added, saying that he would sign the legislation “soon, as it gets sent to me.” The US and China agreed on Wednesday to...",
-   "published": "2026-12-25T05:07:24+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "scmp_news",
-   "source": "南華早報 SCMP（News）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Wretched weather in US prompts holiday travel chaos",
-   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
-   "summary": "A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds prompting Christmas Eve flight disruptions in New York and elsewhere. Some airports in the US Midwest saw another day of meaningful delays after a difficult Wednesday, but the storm’s shifting trajectory steered much of the worst weather to the East Coast. A woeful forecast prompted New Jersey Governor Mikie Sherrill to declare a pre-emptive state of emergency on Wednesday...",
-   "published": "2026-12-25T03:33:27+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "scmp_news",
-   "source": "南華早報 SCMP（News）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Astronauts make Christmas Eve spacewalk to repair failed ISS cooling pump",
-   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
-   "summary": "Two astronauts aboard the International Space Station made a more than six-hour Christmas Eve spacewalk on Thursday to begin the replacement of a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon started the spacewalk at 7.22am Eastern Time (1222 GMT), the first of several forays outside the ISS that the US space agency says may be needed to replace the external cooling loop which shut down unexpectedly on Monday. “All we want for Christmas is a new...",
-   "published": "2026-12-25T00:40:33+08:00",
    "categories": []
   },
   {
@@ -4263,15 +4263,183 @@
    "categories": []
   },
   {
+   "source_id": "bastille",
+   "source": "巴士的報",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "巴士的專訪 | 從家族劫難到民族苦難 明園老宅以遺跡傷痕承載和平重量",
+   "link": "https://www.bastillepost.com/hongkong/article/17430264-%e5%b7%b4%e5%a3%ab%e7%9a%84%e5%b0%88%e8%a8%aa-%e5%be%9e%e5%ae%b6%e6%97%8f%e5%8a%ab%e9%9b%a3%e5%88%b0%e6%b0%91%e6%97%8f%e8%8b%a6%e9%9b%a3-%e6%98%8e%e5%9c%92%e8%80%81%e5%ae%85%e4%bb%a5%e9%81%ba",
+   "summary": "一座歷經烽火磨礪的老宅，靜立在廣州東山片區培正路上。老舊梯階與斑駁牆垣，默默訴說著日軍盤踞時的暴行往事，細數給中華民族烙下的沉痛創傷。縱然時光流轉，昔日承載家族歲月的「明園」屋宅，在時代的浪潮中搖身變為一批批新式店鋪與工作室的聚集地，但磚縫中殘留的舊日痕跡，仍時刻提醒後人那段不容忘卻的歷史。 明園屋主黃新穗在接受《巴士的報》專訪時表示，明園見證的不單是自己一家人在戰火離散中的顛沛回憶，更是當年中華兒女為了抵禦外敵入侵，以血肉之軀守護家園的不屈抗爭。 跟隨黃新穗的腳步，記者步入明園後，首先映入眼簾的，便是一棟鐫刻風雨沖刷痕跡的灰白色老宅。殘破石階在蔓生的雜草叢中若隱若現，守著通向宅門的蜿蜒小徑。待開啟鏽跡斑斑的門鎖，古舊的木質樓梯橫亙眼前，朽蝕的梯板在踩落時吱呀作響，在昏晦的樓道內迴響起歲月的哀鳴。 據黃新穗回憶，自己的爺爺黃作讓原本在明園的建造上，投入了大量心力與財力，希冀將其打造為一處安適雅致、可供世代安居的家園。但隨著1937年日本發動全面侵華戰爭，明園也在廣州淪陷時，不幸落入日軍手中，飽受劫掠與摧殘。 參觀途中，黃新穗向記者展示了明園殘存的木窗、木門。雖然它們歷經後人不斷的修繕，得以勉強保留結構樣貌，但已不復原初用材的厚實與精美。「原本爺爺專程購入上等柚木材質，來打造門窗的邊框和把手，就是希望明園可以兼具美觀與實用性，代代相傳，但日軍卻根本不懂得珍惜爺爺建造的心血，只懂得肆意損毀，竟把上乘的建材全拿來做生火煮飯的薪柴。」在侵略者的蠻橫蹂躪下，本應供家族安心生活的宅院，卻刻滿了日軍暴行留下的傷疤。 除卻對屋宅建築的破壞外，黃新穗回憶，日軍在當時更是秉持能搶則搶、悉數掠奪的原則，將明園中一切看起來有價值的器物搶奪一空。在他們的眼中，明園仿若一座隨意搜刮的寶庫，其中承載的不再是一家人的溫暖寄託，而是一眾只為滿足侵略野心的掠奪目標，任由貪婪碾碎了家園和平的日常。 此外，黃新穗還特別提到，原本爺爺在明園中特別重視的8號宅邸，起初構想的地基是有近300平方米，但迫於戰火帶來的破壞，在後續修復時，只能將原本寬闊的設計藍圖，改為只有60多平方米的上下兩層小樓，甚至不少設計巧思都被迫捨棄。 「如果沒有日軍的利刃炮火，也許爺爺為子孫建造成長樂土的心願能夠順利實現；而明園8號的屋宅也能按原本的規模落成，成為東山一帶別具風采的居所。」在黃新穗看來，時光的更迭流轉，也許能讓明園在翻新修繕中褪去舊塵，藉由一些入駐的咖啡店、中古店等新興業態，恢復熱鬧生機，但那些建築上留下的戰爭痕跡，卻不時提醒著她：縱然屋宅舊貌換上新顏，可當年家族飽受屈辱的苦難，不應隨著歲月流逝一同湮沒。 「實則不單單是明園，周圍的培正路一帶也都在當時受到日軍鐵蹄踐踏。」黃新穗提到，日軍侵佔廣州期間，明園周邊一度被日軍用作飼養軍馬的馬場，整體環境雜亂不堪。原本寧靜雅致的生活區域，四處瀰漫著牲畜的異味；而且不少屋宅空地，都被日軍勒令用來種植飼料草，以供軍馬食用，令往日的秀麗風景不復存在。 自小目睹的日軍暴行，加上父輩們口耳相傳的明園建造悲劇，都讓黃新穗深深體會到，歷史不只是書本上的文字，更是落在一磚一瓦之間真實的傷痛。 談及日軍的侵略蹂躪，她表示，自己一家人都很清楚，明園乃至培正路上的劫後印跡，不過是無數受難同胞的縮影。在當年國土淪陷之際，華夏大地上更有萬千家園飽受欺凌，百姓飽受流離之苦。其中，黃新穗特別提到，自己的父親在逃難途中，曾親眼見到日軍投下的炸彈摧毀了整條村莊，令一眾村民賴以生存的土地瞬間化為烏有。在紛飛的戰火中，無數平凡前輩用血淚與生命築起民族抵抗的鋼鐵長城，只為阻擊敵寇入侵，守護身後故土的萬里河山。 在黃新穗看來，正是這份深沉堅守的家國意志，支撐中華兒女終以血肉鐵骨，跨過漫漫黑暗歲月，迎來新生的曙光。「也許日軍的攻伐能橫行一時，但我們中華民族的脊梁，從不會因浩劫屠戮而彎折；而是會歷經磨礪更顯剛強，最終屹立成指引世代前進的精神豐碑。」 黃新穗指出，縱然當年的硝煙已然遠去，新一代的年輕人不曾親歷過戰爭的殘酷，但往昔浩劫的反思，應透過留存的歷史遺跡傳遞下去，讓年輕一代銘記先輩的犧牲，體會和平的重量。她表示，也許明園只是廣州東山一隅的普通宅院，但磚瓦之間滿載的傷痕，照見的卻是民族在苦難中的抗爭與堅守。每一級殘缺的梯階、每一塊開裂的牆磚，都用歲月刻下的傷疤，訴說著不容抹滅的民族悲壯史，警醒世人珍惜當下幸福生活的來之不易。 在黃新穗的眼中，回望明園的歷史傷痕，為的不只是追憶家族舊時劫難，更是以自家的切身經歷，凸顯民族苦難的教育意義。烽火創傷固然刻骨沉痛，但它亦是驅使我們不斷前行的動力。唯有砥礪自強、不忘國難，才能避免歷史悲劇重演，讓安寧之光遍灑華夏大地。",
+   "published": "2026-12-26T09:00:01+08:00",
+   "categories": [
+    "HotTV",
+    "社會事",
+    "中國人民抗日戰爭",
+    "廣州明園",
+    "抗日",
+    "東山明園"
+   ]
+  },
+  {
+   "source_id": "bastille",
+   "source": "巴士的報",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美國冬季風暴肆虐 聖誕日近24萬戶停電集中東岸",
+   "link": "https://www.bastillepost.com/hongkong/article/17469859-%e7%be%8e%e5%9c%8b%e5%86%ac%e5%ad%a3%e9%a2%a8%e6%9a%b4%e8%82%86%e8%99%90-%e8%81%96%e8%aa%95%e6%97%a5%e8%bf%9124%e8%90%ac%e6%88%b6%e5%81%9c%e9%9b%bb%e9%9b%86%e4%b8%ad%e6%9d%b1%e5%b2%b8",
+   "summary": "冬季風暴持續侵襲美國各地，聖誕慶祝活動受到影響。電力監測網站數據顯示，截至美國東岸時間聖誕日清晨，全美停電戶數接近24萬，主要集中在東岸地區。 強風、暴雪與大雨之下，數以十萬戶電力供應中斷。緬因州受影響最重，停電戶數超過12萬；康涅狄格州及馬薩諸塞州則分別有2萬多戶及1萬7千戶停電。為應對紐約州與新澤西州各處的停電事故，電力公司已增派工程人員。當局同時提醒民眾，保持手機電量充足，並把電筒放在隨手可及的位置，以備隨時停電。 Merry Christmas Eve, New Jersey! 🎄 #storm #flooding #nj https://t.co/eLyS0fqDbk — Bill Wadell (@BillWadell) December 24, 2026 出行方面同樣受到惡劣天氣打擊。美國當局早前預計，12月21日至27日期間，有超過30萬5千班航機升降。航班追蹤網站資料顯示，聖誕日有超過600班往返美國的航班受影響，其中260多班取消；平安夜當日，全美取消的航班更超過1,200班，另有數以千計航班延誤。 當地星期四，達美航空一架載有190名乘客的客機，在暴風雪中於明尼阿波利斯聖保羅國際機場滑出滑行道。事件中無人受傷，機場發言人表示，機場維持正常運作。 美國國家氣象局指出，五大湖區及美國東部在整個聖誕節期間，持續受強烈雷暴影響，多項洪水警報已經發出。新澤西州的洪水警報維持至星期六夜間；加州北部沿海部分地區亦發出沿海洪水警報，整個周末持續生效。 FLOODING SOAKS THE GARDEN STATE 🌊 Scenes from Stone Harbor, New Jersey, where roadways turned into rivers as heavy rain and high tides inundated coastal communities. A strong low-pressure system will continue pulling […]",
+   "published": "2026-12-26T08:53:36+08:00",
+   "categories": [
+    "source-2",
+    "大視野",
+    "風暴"
+   ]
+  },
+  {
+   "source_id": "bastille",
+   "source": "巴士的報",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "勒邦占士領銜76人擊敗湖人 聖誕大戰交鋒布朗尼",
+   "link": "https://www.bastillepost.com/hongkong/article/17470271-%e5%8b%92%e9%82%a6%e5%8d%a0%e5%a3%ab%e9%a0%98%e9%8a%9c76%e4%ba%ba%e6%93%8a%e6%95%97%e6%b9%96%e4%ba%ba-%e8%81%96%e8%aa%95%e5%a4%a7%e6%88%b0%e4%ba%a4%e9%8b%92%e5%b8%83%e6%9c%97%e5%b0%bc",
+   "summary": "勒邦占士周五重返洛杉磯，攻入24分及搶下12個籃板，並歷來第21次出戰聖誕大戰，帶領費城76人以126比104擊敗湖人。 這是勒邦占士結束效力湖人8年生涯5個月後重返當地，獲得湖人球迷的大力歡迎。在比賽末段的大比分領先情況下，他更短暫上陣，與湖人後衛兒子布朗尼在場上對位防守，父子短暫交手引來全場觀眾歡呼。 76人的泰拿麥斯攻入29分，域珍艾芝甘比則貢獻21分。76人在缺少受傷的祖爾安比下，乘搭盧卡當錫因傷缺陣之利，輕鬆取得近8場比賽的第二場勝利。 下周將年滿42歲的勒邦占士，由賽前熱身開始便獲得熱烈歡呼，當中夾雜少量噓聲。湖人為這名在效力期間成為NBA歷史得分王及贏得2020年總冠軍的超級巨星播放了長篇致敬影片。 勒邦占士在第二節射入三分球取得今場首個入球，半場已攻入14分。奧斯汀利維斯與勒邦占士過去5季並肩作戰後，今場首次以對手身份交鋒，兩人多次互相防守。 奧斯汀利維斯為洛杉磯攻入25分，湖人吞下今季首次連敗。昆田格林美則為湖人攻入18分，當中14分在首節取得，對手正是他上季效力的球隊。 76人展開5場作客之旅，祖爾安比因左腿受傷連續三場缺陣。 盧卡當錫周三晚在主場大敗予丹佛金塊的賽事中，因股四頭肌挫傷提早離場，其後更身體不適，在聖誕節當天完全缺席球隊活動。他今季在湖人頭31場比賽中已缺陣6場。 雖然對於熱愛受注目的盧卡當錫而言，這個節日無疑令人沮喪，但他向大約1700名在聖誕節工作的主場館職員，每人送上一張100美元禮品卡及感謝字條。 （美聯社）",
+   "published": "2026-12-26T08:52:10+08:00",
+   "categories": [
+    "體育",
+    "76人",
+    "NBA",
+    "勒邦占士",
+    "布朗尼",
+    "湖人"
+   ]
+  },
+  {
+   "source_id": "bastille",
+   "source": "巴士的報",
+   "region": "",
+   "kept": false,
+   "drop_reason": "博客／娛樂／新聞稿",
+   "title": "《紐時》指美外交陷「災難之年」 特朗普曬政績自稱「只贏不輸」",
+   "link": "https://www.bastillepost.com/hongkong/article/17457505-%e3%80%8a%e7%b4%90%e6%99%82%e3%80%8b%e6%8c%87%e7%be%8e%e5%a4%96%e4%ba%a4%e9%99%b7%e3%80%8c%e7%81%bd%e9%9b%a3%e4%b9%8b%e5%b9%b4%e3%80%8d-%e7%89%b9%e6%9c%97%e6%99%ae%e6%9b%ac%e6%94%bf%e7%b8%be%e8%87%aa",
+   "summary": "《紐約時報》12月21日發表年終分析文章，回顧2026年美國的外交表現，引述美國退役海軍上將的說法，形容過去一年是美國外交政策的「災難之年」。報道刊出後，美國總統特朗普在社交平台Truth Social發文反擊，強調自己「只贏不輸」（I only win），並引述美國駐聯合國大使瓦爾茲（Mike Waltz）的說法，列出18項外交及國安政績。 這篇由《紐約時報》資深記者桑格（David E. Sanger）撰寫的分析，重點引用了曾在中東及西半球服役多年的美國退役海軍上將、現任凱雷集團副董事長斯塔夫里迪斯（James Stavridis）的評價。斯塔夫里迪斯表示：「過去一年對美國而言堪稱名副其實的外交政策『災難之年』。我們在波斯灣陷入狂風巨浪，在烏克蘭失去了方向，同時在稀土、關稅、網絡、台灣和英偉達問題上正面臨來自中國的海嘯。」他又指出，特朗普面對的是「戰線拉得過長且缺乏許多關鍵彈藥」的美軍，以及「有理由質疑我們的能力與可靠性的盟友」。 對於上述批評，特朗普在帖文中指桑格的文章貶低了政府的成就，並形容斯塔夫里迪斯是「失敗者」，在軍中無人尊重，也不懂如何取勝，緊接著稱自己「只贏不輸」（I only win）。特朗普同時在帖文中提到，自己創造了經濟與股市的紀錄，並指美國在委內瑞拉、伊朗及格陵蘭問題上均取得勝利。 不過，把《紐約時報》梳理的2026年時間線攤開來看，美方在多個地區的實際進展與白宮說法存在落差。 2026年年初，美軍特種部隊迅速拘捕時任委內瑞拉總統馬杜洛（Nicolás Maduro），特朗普稱之為「48分鐘戰爭」，並因此信心大增。隨後轉向伊朗問題，3月1日，即美軍空襲德黑蘭展開約36小時之際，執政36年的伊朗最高領袖哈梅內伊（Ayatollah Ali Khamenei）於定點打擊中身亡的消息傳開後，特朗普接受《紐約時報》訪問時說：「我認為，我們在委內瑞拉的做法堪稱完美、完美的劇本。」當時他預測針對伊朗的衝突「不會很難」，大約5周內便會結束，並稱美軍「擁有海量彈藥」。 此後連續38天的轟炸並未擊垮伊朗領導層。報道指，美軍迄今未能實現繳獲或摧毀德黑蘭持有的20,000磅核燃料儲備這一主要目標，亦陷入圍繞霍爾木茲海峽控制權的持續對峙，每月開支達數十億美元。 根據《紐約時報》的分析，伊朗利用無人機與導彈的組合打擊，導致7個國家的18處美軍設施受損，其中包括一部價值5億美元（約39億港元）、需要數年才能更換的雷達。國防部長海格塞斯（Pete Hegseth）拒絕向國會公開基地重建所需的資金估算；匿名官員向該報透露，部分被廢棄的基地日後若要重建，必須全部遷入地下。曾在奧巴馬政府時期主持2015年伊核協議談判的前常務副國務卿溫迪·舍曼（Wendy Sherman）表示，美方如今面對的是一個「更加保守、更加激進，也更有可能認定自己需要核武器的新領導層」。美國副總統萬斯（JD Vance）在中期選舉後亦公開表示：「我們落敗的原因就是這場戰爭。」儘管如此，特朗普在反擊帖文中仍稱對伊朗的海上封鎖是「史上最成功」，並表示「伊朗戰爭很快就結束」。 在格陵蘭問題上，特朗普在帖文中稱美國「零元購」拿下格陵蘭，12月中亦曾宣稱「格陵蘭現在歸我們了」。《紐約時報》指出，特朗普早前試圖購買或奪取該領土，最終換來的是一份更新後的1951年條約，賦予美國在島上重新開放基地的權利；管轄格陵蘭的丹麥原本就願意就此商討，並明確表示針對北約成員國發出動武威脅毫無必要。 在俄烏問題上，特朗普過去一年的態度變化同樣明顯。2025年8月，他在安克拉治會晤俄羅斯總統普京前夕，曾向記者表示「在我們解決這場戰爭之前，他們別想做生意」；同年9月，他又曾形容俄羅斯是「紙老虎」，並稱只要有歐洲尤其是北約支持，烏克蘭或許能收復失地。但到2026年夏天，他不滿烏克蘭總統澤連斯基拒絕妥協，10月甚至在白宮外對記者說：「我認為烏克蘭是時候換一位新總統了。」 引發特朗普不滿的其中一件事，是澤連斯基公開批評美國在中期選舉前試圖引進俄羅斯柴油以壓低油價。報道稱，那批柴油最終一滴也沒有交付，因為部分油輪受到制裁，在美國找不到買家。與此同時，美國亦參與了俄羅斯能源公司盧克石油的出售談判。 到了12月中，在佛羅里達州多拉爾高爾夫度假村舉行的二十國集團（G20）峰會上，特朗普的對俄立場更直接擺上了檯面。他沒有邀請澤連斯基出席，反而安排普京透過視像連線向峰會發言，闡述俄方在烏克蘭問題上的立場。在峰會期間談及美國的國際影響力時，特朗普對外宣稱各國現在「知道我們才是老大」。但《紐約時報》指出，與特朗普自信的表態相反，他在這場峰會上為普京提供發言平台，令幾位美國傳統盟友領袖頗為不滿。這些近年在不少議題上本就與華盛頓步調各異的西方盟友，此番更首次公開表示將拒絕依賴馬斯克的星鏈（Starlink）通訊系統，並質疑往後能否繼續依靠美國的核保護傘。 在對華關係方面，特朗普在2026年與中國國家主席習近平前後會晤4次，展現出相對務實的接觸意願。兩個月前，他仍主張積極向中國出售除最先進型號以外的所有晶片，這亦是英偉達行政總裁黃仁勳及前白宮人工智能事務主管大衛·薩克斯（David Sacks）支持的商業邏輯——面對中國本土企業的快速崛起，單純封鎖早已難奏效，維持正常經貿往來方屬務實之舉。 不過，華府內部始終有一批對華鷹派並不買賬。隨著英偉達相關事件及國會聽證會發酵，部分議員緊盯著所謂的出口限制漏洞大做文章，商務部長盧特尼克（Howard Lutnick）亦被指無視財政部長貝森特（Scott Bessent）反對而拖延實施限制措施。12月下旬，美國參眾兩院先後以壓倒性票數通過加強晶片出口管制的法案，將這道難題重新擺回白宮案頭。分析指出，一旦實施新一輪限制，中方完全有能力在稀土與磁鐵等關鍵物資上作出反制，美方最終恐怕只會反受其害。 距離2028年美國總統大選已剩不到兩年，作為不能再尋求連任的現任總統，特朗普顯然不願讓自己的年終成績單被主流媒體定調為「災難」。面對自家大報與退役將領的連番批評，他照例選擇在社交平台上擺出18項政績、強調「只贏不輸」——這副一貫強硬的姿態，在支持者看來是底氣，在批評者眼裡則是嘴硬，倒也一如既往地符合外界對這位「懂王」的認知。",
+   "published": "2026-12-26T08:30:00+08:00",
+   "categories": [
+    "博客文章",
+    "時事熱話"
+   ]
+  },
+  {
+   "source_id": "bastille",
+   "source": "巴士的報",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "天氣 | 天文台：市區低見11度 新界部分地區嚴寒高地或結冰",
+   "link": "https://www.bastillepost.com/hongkong/article/17469724-%e5%a4%a9%e6%b0%a3-%e5%a4%a9%e6%96%87%e5%8f%b0%ef%bc%9a%e5%b8%82%e5%8d%80%e4%bd%8e%e8%a6%8b11%e5%ba%a6-%e6%96%b0%e7%95%8c%e9%83%a8%e5%88%86%e5%9c%b0%e5%8d%80%e5%9a%b4%e5%af%92%e9%ab%98%e5%9c%b0",
+   "summary": "天文台預測本港星期六(12月26日)天氣寒冷，市區最低氣溫約11度，新界部分地區嚴寒，高地有可能結冰。初時大致多雲，並有一兩陣微雨，日間漸轉天晴乾燥，最高氣溫約14度。風勢方面，吹清勁北風，離岸吹強風，高地達烈風程度。 天文台指，未來兩三日廣東沿岸早晚寒冷，內陸地區嚴寒，該區風勢頗大，天氣普遍晴朗及乾燥，原因是受強烈冬季季候風影響。 展望星期日，天氣天晴及非常乾燥，初時風勢頗大，早上市區最低氣溫在9度左右，新界及高地嚴寒；星期一早上仍然寒冷。隨着季候風緩和，下周中期華南氣溫回升。天文台預料，另一股季候風會在下周後期影響華南，該區氣溫再度下降。",
+   "published": "2026-12-26T08:24:34+08:00",
+   "categories": [
+    "source-1",
+    "社會事",
+    "天氣"
+   ]
+  },
+  {
+   "source_id": "bastille",
+   "source": "巴士的報",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "深圳男打籃球突發心臟驟停倒地 球友接力施CPR兼用AED除顫成功救回一命",
+   "link": "https://www.bastillepost.com/hongkong/article/17083956-%e6%b7%b1%e5%9c%b3%e7%94%b7%e6%89%93%e7%b1%83%e7%90%83%e7%aa%81%e7%99%bc%e5%bf%83%e8%87%9f%e9%a9%9f%e5%81%9c%e5%80%92%e5%9c%b0-%e7%90%83%e5%8f%8b%e6%8e%a5%e5%8a%9b%e6%96%bdcpr%e5%85%bc%e7%94%a8ae",
+   "summary": "深圳男子打籃球突發心臟驟停倒地，球友輪流施CPR兼用AED除顫助救回性命。當日，男子在籃球場打球期間，突然心臟驟停倒地，當場失去意識，情況危急。幸好在場球友迅速反應，有人立即致電120求救，有人按照急救中心的視像指導進行心肺復甦術（CPR），也有人趕緊取來場館的自動體外心臟去顫器（AED）協助急救。經眾人接力施救，男子最終恢復意識及自主呼吸，成功脫離生命危險。 事發地點位於深圳市寶安區福永街道溫馨路一間籃球館，當時正在進行籃球友誼賽，男子曾先生與其他球友一同在場上打球。未料他在一次傳球後，並未與任何球員發生身體碰撞，卻突然緩緩倒在球場地面。現場球友見狀立即中止比賽，趕往曾先生身旁查看，發現他臉色蒼白、嘴唇發紫，呼吸也十分微弱，懷疑出現嚴重心臟問題。 眾人意識到情況危急，隨即分工合作，展開緊急救援。事發後，球友立即致電120急救中心，向調度員報告男子突然倒地及呼吸異常的情況。急救中心隨即啟動遠程指導，透過視像方式協助現場人員進行急救，指導他們正確實施胸外按壓及人工呼吸等心肺復甦程序。 其中一名參與施救的球友陳慶江，是一名退役軍人，過去曾在部隊接受心肺復甦訓練。面對突發情況，他立即運用昔日學到的急救知識，在120調度人員的專業指導下，協助為倒地男子進行急救。其他球友也沒有袖手旁觀，有人協助聯絡救護車，有人負責現場急救，眾人互相配合，爭取寶貴的搶救時間。 除了持續為曾先生進行心肺復甦術，現場球友也迅速取來籃球館配備的自動體外心臟去顫器（AED），配合急救中心的指示，為他進行電擊除顫。AED是一種可自動分析患者心律，並在有需要時提示施救者進行電擊的急救設備，主要用於處理部分可電擊的心臟驟停情況。 眾人在現場持續進行胸外按壓及其他急救措施，並按照設備指示使用AED，讓患者在專業救護人員抵達前獲得及時救治。經過一番緊急搶救，曾先生終於逐漸恢復意識及自主呼吸，甚至能夠與身旁人士對答，令在場球友終於鬆一口氣。之後，120救護人員趕抵現場，接手為曾先生進行檢查及後續處理，並將他送往醫院接受進一步治療。 據《南方都市報》報道，曾先生獲救後，被送往深圳市福永人民醫院急症科接受治療。醫院為他進行冠狀動脈造影檢查，發現其冠狀動脈存在擴張情況，而前降支近中段更出現嚴重狹窄。醫療團隊隨即為他進行冠狀動脈內溶栓治療，之後安排轉入深切治療部（ICU）接受密切監察。 截至10月25日，曾先生的病情已趨穩定，正逐步康復。對於自己在球場上與死亡擦身而過，曾先生事後仍心有餘悸，也對當時挺身而出的球友充滿感激。他表示：「真的很感謝隊友，幸好有人會急救，有人會操作AED，場館也配有急救設備，把我從鬼門關救了回來」。",
+   "published": "2026-12-26T08:00:14+08:00",
+   "categories": [
+    "美善人生"
+   ]
+  },
+  {
+   "source_id": "bastille",
+   "source": "巴士的報",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "迪雲遜阿基里斯腱撕裂八個月後聖誕復出 效力木狼",
+   "link": "https://www.bastillepost.com/hongkong/article/17470131-%e8%bf%aa%e9%9b%b2%e9%81%9c%e9%98%bf%e5%9f%ba%e9%87%8c%e6%96%af%e8%85%b1%e6%92%95%e8%a3%82%e5%85%ab%e5%80%8b%e6%9c%88%e5%be%8c%e8%81%96%e8%aa%95%e5%be%a9%e5%87%ba-%e6%95%88%e5%8a%9b%e6%9c%a8%e7%8b%bc",
+   "summary": "木狼球員迪雲遜在聖誕節迎來驚喜復出，距離他在上季季後賽右腳阿基里斯腱撕裂，剛好過去八個月。 木狼原先在周五對陣雷霆賽前，將這名效力九年的得分後衛列為上陣成疑，但在開賽前約兩小時，球隊將他的狀態提升為可上陣。 迪雲遜在4月25日木狼主場對陣金塊的首圈系列賽第四場，在開賽不足兩分鐘爭搶籃板時落地受傷。這場賽事是木狼隊史首次在NBA為電視轉播而設的聖誕新年檔期中進行主場比賽。 將於1月31日踏入30歲的迪雲遜，在2025-26球季職業生涯首次全數出戰82場常規賽，正負值更居全隊之首。他在2024-25球季主要擔任後備後，今季成功擠身正選陣容。 迪雲遜在受傷翌日於紐約接受手術，隨即展開嚴格的康復療程，進度全程超前一般預期。 主教練芬治周四訓練後坦言，他所付出的努力令人鼓舞。特別是過去幾個月，看着他重拾對籃球的熱情，並享受努力過後的回報，過程令人欣喜。 迪雲遜在11月24日獲准參與全隊對抗訓練，並在244日內重返球場，成為體壇這類嚴重傷患中復出速度最快的球員之一。已故球星高比拜仁當年則用了240日復出。 芬治指出，他一直帶着爭勝心，總是要向質疑者證明自己，在所有事情上都極具競爭力。因此他以這種態度應對整個康復過程，自己絕不感到意外。 木狼球星安東尼愛華士在同一場季後賽中亦因傷退場，他因右膝關節鏡手術正養傷近兩個月，預計仍需約一個月才能復出。 （美聯社）",
+   "published": "2026-12-26T07:47:45+08:00",
+   "categories": [
+    "體育",
+    "NBA",
+    "木狼",
+    "籃球",
+    "聖誕大戰",
+    "迪雲遜"
+   ]
+  },
+  {
+   "source_id": "bastille",
+   "source": "巴士的報",
+   "region": "",
+   "kept": false,
+   "drop_reason": "博客／娛樂／新聞稿",
+   "title": "印度陣風「死而復生」照片惹疑 法國確認至少3架戰機遭擊落 起落架顏色不符成破綻",
+   "link": "https://www.bastillepost.com/hongkong/article/17462893-%e5%8d%b0%e5%ba%a6%e9%99%a3%e9%a2%a8%e3%80%8c%e6%ad%bb%e8%80%8c%e5%be%a9%e7%94%9f%e3%80%8d%e7%85%a7%e7%89%87%e6%83%b9%e7%96%91-%e6%b3%95%e5%9c%8b%e7%a2%ba%e8%aa%8d%e8%87%b3%e5%b0%913%e6%9e%b6%e6%88%b0",
+   "summary": "當殲10CE在珠海航展上成為全場焦點的時候，印度防務論壇上悄悄出現了一張照片。照片的主角是編號BS001的陣風戰鬥機，印度方面稱這張照片拍攝於今年8月，地點在拉賈斯坦邦的一座機場。去年5月7日的空戰中，巴基斯坦方面公布擊落了多架印度戰鬥機，其中就包括這架陣風。時隔一年多，這架飛機居然「死而復生」，用意並不難猜。 疑點集中在三處。第一是時間。如果印度想把戰果翻過來，最快的辦法是打完就出示這架飛機，飛機就停在自己手裡，沒有理由藏一年多。第二是渠道。照片由防務論壇這類非官方途徑放出，印度軍方和達索公司都沒有出面背書。第三是細節，照片裡的這架飛機，主起落架顏色與早前公開的BS001對不上。陣風服役時間不長，遠沒有到更換起落架的年限，這麼改不太像是維修順手做的。 專家認為，由此可以想到兩種可能。一種是別的陣風「冒名頂替」，改機身編號只需要重新噴漆。另一種是BS001在空戰中被霹靂15擊傷，帶傷返回基地，修了一年多才重新出場，部分部件與原來不同。兩種可能都不支持「這架飛機完好無損」的說法。 想徹底平息外界的質疑，印度其實有更簡單的方法。把36架陣風拉出來做一次「大象漫步」，請各國媒體到場拍攝，比一張論壇照片有說服力得多。印度沒有這麼做，對己方戰損一直遮遮掩掩，反而是等仗打完一年多，通過非官方渠道放出一張照片。 真正讓這件事難以收場的，是法國方面的說法。法國空軍參謀長熱羅姆·貝朗熱表示，根據已經掌握的證據，巴基斯坦至少擊落了印度3架飛機，其中包括1架陣風。法國是陣風的製造方，達索負責這批飛機的售後與保障，飛機在不在、狀態如何，法國人手裡有數據。作為「娘家人」，法國空軍沒有理由平白無故給自己產品抹黑。 另一條線索來自印度媒體自己。巴基斯坦三軍公共關係局局長喬杜里5月9日的發佈會上講過，3架陣風分別墜落在斯利那加附近、查謨附近和巴廷達附近。而印度媒體報道稱，旁遮普邦巴廷達市附近的村莊發生飛機墜毀，導致一名來自哈里亞納邦的農場勞工遇難，另有9人受傷，現場並發現了法製「米卡」空對空導彈的殘骸。巴廷達這個地點，正與巴基斯坦公布的說法對得上。 事發後，遇難者家屬要求印度政府補償，此事後來沒有下文。 戰鬥機被擊落本身不算什麼大事。美國的戰鬥機不止一次被對手擊落，也沒有拼命掩蓋。印度這次之所以格外在意，原因在於陣風被捧得太高。從上世紀80年代到2010年，印度一直認為自己的空軍強於中國，理由是印度空軍沒有像陸軍那樣被解放軍擊潰過，而且先於中國裝備了四代機。上世紀90年代中國準備引進蘇27的時候，印度空軍的幻影2000和米格29已經形成戰鬥力。 冷戰結束後，中國從俄羅斯引進了蘇27生產線，並採購了一批蘇30。印度也從俄羅斯引進了蘇30，還是帶相控陣雷達和矢量發動機的版本。中國直到2010年之後，才有配備相控陣雷達的戰鬥機服役。2015年之後，中國空軍大量換裝四代半和五代機，數量和質量都壓過了印度空軍。國產光輝戰鬥機指望不上，印度為了重新找回對中國的心理優勢，早早就向法國訂購了陣風。 2019年首架陣風交付印度空軍。此前一年，中國的殲10C、殲16和殲20已經相繼服役並投入戰備值班。印度得到陣風後，第一時間拿它與中國的新型戰鬥機對比，結論是「優勢在我」：機動性好、載彈量高、航電先進、彈藥智能，全方位壓制殲10C；殲16只是塊頭大；殲20只是隱身略強。在這輪宣傳裡，陣風被叫作「遊戲規則的改變者」，連美國的F35在它面前都不一定能討到便宜。 過度吹捧之後，反作用也來了。巴基斯坦隨後從中國訂購了一批殲10CE，也把它稱為「遊戲規則的改變者」。2022年殲10CE交付巴基斯坦，2025年5月7日空戰爆發，兩個「改變者」正面交手，陣風處於下風。印度民眾此前接受的是陣風比五代機還貴的說法，宣傳裡陣風強於殲20，結果戰場上被殲10CE擊落。這件事如果壓不住，反對黨會揪著不放，民眾也會發現自己被愚弄，壓力會直接落到莫迪政府頭上。 掩蓋戰損對印度政府來說已經不是面子問題。如果陣風是被殲20擊落的，四代半輸給五代機還說得過去，輸給殲10CE就找不到反駁的理由。 好在這次是超視距空戰，印度空軍吸取了2019年的教訓，戰鬥機沒有越過克什米爾分界線。巴基斯坦雖然擊落了陣風，殘骸卻落在印控區，飛行員也沒有被俘。只要把網絡上的影像資料封住，巴基斯坦很難拿出實物證據，這件事就容易變成一樁懸案。 印度漏算的一條，是陣風由達索製造並負責售後。飛機在哪個基地、飛了多少小時、哪些機體再也沒有出現過，法國方面比誰都清楚。5月7日之後的很長一段時間裡，法國方面始終迴避「陣風是否被擊落」這個話題，這種沉默本身就說明一些問題。等到達索拿下印度海軍的訂單，法國方面不再需要處處顧及印度，才開始說一些實話。巴基斯坦到底擊落了幾架陣風，還要等法國公布更多資訊。 就目前公開的資訊看，兩邊的說法並不對等。巴基斯坦拿出了編號、擊落標誌和雷達數據鏈，法國的參謀長給出了至少3架的數字。印度這邊只有一張來源不明的照片，還和自家媒體早前報道的墜機地點、現場殘骸對不上。 一張照片改不了已經發生的事，反倒把更多疑問擺到了檯面上。",
+   "published": "2026-12-26T07:00:00+08:00",
+   "categories": [
+    "博客文章",
+    "時事熱話"
+   ]
+  },
+  {
+   "source_id": "bastille",
+   "source": "巴士的報",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "NBA調查繞過薪資上限 公鹿終止加利特倫特合約",
+   "link": "https://www.bastillepost.com/hongkong/article/17470090-nba%e8%aa%bf%e6%9f%a5%e7%b9%9e%e9%81%8e%e8%96%aa%e8%b3%87%e4%b8%8a%e9%99%90-%e5%85%ac%e9%b9%bf%e7%b5%82%e6%ad%a2%e5%8a%a0%e5%88%a9%e7%89%b9%e5%80%ab%e7%89%b9%e5%90%88%e7%b4%84",
+   "summary": "NBA早前調查顯示公鹿涉嫌繞過薪資上限，並向球隊及球員施以懲罰。事隔一周，密爾沃基公鹿宣布，正式終止後衛加利特倫特（Gary Trent Jr.）的合約。ESPN報道指，加利特倫特在與公鹿商討解約後，計劃加盟波特蘭拓荒者。 NBA此前於周六宣布，計劃在本賽季結束後作廢加利特倫特為期四年、價值6,400萬美元的合約，這會令他成為自由球員，但無權與公鹿重新簽約。根據懲罰條款，加利特倫特合約剩餘的三年生效期間，其薪酬將繼續計入公鹿未來三個賽季的薪資上限中。 聯盟同時向公鹿罰款1,500萬美元，並迫使球隊沒收2031年及2032年的首輪選秀權，同時將總經理莊赫斯特（Jon Horst）停職至2027年8月底。公鹿隨後在周二宣布將莊赫斯特革職。 這次重罰源於NBA調查認定，公鹿與加利特倫特曾達成協議，雙方同意讓球員在2025年簽署一份較低薪酬的一年合約，換取球隊在翌年夏天薪資空間充裕時，承諾提供一份更優厚的大合約。加利特倫特在2025至26年賽季表現及上陣時間顯著下跌後，隨即與公鹿簽下四年6,400萬美元的合約。 作為懲罰的一部分，加利特倫特的經紀人、來自Klutch Sports Group的盧卡斯紐頓（Lucas Newton），其經紀人資格遭國家籃球運動員工會（NBPA）吊銷至2027年6月，該經紀公司亦被罰款75萬美元。 加利特倫特周日晚曾向記者拒絕評論有關懲罰。他當時表示：「我正向前推進我的職業生涯，我會繼續展示實務並做好本分。」在懲罰出爐時，加利特倫特亦透過NBPA發表聲明，指自己一直以球隊利益為先，從未有意違反任何規則，目前唯一的重心是向前邁進，並成為球隊的得力貢獻者。 加利特倫特本季為公鹿上陣14場，場均交出7.4分及14.4分鐘上陣時間。公鹿目前戰績為5勝27負，在東岸包尾。他在本月出賽的四場中，場均取得15.8分，其中包括在聯盟公布懲罰的翌日，對陣金州勇士時攻入本季新高的26分，惟球隊最終以101比116落敗。 （美聯社）",
+   "published": "2026-12-26T06:57:45+08:00",
+   "categories": [
+    "體育",
+    "NBA",
+    "加利特倫特",
+    "密爾沃基公鹿",
+    "波特蘭拓荒者",
+    "籃球"
+   ]
+  },
+  {
+   "source_id": "bastille",
+   "source": "巴士的報",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "遇難題即問AI恐削弱獨立思考能力 研究揭使用者解題表現下降更易選擇放棄",
+   "link": "https://www.bastillepost.com/hongkong/article/17076731-%e9%81%87%e9%9b%a3%e9%a1%8c%e5%8d%b3%e5%95%8fai%e6%81%90%e5%89%8a%e5%bc%b1%e7%8d%a8%e7%ab%8b%e6%80%9d%e8%80%83%e8%83%bd%e5%8a%9b-%e7%a0%94%e7%a9%b6%e6%8f%ad%e4%bd%bf%e7%94%a8%e8%80%85%e8%a7%a3",
+   "summary": "遇到難題便立即向人工智能（AI）求助，可能削弱獨立解決問題的能力。一項最新研究發現，雖然AI能協助人們快速完成工作，但過度依賴AI提供答案，可能降低使用者面對困難時的堅持程度，甚至影響獨立解題的表現。研究顯示，部分參與者在失去AI協助後，不但答題準確率下降，更容易直接放棄作答，而相關現象在短短10至15分鐘的實驗後便已出現。 這項研究於2026年10月在美國三藩市舉行的語言模型研討會（Conference on Language Modeling）發表，研究團隊透過一系列隨機對照實驗，觀察合共1,222名參與者在使用AI協助前後的表現，測試涵蓋數學推理、閱讀理解等不同類型的任務，以瞭解AI對獨立解題能力及堅持程度的影響。其中一項實驗要求參與者解答15道分數題，研究人員將他們分成兩組。第一組可在首12題使用GPT-5協助作答，但在最後3題突然失去AI支援，另一組則須全程獨立完成所有題目。 結果顯示，在最後3道題目中，原本依賴AI協助的參與者，平均答對率僅為57%，明顯低於全程獨立作答組的74%。此外，AI組有20%的題目被直接跳過，比例接近對照組11%的兩倍，反映部分使用者在失去AI協助後，更傾向放棄作答。 研究人員推測，由於AI能迅速提供答案，使用者可能逐漸減少自行思考、反覆嘗試及克服困難的機會，導致獨立解題時的表現及堅持程度受到影響。 值得注意的是，相關現象並非經過長時間使用AI後才出現，而是在短短10至15分鐘的實驗後便已被觀察到。研究團隊認為，這反映即使只是短暫依賴AI協助，也可能影響使用者隨後獨立完成任務的表現。 研究團隊指出，面對難題時願意持續嘗試，是學習新知識及掌握新技能的重要基礎。若AI工具只著重協助使用者迅速完成眼前任務，卻忽略培養自行思考及解決問題的能力，長遠而言可能對學習造成負面影響。不過，研究人員強調，實驗結果並不代表使用AI會直接降低智力，也未能證明長期使用AI必然導致獨立思考能力退化。研究主要發現，在特定實驗條件下，曾接受AI協助的參與者，其後獨立作答的表現及面對困難時的持續投入程度可能受到影響。 研究團隊因此呼籲，未來AI工具的設計不應只追求快速提供正確答案，更應重視引導使用者理解解題過程，鼓勵主動思考與學習，避免過度依賴AI而減少獨立探索的機會。",
+   "published": "2026-12-26T06:40:44+08:00",
+   "categories": [
+    "樂活道",
+    "生活事",
+    "巴士的小知識"
+   ]
+  },
+  {
    "source_id": "bbc_world",
    "source": "BBC News（World）",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-   "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-   "published": "2026-12-25T21:03:48+08:00",
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "published": "2026-12-26T07:21:36+08:00",
    "categories": []
   },
   {
@@ -4280,10 +4448,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
-   "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-   "published": "2026-12-25T04:56:02+08:00",
+   "title": "China warns of global economic chaos over US chip law",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "published": "2026-12-25T22:01:20+08:00",
    "categories": []
   },
   {
@@ -4292,10 +4460,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-   "published": "2026-12-25T09:21:15+08:00",
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+   "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+   "published": "2026-12-26T05:15:05+08:00",
    "categories": []
   },
   {
@@ -4304,10 +4472,22 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
-   "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-   "published": "2026-12-24T23:31:12+08:00",
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+   "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+   "published": "2026-12-26T00:09:00+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "bbc_world",
+   "source": "BBC News（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+   "published": "2026-12-26T03:26:38+08:00",
    "categories": []
   },
   {
@@ -4328,10 +4508,22 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Belgium's king uses Christmas message to call for end to political crisis",
-   "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
-   "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-   "published": "2026-12-25T00:58:08+08:00",
+   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+   "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+   "published": "2026-12-25T08:22:28+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "bbc_world",
+   "source": "BBC News（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "DR Congo floods kill at least 115 in Kinshasa",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+   "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+   "published": "2026-12-25T07:14:26+08:00",
    "categories": []
   },
   {
@@ -4352,18 +4544,6 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
-   "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-   "published": "2026-12-25T08:22:28+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "bbc_world",
-   "source": "BBC News（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
    "title": "Sale of Meta smart glasses banned in Netherlands",
    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
@@ -4376,10 +4556,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-   "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
-   "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-   "published": "2026-12-24T22:22:48+08:00",
+   "title": "Belgium's king uses Christmas message to call for end to political crisis",
+   "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+   "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+   "published": "2026-12-25T00:58:08+08:00",
    "categories": []
   },
   {
@@ -4400,10 +4580,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-   "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
-   "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-   "published": "2026-12-24T20:35:23+08:00",
+   "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+   "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+   "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+   "published": "2026-12-24T22:22:48+08:00",
    "categories": []
   },
   {
@@ -4412,58 +4592,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
-   "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-   "published": "2026-12-24T12:06:39+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "bbc_world",
-   "source": "BBC News（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "US and China agree to extend trade truce by six months",
-   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "published": "2026-12-24T22:25:11+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "bbc_world",
-   "source": "BBC News（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
-   "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-   "published": "2026-12-24T11:20:17+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "bbc_world",
-   "source": "BBC News（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Peru landslide death toll jumps as rescue efforts continue",
-   "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
-   "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-   "published": "2026-12-24T21:07:54+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "bbc_world",
-   "source": "BBC News（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
-   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-   "published": "2026-12-23T20:36:17+08:00",
+   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+   "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+   "published": "2026-12-24T23:31:12+08:00",
    "categories": []
   },
   {
@@ -4520,10 +4652,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-   "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o",
-   "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-   "published": "2026-12-24T03:55:03+08:00",
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+   "published": "2026-12-25T22:55:53+08:00",
    "categories": []
   },
   {
@@ -4532,10 +4664,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-   "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
-   "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-   "published": "2026-12-24T20:46:02+08:00",
+   "title": "The Nairobi roundabout home to 50 churches",
+   "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo",
+   "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+   "published": "2026-12-25T08:09:13+08:00",
    "categories": []
   },
   {
@@ -4544,10 +4676,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-   "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno",
-   "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
-   "published": "2026-12-24T07:00:52+08:00",
+   "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+   "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o",
+   "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+   "published": "2026-12-25T08:02:53+08:00",
    "categories": []
   },
   {
@@ -4568,10 +4700,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-   "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
-   "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-   "published": "2026-12-23T08:36:26+08:00",
+   "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o",
+   "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+   "published": "2026-12-24T03:55:03+08:00",
    "categories": []
   },
   {
@@ -4592,10 +4724,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
-   "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad",
-   "summary": "學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。",
-   "published": "2026-12-25T15:43:37+08:00",
+   "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
+   "link": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad",
+   "summary": "中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。",
+   "published": "2026-12-25T15:16:18+08:00",
    "categories": []
   },
   {
@@ -4604,10 +4736,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
-   "link": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad",
-   "summary": "中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。",
-   "published": "2026-12-25T15:16:18+08:00",
+   "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
+   "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad",
+   "summary": "學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。",
+   "published": "2026-12-25T15:43:37+08:00",
    "categories": []
   },
   {
@@ -4628,10 +4760,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
-   "link": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad",
-   "summary": "英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。",
-   "published": "2026-12-25T16:26:49+08:00",
+   "title": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
+   "link": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad",
+   "summary": "今年的傳統聖誕文告在英王私宅錄製，更添個人色彩。",
+   "published": "2026-12-26T01:09:33+08:00",
    "categories": []
   },
   {
@@ -4644,6 +4776,18 @@
    "link": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad",
    "summary": "烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。",
    "published": "2026-12-25T20:39:59+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "bbc_zh",
+   "source": "BBC 中文（繁體）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
+   "link": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad",
+   "summary": "英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。",
+   "published": "2026-12-25T16:26:49+08:00",
    "categories": []
   },
   {
@@ -4716,18 +4860,6 @@
    "link": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad",
    "summary": "這些恆星猶如色彩繽紛、閃閃發光的裝飾品，錢德拉天文台觀測到它們透過氣體和塵埃雲發出光芒。",
    "published": "2026-12-25T08:22:44+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "bbc_zh",
-   "source": "BBC 中文（繁體）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？",
-   "link": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad",
-   "summary": "中國多地政府官員換上外賣平台制服，親自接單、送餐，當起「臥底」騎手，試圖了解這個由演算法主導的龐大勞動市場。",
-   "published": "2026-12-24T08:19:18+08:00",
    "categories": []
   },
   {
@@ -4916,6 +5048,18 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
+   "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？",
+   "link": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad",
+   "summary": "中國多地政府官員換上外賣平台制服，親自接單、送餐，當起「臥底」騎手，試圖了解這個由演算法主導的龐大勞動市場。",
+   "published": "2026-12-24T08:19:18+08:00",
+   "categories": []
+  },
+  {
+   "source_id": "bbc_zh",
+   "source": "BBC 中文（繁體）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
    "title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
    "link": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad",
    "summary": "沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。",
@@ -4944,18 +5088,6 @@
    "link": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad",
    "summary": "中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。",
    "published": "2026-12-03T17:17:24+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "bbc_zh",
-   "source": "BBC 中文（繁體）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
-   "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad",
-   "summary": "美國對伊朗實施海上封鎖，迫使長期依賴廉價伊朗石油的中國獨立煉油廠轉向伊拉克等產油國，面臨成本上升和經營虧損的壓力。即使封鎖解除，伊朗能否重新贏得這些中國買家，仍取決於油價及美國的制裁政策。",
-   "published": "2026-11-27T11:35:06+08:00",
    "categories": []
   },
   {
@@ -5331,6 +5463,27 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
+   "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+   "summary": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the under 16s social media ban, but the end of the year being dominated by cyber-attacks fuelled by AI suggests there will be much more to be done in 2027. After much fanfare and celebration from the Australian government, campaigners and sections of the media in bringing in the ban in December 2025, it quickly became apparent in early 2026 that many teens were evading the ban . Continue reading...",
+   "published": "2026-12-25T22:00:54+08:00",
+   "categories": [
+    "Australia news",
+    "Australian politics",
+    "Social media ban",
+    "Technology",
+    "Cybercrime",
+    "Datacentres - Australia",
+    "Data protection",
+    "Hacking"
+   ]
+  },
+  {
+   "source_id": "guardian_world",
+   "source": "The Guardian（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
    "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
    "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
    "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of Australia drew a pool of cool Antarctic air into southern parts of the continent earlier this week, sweeping away heatwave conditions. Over two days, maximum temperatures across much of low-lying south-eastern Australia fell from the high 30sC -low 40sC on Tuesday to about 20-25C on Christmas Eve, 5-15C below average. Sydney is forecast to reach just 21C on Friday, which would be its coolest Christmas Day for 14 years. Over the higher ground of New South Wales, temperatures fell below zero on the morning of Christmas Eve, turning rain to snow above about 1,700m, which settled on peaks and villages. While further rain and cool conditions are expected on Christmas Day, strengthening and increasingly easterly winds are likely to bring less cold maritime air to the highest ground, reducing the chances of snow. Mainland Australia last had significant Christmas Day snow in 2006. Continue reading...",
@@ -5401,15 +5554,17 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-   "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-   "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news podcast A Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gives a glimpse of what Rockstar could do, should the company ever decide to set a game in Australia. The latest edition of the long-running Grand Theft Auto series sets the open-world game in the fictional state of Leonida, which is modelled on Florida, and its capital city, Vice City as the fictional Miami. Continue reading...",
-   "published": "2026-12-24T22:00:27+08:00",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary general, said on Friday. Continue reading...",
+   "published": "2026-12-26T06:54:57+08:00",
    "categories": [
-    "Games",
-    "Melbourne",
-    "Australia news",
-    "Technology"
+    "Nato",
+    "World news",
+    "Europe",
+    "Finland",
+    "Russia",
+    "Ukraine"
    ]
   },
   {
@@ -5418,15 +5573,61 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+   "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
    "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-   "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour ceasefire agreements planned for the Christmas and new year period. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the same time on Christmas Day. Two more 48-hour pauses are scheduled for the holidays in a tentative sign of progress in the latest US-led negotiations between the two sides. Continue reading...",
-   "published": "2026-12-25T19:58:39+08:00",
+   "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading...",
+   "published": "2026-12-26T05:54:32+08:00",
    "categories": [
     "Ukraine",
     "Russia",
     "World news",
     "Europe"
+   ]
+  },
+  {
+   "source_id": "guardian_world",
+   "source": "The Guardian（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+   "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+   "summary": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine , where he said the civilian victims of Russia’s war on the country were becoming “ever more numerous”. Continue reading...",
+   "published": "2026-12-25T22:57:53+08:00",
+   "categories": [
+    "Pope Leo XIV",
+    "The papacy",
+    "World news",
+    "Catholicism",
+    "Christianity",
+    "Religion",
+    "Vatican",
+    "Italy",
+    "Europe"
+   ]
+  },
+  {
+   "source_id": "guardian_world",
+   "source": "The Guardian（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+   "link": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+   "summary": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is spreading around the world. Sant’Angelo Limosano is a small commune in southern Italy, with just a few hundred people. But its radical ordinance will make it the first place on the continent to recognise bees as sentient beings. Protection and restoration of natural habitats and nesting sites. Creation of flowering ecological corridors connecting urban, agricultural and natural areas. Ecological management of municipal green spaces, favouring native plants and extended flowering periods. Promotion of biological and environmentally sustainable agricultural practices. Installation of bee hotels specifically designed for wild bees. Continue reading...",
+   "published": "2026-12-25T22:00:56+08:00",
+   "categories": [
+    "Bees",
+    "Italy",
+    "Europe",
+    "World news",
+    "Environment",
+    "Insects",
+    "Animals",
+    "Wildlife",
+    "Amazon rainforest",
+    "Biodiversity",
+    "Conservation"
    ]
   },
   {
@@ -5450,61 +5651,6 @@
     "Cities",
     "Real estate",
     "Tax havens"
-   ]
-  },
-  {
-   "source_id": "guardian_world",
-   "source": "The Guardian（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-   "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-   "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December. Continue reading...",
-   "published": "2026-12-25T10:59:32+08:00",
-   "categories": [
-    "Ukraine",
-    "Russia",
-    "Europe",
-    "World news"
-   ]
-  },
-  {
-   "source_id": "guardian_world",
-   "source": "The Guardian（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-   "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-   "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war . Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”. Continue reading...",
-   "published": "2026-12-24T22:06:53+08:00",
-   "categories": [
-    "Ukraine",
-    "Russia",
-    "Volodymyr Zelenskyy",
-    "Europe",
-    "World news",
-    "European Union"
-   ]
-  },
-  {
-   "source_id": "guardian_world",
-   "source": "The Guardian（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-   "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-   "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year. Meta also makes smart glasses in partnership with Oakley. Continue reading...",
-   "published": "2026-12-24T22:01:14+08:00",
-   "categories": [
-    "Meta",
-    "Privacy",
-    "Technology",
-    "Netherlands",
-    "Europe",
-    "World news"
    ]
   },
   {
@@ -5717,6 +5863,62 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
+   "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+   "link": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+   "summary": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were denied timely treatment in the last year, the Guardian can reveal. The NHS target is for at least 85% of patients to wait no more than 62 days from referral to starting treatment. Beginning care rapidly is crucial, as every four-week delay reduces patient survival by an average of 10%. Continue reading...",
+   "published": "2026-12-26T02:06:22+08:00",
+   "categories": [
+    "Cancer",
+    "Hospitals",
+    "NHS",
+    "England",
+    "UK news",
+    "Health",
+    "Society"
+   ]
+  },
+  {
+   "source_id": "guardian_world",
+   "source": "The Guardian（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+   "link": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+   "summary": "Group’s hit song tops festive singles chart on 10th anniversary of George Michael’s death Wham! have secured this year’s UK Christmas No 1 with their festive classic Last Christmas, coinciding with the 10th anniversary of George Michael’s death. Michael and his fellow Wham! star, Andrew Ridgeley, have become the first act to secure the Christmas top spot title three times with the same recording, according to the Official Charts Company. Continue reading...",
+   "published": "2026-12-25T23:30:56+08:00",
+   "categories": [
+    "Music",
+    "UK news",
+    "George Michael",
+    "Christmas",
+    "Culture"
+   ]
+  },
+  {
+   "source_id": "guardian_world",
+   "source": "The Guardian（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+   "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional Christmas Day service at Sandringham as she recovered from the flu . Charles warned against allowing the “white heat of technology” to eclipse the “light of humanity”. He also said that in his travels he had encountered those reaching out to help others in need – the very essence of being human – and something that cannot be “written in computer code or embedded in a microchip”. Continue reading...",
+   "published": "2026-12-25T23:10:36+08:00",
+   "categories": [
+    "King Charles III",
+    "Monarchy",
+    "AI (artificial intelligence)",
+    "UK news",
+    "Christmas"
+   ]
+  },
+  {
+   "source_id": "guardian_world",
+   "source": "The Guardian（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
    "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
    "link": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
    "summary": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a week Neil Kinnock has joined senior politicians in urging Andy Burnham to overhaul paternity leave, admitting that he regrets not having spent more time with his children. Ahead of the publication of a parental leave review, the former leader of the Labour party said the UK should look to countries where fathers had significant paid leave. Continue reading...",
@@ -5756,15 +5958,16 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Several UK festive swims cancelled over new water safety guidelines",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-   "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Swims in Carmarthenshire, Cornwall and Cumbria have all referenced “recent changes” to RNLI guidance on organised events as a reason for their cancellation. Continue reading...",
-   "published": "2026-12-25T17:45:58+08:00",
+   "title": "New York governor extends moratorium on datacenters until end of 2027",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+   "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datacenters utilize 70% renewable energy by 2040. It also limits tax incentives and requires mandatory benefits for host communities of any developments after the ban is lifted. Continue reading...",
+   "published": "2026-12-26T04:12:36+08:00",
    "categories": [
-    "RNLI",
-    "UK news",
-    "Swimming",
-    "Wales"
+    "New York",
+    "US news",
+    "World news",
+    "Datacenters – US",
+    "Kathy Hochul"
    ]
   },
   {
@@ -5773,18 +5976,16 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-   "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-   "summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to pay their bill. The figure includes overdue corporation tax, VAT and pay as you earn, the system used by HM Revenue and Customs to collect income tax and national insurance from employees’ salaries. Continue reading...",
-   "published": "2026-12-25T16:00:47+08:00",
+   "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+   "summary": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement officials, who they claim have provided few details in the week since the shooting took place. Katherine Timmerman, who went by Katie, was killed by a police officer on 15 December following a “confrontation” in the parking lot of Reid’s Country Store in Burns, Oregon, according to a police statement released shortly after the shooting. Continue reading...",
+   "published": "2026-12-26T03:15:56+08:00",
    "categories": [
-    "HMRC",
-    "Politics",
-    "Tax",
-    "Business",
-    "Income tax",
-    "Money",
-    "UK news"
+    "Oregon",
+    "US news",
+    "World news",
+    "West Coast",
+    "US policing"
    ]
   },
   {
@@ -5793,19 +5994,15 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
-   "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-   "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable. Continue reading...",
-   "published": "2026-12-25T14:00:45+08:00",
+   "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+   "summary": "Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office Pete Hegseth, the secretary of defense, has named an evangelical Christian activist with a reported history of making homophobic and racist comments to head the Pentagon’s newly created office overseeing religious policy and “spiritual readiness” for US service members. In statement, the Pentagon named Ryan Higgins, a senior adviser to Hegseth, to oversee the office of religious affairs. According to the release, Higgins has advised the military’s “faith, spiritual resiliency, and initiatives designed to forge an unbreakable warrior ethos since the start of the administration” and “fortify warfighter readiness”. Continue reading...",
+   "published": "2026-12-26T00:49:53+08:00",
    "categories": [
-    "Privacy",
-    "Wearable technology",
-    "Technology policy",
-    "Surveillance",
-    "AI (artificial intelligence)",
-    "Meta",
-    "Technology",
-    "UK news"
+    "US politics",
+    "US news",
+    "Pete Hegseth",
+    "World news"
    ]
   },
   {
@@ -5814,9 +6011,24 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Epstein scandal to continue in 2027 with Democrats on attack and Republicans rejecting Trump, experts say",
+   "title": "Potent US Christmas storm knocks out power and disrupts travel",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+   "summary": "Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern US More than 230,000 homes and businesses were without power in the American north-east on Christmas morning, and more than 1,200 flights are delayed and 320 cancelled across the country, after a potent winter storm swept across the central and eastern US. In the aftermath of the storm, weather forecasters warned of below-average temperatures for 170m Americans, as intense rain clears out of the north-east, leaving residual flooding and cresting rivers, and a freeze-up to follow. Continue reading...",
+   "published": "2026-12-25T23:00:48+08:00",
+   "categories": [
+    "US weather",
+    "US news"
+   ]
+  },
+  {
+   "source_id": "guardian_world",
+   "source": "The Guardian（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
    "link": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
-   "summary": "Political and legal experts say voters will want concrete results after passage of Epstein Files Transparency Act II The Jeffrey Epstein controversy is set to continue in 2027 with Democrats going on the offensive and Republicans potentially rejecting an intransigent Donald Trump as he appears committed to stymying more file releases, experts and advocates say. Trump on 16 December vetoed the bill that mandated the release of more Epstein investigative files and Congress overrode his veto with reportedly the greatest override margin in modern US history. The House of Representatives voted 415 to 5 to reverse Trump’s veto, and senators passed it 98 to 1 – indicating that Epstein will continue to be an issue on the Hill. Continue reading...",
+   "summary": "Political and legal experts say voters will want concrete results after passage of Epstein Files Transparency Act II The Jeffrey Epstein controversy is set to continue in 2027 with Democrats going on the offensive and Republicans potentially rejecting an intransigent Donald Trump as he appears committed to stymying more file releases, experts and advocates say. Trump on 16 December vetoed the bill that mandated the release of more Epstein investigative files and Congress overrode his veto with reportedly the greatest override margin in modern US history. The House of Representatives voted 415-5 to reverse Trump’s veto, and senators passed it 98-1 – indicating that Epstein will continue to be an issue on the Hill. Continue reading...",
    "published": "2026-12-25T20:00:54+08:00",
    "categories": [
     "Jeffrey Epstein",
@@ -5828,103 +6040,15 @@
    ]
   },
   {
-   "source_id": "guardian_world",
-   "source": "The Guardian（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-   "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-   "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
-   "published": "2026-12-25T08:33:24+08:00",
-   "categories": [
-    "Donald Trump",
-    "China",
-    "Cuba",
-    "US news",
-    "AI (artificial intelligence)",
-    "Technology",
-    "US Congress",
-    "Jensen Huang",
-    "Xi Jinping",
-    "Nvidia"
-   ]
-  },
-  {
-   "source_id": "guardian_world",
-   "source": "The Guardian（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
-   "link": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
-   "summary": "Internal memo said military brass had approved 800 flight mission hours for support for next year Pete Hegseth , the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcement ( ICE ) deportation flights from the US next year, according to reports on Thursday. An internal Pentagon memo issued on Monday, obtained by the Hill and the Associated Press, said military brass had approved 800 flight mission hours for aviation transportation support in a controversial departmental crossover. Continue reading...",
-   "published": "2026-12-25T06:56:45+08:00",
-   "categories": [
-    "Pete Hegseth",
-    "US military",
-    "ICE (US Immigration and Customs Enforcement)",
-    "US news"
-   ]
-  },
-  {
-   "source_id": "guardian_world",
-   "source": "The Guardian（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-   "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-   "summary": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US saw their plans snarled by a stormy Christmas Eve that delayed thousands of flights nationwide and caused hazardous road conditions. In the north-east, heavy rain starting overnight on Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year. Continue reading...",
-   "published": "2026-12-25T06:30:27+08:00",
-   "categories": [
-    "US news",
-    "World news"
-   ]
-  },
-  {
-   "source_id": "guardian_world",
-   "source": "The Guardian（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-   "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-   "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive pressure on the leading American companies to outpace each other and Chinese rivals. Continue reading...",
-   "published": "2026-12-25T02:55:21+08:00",
-   "categories": [
-    "OpenAI",
-    "US news",
-    "US politics",
-    "World news",
-    "Technology",
-    "AI (artificial intelligence)"
-   ]
-  },
-  {
    "source_id": "aljazeera",
    "source": "Al Jazeera",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-   "link": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest",
-   "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
-   "published": "2026-12-25T20:38:55+08:00",
-   "categories": [
-    "News"
-   ]
-  },
-  {
-   "source_id": "aljazeera",
-   "source": "Al Jazeera",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u",
-   "summary": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
-   "published": "2026-12-25T20:20:19+08:00",
+   "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226",
+   "summary": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.",
+   "published": "2026-12-26T08:28:49+08:00",
    "categories": [
     "Show Types"
    ]
@@ -5935,12 +6059,12 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-   "link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities",
-   "summary": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
-   "published": "2026-12-25T20:05:58+08:00",
+   "title": "King Charles warns of technology’s potential for harm in Christmas message",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message",
+   "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+   "published": "2026-12-26T08:19:26+08:00",
    "categories": [
-    "Features"
+    "News"
    ]
   },
   {
@@ -5949,10 +6073,80 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia",
-   "summary": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
-   "published": "2026-12-25T20:05:27+08:00",
+   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+   "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+   "published": "2026-12-26T08:00:00+08:00",
+   "categories": [
+    "News"
+   ]
+  },
+  {
+   "source_id": "aljazeera",
+   "source": "Al Jazeera",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
+   "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government",
+   "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+   "published": "2026-12-26T07:50:58+08:00",
+   "categories": [
+    "News"
+   ]
+  },
+  {
+   "source_id": "aljazeera",
+   "source": "Al Jazeera",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "AI Disaster Deadlines",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines",
+   "summary": "Four powerful people put a date on an AI disaster, all within two weeks.",
+   "published": "2026-12-26T07:31:32+08:00",
+   "categories": [
+    "News"
+   ]
+  },
+  {
+   "source_id": "aljazeera",
+   "source": "Al Jazeera",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+   "link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert",
+   "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+   "published": "2026-12-26T07:08:46+08:00",
+   "categories": [
+    "News"
+   ]
+  },
+  {
+   "source_id": "aljazeera",
+   "source": "Al Jazeera",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+   "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+   "published": "2026-12-26T06:13:39+08:00",
+   "categories": [
+    "News"
+   ]
+  },
+  {
+   "source_id": "aljazeera",
+   "source": "Al Jazeera",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan",
+   "summary": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "published": "2026-12-26T05:58:09+08:00",
    "categories": [
     "Show Types"
    ]
@@ -5963,108 +6157,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-   "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
-   "summary": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
-   "published": "2026-12-25T19:32:57+08:00",
-   "categories": [
-    "News"
-   ]
-  },
-  {
-   "source_id": "aljazeera",
-   "source": "Al Jazeera",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-   "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant",
-   "summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
-   "published": "2026-12-25T19:17:31+08:00",
-   "categories": [
-    "News"
-   ]
-  },
-  {
-   "source_id": "aljazeera",
-   "source": "Al Jazeera",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-   "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return",
-   "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
-   "published": "2026-12-25T18:48:41+08:00",
-   "categories": [
-    "News"
-   ]
-  },
-  {
-   "source_id": "aljazeera",
-   "source": "Al Jazeera",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-   "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian",
-   "summary": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
-   "published": "2026-12-25T18:37:24+08:00",
-   "categories": [
-    "News"
-   ]
-  },
-  {
-   "source_id": "aljazeera",
-   "source": "Al Jazeera",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-   "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
-   "summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
-   "published": "2026-12-25T18:04:12+08:00",
-   "categories": [
-    "News"
-   ]
-  },
-  {
-   "source_id": "aljazeera",
-   "source": "Al Jazeera",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Israel finds its military most likely killed captive soldier in Gaza",
-   "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
-   "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
-   "published": "2026-12-25T17:54:06+08:00",
-   "categories": [
-    "News"
-   ]
-  },
-  {
-   "source_id": "aljazeera",
-   "source": "Al Jazeera",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "The language of Jesus, on the lips of Syria’s children",
-   "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children",
-   "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
-   "published": "2026-12-25T17:28:42+08:00",
-   "categories": [
-    "Features"
-   ]
-  },
-  {
-   "source_id": "aljazeera",
-   "source": "Al Jazeera",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Syrians celebrate Christmas amid instability",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability",
-   "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
-   "published": "2026-12-25T17:00:52+08:00",
+   "title": "UK homeless remain on streets despite PM’s festive pledge",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226",
+   "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+   "published": "2026-12-26T04:56:10+08:00",
    "categories": [
     "Show Types"
    ]
@@ -6075,10 +6171,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-   "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
-   "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
-   "published": "2026-12-25T16:54:51+08:00",
+   "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo",
+   "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+   "published": "2026-12-26T04:51:52+08:00",
    "categories": [
     "News"
    ]
@@ -6089,10 +6185,52 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass",
-   "summary": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
-   "published": "2026-12-25T16:49:21+08:00",
+   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends",
+   "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+   "published": "2026-12-26T04:18:38+08:00",
+   "categories": [
+    "News"
+   ]
+  },
+  {
+   "source_id": "aljazeera",
+   "source": "Al Jazeera",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+   "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+   "published": "2026-12-26T04:12:52+08:00",
+   "categories": [
+    "News"
+   ]
+  },
+  {
+   "source_id": "aljazeera",
+   "source": "Al Jazeera",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad",
+   "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+   "published": "2026-12-26T03:45:43+08:00",
+   "categories": [
+    "News"
+   ]
+  },
+  {
+   "source_id": "aljazeera",
+   "source": "Al Jazeera",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Israeli strikes leave widespread destruction across Gaza",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza",
+   "summary": "Israeli strikes leave widespread destruction across Gaza",
+   "published": "2026-12-26T03:15:44+08:00",
    "categories": [
     "Show Types"
    ]
@@ -6103,52 +6241,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "A Christmas of grief for Venezuela families six months after earthquake",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake",
-   "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
-   "published": "2026-12-25T16:46:24+08:00",
-   "categories": [
-    "Show Types"
-   ]
-  },
-  {
-   "source_id": "aljazeera",
-   "source": "Al Jazeera",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-   "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy",
-   "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
-   "published": "2026-12-25T16:15:01+08:00",
-   "categories": [
-    "Opinions"
-   ]
-  },
-  {
-   "source_id": "aljazeera",
-   "source": "Al Jazeera",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Christmas is becoming a luxury for too many Africans",
-   "link": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans",
-   "summary": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
-   "published": "2026-12-25T16:06:18+08:00",
-   "categories": [
-    "Opinions"
-   ]
-  },
-  {
-   "source_id": "aljazeera",
-   "source": "Al Jazeera",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-   "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
-   "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
-   "published": "2026-12-25T15:47:58+08:00",
+   "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+   "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration",
+   "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+   "published": "2026-12-26T03:12:43+08:00",
    "categories": [
     "News"
    ]
@@ -6159,10 +6255,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-   "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
-   "summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
-   "published": "2026-12-25T15:26:31+08:00",
+   "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base",
+   "summary": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "published": "2026-12-26T02:45:31+08:00",
    "categories": [
     "News"
    ]
@@ -6173,12 +6269,12 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-   "link": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer",
-   "summary": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season.",
-   "published": "2026-12-25T15:11:28+08:00",
+   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+   "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau",
+   "summary": "Authorities had previously tightened controls for international media outlets.",
+   "published": "2026-12-26T02:23:08+08:00",
    "categories": [
-    "Sport"
+    "TV News"
    ]
   },
   {
@@ -6187,10 +6283,24 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-   "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue",
-   "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
-   "published": "2026-12-25T14:55:02+08:00",
+   "title": "How is Iran exporting oil despite the US naval blockade?",
+   "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
+   "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+   "published": "2026-12-26T02:18:20+08:00",
+   "categories": [
+    "News Analysis"
+   ]
+  },
+  {
+   "source_id": "aljazeera",
+   "source": "Al Jazeera",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
+   "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+   "published": "2026-12-26T01:57:12+08:00",
    "categories": [
     "News"
    ]
@@ -6201,10 +6311,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-   "link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases",
-   "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
-   "published": "2026-12-25T14:47:54+08:00",
+   "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+   "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+   "summary": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
+   "published": "2026-12-26T01:51:58+08:00",
    "categories": [
     "News"
    ]
@@ -6215,10 +6325,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Iraq’s prime minister says army to be deployed across country",
-   "link": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country",
-   "summary": "Al-Zaidi gov't working to bring all weapons under state control within six months amid efforts to uphold rule of law.",
-   "published": "2026-12-25T14:40:04+08:00",
+   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+   "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+   "published": "2026-12-26T00:09:27+08:00",
    "categories": [
     "News"
    ]
@@ -6229,12 +6339,12 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
-   "link": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket",
-   "summary": "Australia, who trail 1-0 in four-match series, make four changes to their team for the Test in Melbourne.",
-   "published": "2026-12-25T14:37:03+08:00",
+   "title": "Europe’s far right says it is saving Christmas; but from whom?",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom",
+   "summary": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+   "published": "2026-12-25T23:11:51+08:00",
    "categories": [
-    "Sport"
+    "News Analysis"
    ]
   },
   {
@@ -6243,12 +6353,79 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Moment building collapses in Egypt’s Assiut governorate",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate",
-   "summary": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.",
-   "published": "2026-12-25T14:17:18+08:00",
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+   "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+   "published": "2026-12-25T23:10:00+08:00",
    "categories": [
     "News"
+   ]
+  },
+  {
+   "source_id": "aljazeera",
+   "source": "Al Jazeera",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill",
+   "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+   "published": "2026-12-25T23:02:20+08:00",
+   "categories": [
+    "News"
+   ]
+  },
+  {
+   "source_id": "aljazeera",
+   "source": "Al Jazeera",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+   "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+   "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+   "published": "2026-12-25T22:29:32+08:00",
+   "categories": [
+    "News"
+   ]
+  },
+  {
+   "source_id": "nyt_world",
+   "source": "The New York Times（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+   "summary": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
+   "published": "2026-12-26T03:26:08+08:00",
+   "categories": [
+    "Charles III, King of the United Kingdom",
+    "Great Britain",
+    "Royal Families",
+    "Artificial Intelligence",
+    "Christmas",
+    "Speeches and Statements"
+   ]
+  },
+  {
+   "source_id": "nyt_world",
+   "source": "The New York Times（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+   "summary": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+   "published": "2026-12-26T01:47:16+08:00",
+   "categories": [
+    "Russian Invasion of Ukraine (2022)",
+    "European Union",
+    "Europe",
+    "Finland",
+    "Moscow (Russia)",
+    "Russia",
+    "Ukraine"
    ]
   },
   {
@@ -6311,9 +6488,7 @@
     "Russian Invasion of Ukraine (2022)",
     "Politics and Government",
     "International Relations",
-    "Elections",
     "Defense and Military Forces",
-    "Explosions (Accidental)",
     "Deaths (Fatalities)",
     "European Union",
     "Putin, Vladimir V",
@@ -6322,7 +6497,40 @@
     "North Atlantic Treaty Organization",
     "Transnistria (Moldova)",
     "Azerbaijan",
-    "Nagorno-Karabakh"
+    "Nagorno-Karabakh",
+    "Pashinyan, Nikol",
+    "Bombs and Explosives",
+    "Sabotage (Crime)"
+   ]
+  },
+  {
+   "source_id": "nyt_world",
+   "source": "The New York Times（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+   "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+   "summary": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
+   "published": "2026-12-25T23:50:06+08:00",
+   "categories": [
+    "Leo XIV",
+    "Speeches and Statements",
+    "Roman Catholic Church",
+    "Christians and Christianity",
+    "Christmas",
+    "War and Armed Conflicts",
+    "Civilian Casualties",
+    "Humanitarian Aid",
+    "Artificial Intelligence",
+    "Vatican City",
+    "Sudan",
+    "Ukraine",
+    "Gaza Strip",
+    "Russian Invasion of Ukraine (2022)",
+    "Israel-Gaza War (2023- )",
+    "Children and Childhood",
+    "Popes"
    ]
   },
   {
@@ -6334,15 +6542,16 @@
    "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
    "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
    "summary": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
-   "published": "2026-12-25T21:12:57+08:00",
+   "published": "2026-12-25T21:12:58+08:00",
    "categories": [
     "London (England)",
     "Christmas",
     "Transit Systems",
-    "Shutdowns (Institutional)",
     "Railroads",
-    "Prices (Fares, Fees and Rates)",
-    "Boxing Day"
+    "Boxing Day",
+    "Subways",
+    "Buses",
+    "internal-eafs"
    ]
   },
   {
@@ -6377,7 +6586,7 @@
    "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
    "link": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
    "summary": "The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.",
-   "published": "2026-12-25T18:01:01+08:00",
+   "published": "2026-12-25T18:01:02+08:00",
    "categories": [
     "Auctions",
     "Travel and Vacations",
@@ -6421,16 +6630,15 @@
    "published": "2026-12-25T18:01:22+08:00",
    "categories": [
     "Canada",
-    "Eleanor McCain",
-    "McCain Foods Limited",
+    "Mccain Foods Ltd",
     "French Fries",
     "New Brunswick (Canada)",
     "Toronto (Ontario)",
     "Family Business",
     "Suits and Litigation (Civil)",
-    "Corporations",
-    "Finances",
-    "Maple Leaf Foods Incorporated"
+    "Maple Leaf Foods Incorporated",
+    "McCain, Eleanor (Singer)",
+    "Frozen Foods"
    ]
   },
   {
@@ -6444,30 +6652,30 @@
    "summary": "To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
    "published": "2026-12-25T13:01:20+08:00",
    "categories": [
+    "China",
+    "Taiwan",
+    "Smuggling",
     "International Relations",
+    "Artificial Intelligence",
     "Computer Chips",
     "Espionage and Intelligence Services",
     "Politics and Government",
     "International Trade and World Market",
-    "Artificial Intelligence",
     "Embargoes and Sanctions",
     "Nvidia Security Controversy",
-    "Territorial Disputes",
     "Bureau of Industry and Security",
     "Central Military Commission (China)",
     "Commerce Department",
-    "Communist Party of China",
     "Foxconn Technology",
     "Megaspeed International Pte Ltd",
     "Ministry of State Security of the People's Republic of China",
     "NVIDIA Corporation",
     "Super Micro Computer Inc",
     "Taiwan Semiconductor Manufacturing Company Ltd",
-    "China",
     "Hsinchu (Taiwan)",
     "Taipei (Taiwan)",
-    "Taiwan",
-    "United States"
+    "United States",
+    "Hsinchu Science Park (Taiwan)"
    ]
   },
   {
@@ -6490,7 +6698,8 @@
     "Zelensky, Volodymyr",
     "Putin, Vladimir V",
     "Ukraine",
-    "Russia"
+    "Russia",
+    "United States International Relations"
    ]
   },
   {
@@ -6519,95 +6728,20 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-   "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-   "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
-   "published": "2026-12-25T07:06:11+08:00",
+   "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+   "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+   "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
+   "published": "2026-12-26T07:55:27+08:00",
    "categories": [
-    "Third-Country Deportation",
-    "Deportation",
-    "Illegal Immigration",
-    "United States Politics and Government",
-    "Refugees and Displaced Persons",
-    "Asylum, Right of",
-    "International Organization for Migration",
-    "Physicians for Human Rights",
-    "Trump, Donald J",
-    "United Nations",
-    "Central African Republic",
-    "Cameroon",
-    "Congo, Democratic Republic of (Congo-Kinshasa)",
-    "Panama",
-    "Claver-Carone, Mauricio J"
-   ]
-  },
-  {
-   "source_id": "nyt_world",
-   "source": "The New York Times（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-   "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-   "summary": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
-   "published": "2026-12-25T01:44:40+08:00",
-   "categories": [
-    "Pakistan",
-    "Tehrik-e-Taliban",
-    "Khyber-Pakhtunkhwa Province (Pakistan)",
-    "Funerals and Memorials",
-    "Civilian Casualties"
-   ]
-  },
-  {
-   "source_id": "nyt_world",
-   "source": "The New York Times（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
-   "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
-   "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
-   "published": "2026-12-24T21:11:49+08:00",
-   "categories": [
-    "Politics and Government",
-    "Demonstrations, Protests and Riots",
-    "International Relations",
-    "Extradition",
-    "Fugitives",
-    "Defense and Military Forces",
-    "Bangladesh",
-    "India",
-    "Wazed, Hasina",
-    "Bangladesh Awami League",
-    "Bangladesh Nationalist Party"
-   ]
-  },
-  {
-   "source_id": "nyt_world",
-   "source": "The New York Times（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
-   "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-   "summary": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
-   "published": "2026-12-25T19:54:42+08:00",
-   "categories": [
-    "Leo XIV",
-    "Speeches and Statements",
-    "Roman Catholic Church",
-    "Christians and Christianity",
-    "Christmas",
-    "War and Armed Conflicts",
-    "Civilian Casualties",
+    "Nigeria",
+    "Stampedes",
+    "Deaths (Fatalities)",
+    "Food Insecurity",
     "Humanitarian Aid",
-    "Jesus Christ",
-    "Artificial Intelligence",
-    "Vatican City",
-    "Sudan",
-    "Ukraine",
-    "Gaza Strip"
+    "Shortages",
+    "Tinubu, Bola Ahmed",
+    "Amnesty International",
+    "City Boy Movement"
    ]
   },
   {
@@ -6619,15 +6753,10 @@
    "title": "Photos: Christmas Celebrations Around the World",
    "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
    "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-   "published": "2026-12-25T16:48:49+08:00",
+   "published": "2026-12-26T06:14:02+08:00",
    "categories": [
     "Christmas",
-    "Santa Claus",
     "United States",
-    "Christians and Christianity",
-    "Christmas Trees",
-    "Jesus Christ",
-    "Leo XIV",
     "Africa",
     "Alexandria (Va)",
     "Bucharest (Romania)",
@@ -6642,7 +6771,8 @@
     "Thailand",
     "Romania",
     "Potomac River",
-    "Pakistan"
+    "Pakistan",
+    "internal-eafs"
    ]
   },
   {
@@ -6654,7 +6784,7 @@
    "title": "What Nepal’s Flood Survivors Need to Rebuild",
    "link": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
    "summary": "Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.",
-   "published": "2026-12-25T13:00:00+08:00",
+   "published": "2026-12-25T21:23:44+08:00",
    "categories": [
     "Floods",
     "Nepal"
@@ -6669,14 +6799,15 @@
    "title": "Pope Calls for Peace During Christmas Eve Mass",
    "link": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
    "summary": "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.",
-   "published": "2026-12-25T09:34:37+08:00",
+   "published": "2026-12-25T09:34:38+08:00",
    "categories": [
     "Popes",
     "Christmas",
     "Roman Catholic Church",
     "Leo XIV",
     "Rome (Italy)",
-    "Vatican City"
+    "Vatican City",
+    "internal-eafs"
    ]
   },
   {
@@ -6712,10 +6843,28 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
+   "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+   "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+   "summary": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+   "published": "2026-12-25T01:44:40+08:00",
+   "categories": [
+    "Pakistan",
+    "Tehrik-e-Taliban",
+    "Khyber-Pakhtunkhwa Province (Pakistan)",
+    "Funerals and Memorials",
+    "Civilian Casualties"
+   ]
+  },
+  {
+   "source_id": "nyt_world",
+   "source": "The New York Times（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
    "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
    "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
    "summary": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
-   "published": "2026-12-25T06:27:55+08:00",
+   "published": "2026-12-26T06:30:54+08:00",
    "categories": [
     "War and Armed Conflicts",
     "Civilian Casualties",
@@ -6742,6 +6891,30 @@
     "Islamic State in Iraq and Syria (ISIS)",
     "United States Air Force",
     "Lebanon"
+   ]
+  },
+  {
+   "source_id": "nyt_world",
+   "source": "The New York Times（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+   "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+   "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
+   "published": "2026-12-24T21:11:49+08:00",
+   "categories": [
+    "Politics and Government",
+    "Demonstrations, Protests and Riots",
+    "International Relations",
+    "Extradition",
+    "Fugitives",
+    "Defense and Military Forces",
+    "Bangladesh",
+    "India",
+    "Wazed, Hasina",
+    "Bangladesh Awami League",
+    "Bangladesh Nationalist Party"
    ]
   },
   {
@@ -6785,9 +6958,40 @@
     "Greek Civilization",
     "Alexander the Great",
     "Aristotle",
-    "Thessaloniki (Greece)",
     "Archaeology and Anthropology",
-    "internal-eafs"
+    "internal-eafs",
+    "Art",
+    "Rock and Stone",
+    "Macedonia",
+    "Thessaloniki (Greece)"
+   ]
+  },
+  {
+   "source_id": "nyt_world",
+   "source": "The New York Times（World）",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+   "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+   "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+   "published": "2026-12-25T07:06:11+08:00",
+   "categories": [
+    "Third-Country Deportation",
+    "Deportation",
+    "Illegal Immigration",
+    "United States Politics and Government",
+    "Refugees and Displaced Persons",
+    "Asylum, Right of",
+    "International Organization for Migration",
+    "Physicians for Human Rights",
+    "Trump, Donald J",
+    "United Nations",
+    "Central African Republic",
+    "Cameroon",
+    "Congo, Democratic Republic of (Congo-Kinshasa)",
+    "Panama",
+    "Claver-Carone, Mauricio J"
    ]
   },
   {
@@ -7307,7 +7511,7 @@
    "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
    "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
    "summary": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
-   "published": "2026-12-23T02:08:41+08:00",
+   "published": "2026-12-26T08:15:15+08:00",
    "categories": [
     "Freda, Franco (1941-2026)",
     "Terrorism",
@@ -7394,108 +7598,59 @@
    ]
   },
   {
-   "source_id": "nyt_world",
-   "source": "The New York Times（World）",
+   "source_id": "cna_world",
+   "source": "CNA（World）",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "What to Know About the Mysterious New MERS Cases in China",
-   "link": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-   "summary": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.",
-   "published": "2026-12-23T23:10:19+08:00",
+   "title": "Russian missiles target Kyiv after Christmas truce ends",
+   "link": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
+   "summary": "Moscow had rejected Ukrainian and European calls for the ceasefire to be extended.",
+   "published": "2026-12-26T07:34:51+08:00",
    "categories": [
-    "China",
-    "MERS (Middle East Respiratory Syndrome)",
-    "Disease Rates",
-    "Deaths (Fatalities)",
-    "Urumqi (China)",
-    "Xinjiang (China)",
-    "World Health Organization"
+    "World"
    ]
   },
   {
-   "source_id": "nyt_world",
-   "source": "The New York Times（World）",
+   "source_id": "cna_world",
+   "source": "CNA（World）",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
-   "link": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-   "summary": "The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.",
-   "published": "2026-12-22T21:26:38+08:00",
+   "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "link": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+   "summary": "“The risk of unintended escalation is real. Europe must act together to end this war,” President Alexander Stubb says after Finland downs a suspected Russian cruise missile.",
+   "published": "2026-12-26T05:36:00+08:00",
    "categories": [
-    "Beirut, Lebanon, Explosions (2020)",
-    "Lebanon",
-    "Salam, Nawaf",
-    "Beirut (Lebanon)"
+    "World"
    ]
   },
   {
-   "source_id": "nyt_world",
-   "source": "The New York Times（World）",
+   "source_id": "cna_world",
+   "source": "CNA（World）",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-   "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-   "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
-   "published": "2026-12-22T21:04:17+08:00",
+   "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
+   "link": "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
+   "summary": "Civilian suffering in Gaza, Sudan and Ukraine takes centre stage as Pope Leo XIV uses his Christmas blessing to urge an end to global conflict.",
+   "published": "2026-12-26T04:06:00+08:00",
    "categories": [
-    "Russian Invasion of Ukraine (2022)",
-    "Steel and Iron",
-    "Layoffs and Job Reductions",
-    "Factories and Manufacturing",
-    "Mines and Mining",
-    "Labor and Jobs",
-    "Economic Conditions and Trends",
-    "ArcelorMittal SA",
-    "Metinvest Holding LLC",
-    "Zelensky, Volodymyr",
-    "Kryvyi Rih (Ukraine)"
+    "World"
    ]
   },
   {
-   "source_id": "nyt_world",
-   "source": "The New York Times（World）",
+   "source_id": "cna_world",
+   "source": "CNA（World）",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-   "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-   "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
-   "published": "2026-12-25T13:40:21+08:00",
+   "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+   "link": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186",
+   "summary": "King Charles warns AI can bring “great harm” as well as huge benefits, urging humanity and compassion to outrank technology in his Christmas message.",
+   "published": "2026-12-26T03:17:00+08:00",
    "categories": [
-    "Nepal-Tibet Floods (August 2026)",
-    "Orphans and Orphanages",
-    "Global Warming",
-    "Nepal",
-    "Content Type: Personal Profile",
-    "Education (K-12)",
-    "Children and Childhood"
-   ]
-  },
-  {
-   "source_id": "nyt_world",
-   "source": "The New York Times（World）",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
-   "link": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
-   "summary": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.",
-   "published": "2026-12-22T18:01:42+08:00",
-   "categories": [
-    "Colombia",
-    "Revolutionary Armed Forces of Colombia",
-    "Bogota (Colombia)",
-    "De La Espriella, Abelardo",
-    "Santos, Juan Manuel",
-    "Petro, Gustavo",
-    "Treaties",
-    "Salcedo, Doris",
-    "Art",
-    "Monuments and Memorials (Structures)",
-    "Sculpture"
+    "World"
    ]
   },
   {
@@ -7723,59 +7878,115 @@
    ]
   },
   {
-   "source_id": "cna_world",
-   "source": "CNA（World）",
+   "source_id": "france24",
+   "source": "France 24",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Ukraine truce starts after day of massive Russian attacks",
-   "link": "https://www.channelnewsasia.com/world/ukraine-truce-starts-after-day-massive-russian-attacks-6735201",
-   "summary": "The fragile Christmas ceasefire began after a wave of Russian missile and drone attacks killed at least a dozen people across Ukraine, with both sides vowing to retaliate if the agreement is violated.",
-   "published": "2026-12-24T09:33:00+08:00",
+   "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+   "link": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+   "summary": "Qatari broadcaster Al Jazeera \"strongly condemned\" Islamabad's decision to stop its operations in the country on Friday, describing the ban as undermining \"the independence of journalism\". Pakistan's information ministry, for its part, said the network had failed to submit necessary documentation and meet the requirements to continue operating in the country and pointed to Al Jazeera's coverage of a deadly attack on a mining project earlier this month.",
+   "published": "2026-12-26T06:07:57+08:00",
    "categories": [
-    "World"
+    "Asia / Pacific"
    ]
   },
   {
-   "source_id": "cna_world",
-   "source": "CNA（World）",
+   "source_id": "france24",
+   "source": "France 24",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "WHO says COVID-19 jabs still effective",
-   "link": "https://www.channelnewsasia.com/world/who-covid-19-jabs-vaccines-still-effective-6735191",
-   "summary": "",
-   "published": "2026-12-24T09:18:37+08:00",
+   "title": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
+   "link": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
+   "summary": "San Antonio Spurs forward Victor Wembanyama helped his team bar the New York Knicks from a repeat of their victory in June's NBA Finals by scoring 41 points and completing 13 rebounds in a thrilling match in New York's Madison Square Garden on Christmas Day.",
+   "published": "2026-12-26T04:29:56+08:00",
    "categories": [
-    "World"
+    "Sport"
    ]
   },
   {
-   "source_id": "cna_world",
-   "source": "CNA（World）",
+   "source_id": "france24",
+   "source": "France 24",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Australian government services go dark on holiday cyberattack fears",
-   "link": "https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031",
-   "summary": "Services run by Australia’s financial regulator, treasury, employment ministry and tax office will go offline until Jan 4.",
-   "published": "2026-12-24T06:55:00+08:00",
+   "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+   "link": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+   "summary": "The death toll from a mudslide linked to the El Nino weather phenomenon in southeastern Peru rose again Friday to 73, a local official said, with dozens still missing.",
+   "published": "2026-12-26T02:45:39+08:00",
    "categories": [
-    "World ,Business"
+    "Americas"
    ]
   },
   {
-   "source_id": "cna_world",
-   "source": "CNA（World）",
+   "source_id": "france24",
+   "source": "France 24",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Commentary: Why did the life and death of Punch the baby monkey move so many of us?",
-   "link": "https://www.channelnewsasia.com/commentary/punch-japan-baby-monkey-dies-lesson-empathy-6724831",
-   "summary": "In a world scarred by wars, hate crimes and cyberbullying, perhaps our love for a little monkey can teach us something about empathy, says writer Annie Tan.",
-   "published": "2026-12-24T06:00:00+08:00",
+   "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+   "link": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+   "summary": "Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless humanity, the desire ... to help others in need\" in his annual Christmas Day broadcast.",
+   "published": "2026-12-26T01:18:34+08:00",
    "categories": [
-    "Commentary ,World"
+    "Europe"
+   ]
+  },
+  {
+   "source_id": "france24",
+   "source": "France 24",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Ex-PM Hasina plans to enter Bangladesh",
+   "link": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+   "summary": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in India, her potential return has heightened political tensions in Bangladesh, where at least 26 people have been killed in clashes since November. Jack Pownall reports.",
+   "published": "2026-12-26T00:42:59+08:00",
+   "categories": [
+    ""
+   ]
+  },
+  {
+   "source_id": "france24",
+   "source": "France 24",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Myanmar: Tense Christmas in Karen region",
+   "link": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
+   "summary": "Myanmar has been gripped by civil war since a military coup in 2021, with civilians bearing the brunt of the violence. In the predominantly Buddhist country, Christian communities are particularly vulnerable. For them, Christmas Eve is a time of celebration but also fear, as the conflict continues to threaten their safety. South-East Asia correspondent Alix Ostian reports, with translation by Justin McCurry.",
+   "published": "2026-12-25T22:50:44+08:00",
+   "categories": [
+    ""
+   ]
+  },
+  {
+   "source_id": "france24",
+   "source": "France 24",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+   "link": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+   "summary": "Finland's foreign ministry on Friday summoned Russia's ambassador over the \"serious and exceptional\" violation of the country's airspace earlier this week in which a Finnish fighter jet shot down an object believed to be a Russian cruise missile. The cruise missile, known as a Kh-101, has been extensively used in Russian attacks on Ukrainian cities and energy infrastructure.",
+   "published": "2026-12-25T22:42:36+08:00",
+   "categories": [
+    "Europe"
+   ]
+  },
+  {
+   "source_id": "france24",
+   "source": "France 24",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "Ndjili River overflows banks, causing landslides",
+   "link": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
+   "summary": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monday and continued into Thursday, triggering landslides and overwhelming the city’s already inadequate drainage systems, clogged waterways and poor infrastructure. Jack Pownall reports.",
+   "published": "2026-12-25T21:54:41+08:00",
+   "categories": [
+    ""
    ]
   },
   {
@@ -7786,7 +7997,7 @@
    "drop_reason": "",
    "title": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
    "link": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
-   "summary": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women that inspired the world.",
+   "summary": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women who inspired the world.",
    "published": "2026-12-25T20:50:00+08:00",
    "categories": [
     "Culture"
@@ -7868,9 +8079,23 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
+   "title": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
+   "link": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
+   "summary": "A powerful winter storm threatened to disrupt holiday celebrations in the United States after heavy rain, snow and winds caused more than 700 flight cancellations so far on Friday. Some 239,000 households lost power on Christmas Day, mainly on the East Coast.",
+   "published": "2026-12-25T18:09:40+08:00",
+   "categories": [
+    "Americas"
+   ]
+  },
+  {
+   "source_id": "france24",
+   "source": "France 24",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
    "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
    "link": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
-   "summary": "An aide to Bangladesh's ousted prime minister Sheikh Hasina said Wednesday that she was planning to return to her country by Saturday night through a land border. Hasina postponed a previous plan mid-December, citing a lack of cooperation from the Dhaka government. Here are details of her plans.",
+   "summary": "Bangladesh's ousted prime minister Sheikh Hasina is planning to return to her country by Monday through a land border, her party said. Hasina postponed a previous plan mid-December, citing a lack of cooperation from the Dhaka government. Here are details of her plans.",
    "published": "2026-12-25T17:42:12+08:00",
    "categories": [
     "Asia / Pacific"
@@ -7910,9 +8135,9 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Live: NATO chief slams Finland airspace violation as 'dangerous' result of Russia-Ukraine war",
+   "title": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
    "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-   "summary": "NATO chief Mark Rutte said on Friday that the alliance stands in solidarity with Finland, which has accused Russia of violating its airspace with a missile earlier this week. Rutte spoke after Russia rejected a call from Ukraine to extend their Christmas ceasefire as both sides accused each other of violations. Follow our liveblog for the latest updates.",
+   "summary": "The 48-hour Christmas truce between Russia and Ukraine came to an end at 2101 GMT Friday after both sides avoided launching large-scale attacks but reported violations. Moscow and Kyiv are set to hold two further ceasefire periods during the coming two weeks. Meanwhile, Finland's defence ministry said it had detected an apparent new violation of its airspace by what appeared to be a Russian military aircraft, two days after its military shot down an object believed to be a Russian cruise missile. Read our blog to see how the day's events unfolded.",
    "published": "2026-12-25T14:18:22+08:00",
    "categories": [
     "Europe"
@@ -7989,130 +8214,28 @@
    ]
   },
   {
-   "source_id": "france24",
-   "source": "France 24",
+   "source_id": "un_news",
+   "source": "UN News",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "Christmas: What do Ukrainians and Russians think about the truce?",
-   "link": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
-   "summary": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides. Ukraine's air force says it detected Russian drones over the south-eastern region of Zaporizhzhia after the truce began late on Wednesday. And in the eastern city of Kramatorsk, local officials say a Russian strike left residents without gas. Neither report could be independently verified.",
-   "published": "2026-12-25T01:15:11+08:00",
-   "categories": [
-    ""
-   ]
+   "title": "Christmas in Gaza: Wishes of peace and justice for all",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+   "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+   "published": "2026-12-25T20:00:00+08:00",
+   "categories": []
   },
   {
-   "source_id": "france24",
-   "source": "France 24",
+   "source_id": "un_news",
+   "source": "UN News",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
-   "link": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
-   "summary": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad under names such as “Camembert” and “prosciutto”, arguing it will undermine protected European specialities.",
-   "published": "2026-12-25T01:03:38+08:00",
-   "categories": [
-    "Europe"
-   ]
-  },
-  {
-   "source_id": "france24",
-   "source": "France 24",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Ukraine: Is there any chance of an extension to the ceasefire?",
-   "link": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
-   "summary": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our correspondent in Kyiv, Emmanuelle Chaze.",
-   "published": "2026-12-25T01:01:11+08:00",
-   "categories": [
-    ""
-   ]
-  },
-  {
-   "source_id": "france24",
-   "source": "France 24",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-   "summary": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Our correspondent Emmanuelle Chaze tells us more.",
-   "published": "2026-12-24T23:54:34+08:00",
-   "categories": [
-    ""
-   ]
-  },
-  {
-   "source_id": "france24",
-   "source": "France 24",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "How to navigate hot-button debates during the Christmas holidays",
-   "link": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
-   "summary": "AI, wars, the Epstein files… No topic is off the table at Christmas, but some conversations can quickly turn heated. How do we navigate sensitive subjects with family and friends over the festive season? We discuss the art of disagreeing without falling out with Alexander Hurst, Europe columnist for The Guardian and author of Generation Desperation.",
-   "published": "2026-12-24T23:53:37+08:00",
-   "categories": [
-    ""
-   ]
-  },
-  {
-   "source_id": "france24",
-   "source": "France 24",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
-   "link": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
-   "summary": "France’s government decided on Wednesday to bring forward next year’s presidential election by a week, following complaints from candidates and concerns about potential unrest around May Day demonstrations. We discuss the decision with our guest, Lex Paulson, Professor of Collective Intelligence at Mohammed VI Polytechnic University.",
-   "published": "2026-12-24T23:51:46+08:00",
-   "categories": [
-    ""
-   ]
-  },
-  {
-   "source_id": "france24",
-   "source": "France 24",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
-   "link": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
-   "summary": "Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday.",
-   "published": "2026-12-24T23:29:38+08:00",
-   "categories": [
-    "Science"
-   ]
-  },
-  {
-   "source_id": "france24",
-   "source": "France 24",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
-   "link": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
-   "summary": "No sirens, no explosions… The 48-hour Christmas truce upon between Ukraine and Russia appears to be holding despite hundreds of violations reported by both sides.",
-   "published": "2026-12-24T23:27:23+08:00",
-   "categories": [
-    ""
-   ]
-  },
-  {
-   "source_id": "france24",
-   "source": "France 24",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
-   "link": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
-   "summary": "French President Emmanuel Macron said Thursday he had spoken to his Iranian counterpart Masoud Pezeshkian to urge him to put an end to Tehran's “hostile actions” against France. Paris accused Iran's Revolutionary Guards of being behind October's large-scale cyberattacks targeting refrigerators in hundreds of French supermarkets. Pezeshkian's office \"strongly\" rejected the allegations in a statement issued after the call.",
-   "published": "2026-12-24T23:18:33+08:00",
-   "categories": [
-    "France"
-   ]
+   "title": "Yemen: Women forced into roadside births amid funding cuts",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+   "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+   "published": "2026-12-25T20:00:00+08:00",
+   "categories": []
   },
   {
    "source_id": "un_news",
@@ -8447,30 +8570,6 @@
    "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
    "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
    "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
-   "published": "2026-12-18T20:00:00+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "un_news",
-   "source": "UN News",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-   "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
-   "published": "2026-12-18T20:00:00+08:00",
-   "categories": []
-  },
-  {
-   "source_id": "un_news",
-   "source": "UN News",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-   "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
    "published": "2026-12-18T20:00:00+08:00",
    "categories": []
   }
