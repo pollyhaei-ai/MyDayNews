@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<script id="theme-boot">
+/* 喺畫面繪製前先套用上次揀嘅主題，避免閃白 */
+(function(){var t="light";try{var s=localStorage.getItem("mydaynews-theme");if(s==="dark"||s==="light"){t=s;}}catch(e){}document.documentElement.setAttribute("data-theme",t);})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>往日新聞存檔｜每日新聞導航 2026-12-27</title>
+<style>
+body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;margin:0;background:#f5f6f8;color:#1f2328;line-height:1.55}
+header{background:#1f3a5f;color:#fff;padding:20px 16px}
+header h1{margin:0 0 6px;font-size:24px}
+header p{margin:2px 0;font-size:14px;opacity:.9}
+nav{margin-top:10px}
+.topbtns{margin:12px 0 4px!important}
+.btn-leaks{display:inline-block;background:#ffb703;color:#1f2328;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.btn-leaks:hover{background:#ffc933}
+.btn-archive{display:inline-block;background:#fff;color:#1f3a5f;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25);margin-left:8px}
+.btn-archive:hover{background:#e8eef6}
+nav a{color:#fff;margin-right:14px;text-decoration:underline}
+main{max-width:980px;margin:0 auto;padding:16px}
+section{background:#fff;border-radius:10px;padding:14px 18px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h2{font-size:20px;margin:4px 0 12px;border-left:5px solid #1f3a5f;padding-left:10px}
+.badge{font-size:13px;background:#e8eef6;color:#1f3a5f;border-radius:10px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+ol.list{list-style:none;padding:0;margin:0}
+.item{display:flex;gap:12px;padding:12px 0;border-top:1px solid #eee}
+.num{flex:0 0 28px;height:28px;border-radius:50%;background:#1f3a5f;color:#fff;text-align:center;line-height:28px;font-size:14px}
+h3{margin:0 0 4px;font-size:17px}
+h3 a{color:#0b3d91;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.bg{margin:2px 0 6px;color:#444;font-size:15px}
+.links{font-size:13px;color:#666}
+.links a{display:inline-block;margin:2px 6px 2px 0;padding:1px 8px;border:1px solid #c9d4e5;border-radius:12px;color:#1f3a5f;text-decoration:none;background:#f7f9fc}
+.links a:hover{background:#e8eef6}
+.cnt{margin-left:4px;color:#888}
+.warn{color:#a15c00}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{border-bottom:1px solid #eee;padding:5px 6px;text-align:left}
+.ok{color:#1a7f37} .fail{color:#b42318}
+footer{max-width:980px;margin:0 auto;padding:8px 16px 30px;color:#666;font-size:13px}
+
+/* ===== 共用介面：主題切換＋返回頂部（page_ui.py） ===== */
+html{scroll-behavior:smooth}
+header{position:relative}
+.theme-toggle{position:absolute;top:14px;right:14px;z-index:6;cursor:pointer;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:6px 14px;font-size:14px;font-family:inherit;line-height:1.3}
+.theme-toggle:hover{background:rgba(255,255,255,.3)}
+header h1{padding-right:110px}
+#backTop{position:fixed;right:18px;bottom:22px;z-index:50;width:48px;height:48px;border-radius:50%;border:none;cursor:pointer;background:#1f3a5f;color:#fff;font-size:24px;line-height:48px;text-align:center;padding:0;box-shadow:0 3px 10px rgba(0,0,0,.3);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s}
+#backTop.show{opacity:1;visibility:visible;transform:none}
+#backTop:hover{filter:brightness(1.15)}
+#backTop:focus-visible,.theme-toggle:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#backTop{transition:none}}
+.topbtns a{margin-bottom:6px}
+@media (max-width:520px){#backTop{right:12px;bottom:14px;width:44px;height:44px;line-height:44px}.theme-toggle{top:10px;right:10px;padding:5px 10px;font-size:13px}}
+/* ---- 深色主題 ---- */
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] body{background:#12151a;color:#e4e7eb}
+html[data-theme="dark"] header{background:#16283f}
+html[data-theme="dark"] section,html[data-theme="dark"] .card,html[data-theme="dark"] .controls{background:#1c2129;box-shadow:0 1px 3px rgba(0,0,0,.5)}
+html[data-theme="dark"] h2{border-left-color:#6ea8fe}
+html[data-theme="dark"] .badge{background:#243247;color:#bcd4ff}
+html[data-theme="dark"] .num{background:#2f5590}
+html[data-theme="dark"] .item{border-top-color:#2c333d}
+html[data-theme="dark"] h3 a{color:#8cb4ff}
+html[data-theme="dark"] .bg{color:#c3c8cf}
+html[data-theme="dark"] .links{color:#aab1ba}
+html[data-theme="dark"] .links a{border-color:#3a4554;color:#bcd4ff;background:#232b36}
+html[data-theme="dark"] .links a:hover{background:#2c3848}
+html[data-theme="dark"] .cnt{color:#9aa3ad}
+html[data-theme="dark"] .warn{color:#f0b35a}
+html[data-theme="dark"] td,html[data-theme="dark"] th{border-bottom-color:#2c333d}
+html[data-theme="dark"] .ok{color:#56d364}
+html[data-theme="dark"] .fail{color:#ff7b72}
+html[data-theme="dark"] footer{color:#aab1ba}
+html[data-theme="dark"] a{color:#8cb4ff}
+html[data-theme="dark"] nav a,html[data-theme="dark"] header a{color:#fff}
+html[data-theme="dark"] .btn-leaks{background:#e0a400;color:#1a1a1a}
+html[data-theme="dark"] .btn-leaks:hover{background:#f0b820}
+html[data-theme="dark"] .btn-archive{background:#dbe4f0;color:#16283f}
+html[data-theme="dark"] .btn-archive:hover{background:#eef3fa}
+/* 外洩專題庫 */
+html[data-theme="dark"] .controls input[type=search],html[data-theme="dark"] .controls select,html[data-theme="dark"] .controls button{background:#12161c;color:#e4e7eb;border-color:#3a4554}
+html[data-theme="dark"] .controls button.active{background:#8d3d52;color:#fff;border-color:#8d3d52}
+html[data-theme="dark"] #stat{color:#b8bec6}
+html[data-theme="dark"] .meta,html[data-theme="dark"] .group .gcount,html[data-theme="dark"] details{color:#aab1ba}
+html[data-theme="dark"] .tag{background:#2a313b;color:#d5dae0}
+html[data-theme="dark"] .tag.type{background:#3a2730;color:#f0b8c6}
+html[data-theme="dark"] .tag.sus{background:#3d3118;color:#f0c36d;border-color:#7a6230}
+html[data-theme="dark"] .group>h2{border-left-color:#d98aa0}
+html[data-theme="dark"] .empty{color:#aab1ba}
+html[data-theme="dark"] mark{background:#8a6d00;color:#fff}
+html[data-theme="dark"] #backTop{background:#3b6cb5}
+</style>
+</head>
+<body>
+<header>
+<button type="button" id="themeToggle" class="theme-toggle" aria-pressed="false" title="切換深色／淺色">🌙 深色</button>
+  <h1>每日新聞導航</h1>
+  <p>日期：2026-12-27　｜　整理時間：2026-12-27 09:06（Asia/Taipei）　｜　RSS 抓取時間：2026-12-27 09:05（Asia/Taipei）　｜　純文字來源抓取時間：2026-12-27 09:06（Asia/Taipei）</p>
+  <p>標題、一句背景同連結取自各媒體 RSS，以及東方日報／東網、香港01 嘅公開新聞 sitemap 同列表頁（純文字抓取）；同一單新聞已合併，並列唔同媒體原文連結。</p>
+  <p class="topbtns"><a class="btn-leaks" href="../leaks.html">🔒 香港個人資料外洩專題庫 →</a> <a class="btn-archive" href="../archive.html">🗂️ 往日新聞存檔 →</a></p>
+  <nav><a href="#hk">香港焦點</a><a href="#intl">國際大事</a><a href="../leaks.html">個人資料外洩專題庫</a><a href="#src">來源狀態</a></nav>
+</header>
+<main>
+<section id="hk">
+  <h2>香港焦點<span class="badge">10 條</span></h2>
+  
+  <ol class="list">
+<li class="item">
+  <div class="num">1</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227022902785-1227_00822_001.html" target="_blank" rel="noopener">葵涌15歲少年遭Tesla撞飛上「大銀幕」半昏迷送院 司機涉危駕被捕</a></h3>
+    <p class="bg">今日（27日）凌晨1時許，一輛Tesla私家車沿葵芳葵涌道往荃灣方向行駛，在近葵芳閣對開位置撞到一名男子。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227022902785-1227_00822_001.html" target="_blank" rel="noopener" title="葵涌15歲少年遭Tesla撞飛上「大銀幕」半昏迷送院 司機涉危駕被捕">東方日報／東網</a><a href="https://www.hk01.com/突發/60426135/葵芳葵涌道15歲少年捱tesla撞-半昏迷送院-34歲司機涉危駕被捕" target="_blank" rel="noopener" title="葵芳葵涌道15歲少年捱Tesla撞 半昏迷送院 34歲司機涉危駕被捕">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">2</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm" target="_blank" rel="noopener">Livi Bank流動應用程式有異常活動 轉數快功能暫停服務</a></h3>
+    <p class="bg">數字銀行Livi Bank表示，昨日發現流動程式出現有限度的異常活動，目前無證據顯示有任何未經授權交易，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能，以實施額外保護措施保障客戶利益，其他銀行服務不受影響。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227001523397-1227_00822_001.html" target="_blank" rel="noopener" title="Livi Bank 流動應用程式出現異常活動 暫停轉數快功能">東方日報／東網</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm" target="_blank" rel="noopener" title="Livi Bank流動應用程式有異常活動 轉數快功能暫停服務">香港電台</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">3</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882945-20261226.htm" target="_blank" rel="noopener">截至晚上9時 本港逾110萬人次出入境</a></h3>
+    <p class="bg">聖誕節假期長周末第二日，截至晚上9時，本港有超過110萬人次出入境，包括逾54萬人次經各口岸管制站來港；另有大約56萬2千人次離境。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226181120432-1226_00822_001.html" target="_blank" rel="noopener" title="截至晚上9時 逾110萬人次出入境 近74萬為本港居民">東方日報／東網</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1882945-20261226.htm" target="_blank" rel="noopener" title="截至晚上9時 本港逾110萬人次出入境">香港電台</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">4</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/即時中國/60426108/發明倉頡輸入法免費供人使用-中文電腦之父-朱邦復辭世享壽89歲" target="_blank" rel="noopener">發明倉頡輸入法免費供人使用 ｢中文電腦之父｣朱邦復辭世享壽89歲</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226193202650-1226_00822_001.html" target="_blank" rel="noopener" title="倉頡輸入法發明人朱邦復辭世 享年89歲">東方日報／東網</a><a href="https://www.hk01.com/即時中國/60426108/發明倉頡輸入法免費供人使用-中文電腦之父-朱邦復辭世享壽89歲" target="_blank" rel="noopener" title="發明倉頡輸入法免費供人使用 ｢中文電腦之父｣朱邦復辭世享壽89歲">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">5</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/突發/60426104/香港仔黃竹坑道城巴座椅疑藏撳釘-中年男乘客臀部受傷送院" target="_blank" rel="noopener">香港仔黃竹坑道城巴座椅疑藏撳釘 中年男乘客臀部受傷送院</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226201500422-1226_00822_001.html" target="_blank" rel="noopener" title="香港仔城巴座椅藏撳釘 男乘客臀部遭拮傷">東方日報／東網</a><a href="https://www.hk01.com/突發/60426104/香港仔黃竹坑道城巴座椅疑藏撳釘-中年男乘客臀部受傷送院" target="_blank" rel="noopener" title="香港仔黃竹坑道城巴座椅疑藏撳釘 中年男乘客臀部受傷送院">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">6</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226155728518-1226_00822_001.html" target="_blank" rel="noopener">尖沙咀豪華房車與Tesla首尾相撞 一家4口輕傷送院</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226155728518-1226_00822_001.html" target="_blank" rel="noopener" title="尖沙咀豪華房車與Tesla首尾相撞 一家4口輕傷送院">東方日報／東網</a><a href="https://www.hk01.com/突發/60426058/尖沙咀k11-musea對開勞斯萊斯撞tesla-一家四口輕傷送院" target="_blank" rel="noopener" title="尖沙咀K11 Musea對開勞斯萊斯撞Tesla 一家四口輕傷送院">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">7</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/突發/60426051/錦田住宅遭撬門爆竊-戶主失百萬元財物-包括現金首飾勞力士錶" target="_blank" rel="noopener">錦田住宅遭撬門爆竊 戶主失百萬元財物 包括現金首飾勞力士錶</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226145924890-1226_00822_001.html" target="_blank" rel="noopener" title="元朗住宅遭撬門爆竊 損失現金頸鏈等百萬元財物">東方日報／東網</a><a href="https://www.hk01.com/突發/60426051/錦田住宅遭撬門爆竊-戶主失百萬元財物-包括現金首飾勞力士錶" target="_blank" rel="noopener" title="錦田住宅遭撬門爆竊 戶主失百萬元財物 包括現金首飾勞力士錶">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">8</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/突發/60425931/荃灣青朗公路52歲男司機撞壆昏迷-送院搶救不治" target="_blank" rel="noopener">荃灣青朗公路52歲男司機撞壆昏迷 送院搶救不治</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261226/bkn-20261226081820048-1226_00822_001.html" target="_blank" rel="noopener" title="青朗公路私家車自炒撞壆 司機昏迷送院搶救不治">東方日報／東網</a><a href="https://www.hk01.com/突發/60425931/荃灣青朗公路52歲男司機撞壆昏迷-送院搶救不治" target="_blank" rel="noopener" title="荃灣青朗公路52歲男司機撞壆昏迷 送院搶救不治">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">9</div>
+  <div class="body">
+    <h3><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379383/can-hong-kongs-drone-shows-scale-new-heights-end-symphony-lights" target="_blank" rel="noopener">Can Hong Kong’s drone shows scale new heights with end of ‘Symphony of Lights’?</a></h3>
+    <p class="bg">The end of Hong Kong’s “A Symphony of Lights” show at Victoria Harbour presents an opportunity for drone…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379383/can-hong-kongs-drone-shows-scale-new-heights-end-symphony-lights" target="_blank" rel="noopener" title="Can Hong Kong’s drone shows scale new heights with end of ‘Symphony of Lights’?">SCMP 南華早報</a></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">10</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882965-20261227.htm" target="_blank" rel="noopener">截至早上7時半天文台錄得最低8.8度 入冬以來最低紀錄</a></h3>
+    <p class="bg">寒冷天氣警告生效。天文台表示，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://news.rthk.hk/rthk/ch/component/k2/1882965-20261227.htm" target="_blank" rel="noopener" title="截至早上7時半天文台錄得最低8.8度 入冬以來最低紀錄">香港電台</a></div>
+  </div>
+</li>
+  </ol>
+</section>
+<section id="intl">
+  <h2>國際大事<span class="badge">10 條</span></h2>
+  
+  <ol class="list">
+<li class="item">
+  <div class="num">1</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1882946-20261226.htm" target="_blank" rel="noopener">沙特稱攔截也門胡塞武裝導彈 碎片墜落利雅得導致兩死逾廿傷</a></h3>
+    <p class="bg">沙特阿拉伯民防部門表示，一枚也門胡塞武裝的巡航導彈被攔截後，碎片墜落沙特首都利雅得地區，造成兩名女子死亡，24人受傷。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.channelnewsasia.com/world/two-women-killed-riyadh-houthi-missile-6737761" target="_blank" rel="noopener" title="Two women killed in Riyadh by shrapnel from intercepted Houthi missile">CNA</a><a href="https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html" target="_blank" rel="noopener" title="Two Killed in Houthi Attack on Saudi Capital, Authorities Say">New York Times</a><a href="https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60" target="_blank" rel="noopener" title="Houthi drone strike on Yemen school kills 7, wounds 60">SCMP 南華早報</a><a href="https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz" target="_blank" rel="noopener" title="Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz">The Guardian</a><a href="https://www.hk01.com/即時國際/60426132/沙特攔截胡塞武裝巡航導彈-碎片墜落首都利雅得2死24傷" target="_blank" rel="noopener" title="沙特攔截胡塞武裝巡航導彈 碎片墜落首都利雅得2死24傷">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1882946-20261226.htm" target="_blank" rel="noopener" title="沙特稱攔截也門胡塞武裝導彈 碎片墜落利雅得導致兩死逾廿傷">香港電台</a><span class="cnt">6 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">2</div>
+  <div class="body">
+    <h3><a href="https://www.channelnewsasia.com/world/brazil-fire-retirement-home-kills-14-6737721" target="_blank" rel="noopener">Brazil retirement home fire kills at least 14 on Christmas Day</a></h3>
+    <p class="bg">Brazilian Lieutenant Colonel Silva Martins said the facility had valid safety certificates, but there were…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.co.uk/news/articles/cmy5530nvexxo" target="_blank" rel="noopener" title="At least 14 elderly people killed in retirement home fire in Brazil">BBC</a><a href="https://www.channelnewsasia.com/world/brazil-fire-retirement-home-kills-14-6737721" target="_blank" rel="noopener" title="Brazil retirement home fire kills at least 14 on Christmas Day">CNA</a><a href="https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people" target="_blank" rel="noopener" title="Fire at Brazil retirement home kills at least 14 on Christmas Day">SCMP 南華早報</a><a href="https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil" target="_blank" rel="noopener" title="At least 14 die in retirement home fire in Brazil">The Guardian</a><span class="cnt">4 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">3</div>
+  <div class="body">
+    <h3><a href="https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon" target="_blank" rel="noopener">Israel says it killed Hezbollah chief of staff in Lebanon</a></h3>
+    <p class="bg">The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon" target="_blank" rel="noopener" title="Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon">Al Jazeera</a><a href="https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html" target="_blank" rel="noopener" title="Israel Targets Senior Hezbollah Leader in Lebanon">New York Times</a><a href="https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon" target="_blank" rel="noopener" title="Israel says it killed Hezbollah chief of staff in Lebanon">SCMP 南華早報</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">4</div>
+  <div class="body">
+    <h3><a href="https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends" target="_blank" rel="noopener">Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends</a></h3>
+    <p class="bg">Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251" target="_blank" rel="noopener" title="Russia pounds Kyiv with missiles after Christmas ceasefire, one person killed">CNA</a><a href="https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends" target="_blank" rel="noopener" title="Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends">France 24</a><a href="https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia" target="_blank" rel="noopener" title="Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says">The Guardian</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">5</div>
+  <div class="body">
+    <h3><a href="https://www.france24.com/en/us-warship-spotted-off-cuban-coast" target="_blank" rel="noopener">US warship spotted off Cuban coast</a></h3>
+    <p class="bg">A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.channelnewsasia.com/world/us-warship-spotted-cuba-tension-6737286" target="_blank" rel="noopener" title="US warship spotted off Cuba as fears of military strike mount">CNA</a><a href="https://www.france24.com/en/us-warship-spotted-off-cuban-coast" target="_blank" rel="noopener" title="US warship spotted off Cuban coast">France 24</a><a href="https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast" target="_blank" rel="noopener" title="US military tight-lipped after warship spotted off Cuba’s coast">SCMP 南華早報</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">6</div>
+  <div class="body">
+    <h3><a href="https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html" target="_blank" rel="noopener">King Charles Warns of A.I. Dangers in Christmas Address</a></h3>
+    <p class="bg">The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186" target="_blank" rel="noopener" title="King Charles warns AI must not eclipse humanity in Christmas message">CNA</a><a href="https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message" target="_blank" rel="noopener" title="King Charles III says technology must not &#x27;eclipse&#x27; humanity in annual Christmas message">France 24</a><a href="https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html" target="_blank" rel="noopener" title="King Charles Warns of A.I. Dangers in Christmas Address">New York Times</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">7</div>
+  <div class="body">
+    <h3><a href="https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers" target="_blank" rel="noopener">Boko Haram attack kills more than 50 Chadian soldiers</a></h3>
+    <p class="bg">A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.co.uk/news/articles/cm700e9dg8xwo" target="_blank" rel="noopener" title="Boko Haram kills 56 Chad soldiers near Niger border, army says">BBC</a><a href="https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers" target="_blank" rel="noopener" title="Boko Haram attack kills more than 50 Chadian soldiers">France 24</a><a href="https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military" target="_blank" rel="noopener" title="Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence">The Guardian</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">8</div>
+  <div class="body">
+    <h3><a href="https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador" target="_blank" rel="noopener">El Nino-linked landslides kill at least 17 in Ecuador</a></h3>
+    <p class="bg">Floods and landslides have killed at least 17 people in Ecuador’s northwestern Esmeraldas region after…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador" target="_blank" rel="noopener" title="El Nino-linked landslides kill at least 17 in Ecuador">France 24</a><a href="https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains" target="_blank" rel="noopener" title="At least 17 dead in Ecuador landslides triggered by heavy rains">SCMP 南華早報</a><a href="https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru" target="_blank" rel="noopener" title="Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70">The Guardian</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">9</div>
+  <div class="body">
+    <h3><a href="https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad" target="_blank" rel="noopener">英王聖誕文告談 AI：科技絕不能掩蓋人性光輝</a></h3>
+    <p class="bg">今年的傳統聖誕文告在英王私宅錄製，更添個人色彩。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad" target="_blank" rel="noopener" title="英王聖誕文告談 AI：科技絕不能掩蓋人性光輝">BBC 中文</a><a href="https://hk.on.cc/hk/bkn/cnt/intnews/20261226/bkn-20261226123034266-1226_00992_001.html" target="_blank" rel="noopener" title="英王聖誕文告 籲勿讓科技白熱化掩蓋人性光芒">東方日報／東網</a><a href="https://www.hk01.com/即時國際/60425915/英王查理斯三世聖誕文告示警ai風險-科技不能掩蓋人性光輝-有片" target="_blank" rel="noopener" title="英王查理斯三世聖誕文告示警AI風險：科技不能掩蓋人性光輝">香港01</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">10</div>
+  <div class="body">
+    <h3><a href="https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html" target="_blank" rel="noopener">Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile</a></h3>
+    <p class="bg">President Alexander Stubb said this did not seem to be a deliberate attack.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951" target="_blank" rel="noopener" title="Finland says object it shot down was &#x27;highly likely&#x27; Russian cruise missile, reports new airspace violation">CNA</a><a href="https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html" target="_blank" rel="noopener" title="Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile">New York Times</a><a href="https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland" target="_blank" rel="noopener" title="Nato to bolster defences after suspected Russian missile shot down over Finland">The Guardian</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+  </ol>
+</section>
+<section id="src">
+  <h2>來源狀態（RSS ＋ 純文字）</h2>
+  <table><tr><th>來源</th><th>狀態</th><th>HTTP</th><th>條目</th><th>說明</th></tr>
+  <tr><td>香港電台（港聞）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>香港電台（國際）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>政府新聞網</td><td class="ok">成功</td><td>200</td><td>15</td><td></td></tr><tr><td>政府新聞公報</td><td class="ok">成功</td><td>200</td><td>100</td><td></td></tr><tr><td>南華早報 SCMP（Hong Kong）</td><td class="ok">成功</td><td>200</td><td>50</td><td></td></tr><tr><td>南華早報 SCMP（News）</td><td class="ok">成功</td><td>200</td><td>50</td><td></td></tr><tr><td>星島頭條</td><td class="ok">成功</td><td>200</td><td>100</td><td></td></tr><tr><td>巴士的報</td><td class="ok">成功</td><td>200</td><td>10</td><td></td></tr><tr><td>東方日報</td><td class="fail">失敗</td><td>200</td><td>20</td><td>RSS 已停止更新（最新條目 2020-07-11）</td></tr><tr><td>明報</td><td class="fail">失敗</td><td>403</td><td>0</td><td>HTTP 403；urllib 亦失敗（403）</td></tr><tr><td>香港01</td><td class="fail">失敗</td><td>404</td><td>0</td><td>HTTP 404；urllib 亦失敗（404）</td></tr><tr><td>BBC News（World）</td><td class="ok">成功</td><td>200</td><td>31</td><td></td></tr><tr><td>BBC 中文（繁體）</td><td class="ok">成功</td><td>200</td><td>38</td><td></td></tr><tr><td>The Guardian（World）</td><td class="ok">成功</td><td>200</td><td>45</td><td></td></tr><tr><td>Al Jazeera</td><td class="ok">成功</td><td>200</td><td>25</td><td></td></tr><tr><td>The New York Times（World）</td><td class="ok">成功</td><td>200</td><td>52</td><td></td></tr><tr><td>CNA（World）</td><td class="ok">成功</td><td>200</td><td>18</td><td></td></tr><tr><td>France 24</td><td class="ok">成功</td><td>200</td><td>24</td><td></td></tr><tr><td>UN News</td><td class="ok">成功</td><td>200</td><td>30</td><td></td></tr><tr><td>Reuters</td><td class="fail">失敗</td><td>404</td><td>0</td><td>HTTP 404；urllib 亦失敗（404）</td></tr><tr><td>AP</td><td class="fail">失敗</td><td>403</td><td>0</td><td>HTTP 403；urllib 亦失敗（403）</td></tr><tr><td>東方日報／東網（純文字：新聞 sitemap＋列表頁）</td><td class="ok">成功</td><td>200; 200; 200; 200</td><td>133</td><td>港聞 sitemap 86 條、國際 sitemap 50 條；列表頁補地區同摘要 10 條</td></tr><tr><td>香港01（純文字：新聞 sitemap＋首頁）</td><td class="ok">成功</td><td>200; 200</td><td>833</td><td>新聞 sitemap 833 條（只保留港聞／國際新聞版）；首頁內嵌摘要 18 條</td></tr><tr><td>明報（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://news.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://www.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://ol.mingpao.com/ldy/main.php → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/htm/News/20261214/index.htm → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/robots.txt → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容</td></tr><tr><td>Reuters（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://www.reuters.com/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/world/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/arc/outboundfeeds/news-sitemap/?outputType=xml → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；另外 https://www.reuters.com/robots.txt 寫明未經 Reuters 事先書面同意，禁止以自動方式收集 reuters.com 內容，而且 User-agent: * 係 Disallow: /</td></tr><tr><td>AP（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://apnews.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/hub/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/news-sitemap-content.xml → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容</td></tr>
+  </table>
+</section>
+</main>
+<footer>由 Python 腳本抓取 RSS 及公開網頁／新聞 sitemap 純文字並生成。背景句子摘自來源摘要，未經改寫內容；英文來源保留原文。</footer>
+<button type="button" id="backTop" aria-label="返回頂部" title="返回頂部">↑</button>
+<script id="ui-controls">
+(function(){
+  var KEY="mydaynews-theme";
+  var root=document.documentElement;
+  var btn=document.getElementById("themeToggle");
+  function cur(){return root.getAttribute("data-theme")==="dark"?"dark":"light";}
+  function label(){if(!btn)return;var d=cur()==="dark";btn.textContent=d?"☀️ 淺色":"🌙 深色";btn.setAttribute("aria-pressed",d?"true":"false");btn.title=d?"切換為淺色":"切換為深色";}
+  function setTheme(t,save){root.setAttribute("data-theme",t);if(save){try{localStorage.setItem(KEY,t);}catch(e){}}label();}
+  if(btn){btn.addEventListener("click",function(){setTheme(cur()==="dark"?"light":"dark",true);});}
+  window.addEventListener("storage",function(e){if(e.key===KEY&&(e.newValue==="dark"||e.newValue==="light")){setTheme(e.newValue,false);}});
+  label();
+  var top=document.getElementById("backTop");
+  function onScroll(){var y=window.pageYOffset||root.scrollTop||0;top.classList.toggle("show",y>300);}
+  top.addEventListener("click",function(){
+    var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    try{window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});}catch(e){window.scrollTo(0,0);}
+    var h=document.querySelector("header h1");if(h){h.setAttribute("tabindex","-1");try{h.focus({preventScroll:true});}catch(e){}}
+  });
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
