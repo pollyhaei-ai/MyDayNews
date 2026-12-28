@@ -1,97 +1,102 @@
 {
-  "date": "2026-12-26",
-  "note": "夜晚自動精選後，合併同一單新聞嘅中英文報道，並剔除誤併入嘅唔相關來源。",
+  "date": "2026-12-28",
+  "note": "朝早自動精選後，合併同一單新聞嘅中英文報道，並剔除誤併入嘅唔相關來源。",
   "hk": [
     {
-      "match": "國泰﹕受大雪影響轉飛東京航班已重新出發 安全抵達札幌"
+      "match": "洪水橋私家車與電單車相撞 鐵騎士頭流血重傷 昏迷送院搶救"
     },
     {
-      "match": "發明人倉頡輸入法供免費使用 中文電腦之父朱邦復逝世享年89歲"
+      "match": "土瓜灣兩私家車相撞釀3傷 45歲男司機涉酒駕被捕"
     },
     {
-      "match": "漁護署：全日約2150人預約到訪破邊洲段 當中約740人爽約"
+      "match": "警方灣仔打擊非法兜售演唱會門票 一對男女被票控"
     },
     {
-      "match": "截至下午4時 本港逾70萬人次出入境"
+      "match": "九龍灣單位拖板電線短路起火 一家三口吸入濃煙不適送院"
     },
     {
-      "match": "尖沙咀豪華房車與Tesla首尾相撞 一家4口輕傷送院",
-      "merge": [
-        "Tesla car hit by Rolls-Royce outside Tsim Sha Tsui shopping centre, police say"
-      ]
+      "match": "慈康邨一個單位有電暖水袋疑短路過熱起火 一對夫婦不適送院"
     },
     {
-      "match": "錦田住宅遭撬門爆竊 戶主失百萬元財物 包括現金首飾勞力士錶"
+      "match": "陳茂波：明年外圍環境仍充滿變數"
     },
     {
-      "match": "荃灣青朗公路52歲男司機撞壆昏迷 送院搶救不治"
+      "match": "今早最低氣溫8.8度 入冬以來最低紀錄"
     },
     {
-      "match": "聖誕節｜李家超禮賓府派對幼兒家庭同歡：孩子笑容是最棒聖誕禮物"
+      "match": "六合彩新年金多寶今晚開售 頭獎1.28億歷來最高"
     },
     {
-      "match": "民政事務總署已開放18間臨時避寒中心"
+      "match": "洪水橋車場起火焚5車 疑被闢作「鬼油站」 附近一男燒傷未知關聯"
     },
     {
-      "match": "曾3度求診 11歲男童染甲流併發腦病變 情況嚴重留醫瑪嘉烈PICU"
+      "match": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院"
     }
   ],
   "intl": [
     {
-      "match": "Chad says 56 soldiers killed in Boko Haram attack"
-    },
-    {
-      "match": "King Charles Warns of A.I. Dangers in Christmas Address",
-      "merge": [
-        "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
-        "英王查理斯三世聖誕文告 籲世界保留真誠善良寬恕價值觀"
-      ]
-    },
-    {
-      "match": "At least 14 elderly people killed in retirement home fire in Brazil"
-    },
-    {
-      "match": "US warship spotted off Cuban coast",
-      "merge": [
-        "美軍軍艦被拍攝到出現在古巴近海",
-        "美軍艦現身古巴外海 路透：近距離掠過郵輪引軍事打擊憂慮",
-        "美艦現蹤東部海域 古巴軍方關塔那摩部署火箭炮"
-      ]
-    },
-    {
-      "match": "Ex-PM Hasina plans to enter Bangladesh"
-    },
-    {
-      "match": "Vucic's SNS boycotting presidential vote",
+      "match": "沙特攔截胡塞武裝巡航導彈 碎片墜落首都利雅得2死24傷",
       "drop_links": [
-        "Blasts in Serbia Send Message",
-        "Trump questions suspected Russian sabotage behind Serbia blasts"
-      ]
-    },
-    {
-      "match": "El Nino-linked landslides kill at least 17 in Ecuador"
-    },
-    {
-      "match": "北韓外務省備忘錄 揭露日本加速轉向戰爭國家罪行",
-      "drop_links": [
-        "ski resort",
-        "risking their lives to flee"
-      ]
-    },
-    {
-      "match": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile"
-    },
-    {
-      "match": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "Taiz",
+        "taiz"
+      ],
       "merge": [
-        "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
-        "俄軍聖誕停火結束空襲基輔釀1死",
-        "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-        "Kyiv hit with missiles shortly after Christmas ceasefire ends",
-        "俄烏首階段節日停火結束 烏克蘭首都基輔隨即遭空襲至少11傷",
-        "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
-        "俄烏首輪聖誕停火結束 基輔隨即傳爆炸聲 普京拒延長休戰"
+        "沙特攔截胡塞武裝巡航導彈 碎片墜落首都利雅得2死24傷"
       ]
+    },
+    {
+      "match": "「學生再次獲勝」公民團體宣布薩伊契奇勝出塞爾維亞總統選舉",
+      "merge": [
+        "Serbia's student-led movement declares victory in presidential election",
+        "Voting underway in Serbia",
+        "塞爾維亞總統選舉開始投票"
+      ],
+      "drop_links": [
+        "Blasts in Serbia"
+      ]
+    },
+    {
+      "match": "喀麥隆一場演唱會開始前人踩人釀21死 總理要求各部門及時通報",
+      "merge": [
+        "At least 21 killed in Cameroon crowd crush before French rapper’s show",
+        "喀麥隆演唱會前人踩人 增至21死31人傷 總理促部門通報最新情況"
+      ]
+    },
+    {
+      "match": "國泰航班赴倫敦希斯路途中因技術問題轉飛成都 所有人員安全"
+    },
+    {
+      "match": "黎巴嫩總統斥以軍襲擊構成危險升級 真主黨證實高級指揮官身亡",
+      "merge": [
+        "Hezbollah commander killed near Beirut",
+        "Hezbollah warns commander’s killing will have ‘dangerous consequences’"
+      ]
+    },
+    {
+      "match": "內塔尼亞胡號召示威 釀暴力衝突致31警傷 揚言持續至新政府倒台",
+      "merge": [
+        "Pro-Netanyahu supporters clash with police, set fires"
+      ]
+    },
+    {
+      "match": "特朗普暗示或將攻打古巴 美國會議員警告：未授權開戰違法違憲",
+      "merge": [
+        "US lawmakers warn against launching Cuba military action"
+      ]
+    },
+    {
+      "match": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return"
+    },
+    {
+      "match": "特朗普憂損美中關係拒簽晶片出口管制法案 允自動生效",
+      "merge": [
+        "Trump says he will not sign bill tightening AI chip export restrictions",
+        "特朗普不簽新芯片法 按憲法1月1日自動生效 預告中國將大力反制",
+        "特朗普指不會簽署管制先進人工智能晶片出口法案 讓法案自動生效"
+      ]
+    },
+    {
+      "match": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:06:53+08:00",
+ "generated_at": "2026-12-28T09:08:11+08:00",
  "timezone": "Asia/Taipei",
  "page_date": "2026-12-28",
  "window_hours": 40,
@@ -336,7 +336,7 @@
  "clusters": [
   {
    "region": "intl",
-   "score": 21.13,
+   "score": 21.12,
    "media_count": 6,
    "latest": "2026-12-28T04:37:26+08:00",
    "title": "沙特攔截胡塞武裝巡航導彈 碎片墜落首都利雅得2死24傷",
@@ -821,7 +821,7 @@
   },
   {
    "region": "intl",
-   "score": 9.37,
+   "score": 9.36,
    "media_count": 2,
    "latest": "2026-12-28T07:30:10+08:00",
    "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
@@ -1061,7 +1061,7 @@
   },
   {
    "region": "intl",
-   "score": 8.91,
+   "score": 8.9,
    "media_count": 2,
    "latest": "2026-12-28T01:59:10+08:00",
    "title": "Nepal helicopter crash kills 4",
@@ -1091,7 +1091,7 @@
   },
   {
    "region": "hk",
-   "score": 8.88,
+   "score": 8.87,
    "media_count": 2,
    "latest": "2026-12-28T07:38:11+08:00",
    "title": "洪水橋私家車與電單車相撞 鐵騎士頭流血重傷 昏迷送院搶救",
@@ -1301,7 +1301,7 @@
   },
   {
    "region": "intl",
-   "score": 8.4,
+   "score": 8.39,
    "media_count": 2,
    "latest": "2026-12-27T19:52:15+08:00",
    "title": "商務部：將適時公布針對美國兩宗貿易壁壘調查的最終結論",
@@ -1331,7 +1331,7 @@
   },
   {
    "region": "hk",
-   "score": 8.38,
+   "score": 8.37,
    "media_count": 2,
    "latest": "2026-12-27T19:38:04+08:00",
    "title": "陳茂波：明年外圍環境仍充滿變數",
@@ -1391,7 +1391,7 @@
   },
   {
    "region": "hk",
-   "score": 8.3,
+   "score": 8.29,
    "media_count": 2,
    "latest": "2026-12-27T18:39:32+08:00",
    "title": "六合彩新年金多寶今晚開售 頭獎1.28億歷來最高",
@@ -1555,36 +1555,6 @@
    ]
   },
   {
-   "region": "hk",
-   "score": 6.49,
-   "media_count": 2,
-   "latest": "2026-12-27T02:56:59+08:00",
-   "title": "葵涌15歲少年遭Tesla撞飛上「大銀幕」半昏迷送院 司機涉危駕被捕",
-   "background": "葵涌15歲少年遭Tesla撞飛上「大銀幕」半昏迷送院 司機涉危駕被捕",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227022902785-1227_00822_001.html",
-     "title": "葵涌15歲少年遭Tesla撞飛上「大銀幕」半昏迷送院 司機涉危駕被捕",
-     "published": "2026-12-27T02:29:02+08:00",
-     "official": false
-    },
-    {
-     "media": "香港01",
-     "url": "https://www.hk01.com/突發/60426135/葵芳葵涌道15歲少年捱tesla撞-半昏迷送院-34歲司機涉危駕被捕",
-     "title": "葵芳葵涌道15歲少年捱Tesla撞 半昏迷送院 34歲司機涉危駕被捕",
-     "published": "2026-12-27T02:56:59+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "葵涌15歲少年遭Tesla撞飛上「大銀幕」半昏迷送院 司機涉危駕被捕",
-    "葵芳葵涌道15歲少年捱Tesla撞 半昏迷送院 34歲司機涉危駕被捕"
-   ]
-  },
-  {
    "region": "intl",
    "score": 6.48,
    "media_count": 1,
@@ -1632,28 +1602,6 @@
    "region": "intl",
    "score": 6.48,
    "media_count": 1,
-   "latest": "2026-12-28T08:49:15+08:00",
-   "title": "特朗普不簽新芯片法 按憲法1月1日自動生效 預告中國將大力反制",
-   "background": "美國總統特朗普說，他不會簽署加強管制先進人工智能晶片出口的法案，但會讓它在沒有總統簽名的情況下自動生效。",
-   "background_source": "巴士的報",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "巴士的報",
-     "url": "https://www.bastillepost.com/hongkong/article/17478297-%e7%89%b9%e6%9c%97%e6%99%ae%e4%b8%8d%e7%b0%bd%e6%96%b0%e8%8a%af%e7%89%87%e6%b3%95-%e6%8c%89%e6%86%b2%e6%b3%951%e6%9c%881%e6%97%a5%e8%87%aa%e5%8b%95%e7%94%9f%e6%95%88-%e9%a0%90%e5%91%8a%e4%b8%ad",
-     "title": "特朗普不簽新芯片法 按憲法1月1日自動生效 預告中國將大力反制",
-     "published": "2026-12-28T08:49:15+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "特朗普不簽新芯片法 按憲法1月1日自動生效 預告中國將大力反制"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 6.48,
-   "media_count": 1,
    "latest": "2026-12-28T08:52:59+08:00",
    "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
    "background": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
@@ -1670,6 +1618,58 @@
    ],
    "member_titles": [
     "Key Malaysian political coalition heeds king, agrees to stay in government"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 6.48,
+   "media_count": 2,
+   "latest": "2026-12-27T02:56:59+08:00",
+   "title": "葵涌15歲少年遭Tesla撞飛上「大銀幕」半昏迷送院 司機涉危駕被捕",
+   "background": "葵涌15歲少年遭Tesla撞飛上「大銀幕」半昏迷送院 司機涉危駕被捕",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227022902785-1227_00822_001.html",
+     "title": "葵涌15歲少年遭Tesla撞飛上「大銀幕」半昏迷送院 司機涉危駕被捕",
+     "published": "2026-12-27T02:29:02+08:00",
+     "official": false
+    },
+    {
+     "media": "香港01",
+     "url": "https://www.hk01.com/突發/60426135/葵芳葵涌道15歲少年捱tesla撞-半昏迷送院-34歲司機涉危駕被捕",
+     "title": "葵芳葵涌道15歲少年捱Tesla撞 半昏迷送院 34歲司機涉危駕被捕",
+     "published": "2026-12-27T02:56:59+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "葵涌15歲少年遭Tesla撞飛上「大銀幕」半昏迷送院 司機涉危駕被捕",
+    "葵芳葵涌道15歲少年捱Tesla撞 半昏迷送院 34歲司機涉危駕被捕"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 6.47,
+   "media_count": 1,
+   "latest": "2026-12-28T08:49:15+08:00",
+   "title": "特朗普不簽新芯片法 按憲法1月1日自動生效 預告中國將大力反制",
+   "background": "美國總統特朗普說，他不會簽署加強管制先進人工智能晶片出口的法案，但會讓它在沒有總統簽名的情況下自動生效。",
+   "background_source": "巴士的報",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "巴士的報",
+     "url": "https://www.bastillepost.com/hongkong/article/17478297-%e7%89%b9%e6%9c%97%e6%99%ae%e4%b8%8d%e7%b0%bd%e6%96%b0%e8%8a%af%e7%89%87%e6%b3%95-%e6%8c%89%e6%86%b2%e6%b3%951%e6%9c%881%e6%97%a5%e8%87%aa%e5%8b%95%e7%94%9f%e6%95%88-%e9%a0%90%e5%91%8a%e4%b8%ad",
+     "title": "特朗普不簽新芯片法 按憲法1月1日自動生效 預告中國將大力反制",
+     "published": "2026-12-28T08:49:15+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "特朗普不簽新芯片法 按憲法1月1日自動生效 預告中國將大力反制"
    ]
   },
   {
@@ -1692,28 +1692,6 @@
    ],
    "member_titles": [
     "晨鳴紙業自8月中以來新增涉訴案件177件 涉款2.33億人幣"
-   ]
-  },
-  {
-   "region": "hk",
-   "score": 6.46,
-   "media_count": 1,
-   "latest": "2026-12-28T08:34:40+08:00",
-   "title": "瑞典世青冰球賽擊敗斯洛伐克 捷克挫拉脫維亞",
-   "background": "世界青年冰球錦標賽周日進行多場賽事，衛冕冠軍瑞典在首戰落敗後迅速回勇，以5比2反勝斯洛伐克。",
-   "background_source": "巴士的報",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "巴士的報",
-     "url": "https://www.bastillepost.com/hongkong/article/17478423-%e7%91%9e%e5%85%b8%e4%b8%96%e9%9d%92%e5%86%b0%e7%90%83%e8%b3%bd%e6%93%8a%e6%95%97%e6%96%af%e6%b4%9b%e4%bc%90%e5%85%8b-%e6%8d%b7%e5%85%8b%e6%8c%ab%e6%8b%89%e8%84%ab%e7%b6%ad%e4%ba%9e",
-     "title": "瑞典世青冰球賽擊敗斯洛伐克 捷克挫拉脫維亞",
-     "published": "2026-12-28T08:34:40+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "瑞典世青冰球賽擊敗斯洛伐克 捷克挫拉脫維亞"
    ]
   },
   {
@@ -1742,6 +1720,28 @@
    "region": "hk",
    "score": 6.45,
    "media_count": 1,
+   "latest": "2026-12-28T08:34:40+08:00",
+   "title": "瑞典世青冰球賽擊敗斯洛伐克 捷克挫拉脫維亞",
+   "background": "世界青年冰球錦標賽周日進行多場賽事，衛冕冠軍瑞典在首戰落敗後迅速回勇，以5比2反勝斯洛伐克。",
+   "background_source": "巴士的報",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "巴士的報",
+     "url": "https://www.bastillepost.com/hongkong/article/17478423-%e7%91%9e%e5%85%b8%e4%b8%96%e9%9d%92%e5%86%b0%e7%90%83%e8%b3%bd%e6%93%8a%e6%95%97%e6%96%af%e6%b4%9b%e4%bc%90%e5%85%8b-%e6%8d%b7%e5%85%8b%e6%8c%ab%e6%8b%89%e8%84%ab%e7%b6%ad%e4%ba%9e",
+     "title": "瑞典世青冰球賽擊敗斯洛伐克 捷克挫拉脫維亞",
+     "published": "2026-12-28T08:34:40+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "瑞典世青冰球賽擊敗斯洛伐克 捷克挫拉脫維亞"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 6.45,
+   "media_count": 1,
    "latest": "2026-12-28T08:34:19+08:00",
    "title": "深演智能與BytePlus推面向TikTok海外社交媒體AI營銷解決方案",
    "background": "深演智能(02723)宣布，與BytePlus達成深度合作，聯合推出面向TikTok的海外社交媒體AI營銷解決⽅案。",
@@ -1758,28 +1758,6 @@
    ],
    "member_titles": [
     "深演智能與BytePlus推面向TikTok海外社交媒體AI營銷解決方案"
-   ]
-  },
-  {
-   "region": "hk",
-   "score": 6.45,
-   "media_count": 1,
-   "latest": "2026-12-28T08:28:31+08:00",
-   "title": "中國金茂購北京住宅項目餘下60%權益 對價7.23億人幣",
-   "background": "中國金茂(00817)宣布，購入北京豐臺區住宅項目璞逸豐宜餘下60%權益，對價約7.23億元(人民幣．下同)。",
-   "background_source": "巴士的報",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "巴士的報",
-     "url": "https://www.bastillepost.com/hongkong/article/17478318-%e4%b8%ad%e5%9c%8b%e9%87%91%e8%8c%82%e8%b3%bc%e5%8c%97%e4%ba%ac%e4%bd%8f%e5%ae%85%e9%a0%85%e7%9b%ae%e9%a4%98%e4%b8%8b60%e6%ac%8a%e7%9b%8a-%e5%b0%8d%e5%83%b97-23%e5%84%84%e4%ba%ba%e5%b9%a3",
-     "title": "中國金茂購北京住宅項目餘下60%權益 對價7.23億人幣",
-     "published": "2026-12-28T08:28:31+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "中國金茂購北京住宅項目餘下60%權益 對價7.23億人幣"
    ]
   },
   {
@@ -1824,6 +1802,28 @@
    ],
    "member_titles": [
     "回顧2026｜宏福苑報告揭多部門失職 何永賢下台 公務員受查"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 6.44,
+   "media_count": 1,
+   "latest": "2026-12-28T08:28:31+08:00",
+   "title": "中國金茂購北京住宅項目餘下60%權益 對價7.23億人幣",
+   "background": "中國金茂(00817)宣布，購入北京豐臺區住宅項目璞逸豐宜餘下60%權益，對價約7.23億元(人民幣．下同)。",
+   "background_source": "巴士的報",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "巴士的報",
+     "url": "https://www.bastillepost.com/hongkong/article/17478318-%e4%b8%ad%e5%9c%8b%e9%87%91%e8%8c%82%e8%b3%bc%e5%8c%97%e4%ba%ac%e4%bd%8f%e5%ae%85%e9%a0%85%e7%9b%ae%e9%a4%98%e4%b8%8b60%e6%ac%8a%e7%9b%8a-%e5%b0%8d%e5%83%b97-23%e5%84%84%e4%ba%ba%e5%b9%a3",
+     "title": "中國金茂購北京住宅項目餘下60%權益 對價7.23億人幣",
+     "published": "2026-12-28T08:28:31+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "中國金茂購北京住宅項目餘下60%權益 對價7.23億人幣"
    ]
   },
   {
@@ -1918,28 +1918,6 @@
    "region": "intl",
    "score": 6.42,
    "media_count": 1,
-   "latest": "2026-12-28T08:05:52+08:00",
-   "title": "特朗普指不會簽署管制先進人工智能晶片出口法案 讓法案自動生效",
-   "background": "美國總統特朗普說，他不會簽署加強管制先進人工智能晶片出口的法案，但會允許法案在沒有總統簽署的情況下，自動生效。",
-   "background_source": "香港電台（國際）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "香港電台",
-     "url": "https://news.rthk.hk/rthk/ch/component/k2/1883042-20261228.htm",
-     "title": "特朗普指不會簽署管制先進人工智能晶片出口法案 讓法案自動生效",
-     "published": "2026-12-28T08:05:52+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "特朗普指不會簽署管制先進人工智能晶片出口法案 讓法案自動生效"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 6.42,
-   "media_count": 1,
    "latest": "2026-12-28T08:09:28+08:00",
    "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
    "background": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
@@ -1956,6 +1934,28 @@
    ],
    "member_titles": [
     "Trump refuses to sign US Congress’s effort to restrict chip sales to China"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 6.41,
+   "media_count": 1,
+   "latest": "2026-12-28T08:05:52+08:00",
+   "title": "特朗普指不會簽署管制先進人工智能晶片出口法案 讓法案自動生效",
+   "background": "美國總統特朗普說，他不會簽署加強管制先進人工智能晶片出口的法案，但會允許法案在沒有總統簽署的情況下，自動生效。",
+   "background_source": "香港電台（國際）",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "香港電台",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1883042-20261228.htm",
+     "title": "特朗普指不會簽署管制先進人工智能晶片出口法案 讓法案自動生效",
+     "published": "2026-12-28T08:05:52+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "特朗普指不會簽署管制先進人工智能晶片出口法案 讓法案自動生效"
    ]
   },
   {
@@ -2092,7 +2092,7 @@
   },
   {
    "region": "hk",
-   "score": 6.4,
+   "score": 6.39,
    "media_count": 1,
    "latest": "2026-12-28T07:52:12+08:00",
    "title": "霜凍警告取消",
@@ -2203,7 +2203,7 @@
   },
   {
    "region": "hk",
-   "score": 6.33,
+   "score": 6.32,
    "media_count": 1,
    "latest": "2026-12-28T07:01:04+08:00",
    "title": "回顧2026｜四大問責 —— 宏福火、瑪麗壞𨋢、食環蛇王、安全帶之亂",
@@ -2403,28 +2403,6 @@
    "region": "intl",
    "score": 6.14,
    "media_count": 1,
-   "latest": "2026-12-28T04:45:19+08:00",
-   "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-   "background": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
-   "background_source": "Al Jazeera",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers",
-     "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-     "published": "2026-12-28T04:45:19+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "Trump threatens US remittance ban to stop alleged Somali ‘scammers’"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 6.14,
-   "media_count": 1,
    "latest": "2026-12-28T04:48:54+08:00",
    "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
    "background": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war.",
@@ -2441,6 +2419,28 @@
    ],
    "member_titles": [
     "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 6.13,
+   "media_count": 1,
+   "latest": "2026-12-28T04:45:19+08:00",
+   "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+   "background": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+   "background_source": "Al Jazeera",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers",
+     "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+     "published": "2026-12-28T04:45:19+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "Trump threatens US remittance ban to stop alleged Somali ‘scammers’"
    ]
   },
   {
@@ -2489,7 +2489,7 @@
   },
   {
    "region": "intl",
-   "score": 6.07,
+   "score": 6.06,
    "media_count": 1,
    "latest": "2026-12-28T03:53:49+08:00",
    "title": "Can Iraq’s PM bring armed factions under government control?",
@@ -2511,7 +2511,7 @@
   },
   {
    "region": "intl",
-   "score": 6.07,
+   "score": 6.06,
    "media_count": 1,
    "latest": "2026-12-28T03:54:00+08:00",
    "title": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
@@ -2643,7 +2643,7 @@
   },
   {
    "region": "intl",
-   "score": 5.98,
+   "score": 5.97,
    "media_count": 1,
    "latest": "2026-12-28T02:49:04+08:00",
    "title": "Trump seeks to ban Somalis from sending money from US to Somalia",
@@ -2709,7 +2709,7 @@
   },
   {
    "region": "intl",
-   "score": 5.96,
+   "score": 5.95,
    "media_count": 1,
    "latest": "2026-12-28T02:34:35+08:00",
    "title": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
@@ -2797,28 +2797,6 @@
   },
   {
    "region": "intl",
-   "score": 5.93,
-   "media_count": 1,
-   "latest": "2026-12-28T02:14:03+08:00",
-   "title": "Slovak PM Fico visits Moscow: media reports",
-   "background": "Slovakia's Prime Minister Robert Fico is the only EU leader maintaining close ties with Putin, previously…",
-   "background_source": "CNA（World）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "CNA",
-     "url": "https://www.channelnewsasia.com/world/slovak-pm-fico-visit-moscow-putin-6738511",
-     "title": "Slovak PM Fico visits Moscow: media reports",
-     "published": "2026-12-28T02:14:03+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "Slovak PM Fico visits Moscow: media reports"
-   ]
-  },
-  {
-   "region": "intl",
    "score": 5.92,
    "media_count": 1,
    "latest": "2026-12-28T02:09:21+08:00",
@@ -2859,6 +2837,28 @@
    ],
    "member_titles": [
     "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 5.92,
+   "media_count": 1,
+   "latest": "2026-12-28T02:14:03+08:00",
+   "title": "Slovak PM Fico visits Moscow: media reports",
+   "background": "Slovakia's Prime Minister Robert Fico is the only EU leader maintaining close ties with Putin, previously…",
+   "background_source": "CNA（World）",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "CNA",
+     "url": "https://www.channelnewsasia.com/world/slovak-pm-fico-visit-moscow-putin-6738511",
+     "title": "Slovak PM Fico visits Moscow: media reports",
+     "published": "2026-12-28T02:14:03+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "Slovak PM Fico visits Moscow: media reports"
    ]
   },
   {
@@ -3192,28 +3192,6 @@
    ]
   },
   {
-   "region": "hk",
-   "score": 5.84,
-   "media_count": 1,
-   "latest": "2026-12-28T07:08:31+08:00",
-   "title": "將軍澳男子家中暈倒 妻子揭發證實當場氣絕",
-   "background": "將軍澳男子家中暈倒 妻子揭發證實當場氣絕",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228070831414-1228_00822_001.html",
-     "title": "將軍澳男子家中暈倒 妻子揭發證實當場氣絕",
-     "published": "2026-12-28T07:08:31+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "將軍澳男子家中暈倒 妻子揭發證實當場氣絕"
-   ]
-  },
-  {
    "region": "intl",
    "score": 5.84,
    "media_count": 1,
@@ -3233,6 +3211,28 @@
    ],
    "member_titles": [
     "特朗普宣布將下令 全面禁止美國匯款至索馬里"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 5.83,
+   "media_count": 1,
+   "latest": "2026-12-28T07:08:31+08:00",
+   "title": "將軍澳男子家中暈倒 妻子揭發證實當場氣絕",
+   "background": "將軍澳男子家中暈倒 妻子揭發證實當場氣絕",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228070831414-1228_00822_001.html",
+     "title": "將軍澳男子家中暈倒 妻子揭發證實當場氣絕",
+     "published": "2026-12-28T07:08:31+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "將軍澳男子家中暈倒 妻子揭發證實當場氣絕"
    ]
   },
   {
@@ -3391,7 +3391,7 @@
   },
   {
    "region": "intl",
-   "score": 5.8,
+   "score": 5.79,
    "media_count": 1,
    "latest": "2026-12-28T00:40:24+08:00",
    "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
@@ -3478,28 +3478,6 @@
    ]
   },
   {
-   "region": "hk",
-   "score": 5.77,
-   "media_count": 1,
-   "latest": "2026-12-28T06:18:03+08:00",
-   "title": "昂船洲41歲內地男船員暈倒 送院後證實死亡",
-   "background": "昂船洲41歲內地男船員暈倒 送院後證實死亡",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228061803518-1228_00822_001.html",
-     "title": "昂船洲41歲內地男船員暈倒 送院後證實死亡",
-     "published": "2026-12-28T06:18:03+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "昂船洲41歲內地男船員暈倒 送院後證實死亡"
-   ]
-  },
-  {
    "region": "intl",
    "score": 5.76,
    "media_count": 1,
@@ -3523,6 +3501,28 @@
   },
   {
    "region": "hk",
+   "score": 5.76,
+   "media_count": 1,
+   "latest": "2026-12-28T06:18:03+08:00",
+   "title": "昂船洲41歲內地男船員暈倒 送院後證實死亡",
+   "background": "昂船洲41歲內地男船員暈倒 送院後證實死亡",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228061803518-1228_00822_001.html",
+     "title": "昂船洲41歲內地男船員暈倒 送院後證實死亡",
+     "published": "2026-12-28T06:18:03+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "昂船洲41歲內地男船員暈倒 送院後證實死亡"
+   ]
+  },
+  {
+   "region": "hk",
    "score": 5.75,
    "media_count": 1,
    "latest": "2026-12-28T06:05:18+08:00",
@@ -3541,28 +3541,6 @@
    ],
    "member_titles": [
     "成都演員打鐵花全身着火 跳入湖中滅火自救"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 5.75,
-   "media_count": 1,
-   "latest": "2026-12-28T00:03:29+08:00",
-   "title": "小學女教師廁所燒炭亡 家屬歸咎職場排擠",
-   "background": "湖南省婁底市一名鄉鎮小學女教師早前在廁所內一氧化碳中毒身亡，警方鑑定為自行燒炭造成。",
-   "background_source": "東方日報／東網",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228000329773-1228_00822_001.html",
-     "title": "小學女教師廁所燒炭亡 家屬歸咎職場排擠",
-     "published": "2026-12-28T00:03:29+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "小學女教師廁所燒炭亡 家屬歸咎職場排擠"
    ]
   },
   {
@@ -3607,6 +3585,28 @@
    ],
    "member_titles": [
     "Hasina faces arrest threat from Bangladeshi government"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 5.74,
+   "media_count": 1,
+   "latest": "2026-12-28T00:03:29+08:00",
+   "title": "小學女教師廁所燒炭亡 家屬歸咎職場排擠",
+   "background": "湖南省婁底市一名鄉鎮小學女教師早前在廁所內一氧化碳中毒身亡，警方鑑定為自行燒炭造成。",
+   "background_source": "東方日報／東網",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228000329773-1228_00822_001.html",
+     "title": "小學女教師廁所燒炭亡 家屬歸咎職場排擠",
+     "published": "2026-12-28T00:03:29+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "小學女教師廁所燒炭亡 家屬歸咎職場排擠"
    ]
   },
   {
@@ -3809,7 +3809,7 @@
   },
   {
    "region": "intl",
-   "score": 5.61,
+   "score": 5.6,
    "media_count": 1,
    "latest": "2026-12-27T22:23:00+08:00",
    "title": "Israeli airstrikes hit eastern Lebanon, security sources say",
@@ -3831,7 +3831,7 @@
   },
   {
    "region": "intl",
-   "score": 5.61,
+   "score": 5.6,
    "media_count": 1,
    "latest": "2026-12-27T22:23:39+08:00",
    "title": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
@@ -3897,7 +3897,7 @@
   },
   {
    "region": "intl",
-   "score": 5.59,
+   "score": 5.58,
    "media_count": 1,
    "latest": "2026-12-28T04:09:10+08:00",
    "title": "多明尼加扣押貨輪 裝載7萬加侖柴油疑運往古巴",
@@ -3915,28 +3915,6 @@
    ],
    "member_titles": [
     "多明尼加扣押貨輪 裝載7萬加侖柴油疑運往古巴"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 5.58,
-   "media_count": 1,
-   "latest": "2026-12-27T22:00:56+08:00",
-   "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-   "background": "Is a recession on the cards – and where next for house prices?",
-   "background_source": "The Guardian（World）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "The Guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
-     "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-     "published": "2026-12-27T22:00:56+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?"
    ]
   },
   {
@@ -4028,25 +4006,25 @@
    ]
   },
   {
-   "region": "hk",
-   "score": 5.55,
+   "region": "intl",
+   "score": 5.57,
    "media_count": 1,
-   "latest": "2026-12-28T03:40:08+08:00",
-   "title": "翻新後出租率未高漲 香港仔街市淪「死場」",
-   "background": "翻新後出租率未高漲 香港仔街市淪「死場」",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
+   "latest": "2026-12-27T22:00:56+08:00",
+   "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+   "background": "Is a recession on the cards – and where next for house prices?",
+   "background_source": "The Guardian（World）",
+   "background_from": "summary",
    "links": [
     {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228034008418-1228_00822_001.html",
-     "title": "翻新後出租率未高漲 香港仔街市淪「死場」",
-     "published": "2026-12-28T03:40:08+08:00",
+     "media": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+     "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+     "published": "2026-12-27T22:00:56+08:00",
      "official": false
     }
    ],
    "member_titles": [
-    "翻新後出租率未高漲 香港仔街市淪「死場」"
+    "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?"
    ]
   },
   {
@@ -4091,6 +4069,28 @@
    ],
    "member_titles": [
     "In Yemen, an Ancient Port City Girds for War"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 5.54,
+   "media_count": 1,
+   "latest": "2026-12-28T03:40:08+08:00",
+   "title": "翻新後出租率未高漲 香港仔街市淪「死場」",
+   "background": "翻新後出租率未高漲 香港仔街市淪「死場」",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228034008418-1228_00822_001.html",
+     "title": "翻新後出租率未高漲 香港仔街市淪「死場」",
+     "published": "2026-12-28T03:40:08+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "翻新後出租率未高漲 香港仔街市淪「死場」"
    ]
   },
   {
@@ -4205,28 +4205,6 @@
   },
   {
    "region": "intl",
-   "score": 5.5,
-   "media_count": 1,
-   "latest": "2026-12-28T03:03:20+08:00",
-   "title": "直升機前往水力發電站途中墜毀 機上4人全遇難",
-   "background": "直升機前往水力發電站途中墜毀 機上4人全遇難",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261228/bkn-20261228030320457-1228_00992_001.html",
-     "title": "直升機前往水力發電站途中墜毀 機上4人全遇難",
-     "published": "2026-12-28T03:03:20+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "直升機前往水力發電站途中墜毀 機上4人全遇難"
-   ]
-  },
-  {
-   "region": "intl",
    "score": 5.49,
    "media_count": 1,
    "latest": "2026-12-27T21:00:11+08:00",
@@ -4245,6 +4223,28 @@
    ],
    "member_titles": [
     "China rolls out unified PLA data-sharing system for joint drills to sharpen combat edge"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 5.49,
+   "media_count": 1,
+   "latest": "2026-12-28T03:03:20+08:00",
+   "title": "直升機前往水力發電站途中墜毀 機上4人全遇難",
+   "background": "直升機前往水力發電站途中墜毀 機上4人全遇難",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261228/bkn-20261228030320457-1228_00992_001.html",
+     "title": "直升機前往水力發電站途中墜毀 機上4人全遇難",
+     "published": "2026-12-28T03:03:20+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "直升機前往水力發電站途中墜毀 機上4人全遇難"
    ]
   },
   {
@@ -4381,7 +4381,7 @@
   },
   {
    "region": "hk",
-   "score": 5.43,
+   "score": 5.42,
    "media_count": 1,
    "latest": "2026-12-27T20:12:57+08:00",
    "title": "天文台錄入冬新低8.8度 老翁猝死洪水橋丹桂村路花園 死因待查",
@@ -4732,28 +4732,6 @@
    ]
   },
   {
-   "region": "hk",
-   "score": 5.27,
-   "media_count": 1,
-   "latest": "2026-12-27T18:18:22+08:00",
-   "title": "高鐵西九龍站下午人潮不絕 有內地旅客來港感受聖誕氣氛",
-   "background": "聖誕假期尾聲，高鐵西九龍站下午人潮不絕。抵港大堂人山人海，通往九龍站及機場快綫的升降機位置放置鐵馬，亦有工作人員維持秩序，指示乘客排隊等候，的士站大排長龍。",
-   "background_source": "香港電台（港聞）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "香港電台",
-     "url": "https://news.rthk.hk/rthk/ch/component/k2/1883000-20261227.htm",
-     "title": "高鐵西九龍站下午人潮不絕 有內地旅客來港感受聖誕氣氛",
-     "published": "2026-12-27T18:18:22+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "高鐵西九龍站下午人潮不絕 有內地旅客來港感受聖誕氣氛"
-   ]
-  },
-  {
    "region": "intl",
    "score": 5.27,
    "media_count": 1,
@@ -4776,25 +4754,25 @@
    ]
   },
   {
-   "region": "intl",
-   "score": 5.25,
+   "region": "hk",
+   "score": 5.26,
    "media_count": 1,
-   "latest": "2026-12-27T18:04:14+08:00",
-   "title": "寒流襲台｜4日有228人心肺功能停止送院 醫生：致命的是瞬間溫差",
-   "background": "近日台灣低溫持續，入冬以來首波寒流來襲，全台非創傷性到院前心肺功能停止（OHCA）送醫人數連續4天增加。",
-   "background_source": "香港01",
+   "latest": "2026-12-27T18:18:22+08:00",
+   "title": "高鐵西九龍站下午人潮不絕 有內地旅客來港感受聖誕氣氛",
+   "background": "聖誕假期尾聲，高鐵西九龍站下午人潮不絕。抵港大堂人山人海，通往九龍站及機場快綫的升降機位置放置鐵馬，亦有工作人員維持秩序，指示乘客排隊等候，的士站大排長龍。",
+   "background_source": "香港電台（港聞）",
    "background_from": "summary",
    "links": [
     {
-     "media": "香港01",
-     "url": "https://www.hk01.com/台灣新聞/60426266/寒流襲台-4日有228人心肺功能停止送院-醫生-致命的是瞬間溫差",
-     "title": "寒流襲台｜4日有228人心肺功能停止送院 醫生：致命的是瞬間溫差",
-     "published": "2026-12-27T18:04:14+08:00",
+     "media": "香港電台",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1883000-20261227.htm",
+     "title": "高鐵西九龍站下午人潮不絕 有內地旅客來港感受聖誕氣氛",
+     "published": "2026-12-27T18:18:22+08:00",
      "official": false
     }
    ],
    "member_titles": [
-    "寒流襲台｜4日有228人心肺功能停止送院 醫生：致命的是瞬間溫差"
+    "高鐵西九龍站下午人潮不絕 有內地旅客來港感受聖誕氣氛"
    ]
   },
   {
@@ -4971,6 +4949,28 @@
    ],
    "member_titles": [
     "綠領行動綠識管理大獎168單位參加創新高 九物業奪最高鑽石級獎"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 5.24,
+   "media_count": 1,
+   "latest": "2026-12-27T18:04:14+08:00",
+   "title": "寒流襲台｜4日有228人心肺功能停止送院 醫生：致命的是瞬間溫差",
+   "background": "近日台灣低溫持續，入冬以來首波寒流來襲，全台非創傷性到院前心肺功能停止（OHCA）送醫人數連續4天增加。",
+   "background_source": "香港01",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "香港01",
+     "url": "https://www.hk01.com/台灣新聞/60426266/寒流襲台-4日有228人心肺功能停止送院-醫生-致命的是瞬間溫差",
+     "title": "寒流襲台｜4日有228人心肺功能停止送院 醫生：致命的是瞬間溫差",
+     "published": "2026-12-27T18:04:14+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "寒流襲台｜4日有228人心肺功能停止送院 醫生：致命的是瞬間溫差"
    ]
   },
   {
@@ -5194,28 +5194,6 @@
    ]
   },
   {
-   "region": "intl",
-   "score": 5.16,
-   "media_count": 1,
-   "latest": "2026-12-27T16:59:14+08:00",
-   "title": "Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video",
-   "background": "A court in Russia’s Far East has fined a Chinese tourist for “inciting hatred” in a WeChat video about the…",
-   "background_source": "南華早報 SCMP（News）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "SCMP 南華早報",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379447/russian-court-fines-chinese-tourist-inciting-hatred-vladivostok-video",
-     "title": "Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video",
-     "published": "2026-12-27T16:59:14+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video"
-   ]
-  },
-  {
    "region": "hk",
    "score": 5.16,
    "media_count": 1,
@@ -5257,6 +5235,28 @@
    ],
    "member_titles": [
     "神童阿南德預測 未來3年或有大規模國際衝突"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 5.15,
+   "media_count": 1,
+   "latest": "2026-12-27T16:59:14+08:00",
+   "title": "Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video",
+   "background": "A court in Russia’s Far East has fined a Chinese tourist for “inciting hatred” in a WeChat video about the…",
+   "background_source": "南華早報 SCMP（News）",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "SCMP 南華早報",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379447/russian-court-fines-chinese-tourist-inciting-hatred-vladivostok-video",
+     "title": "Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video",
+     "published": "2026-12-27T16:59:14+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video"
    ]
   },
   {
@@ -5307,28 +5307,6 @@
    "region": "hk",
    "score": 5.14,
    "media_count": 1,
-   "latest": "2026-12-27T16:44:50+08:00",
-   "title": "天文台發出霜凍警告 明早新界部分內陸地區或出現地面霜",
-   "background": "天文台發出霜凍警告， 並提醒農友及有關人士，明早在新界部分內陸地區可能出現地面霜。",
-   "background_source": "香港電台（港聞）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "香港電台",
-     "url": "https://news.rthk.hk/rthk/ch/component/k2/1882991-20261227.htm",
-     "title": "天文台發出霜凍警告 明早新界部分內陸地區或出現地面霜",
-     "published": "2026-12-27T16:44:50+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "天文台發出霜凍警告 明早新界部分內陸地區或出現地面霜"
-   ]
-  },
-  {
-   "region": "hk",
-   "score": 5.14,
-   "media_count": 1,
    "latest": "2026-12-27T22:49:44+08:00",
    "title": "新蒲崗公司被指虐畜 店方澄清誤會正為狗換大籠 承諾善待天竺鼠",
    "background": "新蒲崗公司被指虐畜 店方澄清誤會正為狗換大籠 承諾善待天竺鼠",
@@ -5345,6 +5323,28 @@
    ],
    "member_titles": [
     "新蒲崗公司被指虐畜 店方澄清誤會正為狗換大籠 承諾善待天竺鼠"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 5.13,
+   "media_count": 1,
+   "latest": "2026-12-27T16:44:50+08:00",
+   "title": "天文台發出霜凍警告 明早新界部分內陸地區或出現地面霜",
+   "background": "天文台發出霜凍警告， 並提醒農友及有關人士，明早在新界部分內陸地區可能出現地面霜。",
+   "background_source": "香港電台（港聞）",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "香港電台",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1882991-20261227.htm",
+     "title": "天文台發出霜凍警告 明早新界部分內陸地區或出現地面霜",
+     "published": "2026-12-27T16:44:50+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "天文台發出霜凍警告 明早新界部分內陸地區或出現地面霜"
    ]
   },
   {
@@ -5367,28 +5367,6 @@
    ],
    "member_titles": [
     "US ambassador says Cuba's regime is 'shaky' as military activity draws attention"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 5.12,
-   "media_count": 1,
-   "latest": "2026-12-27T22:30:50+08:00",
-   "title": "青森副檢察官拍色情影片賺外快 減薪3個月自願離職",
-   "background": "青森副檢察官拍色情影片賺外快 減薪3個月自願離職",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261227/bkn-20261227223050063-1227_00992_001.html",
-     "title": "青森副檢察官拍色情影片賺外快 減薪3個月自願離職",
-     "published": "2026-12-27T22:30:50+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "青森副檢察官拍色情影片賺外快 減薪3個月自願離職"
    ]
   },
   {
@@ -5441,6 +5419,28 @@
    "region": "intl",
    "score": 5.11,
    "media_count": 1,
+   "latest": "2026-12-27T22:30:50+08:00",
+   "title": "青森副檢察官拍色情影片賺外快 減薪3個月自願離職",
+   "background": "青森副檢察官拍色情影片賺外快 減薪3個月自願離職",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261227/bkn-20261227223050063-1227_00992_001.html",
+     "title": "青森副檢察官拍色情影片賺外快 減薪3個月自願離職",
+     "published": "2026-12-27T22:30:50+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "青森副檢察官拍色情影片賺外快 減薪3個月自願離職"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 5.11,
+   "media_count": 1,
    "latest": "2026-12-27T22:25:21+08:00",
    "title": "葛飾北齋《神奈川沖浪裏》拍賣274.3萬歐元 創日版畫紀錄",
    "background": "葛飾北齋《神奈川沖浪裏》拍賣274.3萬歐元 創日版畫紀錄",
@@ -5461,7 +5461,7 @@
   },
   {
    "region": "hk",
-   "score": 5.1,
+   "score": 5.09,
    "media_count": 1,
    "latest": "2026-12-27T16:15:38+08:00",
    "title": "Hong Kong rolls out nearly 20 of 30 first-batch AI projects to boost public services",
@@ -5725,7 +5725,7 @@
   },
   {
    "region": "hk",
-   "score": 5.04,
+   "score": 5.03,
    "media_count": 1,
    "latest": "2026-12-27T15:32:10+08:00",
    "title": "Hong Kong flu season yet to peak and could last until Chinese New Year, expert warns",
@@ -6013,28 +6013,6 @@
    "region": "intl",
    "score": 4.94,
    "media_count": 1,
-   "latest": "2026-12-27T14:20:40+08:00",
-   "title": "China recovers final volume of 2,300-year-old classical text from the US",
-   "background": "An 80-year effort to bring home one of China’s oldest surviving written treasures has reached completion…",
-   "background_source": "南華早報 SCMP（News）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "SCMP 南華早報",
-     "url": "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us",
-     "title": "China recovers final volume of 2,300-year-old classical text from the US",
-     "published": "2026-12-27T14:20:40+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "China recovers final volume of 2,300-year-old classical text from the US"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 4.94,
-   "media_count": 1,
    "latest": "2026-12-27T14:21:25+08:00",
    "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
    "background": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east…",
@@ -6079,6 +6057,28 @@
    "region": "intl",
    "score": 4.93,
    "media_count": 1,
+   "latest": "2026-12-27T14:20:40+08:00",
+   "title": "China recovers final volume of 2,300-year-old classical text from the US",
+   "background": "An 80-year effort to bring home one of China’s oldest surviving written treasures has reached completion…",
+   "background_source": "南華早報 SCMP（News）",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "SCMP 南華早報",
+     "url": "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us",
+     "title": "China recovers final volume of 2,300-year-old classical text from the US",
+     "published": "2026-12-27T14:20:40+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "China recovers final volume of 2,300-year-old classical text from the US"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 4.93,
+   "media_count": 1,
    "latest": "2026-12-27T14:15:03+08:00",
    "title": "日本溫泉：走進「地獄」，體驗延續數百年的養生傳統",
    "background": "在日本別府市的鐵輪地區，過去的旅客會在當地住上數星期，浸泡溫泉，並利用地熱蒸氣烹煮食物。",
@@ -6117,28 +6117,6 @@
    ],
    "member_titles": [
     "破邊洲第二階段預約制｜漁護署：第三日共2180人預約 約28%甩底"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 4.92,
-   "media_count": 1,
-   "latest": "2026-12-27T20:06:35+08:00",
-   "title": "央視揭湖北超市39.9元一斤滷牛腱竟是豬肉 因平過生肉入貨價穿煲",
-   "background": "央視揭湖北超市39.9元一斤滷牛腱竟是豬肉 因平過生肉入貨價穿煲",
-   "background_source": "香港01",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "香港01",
-     "url": "https://www.hk01.com/即時中國/60426283/央視揭湖北超市39-9元一斤滷牛腱竟是豬肉-因平過生肉入貨價穿煲",
-     "title": "央視揭湖北超市39.9元一斤滷牛腱竟是豬肉 因平過生肉入貨價穿煲",
-     "published": "2026-12-27T20:06:35+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "央視揭湖北超市39.9元一斤滷牛腱竟是豬肉 因平過生肉入貨價穿煲"
    ]
   },
   {
@@ -6205,6 +6183,28 @@
    ],
    "member_titles": [
     "夾公仔機店奇招抗通脹 夾新鮮食材似超市「買餸」"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 4.91,
+   "media_count": 1,
+   "latest": "2026-12-27T20:06:35+08:00",
+   "title": "央視揭湖北超市39.9元一斤滷牛腱竟是豬肉 因平過生肉入貨價穿煲",
+   "background": "央視揭湖北超市39.9元一斤滷牛腱竟是豬肉 因平過生肉入貨價穿煲",
+   "background_source": "香港01",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "香港01",
+     "url": "https://www.hk01.com/即時中國/60426283/央視揭湖北超市39-9元一斤滷牛腱竟是豬肉-因平過生肉入貨價穿煲",
+     "title": "央視揭湖北超市39.9元一斤滷牛腱竟是豬肉 因平過生肉入貨價穿煲",
+     "published": "2026-12-27T20:06:35+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "央視揭湖北超市39.9元一斤滷牛腱竟是豬肉 因平過生肉入貨價穿煲"
    ]
   },
   {
@@ -6297,7 +6297,7 @@
   },
   {
    "region": "hk",
-   "score": 4.89,
+   "score": 4.88,
    "media_count": 1,
    "latest": "2026-12-27T19:45:12+08:00",
    "title": "平安夜警署過夜｜閱報道方知失物屬兩少女 的士車行交警署歸原主",
@@ -6359,50 +6359,6 @@
    ],
    "member_titles": [
     "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 4.83,
-   "media_count": 1,
-   "latest": "2026-12-27T13:01:18+08:00",
-   "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
-   "background": "Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.",
-   "background_source": "The New York Times（World）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
-     "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
-     "published": "2026-12-27T13:01:18+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "Pope Leo Is Still Sometimes Just Bob Prevost"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 4.83,
-   "media_count": 1,
-   "latest": "2026-12-27T13:01:11+08:00",
-   "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
-   "background": "The city’s hardware market celebrates grit and self-made fortunes.",
-   "background_source": "The New York Times（World）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
-     "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
-     "published": "2026-12-27T13:01:11+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache"
    ]
   },
   {
@@ -6472,47 +6428,47 @@
    ]
   },
   {
-   "region": "hk",
+   "region": "intl",
    "score": 4.82,
    "media_count": 1,
-   "latest": "2026-12-27T18:54:16+08:00",
-   "title": "聖誕節起一連3日打擊非法改裝車 新界北扣15車兼發4張維修令",
-   "background": "聖誕節起一連3日打擊非法改裝車 新界北扣15車兼發4張維修令",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
+   "latest": "2026-12-27T13:01:18+08:00",
+   "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
+   "background": "Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.",
+   "background_source": "The New York Times（World）",
+   "background_from": "summary",
    "links": [
     {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227185416454-1227_00822_001.html",
-     "title": "聖誕節起一連3日打擊非法改裝車 新界北扣15車兼發4張維修令",
-     "published": "2026-12-27T18:54:16+08:00",
+     "media": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
+     "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
+     "published": "2026-12-27T13:01:18+08:00",
      "official": false
     }
    ],
    "member_titles": [
-    "聖誕節起一連3日打擊非法改裝車 新界北扣15車兼發4張維修令"
+    "Pope Leo Is Still Sometimes Just Bob Prevost"
    ]
   },
   {
-   "region": "hk",
+   "region": "intl",
    "score": 4.82,
    "media_count": 1,
-   "latest": "2026-12-27T18:54:08+08:00",
-   "title": "秀茂坪婦人食麵骾喉 即時送院回復清醒",
-   "background": "秀茂坪婦人食麵骾喉 即時送院回復清醒",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
+   "latest": "2026-12-27T13:01:11+08:00",
+   "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+   "background": "The city’s hardware market celebrates grit and self-made fortunes.",
+   "background_source": "The New York Times（World）",
+   "background_from": "summary",
    "links": [
     {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227185408885-1227_00822_001.html",
-     "title": "秀茂坪婦人食麵骾喉 即時送院回復清醒",
-     "published": "2026-12-27T18:54:08+08:00",
+     "media": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+     "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+     "published": "2026-12-27T13:01:11+08:00",
      "official": false
     }
    ],
    "member_titles": [
-    "秀茂坪婦人食麵骾喉 即時送院回復清醒"
+    "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache"
    ]
   },
   {
@@ -6561,7 +6517,51 @@
   },
   {
    "region": "hk",
-   "score": 4.82,
+   "score": 4.81,
+   "media_count": 1,
+   "latest": "2026-12-27T18:54:16+08:00",
+   "title": "聖誕節起一連3日打擊非法改裝車 新界北扣15車兼發4張維修令",
+   "background": "聖誕節起一連3日打擊非法改裝車 新界北扣15車兼發4張維修令",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227185416454-1227_00822_001.html",
+     "title": "聖誕節起一連3日打擊非法改裝車 新界北扣15車兼發4張維修令",
+     "published": "2026-12-27T18:54:16+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "聖誕節起一連3日打擊非法改裝車 新界北扣15車兼發4張維修令"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 4.81,
+   "media_count": 1,
+   "latest": "2026-12-27T18:54:08+08:00",
+   "title": "秀茂坪婦人食麵骾喉 即時送院回復清醒",
+   "background": "秀茂坪婦人食麵骾喉 即時送院回復清醒",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227185408885-1227_00822_001.html",
+     "title": "秀茂坪婦人食麵骾喉 即時送院回復清醒",
+     "published": "2026-12-27T18:54:08+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "秀茂坪婦人食麵骾喉 即時送院回復清醒"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 4.81,
    "media_count": 1,
    "latest": "2026-12-27T18:54:00+08:00",
    "title": "元朗大棠紅葉2026直擊｜楓香林葉開始紅 8.8度寒流無礙賞楓人潮",
@@ -6714,28 +6714,6 @@
    ]
   },
   {
-   "region": "hk",
-   "score": 4.78,
-   "media_count": 1,
-   "latest": "2026-12-27T18:25:17+08:00",
-   "title": "學者指機率遊戲如賭徒謬誤作祟 籲收緊未成年人網上支付",
-   "background": "學者指機率遊戲如賭徒謬誤作祟 籲收緊未成年人網上支付",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227182517966-1227_00822_001.html",
-     "title": "學者指機率遊戲如賭徒謬誤作祟 籲收緊未成年人網上支付",
-     "published": "2026-12-27T18:25:17+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "學者指機率遊戲如賭徒謬誤作祟 籲收緊未成年人網上支付"
-   ]
-  },
-  {
    "region": "intl",
    "score": 4.78,
    "media_count": 1,
@@ -6755,6 +6733,28 @@
    ],
    "member_titles": [
     "真主黨支持者堵路 貝魯特機場暫停航班升降6小時"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 4.77,
+   "media_count": 1,
+   "latest": "2026-12-27T18:25:17+08:00",
+   "title": "學者指機率遊戲如賭徒謬誤作祟 籲收緊未成年人網上支付",
+   "background": "學者指機率遊戲如賭徒謬誤作祟 籲收緊未成年人網上支付",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227182517966-1227_00822_001.html",
+     "title": "學者指機率遊戲如賭徒謬誤作祟 籲收緊未成年人網上支付",
+     "published": "2026-12-27T18:25:17+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "學者指機率遊戲如賭徒謬誤作祟 籲收緊未成年人網上支付"
    ]
   },
   {
@@ -7177,7 +7177,7 @@
   },
   {
    "region": "intl",
-   "score": 4.66,
+   "score": 4.65,
    "media_count": 1,
    "latest": "2026-12-27T16:59:09+08:00",
    "title": "聖誕夜8持槍匪徒綁架巴西網紅 連人帶車擄走後棄工業區",
@@ -7195,28 +7195,6 @@
    ],
    "member_titles": [
     "聖誕夜8持槍匪徒綁架巴西網紅 連人帶車擄走後棄工業區"
-   ]
-  },
-  {
-   "region": "hk",
-   "score": 4.65,
-   "media_count": 1,
-   "latest": "2026-12-27T16:52:11+08:00",
-   "title": "彩虹邨重建在即 小學校長盼盡快定出過渡安排",
-   "background": "彩虹邨重建在即 小學校長盼盡快定出過渡安排",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227165211374-1227_00822_001.html",
-     "title": "彩虹邨重建在即 小學校長盼盡快定出過渡安排",
-     "published": "2026-12-27T16:52:11+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "彩虹邨重建在即 小學校長盼盡快定出過渡安排"
    ]
   },
   {
@@ -7239,6 +7217,28 @@
    ],
    "member_titles": [
     "青衣電單車衝行人過路處 兩男女捱撞輕傷"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 4.64,
+   "media_count": 1,
+   "latest": "2026-12-27T16:52:11+08:00",
+   "title": "彩虹邨重建在即 小學校長盼盡快定出過渡安排",
+   "background": "彩虹邨重建在即 小學校長盼盡快定出過渡安排",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227165211374-1227_00822_001.html",
+     "title": "彩虹邨重建在即 小學校長盼盡快定出過渡安排",
+     "published": "2026-12-27T16:52:11+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "彩虹邨重建在即 小學校長盼盡快定出過渡安排"
    ]
   },
   {
@@ -7308,28 +7308,6 @@
    ]
   },
   {
-   "region": "hk",
-   "score": 4.62,
-   "media_count": 1,
-   "latest": "2026-12-27T10:29:42+08:00",
-   "title": "Warmer New Year’s Eve ahead after Hong Kong logs lowest temperature this winter",
-   "background": "The Hong Kong Observatory recorded its lowest temperature so far this winter, at 8.8 degrees Celsius (47.8…",
-   "background_source": "南華早報 SCMP（Hong Kong）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "SCMP 南華早報",
-     "url": "https://www.scmp.com/news/hong-kong/society/article/3379427/hong-kong-records-coldest-morning-winter-so-far",
-     "title": "Warmer New Year’s Eve ahead after Hong Kong logs lowest temperature this winter",
-     "published": "2026-12-27T10:29:42+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "Warmer New Year’s Eve ahead after Hong Kong logs lowest temperature this winter"
-   ]
-  },
-  {
    "region": "intl",
    "score": 4.62,
    "media_count": 1,
@@ -7353,7 +7331,29 @@
   },
   {
    "region": "hk",
-   "score": 4.62,
+   "score": 4.61,
+   "media_count": 1,
+   "latest": "2026-12-27T10:29:42+08:00",
+   "title": "Warmer New Year’s Eve ahead after Hong Kong logs lowest temperature this winter",
+   "background": "The Hong Kong Observatory recorded its lowest temperature so far this winter, at 8.8 degrees Celsius (47.8…",
+   "background_source": "南華早報 SCMP（Hong Kong）",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "SCMP 南華早報",
+     "url": "https://www.scmp.com/news/hong-kong/society/article/3379427/hong-kong-records-coldest-morning-winter-so-far",
+     "title": "Warmer New Year’s Eve ahead after Hong Kong logs lowest temperature this winter",
+     "published": "2026-12-27T10:29:42+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "Warmer New Year’s Eve ahead after Hong Kong logs lowest temperature this winter"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 4.61,
    "media_count": 1,
    "latest": "2026-12-27T16:30:20+08:00",
    "title": "霜凍警告生效 今晚及明早寒冷 市區最低11°C",
@@ -7375,7 +7375,7 @@
   },
   {
    "region": "intl",
-   "score": 4.62,
+   "score": 4.61,
    "media_count": 1,
    "latest": "2026-12-27T16:30:55+08:00",
    "title": "神戶公車衝上行人路撞公寓外牆 15人傷",
@@ -7465,28 +7465,6 @@
    "region": "intl",
    "score": 4.58,
    "media_count": 1,
-   "latest": "2026-12-27T16:01:18+08:00",
-   "title": "哈米迪遵諭令履行副總理原職 最遲明年6月大選",
-   "background": "哈米迪遵諭令履行副總理原職 最遲明年6月大選",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261227/bkn-20261227160118312-1227_00992_001.html",
-     "title": "哈米迪遵諭令履行副總理原職 最遲明年6月大選",
-     "published": "2026-12-27T16:01:18+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "哈米迪遵諭令履行副總理原職 最遲明年6月大選"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 4.58,
-   "media_count": 1,
    "latest": "2026-12-27T16:06:24+08:00",
    "title": "喀麥隆體育場演唱會前人踩人 至少9死多為年輕女性",
    "background": "喀麥隆體育場演唱會前人踩人 至少9死多為年輕女性",
@@ -7547,6 +7525,28 @@
    ],
    "member_titles": [
     "黃河濟南段現本年首次流凌 長36公里"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 4.57,
+   "media_count": 1,
+   "latest": "2026-12-27T16:01:18+08:00",
+   "title": "哈米迪遵諭令履行副總理原職 最遲明年6月大選",
+   "background": "哈米迪遵諭令履行副總理原職 最遲明年6月大選",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261227/bkn-20261227160118312-1227_00992_001.html",
+     "title": "哈米迪遵諭令履行副總理原職 最遲明年6月大選",
+     "published": "2026-12-27T16:01:18+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "哈米迪遵諭令履行副總理原職 最遲明年6月大選"
    ]
   },
   {
@@ -8035,7 +8035,7 @@
   },
   {
    "region": "hk",
-   "score": 4.38,
+   "score": 4.37,
    "media_count": 1,
    "latest": "2026-12-27T13:37:24+08:00",
    "title": "大埔公路私家車疑失控自炒 車頭毀爛零件外露 網民：爛晒",
@@ -8122,28 +8122,6 @@
    ]
   },
   {
-   "region": "hk",
-   "score": 4.34,
-   "media_count": 1,
-   "latest": "2026-12-27T13:08:54+08:00",
-   "title": "華培育鑽石產能擴張 衝擊全球鑽石業",
-   "background": "華培育鑽石產能擴張 衝擊全球鑽石業",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130854006-1227_00822_001.html",
-     "title": "華培育鑽石產能擴張 衝擊全球鑽石業",
-     "published": "2026-12-27T13:08:54+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "華培育鑽石產能擴張 衝擊全球鑽石業"
-   ]
-  },
-  {
    "region": "intl",
    "score": 4.34,
    "media_count": 1,
@@ -8185,6 +8163,28 @@
    ],
    "member_titles": [
     "Korean food is having a global moment - but is struggling at home"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 4.33,
+   "media_count": 1,
+   "latest": "2026-12-27T13:08:54+08:00",
+   "title": "華培育鑽石產能擴張 衝擊全球鑽石業",
+   "background": "華培育鑽石產能擴張 衝擊全球鑽石業",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227130854006-1227_00822_001.html",
+     "title": "華培育鑽石產能擴張 衝擊全球鑽石業",
+     "published": "2026-12-27T13:08:54+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "華培育鑽石產能擴張 衝擊全球鑽石業"
    ]
   },
   {
@@ -8321,7 +8321,7 @@
   },
   {
    "region": "intl",
-   "score": 4.26,
+   "score": 4.25,
    "media_count": 1,
    "latest": "2026-12-27T12:10:59+08:00",
    "title": "美軍公布新網絡戰略 由重防禦轉向主進攻",
@@ -8521,28 +8521,6 @@
    "region": "hk",
    "score": 4.18,
    "media_count": 1,
-   "latest": "2026-12-27T11:13:03+08:00",
-   "title": "養雞場暗管排污致溶洞水質異常 負責人行拘",
-   "background": "養雞場暗管排污致溶洞水質異常 負責人行拘",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227111303280-1227_00822_001.html",
-     "title": "養雞場暗管排污致溶洞水質異常 負責人行拘",
-     "published": "2026-12-27T11:13:03+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "養雞場暗管排污致溶洞水質異常 負責人行拘"
-   ]
-  },
-  {
-   "region": "hk",
-   "score": 4.18,
-   "media_count": 1,
    "latest": "2026-12-27T11:18:19+08:00",
    "title": "聖誕BoxingDay｜訪港內地客增逾倍 外國客多10% 留港過節港人增",
    "background": "聖誕BoxingDay｜訪港內地客增逾倍 外國客多10% 留港過節港人增",
@@ -8585,24 +8563,24 @@
   },
   {
    "region": "hk",
-   "score": 4.16,
+   "score": 4.17,
    "media_count": 1,
-   "latest": "2026-12-27T10:58:38+08:00",
-   "title": "輸入外勞飆升 失業率同告上揚 勞工處：不可單純正比解釋因果關係",
-   "background": "輸入外勞飆升 失業率同告上揚 勞工處：不可單純正比解釋因果關係",
+   "latest": "2026-12-27T11:13:03+08:00",
+   "title": "養雞場暗管排污致溶洞水質異常 負責人行拘",
+   "background": "養雞場暗管排污致溶洞水質異常 負責人行拘",
    "background_source": "東方日報／東網",
    "background_from": "title",
    "links": [
     {
      "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227105838598-1227_00822_001.html",
-     "title": "輸入外勞飆升 失業率同告上揚 勞工處：不可單純正比解釋因果關係",
-     "published": "2026-12-27T10:58:38+08:00",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227111303280-1227_00822_001.html",
+     "title": "養雞場暗管排污致溶洞水質異常 負責人行拘",
+     "published": "2026-12-27T11:13:03+08:00",
      "official": false
     }
    ],
    "member_titles": [
-    "輸入外勞飆升 失業率同告上揚 勞工處：不可單純正比解釋因果關係"
+    "養雞場暗管排污致溶洞水質異常 負責人行拘"
    ]
   },
   {
@@ -8673,7 +8651,29 @@
   },
   {
    "region": "hk",
-   "score": 4.16,
+   "score": 4.15,
+   "media_count": 1,
+   "latest": "2026-12-27T10:58:38+08:00",
+   "title": "輸入外勞飆升 失業率同告上揚 勞工處：不可單純正比解釋因果關係",
+   "background": "輸入外勞飆升 失業率同告上揚 勞工處：不可單純正比解釋因果關係",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/news/20261227/bkn-20261227105838598-1227_00822_001.html",
+     "title": "輸入外勞飆升 失業率同告上揚 勞工處：不可單純正比解釋因果關係",
+     "published": "2026-12-27T10:58:38+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "輸入外勞飆升 失業率同告上揚 勞工處：不可單純正比解釋因果關係"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 4.15,
    "media_count": 1,
    "latest": "2026-12-27T10:59:44+08:00",
    "title": "洪水橋洪亮路車庫起火 至少兩車被波及燒毀熏黑 10人自行疏散",
@@ -8719,28 +8719,6 @@
    "region": "intl",
    "score": 4.14,
    "media_count": 1,
-   "latest": "2026-12-27T04:45:16+08:00",
-   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "background": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-   "background_source": "BBC News（World）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
-     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-     "published": "2026-12-27T04:45:16+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 4.14,
-   "media_count": 1,
    "latest": "2026-12-27T10:48:30+08:00",
    "title": "美軍軍機向佛州集結之際 FAA要求航班用指定航線",
    "background": "美軍軍機向佛州集結之際 FAA要求航班用指定航線",
@@ -8763,22 +8741,22 @@
    "region": "intl",
    "score": 4.13,
    "media_count": 1,
-   "latest": "2026-12-27T04:37:35+08:00",
-   "title": "哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲",
-   "background": "巴勒斯坦武裝組織哈馬斯於當地星期六發聲明，證實組織在約旦河西岸的領導層成員阿維維，在以軍對加沙城馬勒社區的空襲中身亡。",
-   "background_source": "香港電台（國際）",
+   "latest": "2026-12-27T04:45:16+08:00",
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "background": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+   "background_source": "BBC News（World）",
    "background_from": "summary",
    "links": [
     {
-     "media": "香港電台",
-     "url": "https://news.rthk.hk/rthk/ch/component/k2/1882955-20261227.htm",
-     "title": "哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲",
-     "published": "2026-12-27T04:37:35+08:00",
+     "media": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "published": "2026-12-27T04:45:16+08:00",
      "official": false
     }
    ],
    "member_titles": [
-    "哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲"
+    "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
    ]
   },
   {
@@ -8829,6 +8807,28 @@
    "region": "intl",
    "score": 4.12,
    "media_count": 1,
+   "latest": "2026-12-27T04:37:35+08:00",
+   "title": "哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲",
+   "background": "巴勒斯坦武裝組織哈馬斯於當地星期六發聲明，證實組織在約旦河西岸的領導層成員阿維維，在以軍對加沙城馬勒社區的空襲中身亡。",
+   "background_source": "香港電台（國際）",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "香港電台",
+     "url": "https://news.rthk.hk/rthk/ch/component/k2/1882955-20261227.htm",
+     "title": "哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲",
+     "published": "2026-12-27T04:37:35+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 4.12,
+   "media_count": 1,
    "latest": "2026-12-27T10:35:37+08:00",
    "title": "特朗普暗示或將攻打古巴 美國會議員警告：未授權開戰違法違憲",
    "background": "特朗普暗示或將攻打古巴 美國會議員警告：未授權開戰違法違憲",
@@ -8867,28 +8867,6 @@
    ],
    "member_titles": [
     "Rubio Finds in History a Blueprint for a New U.S. Imperialism"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 4.09,
-   "media_count": 1,
-   "latest": "2026-12-27T10:09:08+08:00",
-   "title": "美媒：華府有意把勞爾·卡斯特羅帶到美國繩之以法",
-   "background": "美媒：華府有意把勞爾·卡斯特羅帶到美國繩之以法",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261227/bkn-20261227100908360-1227_00992_001.html",
-     "title": "美媒：華府有意把勞爾·卡斯特羅帶到美國繩之以法",
-     "published": "2026-12-27T10:09:08+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "美媒：華府有意把勞爾·卡斯特羅帶到美國繩之以法"
    ]
   },
   {
@@ -8933,6 +8911,28 @@
    ],
    "member_titles": [
     "逾600病人完成配對社區藥房 預計明年第一季首批病人覆配藥物"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 4.08,
+   "media_count": 1,
+   "latest": "2026-12-27T10:09:08+08:00",
+   "title": "美媒：華府有意把勞爾·卡斯特羅帶到美國繩之以法",
+   "background": "美媒：華府有意把勞爾·卡斯特羅帶到美國繩之以法",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261227/bkn-20261227100908360-1227_00992_001.html",
+     "title": "美媒：華府有意把勞爾·卡斯特羅帶到美國繩之以法",
+     "published": "2026-12-27T10:09:08+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "美媒：華府有意把勞爾·卡斯特羅帶到美國繩之以法"
    ]
   },
   {
@@ -9027,28 +9027,6 @@
    "region": "intl",
    "score": 4.0,
    "media_count": 1,
-   "latest": "2026-12-27T03:03:59+08:00",
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "background": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-   "background_source": "BBC News（World）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
-     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-     "published": "2026-12-27T03:03:59+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 4.0,
-   "media_count": 1,
    "latest": "2026-12-27T09:09:27+08:00",
    "title": "旅客受暴雪影響滯留新千歲機場過夜 改簽櫃台排長龍",
    "background": "旅客受暴雪影響滯留新千歲機場過夜 改簽櫃台排長龍",
@@ -9087,6 +9065,28 @@
    ],
    "member_titles": [
     "更新高才通計劃合資格大學綜合名單"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 3.99,
+   "media_count": 1,
+   "latest": "2026-12-27T03:03:59+08:00",
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "background": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+   "background_source": "BBC News（World）",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
+     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+     "published": "2026-12-27T03:03:59+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC"
    ]
   },
   {
@@ -9157,7 +9157,7 @@
   },
   {
    "region": "intl",
-   "score": 3.98,
+   "score": 3.97,
    "media_count": 1,
    "latest": "2026-12-27T08:48:57+08:00",
    "title": "北海道多地破12月低溫紀錄 最冷城鎮陸別町-32.1℃",
@@ -9201,7 +9201,7 @@
   },
   {
    "region": "hk",
-   "score": 3.95,
+   "score": 3.94,
    "media_count": 1,
    "latest": "2026-12-27T08:27:32+08:00",
    "title": "防控詐騙風險 電訊商關閉境外來電短訊接收功能",
@@ -9245,7 +9245,7 @@
   },
   {
    "region": "intl",
-   "score": 3.92,
+   "score": 3.91,
    "media_count": 1,
    "latest": "2026-12-27T08:06:50+08:00",
    "title": "偕家人訪港 阿努廷車公廟持巨香求好運",
@@ -9575,7 +9575,7 @@
   },
   {
    "region": "hk",
-   "score": 3.67,
+   "score": 3.66,
    "media_count": 1,
    "latest": "2026-12-27T05:06:30+08:00",
    "title": "寒冷霜凍警告雙生效 大帽山跌至-0.2度 市民凌晨冒寒追冰睇日出",
@@ -9685,7 +9685,7 @@
   },
   {
    "region": "intl",
-   "score": 3.58,
+   "score": 3.57,
    "media_count": 1,
    "latest": "2026-12-27T04:01:34+08:00",
    "title": "軍方直升機墜毀 機上15人全部罹難",
@@ -9707,7 +9707,7 @@
   },
   {
    "region": "intl",
-   "score": 3.58,
+   "score": 3.57,
    "media_count": 1,
    "latest": "2026-12-27T04:01:27+08:00",
    "title": "日本暴雪大量航班取消或延誤 數百乘客通宵滯留新千歲機場",
@@ -9751,7 +9751,7 @@
   },
   {
    "region": "hk",
-   "score": 3.55,
+   "score": 3.54,
    "media_count": 1,
    "latest": "2026-12-27T03:40:26+08:00",
    "title": "的士禮貌活動 冀帶來良好作風",
@@ -9769,28 +9769,6 @@
    ],
    "member_titles": [
     "的士禮貌活動 冀帶來良好作風"
-   ]
-  },
-  {
-   "region": "intl",
-   "score": 3.54,
-   "media_count": 1,
-   "latest": "2026-12-26T21:32:54+08:00",
-   "title": "What to Know About the Anti-Government Protests in Israel",
-   "background": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in…",
-   "background_source": "The New York Times（World）",
-   "background_from": "summary",
-   "links": [
-    {
-     "media": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-     "title": "What to Know About the Anti-Government Protests in Israel",
-     "published": "2026-12-26T21:32:54+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "What to Know About the Anti-Government Protests in Israel"
    ]
   },
   {
@@ -9816,8 +9794,30 @@
    ]
   },
   {
-   "region": "hk",
+   "region": "intl",
    "score": 3.53,
+   "media_count": 1,
+   "latest": "2026-12-26T21:32:54+08:00",
+   "title": "What to Know About the Anti-Government Protests in Israel",
+   "background": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in…",
+   "background_source": "The New York Times（World）",
+   "background_from": "summary",
+   "links": [
+    {
+     "media": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+     "title": "What to Know About the Anti-Government Protests in Israel",
+     "published": "2026-12-26T21:32:54+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "What to Know About the Anti-Government Protests in Israel"
+   ]
+  },
+  {
+   "region": "hk",
+   "score": 3.52,
    "media_count": 1,
    "latest": "2026-12-27T03:25:14+08:00",
    "title": "中環商廈會所遇竊 職員揭失11箱值$1000萬雪茄 警拘1男追緝4人",
@@ -10213,7 +10213,7 @@
   },
   {
    "region": "hk",
-   "score": 3.37,
+   "score": 3.36,
    "media_count": 1,
    "latest": "2026-12-27T01:30:09+08:00",
    "title": "霜凍警告生效 大帽山錄得-0.7°C 未見結霜奇景",
@@ -10257,7 +10257,7 @@
   },
   {
    "region": "intl",
-   "score": 3.33,
+   "score": 3.32,
    "media_count": 1,
    "latest": "2026-12-27T01:01:00+08:00",
    "title": "傳美軍特種作戰直升機抵佛州 曾參與抓捕馬杜羅",
@@ -10300,28 +10300,6 @@
    ]
   },
   {
-   "region": "intl",
-   "score": 3.27,
-   "media_count": 1,
-   "latest": "2026-12-27T00:17:48+08:00",
-   "title": "美國大使館受威脅 伊拉克加強首都安保措施",
-   "background": "美國大使館受威脅 伊拉克加強首都安保措施",
-   "background_source": "東方日報／東網",
-   "background_from": "title",
-   "links": [
-    {
-     "media": "東方日報／東網",
-     "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261227/bkn-20261227001748126-1227_00992_001.html",
-     "title": "美國大使館受威脅 伊拉克加強首都安保措施",
-     "published": "2026-12-27T00:17:48+08:00",
-     "official": false
-    }
-   ],
-   "member_titles": [
-    "美國大使館受威脅 伊拉克加強首都安保措施"
-   ]
-  },
-  {
    "region": "hk",
    "score": 3.26,
    "media_count": 1,
@@ -10341,6 +10319,28 @@
    ],
    "member_titles": [
     "Livi Bank 流動應用程式出現異常活動 暫停轉數快功能"
+   ]
+  },
+  {
+   "region": "intl",
+   "score": 3.26,
+   "media_count": 1,
+   "latest": "2026-12-27T00:17:48+08:00",
+   "title": "美國大使館受威脅 伊拉克加強首都安保措施",
+   "background": "美國大使館受威脅 伊拉克加強首都安保措施",
+   "background_source": "東方日報／東網",
+   "background_from": "title",
+   "links": [
+    {
+     "media": "東方日報／東網",
+     "url": "https://hk.on.cc/hk/bkn/cnt/intnews/20261227/bkn-20261227001748126-1227_00992_001.html",
+     "title": "美國大使館受威脅 伊拉克加強首都安保措施",
+     "published": "2026-12-27T00:17:48+08:00",
+     "official": false
+    }
+   ],
+   "member_titles": [
+    "美國大使館受威脅 伊拉克加強首都安保措施"
    ]
   },
   {
@@ -10565,7 +10565,7 @@
   },
   {
    "region": "intl",
-   "score": 3.03,
+   "score": 3.02,
    "media_count": 1,
    "latest": "2026-12-26T21:25:40+08:00",
    "title": "發明倉頡輸入法免費供人使用 ｢中文電腦之父｣朱邦復辭世享壽89歲",
@@ -10587,7 +10587,7 @@
   },
   {
    "region": "intl",
-   "score": 3.03,
+   "score": 3.02,
    "media_count": 1,
    "latest": "2026-12-26T21:25:16+08:00",
    "title": "日本多地大雪逾200航班取消 北海道500多班列車停駛機場線減班次",
@@ -10609,7 +10609,7 @@
   },
   {
    "region": "hk",
-   "score": 3.02,
+   "score": 3.01,
    "media_count": 1,
    "latest": "2026-12-26T21:17:49+08:00",
    "title": "珍惜生命｜將軍澳富康花園36歲男家中燒炭 當場死亡",
