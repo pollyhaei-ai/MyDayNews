@@ -1,102 +1,111 @@
 {
   "date": "2026-12-28",
-  "note": "朝早自動精選後，合併同一單新聞嘅中英文報道，並剔除誤併入嘅唔相關來源。",
+  "note": "夜晚自動精選後，合併同一單新聞嘅中英文報道，並剔除誤併入嘅唔相關來源。",
   "hk": [
     {
-      "match": "洪水橋私家車與電單車相撞 鐵騎士頭流血重傷 昏迷送院搶救"
+      "match": "特區政府歡迎內地當局將「往來港澳人才簽注」實施範圍擴展至全國",
+      "merge": [
+        "Beijing expands multi-entry talent visas nationwide for Hong Kong and Macau trips"
+      ]
     },
     {
-      "match": "土瓜灣兩私家車相撞釀3傷 45歲男司機涉酒駕被捕"
+      "match": "上水馬會道貨車撞泥頭車車尾 貨車司機一度被困",
+      "merge": [
+        "上水貨車猛撞泥頭車尾 壓扁駕駛室困司機"
+      ]
     },
     {
-      "match": "警方灣仔打擊非法兜售演唱會門票 一對男女被票控"
+      "match": "緬甸總統12.29訪港 將晤特首李家超"
+    },
+    {
+      "match": "港珠澳橋「智通行」下周啟用 人面識別20秒免落車過關",
+      "merge": [
+        "Contactless trial to cut Hong Kong-Zhuhai-Macau Bridge car clearance to 20 seconds"
+      ]
+    },
+    {
+      "match": "Record heat, floods and haze: how extreme weather tested Hong Kong in 2026",
+      "drop_links": [
+        "Choking fires, deadly heat and devastating floods"
+      ]
+    },
+    {
+      "match": "更衣室提早23分鐘上鎖 市民無法取物險露宿 康文署認錯致歉"
+    },
+    {
+      "match": "屯門青山公路近華發街鹹水管爆裂 影響三聖邨至樂安排一帶沖廁水"
+    },
+    {
+      "match": "天眼直擊 ：屯門私家車電單車相撞 鐵騎士頭傷半昏迷送院"
     },
     {
       "match": "九龍灣單位拖板電線短路起火 一家三口吸入濃煙不適送院"
     },
     {
-      "match": "慈康邨一個單位有電暖水袋疑短路過熱起火 一對夫婦不適送院"
-    },
-    {
-      "match": "陳茂波：明年外圍環境仍充滿變數"
-    },
-    {
-      "match": "今早最低氣溫8.8度 入冬以來最低紀錄"
-    },
-    {
-      "match": "六合彩新年金多寶今晚開售 頭獎1.28億歷來最高"
-    },
-    {
-      "match": "洪水橋車場起火焚5車 疑被闢作「鬼油站」 附近一男燒傷未知關聯"
-    },
-    {
-      "match": "何文田店舖外置充電器過熱起火 一男子吸入濃煙不適送院"
+      "match": "土瓜灣兩私家車相撞釀3傷 45歲男司機涉酒駕被捕"
     }
   ],
   "intl": [
     {
-      "match": "沙特攔截胡塞武裝巡航導彈 碎片墜落首都利雅得2死24傷",
-      "drop_links": [
-        "Taiz",
-        "taiz"
-      ],
+      "match": "US strikes Cuba: What we know so far",
       "merge": [
-        "沙特攔截胡塞武裝巡航導彈 碎片墜落首都利雅得2死24傷"
+        "US launches strike against Cuba, Trump says",
+        "Havana port strikes: Trump talks of 'freeing Cuba'",
+        "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers"
       ]
     },
     {
-      "match": "「學生再次獲勝」公民團體宣布薩伊契奇勝出塞爾維亞總統選舉",
+      "match": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
       "merge": [
-        "Serbia's student-led movement declares victory in presidential election",
-        "Voting underway in Serbia",
-        "塞爾維亞總統選舉開始投票"
-      ],
-      "drop_links": [
-        "Blasts in Serbia"
+        "Ousted PM Hasina says she was denied entry into Bangladesh",
+        "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+        "孟加拉流亡前總理哈西娜回國被拒入境：會於下個月再嘗試",
+        "流亡前總理今闖關返國 孟加拉口岸部署大批兵力防衝突"
       ]
     },
     {
-      "match": "喀麥隆一場演唱會開始前人踩人釀21死 總理要求各部門及時通報",
-      "merge": [
-        "At least 21 killed in Cameroon crowd crush before French rapper’s show",
-        "喀麥隆演唱會前人踩人 增至21死31人傷 總理促部門通報最新情況"
-      ]
-    },
-    {
-      "match": "國泰航班赴倫敦希斯路途中因技術問題轉飛成都 所有人員安全"
-    },
-    {
-      "match": "黎巴嫩總統斥以軍襲擊構成危險升級 真主黨證實高級指揮官身亡",
-      "merge": [
-        "Hezbollah commander killed near Beirut",
-        "Hezbollah warns commander’s killing will have ‘dangerous consequences’"
-      ]
-    },
-    {
-      "match": "內塔尼亞胡號召示威 釀暴力衝突致31警傷 揚言持續至新政府倒台",
-      "merge": [
-        "Pro-Netanyahu supporters clash with police, set fires"
-      ]
-    },
-    {
-      "match": "特朗普暗示或將攻打古巴 美國會議員警告：未授權開戰違法違憲",
-      "merge": [
-        "US lawmakers warn against launching Cuba military action"
-      ]
-    },
-    {
-      "match": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return"
-    },
-    {
-      "match": "特朗普憂損美中關係拒簽晶片出口管制法案 允自動生效",
+      "match": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
       "merge": [
         "Trump says he will not sign bill tightening AI chip export restrictions",
-        "特朗普不簽新芯片法 按憲法1月1日自動生效 預告中國將大力反制",
         "特朗普指不會簽署管制先進人工智能晶片出口法案 讓法案自動生效"
       ]
     },
     {
-      "match": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions"
+      "match": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire"
+    },
+    {
+      "match": "澤連斯基稱烏克蘭首用國產彈道導彈打擊俄羅斯境內目標",
+      "merge": [
+        "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+      ]
+    },
+    {
+      "match": "Serbia's student-led movement declares victory in presidential election",
+      "merge": [
+        "「學生再次獲勝」公民團體宣布薩伊契奇勝出塞爾維亞總統選舉",
+        "塞爾維亞總統選舉 化學教授獲學生運動支持高票當選",
+        "總統選舉結束 學生名單宣布化學教授薩伊契奇獲勝",
+        "塞國大選初步結果顯示 薩伊契奇得票率逾82%",
+        "Student-backed professor Radomir Saicic wins Serbia presidential vote"
+      ]
+    },
+    {
+      "match": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+      "merge": [
+        "喀麥隆一場演唱會開始前人踩人釀21死 總理要求各部門及時通報"
+      ]
+    },
+    {
+      "match": "國泰空巴A350客機香港飛倫敦 疑緊急情況放油備降成都"
+    },
+    {
+      "match": "克宮強烈譴責美國打擊古巴 馬克龍促美方展現克制",
+      "merge": [
+        "World reacts to US military attack on Cuba"
+      ]
+    },
+    {
+      "match": "Historic Paris BHV department store closes after 170 years"
     }
   ]
 }
