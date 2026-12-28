@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-27T21:15:39+08:00",
+ "scanned_at": "2026-12-28T09:06:54+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-27T21:14:43+08:00",
+ "rss_fetched_at": "2026-12-28T09:06:00+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -55,6 +55,49 @@
  "candidate_count": 5,
  "candidates": [
   {
+   "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+   "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad",
+   "source": "BBC 中文（繁體）",
+   "published": "2026-12-28T08:24:43+08:00",
+   "summary": "有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "英國Vodafone曾遭網絡攻擊 部份客戶資料外泄",
+   "link": "https://www.hk01.com/即時國際/60426322/英國vodafone曾遭網絡攻擊-部份客戶資料外泄",
+   "source": "香港01",
+   "published": "2026-12-28T06:02:21+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外泄"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "UK mobile giant Vodafone says its digital business was hit by a cyberattack",
+   "link": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
+   "source": "南華早報 SCMP（News）",
+   "published": "2026-12-28T01:10:11+08:00",
+   "summary": "Britain’s biggest mobile phone company, Vodafone, said on Sunday that some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected. The company said “limited information” about some customers was accessed and that affected users were",
+   "keywords": [
+    "cyberattack",
+    "unauthorised access"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
    "title": "三星電子1600條個人資料外洩 含員工手機號碼",
    "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20261227/bkn-20261227190049912-1227_00992_001.html",
    "source": "東方日報／東網",
@@ -77,48 +120,6 @@
    "summary": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant",
    "keywords": [
     "cyber-attack"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "Consider firms’ capacity to handle heightened cybersecurity measures, lawmakers urge",
-   "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379384/consider-firms-capacity-handle-heightened-cybersecurity-measures-lawmakers-urge",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-26T14:03:55+08:00",
-   "summary": "Hong Kong lawmakers and a business association have urged authorities to consider firms’ capacity to cope with the requirements and fines under a proposal to tighten cybersecurity systems, as organisations could need more than the suggested 48-hour mandatory reporting time to identify clients affect",
-   "keywords": [
-    "data breach"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "資料外泄擬強制48小時通報 邱達根稱合適 邵家輝關注中小企能力",
-   "link": "https://www.hk01.com/社會新聞/60425943/資料外泄擬強制48小時通報-邱達根稱合適-邵家輝關注中小企能力",
-   "source": "香港01",
-   "published": "2026-12-26T11:43:32+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外泄"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "網傳2.3億條客戶資料被放暗網出售 招行否認存在訊息洩露情況",
-   "link": "https://www.hk01.com/財經快訊/60425947/網傳2-3億條客戶資料被放暗網出售-招行否認存在訊息洩露情況",
-   "source": "香港01",
-   "published": "2026-12-26T10:09:36+08:00",
-   "summary": "",
-   "keywords": [
-    "暗網"
    ],
    "hong_kong_related": false,
    "status": "非香港事件",
