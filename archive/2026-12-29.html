@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<script id="theme-boot">
+/* 喺畫面繪製前先套用上次揀嘅主題，避免閃白 */
+(function(){var t="light";try{var s=localStorage.getItem("mydaynews-theme");if(s==="dark"||s==="light"){t=s;}}catch(e){}document.documentElement.setAttribute("data-theme",t);})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>往日新聞存檔｜每日新聞導航 2026-12-29</title>
+<style>
+body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;margin:0;background:#f5f6f8;color:#1f2328;line-height:1.55}
+header{background:#1f3a5f;color:#fff;padding:20px 16px}
+header h1{margin:0 0 6px;font-size:24px}
+header p{margin:2px 0;font-size:14px;opacity:.9}
+nav{margin-top:10px}
+.topbtns{margin:12px 0 4px!important}
+.btn-leaks{display:inline-block;background:#ffb703;color:#1f2328;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.btn-leaks:hover{background:#ffc933}
+.btn-archive{display:inline-block;background:#fff;color:#1f3a5f;font-weight:700;font-size:15px;padding:8px 18px;border-radius:8px;text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.25);margin-left:8px}
+.btn-archive:hover{background:#e8eef6}
+nav a{color:#fff;margin-right:14px;text-decoration:underline}
+main{max-width:980px;margin:0 auto;padding:16px}
+section{background:#fff;border-radius:10px;padding:14px 18px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h2{font-size:20px;margin:4px 0 12px;border-left:5px solid #1f3a5f;padding-left:10px}
+.badge{font-size:13px;background:#e8eef6;color:#1f3a5f;border-radius:10px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+ol.list{list-style:none;padding:0;margin:0}
+.item{display:flex;gap:12px;padding:12px 0;border-top:1px solid #eee}
+.num{flex:0 0 28px;height:28px;border-radius:50%;background:#1f3a5f;color:#fff;text-align:center;line-height:28px;font-size:14px}
+h3{margin:0 0 4px;font-size:17px}
+h3 a{color:#0b3d91;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.bg{margin:2px 0 6px;color:#444;font-size:15px}
+.links{font-size:13px;color:#666}
+.links a{display:inline-block;margin:2px 6px 2px 0;padding:1px 8px;border:1px solid #c9d4e5;border-radius:12px;color:#1f3a5f;text-decoration:none;background:#f7f9fc}
+.links a:hover{background:#e8eef6}
+.cnt{margin-left:4px;color:#888}
+.warn{color:#a15c00}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{border-bottom:1px solid #eee;padding:5px 6px;text-align:left}
+.ok{color:#1a7f37} .fail{color:#b42318}
+footer{max-width:980px;margin:0 auto;padding:8px 16px 30px;color:#666;font-size:13px}
+
+/* ===== 共用介面：主題切換＋返回頂部（page_ui.py） ===== */
+html{scroll-behavior:smooth}
+header{position:relative}
+.theme-toggle{position:absolute;top:14px;right:14px;z-index:6;cursor:pointer;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:6px 14px;font-size:14px;font-family:inherit;line-height:1.3}
+.theme-toggle:hover{background:rgba(255,255,255,.3)}
+header h1{padding-right:110px}
+#backTop{position:fixed;right:18px;bottom:22px;z-index:50;width:48px;height:48px;border-radius:50%;border:none;cursor:pointer;background:#1f3a5f;color:#fff;font-size:24px;line-height:48px;text-align:center;padding:0;box-shadow:0 3px 10px rgba(0,0,0,.3);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s}
+#backTop.show{opacity:1;visibility:visible;transform:none}
+#backTop:hover{filter:brightness(1.15)}
+#backTop:focus-visible,.theme-toggle:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#backTop{transition:none}}
+.topbtns a{margin-bottom:6px}
+@media (max-width:520px){#backTop{right:12px;bottom:14px;width:44px;height:44px;line-height:44px}.theme-toggle{top:10px;right:10px;padding:5px 10px;font-size:13px}}
+/* ---- 深色主題 ---- */
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] body{background:#12151a;color:#e4e7eb}
+html[data-theme="dark"] header{background:#16283f}
+html[data-theme="dark"] section,html[data-theme="dark"] .card,html[data-theme="dark"] .controls{background:#1c2129;box-shadow:0 1px 3px rgba(0,0,0,.5)}
+html[data-theme="dark"] h2{border-left-color:#6ea8fe}
+html[data-theme="dark"] .badge{background:#243247;color:#bcd4ff}
+html[data-theme="dark"] .num{background:#2f5590}
+html[data-theme="dark"] .item{border-top-color:#2c333d}
+html[data-theme="dark"] h3 a{color:#8cb4ff}
+html[data-theme="dark"] .bg{color:#c3c8cf}
+html[data-theme="dark"] .links{color:#aab1ba}
+html[data-theme="dark"] .links a{border-color:#3a4554;color:#bcd4ff;background:#232b36}
+html[data-theme="dark"] .links a:hover{background:#2c3848}
+html[data-theme="dark"] .cnt{color:#9aa3ad}
+html[data-theme="dark"] .warn{color:#f0b35a}
+html[data-theme="dark"] td,html[data-theme="dark"] th{border-bottom-color:#2c333d}
+html[data-theme="dark"] .ok{color:#56d364}
+html[data-theme="dark"] .fail{color:#ff7b72}
+html[data-theme="dark"] footer{color:#aab1ba}
+html[data-theme="dark"] a{color:#8cb4ff}
+html[data-theme="dark"] nav a,html[data-theme="dark"] header a{color:#fff}
+html[data-theme="dark"] .btn-leaks{background:#e0a400;color:#1a1a1a}
+html[data-theme="dark"] .btn-leaks:hover{background:#f0b820}
+html[data-theme="dark"] .btn-archive{background:#dbe4f0;color:#16283f}
+html[data-theme="dark"] .btn-archive:hover{background:#eef3fa}
+/* 外洩專題庫 */
+html[data-theme="dark"] .controls input[type=search],html[data-theme="dark"] .controls select,html[data-theme="dark"] .controls button{background:#12161c;color:#e4e7eb;border-color:#3a4554}
+html[data-theme="dark"] .controls button.active{background:#8d3d52;color:#fff;border-color:#8d3d52}
+html[data-theme="dark"] #stat{color:#b8bec6}
+html[data-theme="dark"] .meta,html[data-theme="dark"] .group .gcount,html[data-theme="dark"] details{color:#aab1ba}
+html[data-theme="dark"] .tag{background:#2a313b;color:#d5dae0}
+html[data-theme="dark"] .tag.type{background:#3a2730;color:#f0b8c6}
+html[data-theme="dark"] .tag.sus{background:#3d3118;color:#f0c36d;border-color:#7a6230}
+html[data-theme="dark"] .group>h2{border-left-color:#d98aa0}
+html[data-theme="dark"] .empty{color:#aab1ba}
+html[data-theme="dark"] mark{background:#8a6d00;color:#fff}
+html[data-theme="dark"] #backTop{background:#3b6cb5}
+</style>
+</head>
+<body>
+<header>
+<button type="button" id="themeToggle" class="theme-toggle" aria-pressed="false" title="切換深色／淺色">🌙 深色</button>
+  <h1>每日新聞導航</h1>
+  <p>日期：2026-12-29　｜　整理時間：2026-12-29 09:05（Asia/Taipei）　｜　RSS 抓取時間：2026-12-29 09:03（Asia/Taipei）　｜　純文字來源抓取時間：2026-12-29 09:04（Asia/Taipei）</p>
+  <p>標題、一句背景同連結取自各媒體 RSS，以及東方日報／東網、香港01 嘅公開新聞 sitemap 同列表頁（純文字抓取）；同一單新聞已合併，並列唔同媒體原文連結。</p>
+  <p class="topbtns"><a class="btn-leaks" href="../leaks.html">🔒 香港個人資料外洩專題庫 →</a> <a class="btn-archive" href="../archive.html">🗂️ 往日新聞存檔 →</a></p>
+  <nav><a href="#hk">香港焦點</a><a href="#intl">國際大事</a><a href="../leaks.html">個人資料外洩專題庫</a><a href="#src">來源狀態</a></nav>
+</header>
+<main>
+<section id="hk">
+  <h2>香港焦點<span class="badge">10 條</span></h2>
+  
+  <ol class="list">
+<li class="item">
+  <div class="num">1</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1883146-20261228.htm" target="_blank" rel="noopener">特區政府歡迎內地當局將「往來港澳人才簽注」實施範圍擴展至全國</a></h3>
+    <p class="bg">特區政府歡迎內地當局宣布由即日起將「往來港澳人才簽注」的實施範圍擴展至全國。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228100303413-1228_00822_001.html" target="_blank" rel="noopener" title="內地往來港澳人才簽注政策 今起擴大至全國">東方日報／東網</a><a href="https://www.hk01.com/即時中國/60426381/國家出入境管理局-往來港澳人才簽注實施範圍即日起擴大至全國" target="_blank" rel="noopener" title="國家出入境管理局：往來港澳人才簽注實施範圍即日起擴大至全國">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1883146-20261228.htm" target="_blank" rel="noopener" title="特區政府歡迎內地當局將「往來港澳人才簽注」實施範圍擴展至全國">香港電台</a><a href="https://www.info.gov.hk/gia/general/202612/28/P2026122800538.htm" target="_blank" rel="noopener" title="特區政府歡迎內地當局將「往來港澳人才簽注」的實施範圍擴展至全國">政府新聞公報（官方）</a><a href="https://www.news.gov.hk/chi/2026/12/20261228/20261228_182226_623.html" target="_blank" rel="noopener" title="往來港澳人才簽注擴至全國">政府新聞網（官方）</a><span class="cnt">5 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">2</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229004627406-1229_00822_001.html" target="_blank" rel="noopener">北角32歲男寓所昏迷 檢壯陽藥及毒品 報案德籍男被捕</a></h3>
+    <p class="bg">北角發生有人暈倒及藏毒案。昨日（28日）下午3時35分，一名德國籍男子(48歲)報案，指一名男子在城市花園道一單位內暈倒。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229004627406-1229_00822_001.html" target="_blank" rel="noopener" title="北角32歲男寓所昏迷 檢壯陽藥及毒品 報案德籍男被捕">東方日報／東網</a><a href="https://www.hk01.com/突發/60426712/北角單位32歲男昏迷-警檢毒品-壯陽藥-報案德籍男子涉兩罪被捕" target="_blank" rel="noopener" title="北角單位32歲男昏迷 警檢毒品、壯陽藥 報案德籍男子涉兩罪被捕">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">3</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/突發/60426695/警聯入境處深水埗掃黃-拘17雙程證內地女-年紀最大64歲" target="_blank" rel="noopener">警聯入境處深水埗掃黃 拘17雙程證內地女 年紀最大64歲</a></h3>
+    <p class="bg">深水埗區警員聯同相關部門，今日(28日)在區內展開代號「闖岸」的掃黃行動，突擊搜查區內多個地點。行動中，人員共拘捕17名內地女子，年齡介乎33至64歲，涉嫌「違反逗留條件」。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228213312558-1228_00822_001.html" target="_blank" rel="noopener" title="跨部門深水埗掃黃 拘17北姑涉違逗留條件">東方日報／東網</a><a href="https://www.hk01.com/突發/60426695/警聯入境處深水埗掃黃-拘17雙程證內地女-年紀最大64歲" target="_blank" rel="noopener" title="警聯入境處深水埗掃黃 拘17雙程證內地女 年紀最大64歲">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">4</div>
+  <div class="body">
+    <h3><a href="https://www.hk01.com/即時國際/60426482/緬甸總統12-29訪港-將晤特首李家超" target="_blank" rel="noopener">緬甸總統12.29訪港 將晤特首李家超</a></h3>
+    <p class="bg">緬甸聯邦共和國總統敏昂萊明日抵港進行兩日正式訪問。行政長官李家超周三在禮賓府與敏昂萊會面。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.scmp.com/news/hong-kong/article/3379545/myanmars-president-meet-john-lee-during-2-day-hong-kong-visit" target="_blank" rel="noopener" title="Myanmar’s president to meet John Lee during 2-day Hong Kong visit">SCMP 南華早報</a><a href="https://www.hk01.com/即時國際/60426482/緬甸總統12-29訪港-將晤特首李家超" target="_blank" rel="noopener" title="緬甸總統12.29訪港 將晤特首李家超">香港01</a><a href="https://www.news.gov.hk/chi/2026/12/20261228/20261228_141656_670.html" target="_blank" rel="noopener" title="緬甸總統明訪港">政府新聞網（官方）</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">5</div>
+  <div class="body">
+    <h3><a href="https://news.rthk.hk/rthk/ch/component/k2/1883161-20261228.htm" target="_blank" rel="noopener">上水馬會道貨車撞泥頭車車尾 貨車司機一度被困</a></h3>
+    <p class="bg">上水馬會道近天平邨發生交通意外，一輛貨車撞向停泊在路邊的泥頭車車尾，貨車司機一度被困，救出時清醒，送往北區醫院治理。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.hk01.com/突發/60426673/上水馬會道貨車猛撼泥頭車-車頭壓扁變形-司機一度被困" target="_blank" rel="noopener" title="上水馬會道貨車猛撼泥頭車 車頭壓扁變形 司機一度被困">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1883161-20261228.htm" target="_blank" rel="noopener" title="上水馬會道貨車撞泥頭車車尾 貨車司機一度被困">香港電台</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">6</div>
+  <div class="body">
+    <h3><a href="https://www.scmp.com/weather/article/3379518/record-heat-floods-and-haze-how-extreme-weather-tested-hong-kong-2026" target="_blank" rel="noopener">Record heat, floods and haze: how extreme weather tested Hong Kong in 2026</a></h3>
+    <p class="bg">Hong Kong experienced extreme weather changes in 2026, starting and ending with unseasonably warm months…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.scmp.com/weather/article/3379518/record-heat-floods-and-haze-how-extreme-weather-tested-hong-kong-2026" target="_blank" rel="noopener" title="Record heat, floods and haze: how extreme weather tested Hong Kong in 2026">SCMP 南華早報</a></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">7</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228175819644-1228_00822_001.html" target="_blank" rel="noopener">港珠澳橋「智通行」下周啟用 人面識別20秒免落車過關</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228175819644-1228_00822_001.html" target="_blank" rel="noopener" title="港珠澳橋「智通行」下周啟用 人面識別20秒免落車過關">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60426601/港珠澳大橋-智通行-1月4日啟用-司機乘客人面識別通關只需20秒" target="_blank" rel="noopener" title="港珠澳大橋「智通行」1月4日啟用 司機乘客人面識別通關只需20秒">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">8</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228172657937-1228_00822_001.html" target="_blank" rel="noopener">更衣室提早23分鐘上鎖 市民無法取物險露宿 康文署認錯致歉</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228172657937-1228_00822_001.html" target="_blank" rel="noopener" title="更衣室提早23分鐘上鎖 市民無法取物險露宿 康文署認錯致歉">東方日報／東網</a><a href="https://www.hk01.com/社會新聞/60426296/跑馬地遊樂場更衣室提早鎖門-女子無法取物險露宿-康文署致歉" target="_blank" rel="noopener" title="跑馬地遊樂場更衣室提早鎖門 女子無法取物險露宿 康文署致歉">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">9</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228113015563-1228_00822_001.html" target="_blank" rel="noopener">屯門青山公路近華發街鹹水管爆裂 影響三聖邨至樂安排一帶沖廁水</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228113015563-1228_00822_001.html" target="_blank" rel="noopener" title="屯門青山公路近華發街鹹水管爆裂 影響三聖邨至樂安排一帶沖廁水">東方日報／東網</a><a href="https://www.hk01.com/突發/60426543/屯門青山公路爆鹹水管-泥水淹馬路-影響三聖邨至樂安排一帶供水" target="_blank" rel="noopener" title="屯門青山公路爆鹹水管 泥水淹馬路 影響三聖邨至樂安排一帶供水">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">10</div>
+  <div class="body">
+    <h3><a href="https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html" target="_blank" rel="noopener">天眼直擊 ：屯門私家車電單車相撞 鐵騎士頭傷半昏迷送院</a></h3>
+    
+    <div class="links"><span class="lbl">原文：</span><a href="https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228072115535-1228_00822_001.html" target="_blank" rel="noopener" title="天眼直擊 ：屯門私家車電單車相撞 鐵騎士頭傷半昏迷送院">東方日報／東網</a><a href="https://www.hk01.com/突發/60426337/洪水橋私家車與電單車相撞-鐵騎士頭流血重傷-半昏迷送院搶救" target="_blank" rel="noopener" title="洪水橋私家車與電單車相撞 鐵騎士頭流血重傷 半昏迷送院搶救">香港01</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+  </ol>
+</section>
+<section id="intl">
+  <h2>國際大事<span class="badge">10 條</span></h2>
+  
+  <ol class="list">
+<li class="item">
+  <div class="num">1</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba" target="_blank" rel="noopener">World reacts to US strikes on Cuba</a></h3>
+    <p class="bg">古巴宣布與美國斷絕外交關係。外長羅德里格斯當地星期一在新聞發布會表示，鑑於美方發動的卑鄙軍事侵略，他代表古巴政府宣布與美國斷絕外交關係，美國外交人員必須立即撤離古巴領土，並暫停古巴移民的遣返航班。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba" target="_blank" rel="noopener" title="World reacts to US strikes on Cuba">Al Jazeera</a><a href="https://www.bbc.co.uk/news/videos/ckr553070prvo" target="_blank" rel="noopener" title="Why has the US launched an attack on Cuba?">BBC</a><a href="https://www.channelnewsasia.com/world/united-states-cuba-military-strikes-trump-reaction-6739396" target="_blank" rel="noopener" title="Dismay, condemnation as world reacts to US military strikes on Cuba">CNA</a><a href="https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba" target="_blank" rel="noopener" title="Here&#x27;s what to know about the US military strikes on Cuba">France 24</a><a href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html" target="_blank" rel="noopener" title="What to Know About the U.S. Military Strikes on Cuba">New York Times</a><a href="https://www.scmp.com/news/china/military/article/3379579/us-attack-cuba-what-where-and-why-it-was-carried-out" target="_blank" rel="noopener" title="The US attack on Cuba: what, where and why it was carried out">SCMP 南華早報</a><a href="https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference" target="_blank" rel="noopener" title="Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes">The Guardian</a><a href="https://hk.on.cc/hk/bkn/cnt/intnews/20261228/bkn-20261228220908678-1228_00992_001.html" target="_blank" rel="noopener" title="古巴宣布斷交 下令美國外交人員離境">東方日報／東網</a><a href="https://www.hk01.com/即時國際/60426726/美軍襲古巴-聯合國安理會應中俄要求-29日召開緊急會議" target="_blank" rel="noopener" title="美軍襲古巴｜聯合國安理會應中俄要求 29日召開緊急會議">香港01</a><a href="https://news.rthk.hk/rthk/ch/component/k2/1883171-20261228.htm" target="_blank" rel="noopener" title="古巴宣布與美國斷交 美國外交人員須立即撤離古巴">香港電台</a><span class="cnt">10 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">2</div>
+  <div class="body">
+    <h3><a href="https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california" target="_blank" rel="noopener">One person killed and others injured in California Sikh temple shooting</a></h3>
+    <p class="bg">Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh…</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california" target="_blank" rel="noopener" title="One dead, five injured in ‘targeted’ attack at a Sikh temple in California">Al Jazeera</a><a href="https://www.scmp.com/news/world/united-states-canada/article/3379597/shooting-california-sikh-temple-leaves-6-hospitalised" target="_blank" rel="noopener" title="1 dead, 5 wounded, after shooting at Sikh temple in California">SCMP 南華早報</a><a href="https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california" target="_blank" rel="noopener" title="One person killed and others injured in California Sikh temple shooting">The Guardian</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">3</div>
+  <div class="body">
+    <h3><a href="https://www.channelnewsasia.com/world/putin-admits-finland-missile-incursion-6740201" target="_blank" rel="noopener">Russia&#x27;s Putin admits Finland missile incursion, blames technical fault</a></h3>
+    <p class="bg">Russian President Vladimir Putin said he regretted the airspace violation in a phone call with his Finnish counterpart.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.channelnewsasia.com/world/putin-admits-finland-missile-incursion-6740201" target="_blank" rel="noopener" title="Russia&#x27;s Putin admits Finland missile incursion, blames technical fault">CNA</a><a href="https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says" target="_blank" rel="noopener" title="Putin blames &#x27;malfunction&#x27;, accepts &#x27;responsibility&#x27; for Russian missile incursion into Finland">France 24</a><a href="https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland" target="_blank" rel="noopener" title="Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland">SCMP 南華早報</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">4</div>
+  <div class="body">
+    <h3><a href="https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad" target="_blank" rel="noopener">特朗普稱不會簽署晶片出口管制法案「免損中美關係」</a></h3>
+    <p class="bg">唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad" target="_blank" rel="noopener" title="特朗普稱不會簽署晶片出口管制法案「免損中美關係」">BBC 中文</a><a href="https://hk.on.cc/hk/bkn/cnt/news/20261228/bkn-20261228060014686-1228_00822_001.html" target="_blank" rel="noopener" title="特朗普憂損美中關係拒簽晶片出口管制法案 允自動生效">東方日報／東網</a><a href="https://www.hk01.com/即時國際/60426334/特朗普拒簽ai晶片管制法案-稱損美中關係-但未否決任由元旦生效" target="_blank" rel="noopener" title="特朗普拒簽AI晶片管制法案 稱損美中關係 但未否決任由元旦生效">香港01</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">5</div>
+  <div class="body">
+    <h3><a href="https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html" target="_blank" rel="noopener">At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon</a></h3>
+    <p class="bg">Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.bbc.co.uk/news/articles/c3n0019vj08do" target="_blank" rel="noopener" title="Organisers detained after 21 die at Tiakola concert crush in Cameroon">BBC</a><a href="https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html" target="_blank" rel="noopener" title="At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon">New York Times</a><a href="https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon" target="_blank" rel="noopener" title="At least 21 die in Cameroon stadium crush before show by French rapper Tiakola">The Guardian</a><span class="cnt">3 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">6</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf" target="_blank" rel="noopener">Why is Sudan accusing Ethiopia of supporting the RSF?</a></h3>
+    <p class="bg">Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf" target="_blank" rel="noopener" title="Why is Sudan accusing Ethiopia of supporting the RSF?">Al Jazeera</a><a href="https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks" target="_blank" rel="noopener" title="Sudan clashes with Ethiopia over RSF cross border attacks">France 24</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">7</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help" target="_blank" rel="noopener">British couple imprisoned in Iran plead for international help</a></h3>
+    <p class="bg">Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help" target="_blank" rel="noopener" title="British couple imprisoned in Iran plead for international help">Al Jazeera</a><a href="https://www.scmp.com/news/world/middle-east/article/3379600/british-couple-jailed-iran-appeal-international-help-secure-their-release" target="_blank" rel="noopener" title="British couple jailed in Iran appeal for international help to secure their release">SCMP 南華早報</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">8</div>
+  <div class="body">
+    <h3><a href="https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows" target="_blank" rel="noopener">US removes CXMT from Pentagon’s list of Chinese military companies, notice shows</a></h3>
+    <p class="bg">Monday&#x27;s decision comes as Washington weighs further restrictions on China&#x27;s access to advanced technology.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.channelnewsasia.com/world/united-states-cxmt-pentagon-list-6739981" target="_blank" rel="noopener" title="US removes CXMT from Pentagon&#x27;s list of Chinese military companies, notice shows">CNA</a><a href="https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows" target="_blank" rel="noopener" title="US removes CXMT from Pentagon’s list of Chinese military companies, notice shows">SCMP 南華早報</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">9</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india" target="_blank" rel="noopener">What difficulties does Sheikh Hasina pose for Bangladesh and India?</a></h3>
+    <p class="bg">Ousted prime minister seeks to return despite facing death sentence at home.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india" target="_blank" rel="noopener" title="What difficulties does Sheikh Hasina pose for Bangladesh and India?">Al Jazeera</a><a href="https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return" target="_blank" rel="noopener" title="Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh">The Guardian</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+<li class="item">
+  <div class="num">10</div>
+  <div class="body">
+    <h3><a href="https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz" target="_blank" rel="noopener">Yemeni army commander leading troops against Houthis killed in Taiz</a></h3>
+    <p class="bg">Major-General Hamdi Shukri was described as &#x27;leading the battle to break the siege of Taiz&#x27; by the Yemeni presidency.</p>
+    <div class="links"><span class="lbl">原文：</span><a href="https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz" target="_blank" rel="noopener" title="Yemeni army commander leading troops against Houthis killed in Taiz">Al Jazeera</a><a href="https://www.bbc.co.uk/news/articles/cmrllk3glgp1o" target="_blank" rel="noopener" title="Two women killed by intercepted Houthi missile debris in Riyadh, officials say">BBC</a><span class="cnt">2 個來源</span></div>
+  </div>
+</li>
+  </ol>
+</section>
+<section id="src">
+  <h2>來源狀態（RSS ＋ 純文字）</h2>
+  <table><tr><th>來源</th><th>狀態</th><th>HTTP</th><th>條目</th><th>說明</th></tr>
+  <tr><td>香港電台（港聞）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>香港電台（國際）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>政府新聞網</td><td class="ok">成功</td><td>200</td><td>15</td><td></td></tr><tr><td>政府新聞公報</td><td class="ok">成功</td><td>200</td><td>95</td><td></td></tr><tr><td>南華早報 SCMP（Hong Kong）</td><td class="ok">成功</td><td>200</td><td>50</td><td></td></tr><tr><td>南華早報 SCMP（News）</td><td class="ok">成功</td><td>200</td><td>50</td><td></td></tr><tr><td>星島頭條</td><td class="ok">成功</td><td>200</td><td>100</td><td></td></tr><tr><td>巴士的報</td><td class="ok">成功</td><td>200</td><td>10</td><td></td></tr><tr><td>東方日報</td><td class="fail">失敗</td><td>200</td><td>20</td><td>RSS 已停止更新（最新條目 2020-07-11）</td></tr><tr><td>明報</td><td class="fail">失敗</td><td>403</td><td>0</td><td>HTTP 403；urllib 亦失敗（403）</td></tr><tr><td>香港01</td><td class="fail">失敗</td><td>404</td><td>0</td><td>HTTP 404；urllib 亦失敗（404）</td></tr><tr><td>BBC News（World）</td><td class="ok">成功</td><td>200</td><td>23</td><td></td></tr><tr><td>BBC 中文（繁體）</td><td class="ok">成功</td><td>200</td><td>38</td><td></td></tr><tr><td>The Guardian（World）</td><td class="ok">成功</td><td>200</td><td>45</td><td></td></tr><tr><td>Al Jazeera</td><td class="ok">成功</td><td>200</td><td>25</td><td></td></tr><tr><td>The New York Times（World）</td><td class="ok">成功</td><td>200</td><td>53</td><td></td></tr><tr><td>CNA（World）</td><td class="ok">成功</td><td>200</td><td>20</td><td></td></tr><tr><td>France 24</td><td class="ok">成功</td><td>200</td><td>24</td><td></td></tr><tr><td>UN News</td><td class="ok">成功</td><td>200</td><td>30</td><td></td></tr><tr><td>Reuters</td><td class="fail">失敗</td><td>404</td><td>0</td><td>HTTP 404；urllib 亦失敗（404）</td></tr><tr><td>AP</td><td class="fail">失敗</td><td>403</td><td>0</td><td>HTTP 403；urllib 亦失敗（403）</td></tr><tr><td>東方日報／東網（純文字：新聞 sitemap＋列表頁）</td><td class="ok">成功</td><td>200; 200; 200; 200</td><td>166</td><td>港聞 sitemap 107 條、國際 sitemap 64 條；列表頁補地區同摘要 15 條</td></tr><tr><td>香港01（純文字：新聞 sitemap＋首頁）</td><td class="ok">成功</td><td>200; 200</td><td>892</td><td>新聞 sitemap 892 條（只保留港聞／國際新聞版）；首頁內嵌摘要 18 條</td></tr><tr><td>明報（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://news.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://www.mingpao.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://ol.mingpao.com/ldy/main.php → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/htm/News/20261214/index.htm → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://news.mingpao.com/robots.txt → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容</td></tr><tr><td>Reuters（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://www.reuters.com/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/world/ → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；https://www.reuters.com/arc/outboundfeeds/news-sitemap/?outputType=xml → HTTP 401：DataDome 機械人驗證頁（要求啟用 JS），一般 HTTP 請求攞唔到內容；另外 https://www.reuters.com/robots.txt 寫明未經 Reuters 事先書面同意，禁止以自動方式收集 reuters.com 內容，而且 User-agent: * 係 Disallow: /</td></tr><tr><td>AP（純文字嘗試）</td><td class="fail">失敗</td><td></td><td>0</td><td>https://apnews.com/ → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/hub/world-news → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容；https://apnews.com/news-sitemap-content.xml → HTTP 403：Cloudflare 人機驗證頁（Just a moment...），一般 HTTP 請求攞唔到內容</td></tr>
+  </table>
+</section>
+</main>
+<footer>由 Python 腳本抓取 RSS 及公開網頁／新聞 sitemap 純文字並生成。背景句子摘自來源摘要，未經改寫內容；英文來源保留原文。</footer>
+<button type="button" id="backTop" aria-label="返回頂部" title="返回頂部">↑</button>
+<script id="ui-controls">
+(function(){
+  var KEY="mydaynews-theme";
+  var root=document.documentElement;
+  var btn=document.getElementById("themeToggle");
+  function cur(){return root.getAttribute("data-theme")==="dark"?"dark":"light";}
+  function label(){if(!btn)return;var d=cur()==="dark";btn.textContent=d?"☀️ 淺色":"🌙 深色";btn.setAttribute("aria-pressed",d?"true":"false");btn.title=d?"切換為淺色":"切換為深色";}
+  function setTheme(t,save){root.setAttribute("data-theme",t);if(save){try{localStorage.setItem(KEY,t);}catch(e){}}label();}
+  if(btn){btn.addEventListener("click",function(){setTheme(cur()==="dark"?"light":"dark",true);});}
+  window.addEventListener("storage",function(e){if(e.key===KEY&&(e.newValue==="dark"||e.newValue==="light")){setTheme(e.newValue,false);}});
+  label();
+  var top=document.getElementById("backTop");
+  function onScroll(){var y=window.pageYOffset||root.scrollTop||0;top.classList.toggle("show",y>300);}
+  top.addEventListener("click",function(){
+    var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    try{window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});}catch(e){window.scrollTo(0,0);}
+    var h=document.querySelector("header h1");if(h){h.setAttribute("tabindex","-1");try{h.focus({preventScroll:true});}catch(e){}}
+  });
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>

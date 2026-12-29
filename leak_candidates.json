@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-28T21:19:05+08:00",
+ "scanned_at": "2026-12-29T09:04:46+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-28T21:18:04+08:00",
+ "rss_fetched_at": "2026-12-29T09:03:51+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,7 +52,7 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 3,
+ "candidate_count": 2,
  "candidates": [
   {
    "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
@@ -76,21 +76,6 @@
    "summary": "",
    "keywords": [
     "資料外泄"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "三星電子1600條個人資料外洩 含員工手機號碼",
-   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20261227/bkn-20261227190049912-1227_00992_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-27T19:00:49+08:00",
-   "summary": "",
-   "keywords": [
-    "資料外洩",
-    "個人資料外"
    ],
    "hong_kong_related": false,
    "status": "非香港事件",

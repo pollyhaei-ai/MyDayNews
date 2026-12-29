@@ -9,18 +9,34 @@
             <link>https://www.bbc.com/zhongwen/trad</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 13:18:32 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 01:04:07 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[英國廣播公司 版權所有 ]]></copyright>
         <language><![CDATA[zh-hant]]></language>
         <ttl>15</ttl>
         <item>
-            <title><![CDATA[特朗普稱美軍「精準攻擊」哈瓦那設施 古巴、中國斥「違反國際法」]]></title>
+            <title><![CDATA[特朗普稱美軍「精準攻擊」哈瓦那設施 古巴宣佈斷交]]></title>
             <description><![CDATA[特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad#0</guid>
-            <pubDate>Mon, 28 Dec 2026 12:52:18 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c1c/live/fc246ee0-02bc-11f2-857b-116d6e26972c.jpg"/>
+            <pubDate>Mon, 28 Dec 2026 14:43:16 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/21ff/live/426e3750-02cc-11f2-abcf-c1c05d62fe1b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[美國對古巴策動「精準打擊」後 會發生甚麼事？]]></title>
+            <description><![CDATA[在美國總統特朗普曾連續數週預言古巴政權即將垮台之後，華府對哈瓦那一處軍事基地發動了襲擊。我們來聽聽專家們如何解讀此事對古巴有何意味。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad#0</guid>
+            <pubDate>Tue, 29 Dec 2026 00:26:45 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aff3/live/5a3e9360-02a0-11f2-842d-97e6dbca8917.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[2026台灣回顧：安全壓力持續、AI帶動經濟、九合一選舉]]></title>
+            <description><![CDATA[這一年，中國未公布舉行大型圍台軍演，但持續透過灰色地帶行動對台施壓。台灣則持續強化防衛準備，並首次實施行動網路降速演練。BBC中文回顧2026年台灣的重要事件與發展。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad#0</guid>
+            <pubDate>Tue, 29 Dec 2026 00:27:11 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f5f/live/1e4b9a50-ff4a-11f1-8040-bf175cbc456c.jpg"/>
         </item>
         <item>
             <title><![CDATA[特朗普稱不會簽署晶片出口管制法案「免損中美關係」]]></title>
@@ -31,14 +47,6 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed]]></title>
-            <description><![CDATA[這家公司因涉嫌走私晶片，以及一名前高層與黃仁勳的婚外情而受到審查。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad#0</guid>
-            <pubDate>Mon, 28 Dec 2026 04:43:25 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[香港資料外洩事故激增，AI如何改變網絡攻擊？]]></title>
             <description><![CDATA[有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&amp;at_campaign=rss</link>
@@ -47,21 +55,29 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/39bb/live/94e80810-026a-11f2-a480-7960d0b593a5.jpg"/>
         </item>
         <item>
-            <title><![CDATA[可捏可擠又搶手：軟膠玩具為何成為2026年熱潮？]]></title>
-            <description><![CDATA[
-「捏捏樂」軟膠玩具成為今年最熱門的玩具潮流之一，熱潮最初由兒童帶起，如今連成年人也紛紛加入。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad#0</guid>
-            <pubDate>Mon, 28 Dec 2026 08:28:49 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[2026中國年終回顧：高層反腐、習特會晤、經濟與就業]]></title>
             <description><![CDATA[2026年，中國政壇掀起高層反腐風暴，中美關係在緩和與科技競爭之間拉鋸，經濟轉型面臨考驗。回顧中國這一年的重大事件，梳理政治、經濟與社會的關鍵變化。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad#1</guid>
             <pubDate>Mon, 28 Dec 2026 00:24:56 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e59/live/dbc10ef0-fe99-11f1-a986-a1980be45793.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed]]></title>
+            <description><![CDATA[這家公司因涉嫌走私晶片，以及一名前高層與黃仁勳的婚外情而受到審查。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad#1</guid>
+            <pubDate>Mon, 28 Dec 2026 04:43:25 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[可捏可擠又搶手：軟膠玩具為何成為2026年熱潮？]]></title>
+            <description><![CDATA[
+「捏捏樂」軟膠玩具成為今年最熱門的玩具潮流之一，熱潮最初由兒童帶起，如今連成年人也紛紛加入。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad#1</guid>
+            <pubDate>Mon, 28 Dec 2026 08:28:49 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e20/live/b39b2f20-feba-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
             <title><![CDATA[澤連斯基稱讚烏克蘭單靠國產彈道及巡航導彈襲擊俄羅斯]]></title>
@@ -96,28 +112,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
-            <title><![CDATA[遊客談「海參崴是中國領土」遭俄罰款：一座城市的歷史與現實]]></title>
-            <description><![CDATA[中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad#1</guid>
-            <pubDate>Fri, 25 Dec 2026 10:08:52 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[韓國料理風靡全球，為何本土餐廳卻難以為繼？]]></title>
             <description><![CDATA[韓劇和《黑白大廚》等節目讓韓國料理風靡全球，但在本土，因食材成本上漲、員工青黃不接、疫情後外賣文化、預製菜盛行等因素，傳統韓式餐廳愈來愈難以生存。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad#1</guid>
             <pubDate>Sun, 27 Dec 2026 03:19:38 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[中國追查富豪離岸信託：錢轉到海外，還安全嗎？]]></title>
-            <description><![CDATA[中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad#1</guid>
-            <pubDate>Fri, 25 Dec 2026 07:16:18 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg"/>
         </item>
         <item>
             <title><![CDATA[韓國最高法院院長遭彈劾掀學運 五千名學生遊行至國會]]></title>
@@ -201,6 +201,22 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg"/>
         </item>
         <item>
+            <title><![CDATA[中國追查富豪離岸信託：錢轉到海外，還安全嗎？]]></title>
+            <description><![CDATA[中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad#4</guid>
+            <pubDate>Fri, 25 Dec 2026 07:16:18 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[遊客談「海參崴是中國領土」遭俄罰款：一座城市的歷史與現實]]></title>
+            <description><![CDATA[中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad#4</guid>
+            <pubDate>Fri, 25 Dec 2026 10:08:52 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？]]></title>
             <description><![CDATA[中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。
 ]]></description>
@@ -208,22 +224,6 @@
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad#4</guid>
             <pubDate>Fri, 25 Dec 2026 02:51:25 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動]]></title>
-            <description><![CDATA[學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad#4</guid>
-            <pubDate>Fri, 25 Dec 2026 07:43:37 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[回顧2026年七大科學發現：從人類探索月球到微觀世界的新突破]]></title>
-            <description><![CDATA[從微小粒子到遠古沉船，今年的科學探索帶來了不少令人振奮的新發現。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/trad#4</guid>
-            <pubDate>Thu, 24 Dec 2026 00:20:14 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg"/>
         </item>
         <item>
             <title><![CDATA[新疆 MERS 三病例的未解疑團]]></title>
@@ -290,6 +290,14 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/079d/live/afeaca20-fee2-11f1-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
+            <title><![CDATA[回顧2026年七大科學發現：從人類探索月球到微觀世界的新突破]]></title>
+            <description><![CDATA[從微小粒子到遠古沉船，今年的科學探索帶來了不少令人振奮的新發現。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/trad#6</guid>
+            <pubDate>Thu, 24 Dec 2026 00:20:14 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[日本溫泉：走進「地獄」，體驗延續數百年的養生傳統]]></title>
             <description><![CDATA[在日本別府市的鐵輪地區，過去的旅客會在當地住上數星期，浸泡溫泉，並利用地熱蒸氣烹煮食物。如今，當地旅館經營者正嘗試調整這項傳統，讓它融入現代生活。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad?at_medium=RSS&amp;at_campaign=rss</link>
@@ -304,14 +312,6 @@
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad#6</guid>
             <pubDate>Wed, 23 Dec 2026 00:21:36 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f820/live/0239b890-fdf8-11f1-857b-116d6e26972c.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[在人工智能時代，還能公平地評核學生嗎？]]></title>
-            <description><![CDATA[隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad#6</guid>
-            <pubDate>Mon, 21 Dec 2026 04:49:45 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c3f/live/c13380b0-fcee-11f1-8146-b7058b3e0bf9.png"/>
         </item>
         <item>
             <title><![CDATA[預訂假期時你的個人資料有多安全？我們請教了專家]]></title>
