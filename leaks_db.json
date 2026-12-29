@@ -2,9 +2,9 @@
   "title": "香港個人資料外洩專題庫",
   "source_list": "由已核實清單 incidents.json（整理日期 2026-12-14）建立",
   "compiled_date": "2026-12-14",
-  "generated_at": "2026-12-24T09:10:06+08:00",
+  "generated_at": "2026-12-29T21:17:24+08:00",
   "timezone": "Asia/Taipei",
-  "count": 93,
+  "count": 94,
   "sort": "按公開報道日期（date）倒序，最新排最上",
   "field_notes": {
     "date": "最早公開報道日期（YYYY-MM-DD）",
@@ -3242,6 +3242,63 @@
       "incident_date": "資料據報已可在網上被查閱約三年；公開發現約2006年3月（報道指資料涵蓋約1996–2004年投訴）",
       "affected": "約20,000名曾投訴警方人士。資料包括姓名、地址等；英文報道指亦涉投訴內容、涉事警員資料及結果等",
       "affected_note": "人數以當代英文／本地報道「20,000／兩萬」為準。與2009年警隊文件經FOXY外洩屬另一系列事件",
+      "suspected": false,
+      "suspected_note": "",
+      "related_ids": [],
+      "updates": []
+    },
+    {
+      "id": "2026-12-matilda-hospital",
+      "date": "2026-12-29",
+      "organization": "明德醫院（Matilda International Hospital）",
+      "organization_short": "明德醫院",
+      "category": "私營",
+      "data_types": [
+        "姓名",
+        "身份證號碼",
+        "電話",
+        "電郵",
+        "出生日期／年份"
+      ],
+      "data_types_text": "衞生署引述院方資料，指遭未經授權存取的資料包括姓名、身份證及電話號碼等。南華早報引述院方發給受影響病人的電郵，指可能涉及病人姓名、聯絡資料、電郵地址、身份證明文件號碼、出生日期及配偶資料；院方強調醫療紀錄及付款資料不受影響",
+      "summary": "衞生署 12 月 29 日表示，12 月 28 日下午接獲明德醫院通報，指其網站內部分病人個人資料遭未經授權存取。根據院方資料，該院網站內部分個人資料曾於 12 月 27 日遭未經授權存取，包括姓名、身份證及電話號碼等。院方表示已通知相關執法和監管機構及受影響病人。衞生署已展開調查，並要求該院於四星期內提交詳細調查報告，以及採取措施確保事件不影響院方運作及臨床服務；署方會按調查結果審視該院有否違反《私營醫療機構條例》或《實務守則》。南華早報報道，院方指事件涉及由第三方服務供應商維護的系統，該系統獨立於醫院管理系統；醫務衞生局表示，明德醫院與醫健通（eHealth）的連接已暫停，直至另行通知。院方未公布受影響病人數目。",
+      "links": [
+        {
+          "title": "衞生署正跟進明德醫院網絡安全事件（政府新聞公報）",
+          "url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900471.htm",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "跟進明德醫院網絡安全事件（政府新聞網）",
+          "url": "https://www.news.gov.hk/chi/2026/12/20261229/20261229_172937_639.html",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "明德醫院網站部分病人個人資料遭未經授權存取包括姓名、身份證等（香港電台）",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883271-20261229.htm",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "明德醫院網站病人資料遭未經授權存取 衞生署要求四周內交報告（香港01）",
+          "url": "https://www.hk01.com/社會新聞/60427015/明德醫院網站病人資料遭未經授權存取-衞生署要求四周內交報告",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "明德醫院陷網絡安全事故 網站部分病人資料遭未經授權存取（東方日報／東網）",
+          "url": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229171728848-1229_00822_001.html",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Matilda hospital hit by data breach, investigation under way（南華早報 SCMP）",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379701/matilda-hospital-hit-data-breach-investigation-under-way",
+          "date": "2026-12-29"
+        }
+      ],
+      "news_date": "2026-12-29",
+      "news_date_note": "政府新聞公報 2026-12-29 17:10、香港電台 17:19、東網 17:17、香港01 18:10、SCMP 20:01 報道",
+      "incident_date": "院方資料指網站內部分個人資料曾於 2026 年 12 月 27 日遭未經授權存取；衞生署於 12 月 28 日下午接獲醫院通報",
+      "affected": "報道未列明受影響人數",
+      "affected_note": "南華早報指院方未披露受影響病人數目。院方稱醫療紀錄及付款資料不受影響。",
       "suspected": false,
       "suspected_note": "",
       "related_ids": [],
