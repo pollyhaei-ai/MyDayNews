@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-30T09:07:53+08:00",
+ "scanned_at": "2026-12-30T21:20:26+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-30T09:07:01+08:00",
+ "rss_fetched_at": "2026-12-30T21:19:30+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -55,18 +55,46 @@
  "candidate_count": 9,
  "candidates": [
   {
-   "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
-   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
-   "source": "南華早報 SCMP（News）",
-   "published": "2026-12-30T04:56:01+08:00",
-   "summary": "A hacker stole software code from two of Google’s recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm. In a blog post, Google said the rogu",
+   "title": "First Thing: UN security council members denounce US attack on Cuba",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/first-thing-un-security-council-members-denounce-us-attack-on-cuba",
+   "source": "The Guardian（World）",
+   "published": "2026-12-30T20:31:01+08:00",
+   "summary": "The US was diplomatically isolated as world powers united in calling the attack on Cuba a breach of international law. Plus, the recruits who say they were tricked into enlisting in the Russian military Good morning. The UN security council held an emergency meeting on Tuesday where US allies joined",
    "keywords": [
-    "data breach"
+    "cyber-attack"
    ],
    "hong_kong_related": false,
    "status": "非香港事件",
    "matched_records": [],
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "新加坡博彩公司系統遭入侵 近50萬客戶資料外洩",
+   "link": "https://www.hk01.com/即時國際/60427317/新加坡博彩公司系統遭入侵-近50萬客戶資料外洩",
+   "source": "香港01",
+   "published": "2026-12-30T19:00:17+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外洩"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "金管局：銀行掃描網絡接入端點發現越來越多攻擊嘗試直接入侵系統",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1883411-20261230.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-30T17:21:20+08:00",
+   "summary": "金管局副總裁阮國恒表示，本月中旬要求所有本地銀行全面掃描可經互聯網接觸的端點（Internet-accessible endpoints），初步發現越來越多攻擊者嘗試直接入侵銀行系統，亦有黑客企圖竊取銀行數據。 阮國恒在《匯思》發文表示，掃描工作展開以來，合計收到10多宗網絡安全事故通報，當中約80%個案針對銀行系統攻擊，有別於過去2年，網絡安全事件主要源於第三方服務供應商被入侵。此外，銀行發現一宗個案，涉及數份過往電子銀行帳單外洩。 他提到，目前有兩宗涉及未經授權交易個案及時被銀行監控系統偵測，並成功撤回或啟動資金追討程序。掃描期間，銀行亦報告另一個案，涉及一名公司客戶因公司自身系統被黑客成",
+   "keywords": [
+    "未經授權存取"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
    "title": "Google says hacker stole code of two Gemini AI models in data breach",
@@ -87,7 +115,7 @@
    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379701/matilda-hospital-hit-data-breach-investigation-under-way",
    "source": "南華早報 SCMP（Hong Kong）",
    "published": "2026-12-29T20:01:32+08:00",
-   "summary": "Hong Kong health authorities are investigating a data breach at Matilda International Hospital involving a system maintained by a third-party service provider as patients’ personal details and information about their spouses may have been compromised. The Department of Health said on Tuesday that it",
+   "summary": "Hong Kong health authorities are investigating a data breach at Matilda International Hospital involving a system maintained by a third-party service provider as patients’ personal details, including identity card numbers of more than 1,100 people, may have been compromised. The Department of Health",
    "keywords": [
     "data breach"
    ],
@@ -95,17 +123,12 @@
    "status": "已收錄事件，未見新進展",
    "matched_records": [
     {
-     "id": "2026-12-turnitin",
-     "organization": "Turnitin／iThenticate（第三方）— 通報院校：THEi、科大、城大、浸大、教大",
-     "date": "2026-12-09"
-    },
-    {
      "id": "2026-12-matilda-hospital",
      "organization": "明德醫院（Matilda International Hospital）",
      "date": "2026-12-29"
     }
    ],
-   "note": "提及已收錄機構：Turnitin、明德醫院；專題庫已記錄到 2026-12-29 的報道，呢篇唔遲過該日期。"
+   "note": "提及已收錄機構：明德醫院；專題庫已記錄到 2026-12-29 的報道，呢篇唔遲過該日期。"
   },
   {
    "title": "明德醫院網站病人資料遭未經授權存取 ​衞生署要求四周內交報告",
@@ -143,27 +166,6 @@
    "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
-   "title": "明德醫院網站部分病人個人資料遭未經授權存取包括姓名、身份證等",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1883271-20261229.htm",
-   "source": "香港電台（港聞）",
-   "published": "2026-12-29T17:19:06+08:00",
-   "summary": "衞生署表示，周一接獲明德醫院通報，指其網站內部分病人個人資料遭未經授權存取。署方高度關注事件，隨即展開調查，已要求院方四星期內提交詳細調查報告。 根據明德醫院提供的資料，經調查發現，該院網站內部分個人資料曾於本月27日遭未經授權存取，相關資料包括姓名、身份證及電話號碼。明德醫院表示，已通知相關執法和監管機構及受影響病人。 衞生署要求明德醫院採取所需措施，確保事件不會影響院方運作及臨床服務。署方會繼續跟進及調查事件，並根據調查結果審視該院有否違反《私營醫療機構條例》或《實務守則》的規定，按需要採取規管行動。 編輯：黃佩珊",
-   "keywords": [
-    "資料遭",
-    "未經授權存取"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-matilda-hospital",
-     "organization": "明德醫院（Matilda International Hospital）",
-     "date": "2026-12-29"
-    }
-   ],
-   "note": "提及已收錄機構：明德醫院；專題庫已記錄到 2026-12-29 的報道，呢篇唔遲過該日期。"
-  },
-  {
    "title": "明德醫院陷網絡安全事故 網站部分病人資料遭未經授權存取",
    "link": "https://hk.on.cc/hk/bkn/cnt/news/20261229/bkn-20261229171728848-1229_00822_001.html",
    "source": "東方日報／東網",
@@ -190,27 +192,6 @@
    "source": "政府新聞公報",
    "published": "2026-12-29T17:10:00+08:00",
    "summary": "衞生署今日（十二月二十九日）表示，十二月二十八日下午接獲明德醫院通報，指其網站內部分病人個人資料遭未經授權存取。衞生署高度關注事件，隨即展開調查，亦已要求該院於四星期內向署方提交詳細調查報告。 根據明德醫院提供的資料，經其調查發現，該院網站內部分個人資料曾於十二月二十七日遭未經授權存取，相關資料包括姓名、身份證及電話號碼等。該院表示已通知相關執法和監管機構及受影響病人。 衞生署已要求明德醫院採取所需措施，確保事件不會影響院方運作及臨床服務。署方亦已要求該院於四星期內就事件向署方提交詳細調查報告。 衞生署會繼續跟進及調查事件，並根據調查結果審視該院有否違反《私營醫療機構條例》（第633章）或《實",
-   "keywords": [
-    "資料遭",
-    "未經授權存取"
-   ],
-   "hong_kong_related": true,
-   "status": "已收錄事件，未見新進展",
-   "matched_records": [
-    {
-     "id": "2026-12-matilda-hospital",
-     "organization": "明德醫院（Matilda International Hospital）",
-     "date": "2026-12-29"
-    }
-   ],
-   "note": "提及已收錄機構：明德醫院；專題庫已記錄到 2026-12-29 的報道，呢篇唔遲過該日期。"
-  },
-  {
-   "title": "跟進明德醫院網絡安全事件",
-   "link": "https://www.news.gov.hk/chi/2026/12/20261229/20261229_172937_639.html",
-   "source": "政府新聞網",
-   "published": "2026-12-29T00:00:00+08:00",
-   "summary": "衞生署昨日下午接獲明德醫院通報，指其網站的部分病人個人資料遭未經授權存取。衞生署高度關注事件，隨即展開調查，並已要求該院於四星期內向署方提交詳細調查報告。 根據明德醫院提供的資料，經調查發現該院網站有部分個人資料曾於星期日遭未經授權存取，相關資料包括姓名、身份證、電話號碼等。該院表示已通知相關執法和監管機構，以及受影響病人。 衞生署已要求明德醫院採取所需措施，確保事件不會影響院方運作和臨床服務。 衞生署會繼續跟進和調查事件，並根據調查結果審視該院有否違反《私營醫療機構條例》或《實務守則》的規定，按需要採取相應規管行動。",
    "keywords": [
     "資料遭",
     "未經授權存取"
