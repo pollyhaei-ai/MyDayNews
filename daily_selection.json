@@ -1,98 +1,93 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "note": "夜晚自動精選後，合併同一單新聞，並剔除誤併入嘅唔相關來源。",
  "hk": [
   {
-   "match": "國泰香港往札幌航班因有乘客需緊急醫療協助降落台北桃園機場"
+   "match": "洪水橋大學城申請截止 教育局接十份建議書明年首季公布發展方案",
+   "merge": [
+    "洪水橋大學城用地截止申請 八間資助大學交申請亦有自資院校入標"
+   ]
   },
   {
-   "match": "港鐵九龍塘站可疑行李藏兩鋰電池 消息指警方拘捕日籍留學生"
+   "match": "屯門的士疑「袋口位」右轉與電單車相撞 鐵騎士受傷倒臥路中"
   },
   {
-   "match": "廉署起訴幼稚園前校長涉欺詐 疑瞞利益衝突向其表妹公司採購貨品"
+   "match": "海洋公園：大熊貓盈盈對得得展現驅趕行為 暫時分隔照料"
   },
   {
-   "match": "李家超︰香港與緬甸可加強合作打擊跨境詐騙執法"
+   "match": "習近平新年賀詞：祖國是港澳長期繁榮穩定堅實依託"
   },
   {
-   "match": "的士司機疑無禮待客 運輸署表明不可接受責成車隊調查"
+   "match": "灣仔停車場電動私家車與客貨車相撞 3人受傷送院"
   },
   {
-   "match": "國台辦：民進黨當局歪曲抹黑「一國兩制」 完全是危言聳聽"
+   "match": "日本新潟市3車相撞3死1傷 中國駐當地領事館指四人為香港旅客",
+   "merge": [
+    "日本新潟車禍港人3死1傷包括4歲女 入境處：已按家屬意願予協助",
+    "日本新潟致命車禍港人3死1傷 當地傳媒報道事發周邊道路有結冰",
+    "香港遊客於日本遇車禍3死1重傷 中國駐新潟總領事到醫院看望",
+    "3 Hongkongers, including girl, 4, killed in 3-vehicle crash in Japan’s Niigata",
+    "日本新潟車禍3死1傷｜4港人疑親屬 死者最細僅4歲 日媒公佈姓名",
+    "新潟昨晚發生交通事故 新華社報道指4名中國香港遊客中3死1傷",
+    "日本新潟3車相撞港人遊客3死1傷 中國總領事赴醫院探望慰問傷者"
+   ]
   },
   {
-   "match": "飛鵝山工傷｜死者家人到殮房認屍 神色凝重 黯然離開"
+   "match": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空 燒逾一小時終被撲熄"
   },
   {
-   "match": "獲批啟德碼頭10年租約 郵輪碼頭公司諾每年郵輪停泊140次等"
+   "match": "車Cam直擊：單車男元朗攔腰撞私家車 凌空翻滾奇迹雙腳落地"
   },
   {
-   "match": "男文員着女僕裝闖女更衣室自拍 官指易服癖非犯案理由判囚4周"
+   "match": "警深水埗楓樹街遊樂場打擊街頭賭博 拘4男檢賭具現金"
   },
   {
-   "match": "觀塘裕民坊2專線小巴相撞 1車衝上行人路撞冧更亭釀2傷"
+   "match": "流感｜保良局何壽南小學6歲男童無打疫苗 染甲流併發腦病變危殆"
   }
  ],
  "intl": [
   {
+   "match": "Tour Bus Crash in Turkey Kills at Least 23"
+  },
+  {
+   "match": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel"
+  },
+  {
+   "match": "Avalanche in Indian Kashmir kills 28, 60 missing",
+   "merge": [
+    "Deadly Avalanche Smothers Village in Kashmir"
+   ]
+  },
+  {
+   "match": "Trump signs legislation to ban Chinese cars from US market"
+  },
+  {
    "match": "朝鮮改組領導層 朱昌日任最高人民會議議長 金正恩重整權力核心",
-   "drop_links": [
-    "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
-    "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-    "After Cuba, North Korea’s nuclear ‘renewal’ raises US deterrence doubts"
-   ],
-   "prefer_links": [
+   "merge": [
     "最高人民會議調整領導班子 朱昌日獲補選為議長"
-   ]
-  },
-  {
-   "match": "Donald Trump defends Cuba strikes at Summit",
-   "merge": [
-    "US president hails \"extremely good\" talks, vows \"free Cuba\"",
-    "特朗普稱魯比奧正與古巴代表談判 華府保留所有選項"
    ],
    "drop_links": [
-    "How The New York Times Is Fact-Checking Trump on Cuba Strikes"
+    "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+    "Cambodia arrests North Korean over US$1.2 billion cryptocurrency fraud"
    ]
   },
   {
-   "match": "Russia, Ukraine exchange deadly strikes hours before New Year truce",
-   "merge": [
-    "Russian barrage hits Ukraine hours before New Year truce"
-   ]
+   "match": "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
   },
   {
-   "match": "Security Council LIVE: US attack on Cuba",
-   "merge": [
-    "US and Cuba trade verbal blows in tense UN security council meeting – as it happened"
-   ]
+   "match": "古特雷斯卸任聯合國秘書長在即 稱感謝聯合國人員及外交官奉獻"
   },
   {
-   "match": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+   "match": "原定香港直飛札幌 國泰客機因乘客需送醫轉降台北"
+  },
+  {
+   "match": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
    "drop_links": [
-    "Trump’s Cuba strike: Growing doubts over weapons claims"
+    "Yemen’s Houthis claim attacks on Saudi ports, airport and power station"
    ]
   },
   {
-   "match": "美軍成功擊沉伊朗海上無人艇 疑企圖在霍爾木茲海峽放置水雷",
-   "drop_links": [
-    "Why Iran has warned South Korea over naval operations near Hormuz"
-   ]
-  },
-  {
-   "match": "Turkiye says Russian-made S-400 missile systems have left the country"
-  },
-  {
-   "match": "Hacker copied code for two Gemini AI models, Google says",
-   "merge": [
-    "Google遭黑客竊取AI模型程式碼 傳FBI介入調查"
-   ]
-  },
-  {
-   "match": "Dune to show in China after premiere cancelled over Dalai Lama row"
-  },
-  {
-   "match": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak"
+   "match": "The world ushers in 2027 with fireworks and festivities"
   }
  ]
 }

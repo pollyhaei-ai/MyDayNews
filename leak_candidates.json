@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-31T09:10:14+08:00",
+ "scanned_at": "2026-12-31T21:16:43+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-31T09:09:17+08:00",
+ "rss_fetched_at": "2026-12-31T21:15:47+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,8 +52,94 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 3,
+ "candidate_count": 8,
  "candidates": [
+  {
+   "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+   "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+   "source": "The Guardian（World）",
+   "published": "2026-12-31T13:37:00+08:00",
+   "summary": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December. The Woolworths announ",
+   "keywords": [
+    "cyber-attack"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "HKTVmall denies customer data for sale on dark web, calls claims ‘fabricated’",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3379894/hktvmall-denies-customer-data-sale-dark-web-calls-claims-fabricated",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2026-12-31T12:29:32+08:00",
+   "summary": "Hong Kong online retailer HKTVmall has dismissed claims that personal data of more than two million customers was being sold on the dark web, saying its internal investigation found the information was fabricated. The group issued the clarification on Thursday after social media posts earlier this w",
+   "keywords": [
+    "customer data",
+    "personal data",
+    "dark web"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "網傳暗網售200萬條客戶數據 HKTVmall確認為虛假資料",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231095721965-1231_00822_001.html",
+   "source": "東方日報／東網",
+   "published": "2026-12-31T09:57:21+08:00",
+   "summary": "網上傳出暗網論壇上，有一則貼文聲稱出售HKTVmall超過200萬條客戶記錄的數據庫，包括客戶全名、電郵、電話號碼、地址及郵政編碼等。價格為1,100美元(約8,624港元)，以加密貨幣支付。兜售貼文附有樣本，當中包含特定的訂單編號(Order ID)、客戶識別碼，以及日期為202",
+   "keywords": [
+    "暗網"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "HKTVmall資料在暗網轉售？ 公司急否認︰均為偽造的不真確資訊",
+   "link": "https://www.hk01.com/財經快訊/60427573/hktvmall資料在暗網轉售-公司急否認-均為偽造的不真確資訊",
+   "source": "香港01",
+   "published": "2026-12-31T09:46:52+08:00",
+   "summary": "",
+   "keywords": [
+    "暗網"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "HKTVmall澄清流傳「暗網客戶資料」為虛假資料 非源自該公司系統",
+   "link": "https://www.hk01.com/社會新聞/60427568/hktvmall澄清流傳-暗網客戶資料-為虛假資料-非源自該公司系統",
+   "source": "香港01",
+   "published": "2026-12-31T09:36:55+08:00",
+   "summary": "",
+   "keywords": [
+    "暗網"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "Australia's Woolworths loses US$647 million in sales to cyberattacks, recovery underway",
+   "link": "https://www.channelnewsasia.com/world/australia-woolworths-losses-sales-cyberattacks-millions-6743896",
+   "source": "CNA（World）",
+   "published": "2026-12-31T07:19:00+08:00",
+   "summary": "Hackers in early December had accessed the data of 14 million Woolworths customers, roughly half of Australia's population.",
+   "keywords": [
+    "cyberattack"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
   {
    "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
    "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
@@ -81,20 +167,6 @@
    "status": "非香港事件",
    "matched_records": [],
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "金管局：銀行掃描網絡接入端點發現越來越多攻擊嘗試直接入侵系統",
-   "link": "https://news.rthk.hk/rthk/ch/component/k2/1883411-20261230.htm",
-   "source": "香港電台（港聞）",
-   "published": "2026-12-30T17:21:20+08:00",
-   "summary": "金管局副總裁阮國恒表示，本月中旬要求所有本地銀行全面掃描可經互聯網接觸的端點（Internet-accessible endpoints），初步發現越來越多攻擊者嘗試直接入侵銀行系統，亦有黑客企圖竊取銀行數據。 阮國恒在《匯思》發文表示，掃描工作展開以來，合計收到10多宗網絡安全事故通報，當中約80%個案針對銀行系統攻擊，有別於過去2年，網絡安全事件主要源於第三方服務供應商被入侵。此外，銀行發現一宗個案，涉及數份過往電子銀行帳單外洩。 他提到，目前有兩宗涉及未經授權交易個案及時被銀行監控系統偵測，並成功撤回或啟動資金追討程序。掃描期間，銀行亦報告另一個案，涉及一名公司客戶因公司自身系統被黑客成",
-   "keywords": [
-    "未經授權存取"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"
