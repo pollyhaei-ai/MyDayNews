@@ -1,7 +1,7 @@
 {
- "scanned_at": "2026-12-31T21:16:43+08:00",
+ "scanned_at": "2027-01-01T09:08:33+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2026-12-31T21:15:47+08:00",
+ "rss_fetched_at": "2027-01-01T09:07:37+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,21 +52,168 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 8,
+ "candidate_count": 17,
  "candidates": [
   {
-   "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
-   "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
-   "source": "The Guardian（World）",
-   "published": "2026-12-31T13:37:00+08:00",
-   "summary": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December. The Woolworths announ",
+   "title": "Beyond phishing: what the Maybank Singapore cyberattack reveals about banking risks",
+   "link": "https://www.scmp.com/week-asia/economics/article/3379948/beyond-phishing-what-maybank-singapore-cyberattack-reveals-about-banking-risks",
+   "source": "南華早報 SCMP（News）",
+   "published": "2027-01-01T08:00:16+08:00",
+   "summary": "A cyberattack on Maybank Singapore in which security checks were bypassed to transfer money out of customers’ accounts has raised fresh concerns about the evolving nature of bank breaches as cybercriminals gain access to increasingly sophisticated tools. Maybank Singapore disclosed on Sunday that ab",
    "keywords": [
-    "cyber-attack"
+    "cyberattack"
    ],
    "hong_kong_related": false,
    "status": "非香港事件",
    "matched_records": [],
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "France takes down ID and passport website as a precaution after hacks",
+   "link": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
+   "source": "France 24",
+   "published": "2027-01-01T02:12:23+08:00",
+   "summary": "The French website for processing ID cards, passports and driving licences was temporarily pulled offline \"as a precautionary measure\" on Thursday after users' personal data was stolen in the second such breach this year. It comes a day after Prime Minister Sébastien Lecornu warned that the country ",
+   "keywords": [
+    "personal data",
+    "cyberattack"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
+  {
+   "title": "Adventist Hospital breach larger than thought as 646,000 and 965,000 records hit",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3379990/adventist-hospital-breach-larger-thought-646000-and-965000-records-hit",
+   "source": "南華早報 SCMP（Hong Kong）",
+   "published": "2027-01-01T00:08:36+08:00",
+   "summary": "Hong Kong Adventist Hospital has revealed that a data breach reported last month was far larger than first thought, spanning two hospitals and compromising personal data for 646,000 people at one site and 965,000 at the other. The Health Bureau said it was highly concerned about the incident. As a p",
+   "keywords": [
+    "data breach",
+    "personal data"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "衞生署高度關注港安醫院網絡安全事件 要求四星期內提交報告",
+   "link": "https://news.rthk.hk/rthk/ch/component/k2/1883595-20261231.htm",
+   "source": "香港電台（港聞）",
+   "published": "2026-12-31T23:50:57+08:00",
+   "summary": "衞生署表示，香港港安醫院司徒拔道分院以及港安醫院荃灣分院網絡安全事件影響範圍較原先通報遠為廣泛。衞生署高度關注，隨即展開調查，亦已要求醫院於四星期內向署方提交詳細調查報告。 根據港安醫院司徒拔道分院最新提供的資料，院方聘請的獨立網絡安全專家在調查早前一宗涉及司徒拔道分院的網絡安全事故期間，發現司徒拔道分院的病人紀錄系統和荃灣分院的診斷影像部病人紀錄系統均曾遭未經授權存取，分別導致64萬6千多名人士和96萬5千名人士的個人資料及病歷紀錄外洩。兩間醫院已通知相關執法和監管機構，將通知受影響病人。 衞生署已要求兩間醫院即時暫停受影響系統，徹查事故，並採取一切所需措施，確保事件不會影響院方運作及臨床服",
+   "keywords": [
+    "未經授權存取"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-hkah-stubbs",
+     "organization": "香港港安醫院—司徒拔道",
+     "date": "2026-12-01"
+    }
+   ],
+   "note": "提及已收錄機構：香港港安醫院；報道日期遲過專題庫已知最新日期 2026-12-01，請人手核實係咪新進展。"
+  },
+  {
+   "title": "港安醫院資料外泄擴大 衞生署：已要求院方四周內提交調查報告",
+   "link": "https://www.hk01.com/社會新聞/60427914/港安醫院資料外泄擴大-衞生署-已要求院方四周內提交調查報告",
+   "source": "香港01",
+   "published": "2026-12-31T23:00:41+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外泄"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "港安醫院資料外泄擴大 醫衞局暫停該院所有醫療機構與醫健通連接",
+   "link": "https://www.hk01.com/社會新聞/60427909/港安醫院資料外泄擴大-醫衞局暫停該院所有醫療機構與醫健通連接",
+   "source": "香港01",
+   "published": "2026-12-31T22:51:36+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外泄"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "衞生署繼續跟進早前公布的私家醫院網絡安全事件",
+   "link": "https://www.info.gov.hk/gia/general/202612/31/P2026123100663.htm",
+   "source": "政府新聞公報",
+   "published": "2026-12-31T22:41:27+08:00",
+   "summary": "就香港港安醫院—司徒拔道本月初公布一宗網絡安全事件，衞生署一直密切跟進及調查，今日（十二月三十一日）接獲香港港安醫院—司徒拔道以及港安醫院—荃灣通報，發現事故影響範圍較原先通報遠為廣泛。衞生署高度關注事件，隨即展開調查，亦已要求醫院於四星期內向署方提交詳細調查報告。 根據香港港安醫院—司徒拔道最新提供的資料，院方聘請的獨立網絡安全專家在調查早前一宗涉及其司徒拔道分院的網絡安全事故期間，發現司徒拔道分院的病人紀錄系統和荃灣分院的診斷影像部病人紀錄系統均曾遭未經授權存取，分別導致646 600名人士和965 000名人士的個人資料及病歷紀錄外洩。兩間醫院表示已通知相關執法和監管機構，以及將通知受影",
+   "keywords": [
+    "未經授權存取"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-hkah-stubbs",
+     "organization": "香港港安醫院—司徒拔道",
+     "date": "2026-12-01"
+    }
+   ],
+   "note": "提及已收錄機構：香港港安醫院；報道日期遲過專題庫已知最新日期 2026-12-01，請人手核實係咪新進展。"
+  },
+  {
+   "title": "醫務衞生局高度關注香港港安醫院資料外洩事故",
+   "link": "https://www.info.gov.hk/gia/general/202612/31/P2026123100740.htm",
+   "source": "政府新聞公報",
+   "published": "2026-12-31T22:05:37+08:00",
+   "summary": "醫務衞生局（醫衞局）轄下電子健康紀錄統籌處（統籌處）今日（十二月三十一日）接獲香港港安醫院（港安醫院）通報，該院按當局要求聘請獨立網絡安全專家深入調查早前一宗涉及其司徒拔道分院的網絡安全事故後，發現其司徒拔道和荃灣兩所分院的電腦系統均曾遭未經授權存取，醫院內部系統所儲存的病人醫療紀錄遭到外洩，事故影響範圍較原先通報遠為廣泛。醫衞局高度關注事故，為審慎起見已即時暫停港安醫院所有醫療機構與醫健通系統的連接，以確保醫健通的系統安全及完整性，直至確認機構所有系統安全風險已經受控。鑑於事故的嚴重性，統籌處已即時要求港安醫院採取一切必要措施，徹底隔離受影響系統、堵塞已知及潛在保安漏洞、妥善處理及減低對病人",
+   "keywords": [
+    "資料外洩",
+    "未經授權存取"
+   ],
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-hkah-stubbs",
+     "organization": "香港港安醫院—司徒拔道",
+     "date": "2026-12-01"
+    }
+   ],
+   "note": "提及已收錄機構：香港港安醫院；報道日期遲過專題庫已知最新日期 2026-12-01，請人手核實係咪新進展。"
+  },
+  {
+   "title": "醫學專科學院系統伺服器現異常活動 或有資料外泄涉姓名電話等",
+   "link": "https://www.hk01.com/社會新聞/60427902/醫學專科學院系統伺服器現異常活動-或有資料外泄涉姓名電話等",
+   "source": "香港01",
+   "published": "2026-12-31T21:53:07+08:00",
+   "summary": "",
+   "keywords": [
+    "資料外泄"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
+  },
+  {
+   "title": "港安醫院兩所分院系統均遭未授權存取 荃灣分院涉96.5萬人資料",
+   "link": "https://www.hk01.com/社會新聞/60427899/港安醫院兩所分院系統均遭未授權存取-荃灣分院涉96-5萬人資料",
+   "source": "香港01",
+   "published": "2026-12-31T21:48:19+08:00",
+   "summary": "",
+   "keywords": [
+    "未授權存取"
+   ],
+   "hong_kong_related": true,
+   "status": "可能新事件",
+   "matched_records": [],
+   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
   },
   {
    "title": "HKTVmall denies customer data for sale on dark web, calls claims ‘fabricated’",
@@ -89,7 +236,7 @@
    "link": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231095721965-1231_00822_001.html",
    "source": "東方日報／東網",
    "published": "2026-12-31T09:57:21+08:00",
-   "summary": "網上傳出暗網論壇上，有一則貼文聲稱出售HKTVmall超過200萬條客戶記錄的數據庫，包括客戶全名、電郵、電話號碼、地址及郵政編碼等。價格為1,100美元(約8,624港元)，以加密貨幣支付。兜售貼文附有樣本，當中包含特定的訂單編號(Order ID)、客戶識別碼，以及日期為202",
+   "summary": "",
    "keywords": [
     "暗網"
    ],
@@ -155,18 +302,25 @@
    "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   },
   {
-   "title": "新加坡博彩公司系統遭入侵 近50萬客戶資料外洩",
-   "link": "https://www.hk01.com/即時國際/60427317/新加坡博彩公司系統遭入侵-近50萬客戶資料外洩",
-   "source": "香港01",
-   "published": "2026-12-30T19:00:17+08:00",
-   "summary": "",
+   "title": "高度關注港安醫院資料外洩事故",
+   "link": "https://www.news.gov.hk/chi/2026/12/20261231/20261231_221048_131.html",
+   "source": "政府新聞網",
+   "published": "2026-12-31T00:00:00+08:00",
+   "summary": "醫務衞生局轄下電子健康紀錄統籌處今日接獲香港港安醫院通報，該院按當局要求聘請獨立網絡安全專家深入調查早前一宗涉及其司徒拔道分院的網絡安全事故後，發現其司徒拔道和荃灣兩所分院的電腦系統均曾遭未經授權存取，醫院內部系統所儲存的病人醫療紀錄遭到外洩，事故影響範圍較原先通報遠為廣泛。 醫衞局高度關注事故，為審慎起見，已即時暫停港安醫院所有醫療機構與醫健通系統的連接，以確保醫健通的系統安全和完整性，直至確認機構所有系統安全風險已經受控。 鑑於事故的嚴重性，統籌處已即時要求港安醫院採取一切必要措施，徹底隔離受影響系統、堵塞已知和潛在保安漏洞、妥善處理和減低對病人的影響，並就事故提交再進一步詳細跟進報告。 ",
    "keywords": [
-    "資料外洩"
+    "資料外洩",
+    "未經授權存取"
    ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+   "hong_kong_related": true,
+   "status": "已收錄機構，可能有新進展",
+   "matched_records": [
+    {
+     "id": "2026-12-hkah-stubbs",
+     "organization": "香港港安醫院—司徒拔道",
+     "date": "2026-12-01"
+    }
+   ],
+   "note": "提及已收錄機構：香港港安醫院；報道日期遲過專題庫已知最新日期 2026-12-01，請人手核實係咪新進展。"
   }
  ],
  "rule": "本檔只係候選清單。未經核實嘅 RSS 標題唔會寫入 leaks_db.json。"

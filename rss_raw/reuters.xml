@@ -3040,7 +3040,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 						</div>
 						<div class="col-md-3">
 							<div class="copyright">
-								<p class="small">2026 Copyright ©. All rights reserved.</p>
+								<p class="small">2027 Copyright ©. All rights reserved.</p>
 							</div>
 						</div>
 					</div>
@@ -3272,8 +3272,8 @@ _hsq.push(["setContentMetadata", {
 
 <script type="text/javascript">
 var hsVars = {
-    render_id: "2831f842-6e2e-4f27-8581-894fe08a09a2",
-    ticks: 1798722982922,
+    render_id: "49682f3c-82ab-4da7-bdb9-91dbd22e4382",
+    ticks: 1798765693111,
     page_id: 0,
     
     content_group_id: 0,
