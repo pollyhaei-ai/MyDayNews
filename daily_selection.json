@@ -1,93 +1,78 @@
 {
- "date": "2026-12-31",
- "note": "夜晚自動精選後，合併同一單新聞，並剔除誤併入嘅唔相關來源。",
- "hk": [
-  {
-   "match": "洪水橋大學城申請截止 教育局接十份建議書明年首季公布發展方案",
-   "merge": [
-    "洪水橋大學城用地截止申請 八間資助大學交申請亦有自資院校入標"
-   ]
-  },
-  {
-   "match": "屯門的士疑「袋口位」右轉與電單車相撞 鐵騎士受傷倒臥路中"
-  },
-  {
-   "match": "海洋公園：大熊貓盈盈對得得展現驅趕行為 暫時分隔照料"
-  },
-  {
-   "match": "習近平新年賀詞：祖國是港澳長期繁榮穩定堅實依託"
-  },
-  {
-   "match": "灣仔停車場電動私家車與客貨車相撞 3人受傷送院"
-  },
-  {
-   "match": "日本新潟市3車相撞3死1傷 中國駐當地領事館指四人為香港旅客",
-   "merge": [
-    "日本新潟車禍港人3死1傷包括4歲女 入境處：已按家屬意願予協助",
-    "日本新潟致命車禍港人3死1傷 當地傳媒報道事發周邊道路有結冰",
-    "香港遊客於日本遇車禍3死1重傷 中國駐新潟總領事到醫院看望",
-    "3 Hongkongers, including girl, 4, killed in 3-vehicle crash in Japan’s Niigata",
-    "日本新潟車禍3死1傷｜4港人疑親屬 死者最細僅4歲 日媒公佈姓名",
-    "新潟昨晚發生交通事故 新華社報道指4名中國香港遊客中3死1傷",
-    "日本新潟3車相撞港人遊客3死1傷 中國總領事赴醫院探望慰問傷者"
-   ]
-  },
-  {
-   "match": "粉嶺倉庫起火傳爆炸聲 大量黑煙席捲半空 燒逾一小時終被撲熄"
-  },
-  {
-   "match": "車Cam直擊：單車男元朗攔腰撞私家車 凌空翻滾奇迹雙腳落地"
-  },
-  {
-   "match": "警深水埗楓樹街遊樂場打擊街頭賭博 拘4男檢賭具現金"
-  },
-  {
-   "match": "流感｜保良局何壽南小學6歲男童無打疫苗 染甲流併發腦病變危殆"
-  }
- ],
- "intl": [
-  {
-   "match": "Tour Bus Crash in Turkey Kills at Least 23"
-  },
-  {
-   "match": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel"
-  },
-  {
-   "match": "Avalanche in Indian Kashmir kills 28, 60 missing",
-   "merge": [
-    "Deadly Avalanche Smothers Village in Kashmir"
-   ]
-  },
-  {
-   "match": "Trump signs legislation to ban Chinese cars from US market"
-  },
-  {
-   "match": "朝鮮改組領導層 朱昌日任最高人民會議議長 金正恩重整權力核心",
-   "merge": [
-    "最高人民會議調整領導班子 朱昌日獲補選為議長"
-   ],
-   "drop_links": [
-    "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-    "Cambodia arrests North Korean over US$1.2 billion cryptocurrency fraud"
-   ]
-  },
-  {
-   "match": "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
-  },
-  {
-   "match": "古特雷斯卸任聯合國秘書長在即 稱感謝聯合國人員及外交官奉獻"
-  },
-  {
-   "match": "原定香港直飛札幌 國泰客機因乘客需送醫轉降台北"
-  },
-  {
-   "match": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-   "drop_links": [
-    "Yemen’s Houthis claim attacks on Saudi ports, airport and power station"
-   ]
-  },
-  {
-   "match": "The world ushers in 2027 with fireworks and festivities"
-  }
- ]
+  "date": "2027-01-01",
+  "note": "夜晚自動精選後，合併同一單新聞，並剔除誤併入嘅唔相關來源。",
+  "hk": [
+    {
+      "match": "警方長沙灣拘一女子 檢市值約8.1萬元毒品"
+    },
+    {
+      "match": "羅淑佩：去年訪港旅客達5549萬人次 按年升11%"
+    },
+    {
+      "match": "中大醫院一男嬰在元旦零時零分出生"
+    },
+    {
+      "match": "食環署巡視149個網購包裹阻街重點地點 發六張定額罰款通知書"
+    },
+    {
+      "match": "國泰CX407元旦台北飛香港延誤10小時 旅客苦等批：新年天崩開局"
+    },
+    {
+      "match": "新蒲崗大有街兩電單車相撞 一人受傷送院"
+    },
+    {
+      "match": "佐敦華豐大廈單位內 54歲男子暈倒 胞姐發現報警惜不治"
+    },
+    {
+      "match": "去年本港平均氣溫24.8度 自1884年以來其中一個最暖年份"
+    },
+    {
+      "match": "唯一具資格董事辭職 宏福苑校方裝置承辦商中華發展永久除名"
+    },
+    {
+      "match": "李家超：2027年意義非凡 香港三十而立展現新擔當新作為"
+    }
+  ],
+  "intl": [
+    {
+      "match": "Tour Bus Crash in Turkey Kills at Least 23"
+    },
+    {
+      "match": "Who did New Year best? The world welcomes 2027"
+    },
+    {
+      "match": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes"
+    },
+    {
+      "match": "李在明新年致辭：將續尋求與朝鮮對話 迅速從美國收回戰時指揮權",
+      "merge": [
+        "韓依傳統敲鐘迎新年 李在明：續尋求與朝對話"
+      ],
+      "drop_links": [
+        "Cambodia Says It Arrested a North Korean Cyber Scammer",
+        "North Korea’s Kim vows"
+      ]
+    },
+    {
+      "match": "Trump urges US probes under Cold War-era anti-communist law"
+    },
+    {
+      "match": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+      "merge": [
+        "印控克什米爾北部大規模雪崩 增至逾65死"
+      ]
+    },
+    {
+      "match": "Trump raises US auto tariffs on Canada in trade war escalation"
+    },
+    {
+      "match": "特朗普已聽取古巴無人機或襲擊海湖莊園的情報簡報"
+    },
+    {
+      "match": "特朗普稱未決定是否重啟對伊朗大規模打擊"
+    },
+    {
+      "match": "14 killed in Israeli strikes on Gaza"
+    }
+  ]
 }
