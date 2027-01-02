@@ -9,11 +9,35 @@
             <link>https://www.bbc.com/zhongwen/trad</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 02 Jan 2027 01:11:08 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 13:13:30 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/zhongwen/trad/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[英國廣播公司 版權所有 ]]></copyright>
         <language><![CDATA[zh-hant]]></language>
         <ttl>15</ttl>
+        <item>
+            <title><![CDATA[美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？]]></title>
+            <description><![CDATA[美國和以色列再度對伊朗發動大規模攻擊，美軍稱此次動用了據報是其威力最大的非核武器。伊朗誓言反擊，多個中東國家也面臨導彈威脅。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad#0</guid>
+            <pubDate>Sat, 02 Jan 2027 04:26:32 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[特朗普重燃伊朗戰火，與國會的政治較量一觸即發]]></title>
+            <description><![CDATA[BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國國會前幾天，特朗普對古巴和伊朗發動了大規模軍事行動。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/c6eqqg1xl7nwo/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c6eqqg1xl7nwo/trad#0</guid>
+            <pubDate>Sat, 02 Jan 2027 04:07:20 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[美國以色列大規模攻擊伊朗　哈梅內伊下落未明特朗普稱或已身亡]]></title>
+            <description><![CDATA[美國和以色列對伊朗發動新一輪大規模軍事攻擊，特朗普稱軍事行動遠未結束。伊朗已展開反擊，多個中東國家受到波及。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad#0</guid>
+            <pubDate>Sat, 02 Jan 2027 03:35:07 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2469/live/852b08c0-065a-11f2-8c5b-d15a73053691.jpg"/>
+        </item>
         <item>
             <title><![CDATA[賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼]]></title>
             <description><![CDATA[賴清德元旦新年談話在國際社會高度關注台海情勢、中國人民解放軍建軍百年，以及香港移交30週年的背景下登場。]]></description>
@@ -33,28 +57,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png"/>
         </item>
         <item>
-            <title><![CDATA[廣州法院宣告恆大地產破產]]></title>
-            <description><![CDATA[去年8月，集團創始人許家印被深圳法院判處無期徒刑。是次再有旗下地產子公司被宣告破產，亦象徵該房地產巨頭帝國走向瓦解。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad#0</guid>
-            <pubDate>Fri, 01 Jan 2027 06:25:28 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[美國為何禁止銷售中國汽車？]]></title>
             <description><![CDATA[美國禁止中國汽車在美銷售至2042年，稱保護本土產業免於「滅絕級」威脅。北京批評保護主義，此舉或加劇美中關係緊張？]]></description>
             <link>https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad#0</guid>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad#1</guid>
             <pubDate>Fri, 01 Jan 2027 06:00:16 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[英國18歲或以下終身禁煙令元旦日實施]]></title>
-            <description><![CDATA[從2027年元旦日起，英國任何年滿18歲的人士，今後都無法合法購買香煙或煙草，政府旨在以此培育無煙一代。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad#0</guid>
-            <pubDate>Fri, 01 Jan 2027 09:25:56 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg"/>
         </item>
         <item>
             <title><![CDATA[印控克什米爾雪崩造成嚴重傷亡]]></title>
@@ -65,20 +73,28 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"/>
         </item>
         <item>
+            <title><![CDATA[英國18歲或以下終身禁煙令元旦日實施]]></title>
+            <description><![CDATA[從2027年元旦日起，英國任何年滿18歲的人士，今後都無法合法購買香煙或煙草，政府旨在以此培育無煙一代。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad#1</guid>
+            <pubDate>Fri, 01 Jan 2027 09:25:56 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[廣州法院宣告恆大地產破產]]></title>
+            <description><![CDATA[去年8月，集團創始人許家印被深圳法院判處無期徒刑。是次再有旗下地產子公司被宣告破產，亦象徵該房地產巨頭帝國走向瓦解。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad#1</guid>
+            <pubDate>Fri, 01 Jan 2027 06:25:28 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[中風重生的蘇珊大媽：「我想演唱007電影主題曲」]]></title>
             <description><![CDATA[這位蘇格蘭歌手中風後奇蹟般康復，令她重獲新生，並對抱有遠大的抱負。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad#1</guid>
             <pubDate>Fri, 01 Jan 2027 01:33:20 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[從 Gucci 到 Lululemon：老闆失言如何損害企業生意？]]></title>
-            <description><![CDATA[公司領導人若發表不合言論可能會引發反彈，而要平息這些反彈則需耗費時日。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad#1</guid>
-            <pubDate>Fri, 01 Jan 2027 04:18:17 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
             <title><![CDATA[演員興訴稱《GTA 6》角色與自己相似]]></title>
@@ -95,22 +111,6 @@
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad#1</guid>
             <pubDate>Fri, 01 Jan 2027 01:33:18 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/405c/live/15dd0e50-0583-11f2-a92a-09596270a234.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[俄烏戰爭形勢在2026年有多出乎預料，未來又將如何發展？]]></title>
-            <description><![CDATA[儘管俄羅斯在烏克蘭各地的推進速度有所放緩，但隨着這場戰爭即將屆滿五週年，針對經濟和交通基礎設施的襲擊已日益成為戰爭的顯著特徵，對平民造成嚴重影響。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/trad#1</guid>
-            <pubDate>Thu, 31 Dec 2026 11:45:45 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/190a/live/68381840-0478-11f2-922a-7dfd0ce134df.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[跨年煙火為何如此繽紛？揭開絢麗色彩背後的化學原理]]></title>
-            <description><![CDATA[煙火透過精確控制時間的化學反應，產生繽紛色彩、圖案與聲響。但儘管人們對煙火懷有深厚情感，未來它們或許不會永遠在夜空中綻放。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/trad#1</guid>
-            <pubDate>Thu, 31 Dec 2026 00:23:43 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/769f/live/8aa705d0-feba-11f1-b629-6b90790b66f4.jpg"/>
         </item>
         <item>
             <title><![CDATA[蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿]]></title>
@@ -201,6 +201,22 @@
             <media:thumbnail width="240" height="160" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c79/live/d9647400-f938-11f1-a11e-7d1d67700488.jpg"/>
         </item>
         <item>
+            <title><![CDATA[俄烏戰爭形勢在2026年有多出乎預料，未來又將如何發展？]]></title>
+            <description><![CDATA[儘管俄羅斯在烏克蘭各地的推進速度有所放緩，但隨着這場戰爭即將屆滿五週年，針對經濟和交通基礎設施的襲擊已日益成為戰爭的顯著特徵，對平民造成嚴重影響。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/trad#4</guid>
+            <pubDate>Thu, 31 Dec 2026 11:45:45 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/190a/live/68381840-0478-11f2-922a-7dfd0ce134df.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[從 Gucci 到 Lululemon：老闆失言如何損害企業生意？]]></title>
+            <description><![CDATA[公司領導人若發表不合言論可能會引發反彈，而要平息這些反彈則需耗費時日。]]></description>
+            <link>https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad#4</guid>
+            <pubDate>Fri, 01 Jan 2027 04:18:17 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[從壯觀日食到倒下的機械人運動員：2026年15張最震撼的影像]]></title>
             <description><![CDATA[藝術史學家帶你欣賞今年最引人注目的攝影作品，探索它們如何與昔日經典傑作遙相呼應。]]></description>
             <link>https://www.bbc.com/zhongwen/articles/cjr44279vkgzo/trad?at_medium=RSS&amp;at_campaign=rss</link>
@@ -223,22 +239,6 @@
             <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad#4</guid>
             <pubDate>Sun, 27 Dec 2026 02:05:49 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[美國突襲委內瑞拉經驗為何難以沿用到古巴？]]></title>
-            <description><![CDATA[美國向古巴開火，引發委內瑞拉似曾相識感。但古巴缺乏合適替代領導人、體制高度凝聚且反對派難以整合等，白宮因此難以複製對委內瑞拉的行動。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/trad#4</guid>
-            <pubDate>Wed, 30 Dec 2026 08:37:24 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d814/live/fd004ee0-038b-11f2-961e-b970dd85c568.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[遊客談「海參崴是中國領土」遭俄罰款：一座城市的歷史與現實]]></title>
-            <description><![CDATA[中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。]]></description>
-            <link>https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad#4</guid>
-            <pubDate>Fri, 25 Dec 2026 10:08:52 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg"/>
         </item>
         <item>
             <title><![CDATA[2027年，人類距離世界末日有多遠？]]></title>

@@ -1,104 +1,104 @@
 {
   "date": "2027-01-02",
-  "note": "朝早自動精選後，合併同一單新聞（克什米爾雪崩中英文、青衣水泥廠、美以空襲伊朗），並將誤入香港焦點嘅重慶事故換成本港新聞。",
+  "note": "夜晚自動精選後，合併同一單新聞（青衣致命車禍、美以空襲伊朗），並剔除誤配來源連結。",
   "hk": [
     {
-      "match": "羅淑佩：去年訪港旅客達5549萬人次 按年升11%"
+      "match": "香港仔運動場男子獨自踢波時暈倒 昏迷送律敦治醫院"
     },
     {
-      "match": "警方長沙灣拘一女子 檢市值約8.1萬元毒品"
-    },
-    {
-      "match": "青衣水泥廠驚傳爆炸聲濃煙沖天 惹火警驚魂 調查後列誤會",
+      "match": "勞工處調查青衣致命意外 重型車司機涉危駕致死被捕",
       "merge": [
-        "警方接報指青衣水泥廠起火 到場證實卸載水泥掀起塵埃"
+        "青衣鋼鐵廠踩單車倉務員 被貨車撞捲車底輾斃 司機涉危駕被捕",
+        "青衣西草灣路單車漢遭重型貨車撞倒輾過 昏迷送院不治",
+        "青衣致命交通意外"
+      ],
+      "drop_links": [
+        "芙蓉泌村致命工業意外",
+        "葵涌工業意外"
+      ],
+      "prefer_links": [
+        "青衣鋼鐵廠踩單車倉務員 被貨車撞捲車底輾斃 司機涉危駕被捕",
+        "青衣致命交通意外"
       ]
     },
     {
-      "match": "中大醫院一男嬰在元旦零時零分出生"
+      "match": "天后八旬婦失12萬元燕窩疑被前外傭偷走 警方列作盜竊案"
     },
     {
-      "match": "食環署巡視149個網購包裹阻街重點地點 發6張定額罰款通知書"
+      "match": "食環署元旦日起打擊網購包裹阻街 發出14張定額罰款通知書"
     },
     {
-      "match": "國泰CX407元旦台北飛香港延誤10小時 旅客苦等批：新年天崩開局"
+      "match": "孔繁毅估計冬季流感疫情仍未達最高峰 料農曆新年後才回落"
     },
     {
-      "match": "比亞迪電子執行董事江向榮遭刑拘 董事會：即時暫停其所有職務"
+      "match": "將軍澳環保大道3泥頭車串燒相撞 1司機受傷被困"
     },
     {
-      "match": "天水圍天恩邨五旬漢家中暈倒 子揭發報案 昏迷送院搶救"
+      "match": "愉景灣男子疑行山失足墮坡 頭及身體多處受傷 送院治理"
     },
     {
-      "match": "唯一具資格董事辭職 宏福苑消防裝置承辦商中華發展永久除名"
+      "match": "曼谷抵港3內地漢行李藏毒被捕 檢190萬元大麻花"
     },
     {
-      "match": "2027元旦｜李家超感謝習近平對港澳關心 承諾持續深化改革"
+      "match": "中環堅尼地道專線小巴撞壆翻側 來往行車線一度受阻"
+    },
+    {
+      "match": "飛鵝山塌山泥命案 9人被控違反逗留條件罪 明日東區法院提堂"
     }
   ],
   "intl": [
     {
-      "match": "Trump escalates trade war with Canada over vehicle tariffs"
-    },
-    {
-      "match": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "match": "What we know about US and Israel's latest strikes on Iran",
       "merge": [
-        "Trump says US and Israel have resumed strikes on Iran",
-        "美以恢復空襲德黑蘭等地 伊朗射導彈反擊",
-        "特朗普：美國對伊朗發動新一輪打擊",
-        "伊朗局勢 | 特朗普宣布對伊新一輪打擊"
+        "GBU-43: What is the 'mother of all bombs' used in Iran?",
+        "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+        "Iran war reignited with new strikes from US and Israel",
+        "Trump restarts Iran war with massive strikes, says leader may have been killed",
+        "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+        "Photos: Aftermath of US-Israeli strikes on Iran",
+        "New wave of US-Iran strikes disrupts air travel across Middle East",
+        "伊朗多名高官於美以襲擊中喪生 包括前首席核談判代表",
+        "Kuwait says it is intercepting missile attacks from Iran.",
+        "Nearly 100 people killed in US and Israeli strikes in Iran Saturday"
       ],
       "drop_links": [
-        "nothing imminent",
-        "Trump Weighs Strikes",
-        "Iran to Host Talks"
-      ]
-    },
-    {
-      "match": "Israeli strikes in Gaza kill at least 20 Palestinians",
-      "merge": [
-        "以軍空襲加沙增至最少20死"
-      ]
-    },
-    {
-      "match": "Russia, Ukraine accuse each other of ceasefire violations"
-    },
-    {
-      "match": "New year storm hits California"
-    },
-    {
-      "match": "'Don't forget': Survivors, bereaved mark Swiss bar fire a year on",
-      "merge": [
-        "Crans Montana: Swiss bar fire remembered one year on"
-      ]
-    },
-    {
-      "match": "李在明新年致辭：將續尋求與朝鮮對話 迅速從美國收回戰時指揮權",
-      "drop_links": [
-        "Cambodia Says It Arrested a North Korean Cyber Scammer",
-        "North Korea’s Kim vows"
+        "Abdul El-Sayed criticises Trump Iran strikes",
+        "Iran to Host Talks",
+        "nothing imminent"
       ],
-      "merge": [
-        "韓依傳統敲鐘迎新年 李在明：續尋求與朝對話"
+      "prefer_links": [
+        "美以再襲伊朗局勢升溫 據報美軍暫停在霍爾木茲海峽護航船隻"
       ]
     },
     {
-      "match": "印控克什米爾山區村莊被雪崩掩埋 增至72死至少10人仍失蹤",
-      "merge": [
-        "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-        "印控克什米爾地區雪崩 逾65人死亡",
-        "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-        "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
-        "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-        "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-        "Avalache in Indian Kashmir buries Himalaya village"
-      ]
+      "match": "捷藍航空客機起落架失靈迫降 機鼻着地現火光乘客疏散5傷"
+    },
+    {
+      "match": "「人口時鐘」罕見倒行 全美平均每154秒減1人"
+    },
+    {
+      "match": "'Elbows up': How Carney's Canada is pushing back against Trump"
+    },
+    {
+      "match": "日航羽田機場行李系統故障 航班延誤取消 櫃台排長龍"
+    },
+    {
+      "match": "Russia, Ukraine accuse each other of thousands of New Year truce violations"
     },
     {
       "match": "DR Congo and rebel alliance agree to month-long ceasefire"
     },
     {
-      "match": "Truck explosion in New York City injures eight people"
+      "match": "《環看天下》：霍峽船隻遇襲引發石油污染構成生態危機",
+      "drop_links": [
+        "美以再襲伊朗局勢升溫"
+      ]
+    },
+    {
+      "match": "以軍空襲加沙至少20名巴勒斯坦人死亡 以軍稱打擊武裝分子"
+    },
+    {
+      "match": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm"
     }
   ]
 }

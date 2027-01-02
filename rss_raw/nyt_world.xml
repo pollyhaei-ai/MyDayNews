@@ -3,17 +3,97 @@
   <channel>
     <title>NYT &gt; World News</title>
     <link>https://www.nytimes.com/section/world</link>
-    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/World.xml?RP=wUQ1zN4j" rel="self" type="application/rss+xml"></atom:link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/World.xml" rel="self" type="application/rss+xml"></atom:link>
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2027 The New York Times Company</copyright>
-    <lastBuildDate>Sat, 02 Jan 2027 01:07:24 +0000</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 01:07:12 +0000</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:13:19 +0000</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 13:13:17 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com/section/world</link>
     </image>
+    <item>
+      <title>Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes</title>
+      <link>https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes" rel="standout"></atom:link>
+      <description>The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”</description>
+      <dc:creator>The New York Times</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 13:09:07 +0000</pubDate>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-promo-7am-ET-vfqc/02iran-blog-promo-7am-ET-vfqc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
+    </item>
+    <item>
+      <title>Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.</title>
+      <link>https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html" rel="standout"></atom:link>
+      <description>Many Canadians back the prime minister’s plan to sell more oil to Asia via a pipeline to the Pacific coast. Environmental and Indigenous groups warn it courts disaster.</description>
+      <dc:creator>Matina Stevis-Gridneff and Amber Bracken</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 10:00:18 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">British Columbia (Canada)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Alberta (Canada)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Indigenous People</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Carney, Mark J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pipelines</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ships and Shipping</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fish and Other Marine Life</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Environment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Crabs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Clams</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Coastal Areas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil Spills</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/29/multimedia/29int-canada-pipeline-scroll-01-ktbl/29int-canada-pipeline-scroll-01-ktbl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:description>Canada’s pristine western coastline on the Pacific Ocean is about to change forever.</media:description>
+    </item>
+    <item>
+      <title>India’s Darjeeling Tea Faces an Uncertain Future</title>
+      <link>https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html" rel="standout"></atom:link>
+      <description>Climate change has upended weather patterns, adding to the woes for tea producers already struggling with labor shortages and shrinking output.</description>
+      <dc:creator>Anupreeta Das, Hari Kumar and Atul Loke</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 10:00:40 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Tea</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Landslides and Mudslides</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Global Warming</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Weather</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shortages</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Agriculture and Farming</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Labor and Jobs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wages and Salaries</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Darjeeling (India)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30int-india-darjeeling-01-mqcp/30int-india-darjeeling-01-mqcp-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:description>Tea-leaf pickers at Seeyok Tea Garden in Darjeeling. Founded in 1869, the tea plantation supports around 500 workers and their families.</media:description>
+    </item>
+    <item>
+      <title>Turkish Investment Funds Collapse Creates a Headache for Erdogan</title>
+      <link>https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html" rel="standout"></atom:link>
+      <description>Investors lost $18 billion in the collapse of what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and governing party members.</description>
+      <dc:creator>Ben Hubbard and Safak Timur</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 10:00:50 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frauds and Swindling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stocks and Bonds</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Securities and Commodities Violations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Erdogan, Recep Tayyip</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Turkey</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ethics and Official Misconduct</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24turkey-invest-01-qmcf/24turkey-invest-01-qmcf-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Efekan Akyuz/Reuters</media:credit>
+      <media:description>Investors demanding the repayment of their money at a protest in November outside the headquarters of Turkey’s Capital Markets Board in Ankara.</media:description>
+    </item>
     <item>
       <title>From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon</title>
       <link>https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html</link>
@@ -39,7 +119,7 @@
       <atom:link href="https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html" rel="standout"></atom:link>
       <description>The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.</description>
       <dc:creator>Abdi Latif Dahir</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 18:40:55 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 18:40:56 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Beirut (Lebanon)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
@@ -97,7 +177,7 @@
       <atom:link href="https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html" rel="standout"></atom:link>
       <description>The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.</description>
       <dc:creator>Ian Austen</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 21:28:26 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 21:28:27 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Customs (Tariff)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
@@ -214,86 +294,416 @@
       <media:description>Bandar Abbas, Iran, near the Strait of Hormuz, on Thursday. Iran has escalated attacks on commercial shipping in the strait in recent weeks.</media:description>
     </item>
     <item>
-      <title>Cambodia Says It Arrested a North Korean Cyber Scammer</title>
-      <link>https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html" rel="standout"></atom:link>
-      <description>North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.</description>
-      <dc:creator>Verena Hölzl and Sun Narin</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 10:41:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cambodia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">North Korea</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cyberwarfare and Defense</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frauds and Swindling</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Virtual Currency</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Laos</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01int-cambodia-scammer-kfqb/01int-cambodia-scammer-kfqb-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Heng Sinith/Associated Press</media:credit>
-      <media:description>Chhay Sinarith, who leads Cambodia’s commission for combating online scams. Mr. Chhay said the authorities had not yet established whether the arrested man worked directly for the North Korean government.</media:description>
+      <title>What to know about some of Iran’s nuclear sites.</title>
+      <link>https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>The New York Times</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 12:15:47 +0000</pubDate>
+      <media:content height="1777" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/00iran-blog-nuclear-wtk-tkbz/00iran-blog-nuclear-wtk-tkbz-mediumSquareAt3X.jpg" width="1777"></media:content>
+      <media:credit>Planet Labs, via Reuters</media:credit>
+      <media:description>A satellite image from Planet Labs taken in February showing construction on buildings at the Isfahan nuclear site in Iran.</media:description>
     </item>
     <item>
-      <title>What to Know About the UK’s New Smoking Ban, And Who It Affects</title>
-      <link>https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html" rel="standout"></atom:link>
-      <description>Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.</description>
-      <dc:creator>Megan Specia</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 19:13:58 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Great Britain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Smoking and Tobacco</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Recalls and Bans of Products</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nicotine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">E-Cigarettes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Age, Chronological</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Teenagers and Adolescence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sunak, Rishi (1980- )</category>
-      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
-      <media:credit>Chris J Ratcliffe/Reuters</media:credit>
-      <media:description>Smoking in London in 2024. A generational ban law was initially suggested the year before that, by a previous government.</media:description>
+      <title>Return to War</title>
+      <link>https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html" rel="standout"></atom:link>
+      <description>The U.S. and Israel launched a new round of strikes on Iran. Here’s what to know.</description>
+      <dc:creator>the staff of The Morning</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 11:38:20 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-storyline-no</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/02themorning-iran/02themorning-iran-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Atta Kenare/Agence France-Presse — Getty Images</media:credit>
+      <media:description>In Tehran yesterday.</media:description>
     </item>
     <item>
-      <title>Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones</title>
-      <link>https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html" rel="standout"></atom:link>
-      <description>Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.</description>
+      <title>In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread</title>
+      <link>https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html" rel="standout"></atom:link>
+      <description>Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.</description>
+      <dc:creator>Farnaz Fassihi</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 11:39:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Iran-Israel War (2025- )</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/02/multimedia/02int-iran-mood-top-kczv/02int-iran-mood-top-kczv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
+      <media:description>The Iranian capital, Tehran, after airstrikes on Saturday night. Cities and other sites across the country were struck by U.S. and Israeli forces.</media:description>
+    </item>
+    <item>
+      <title>A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply</title>
+      <link>https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html" rel="standout"></atom:link>
+      <description>Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada.</description>
       <dc:creator>Ian Austen</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 00:21:34 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 11:00:10 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Currency</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shortages</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Banking and Financial Institutions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Frauds and Swindling</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bank of Canada</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Carney, Mark J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Automobiles</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Customs (Tariff)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/02/world/02canadaletter-cash-02/02canadaletter-cash-02-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Ian Austen/The New York Times</media:credit>
-      <media:description>A former Chrysler factory in Windsor, Ontario, now part of Stellantis, is about to be shut down for eight weeks. </media:description>
+      <media:description>A recommendation that Canadians keep cash on hand in case hackers disrupt networks briefly emptied some teller machines and bank branches of bank notes.</media:description>
     </item>
     <item>
-      <title>Inside Ukraine’s Largest Counteroffensive of the Year</title>
-      <link>https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html" rel="standout"></atom:link>
-      <description>Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.</description>
-      <dc:creator>Constant Méheut, Olha Konovalova and Johanna-Maria Fritz</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 15:44:07 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <title>Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back</title>
+      <link>https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html" rel="standout"></atom:link>
+      <description>America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.</description>
+      <dc:creator>Euan Ward</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 11:09:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Drapatyi, Mykhailo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Military Bases and Installations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Emirates Airlines</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Islamic Revolutionary Guards Corps</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mohammed bin Salman (1985- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Thani, Tamim bin Hamad al-</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Dnipropetrovsk (Ukraine)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Donetsk (Ukraine)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Zaporizhzhia (Ukraine)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:description>A drone operator near a snow-covered Vampire drone position during a Ukrainian counteroffensive known as Operation Whale in southeastern Ukraine.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Dubai (United Arab Emirates)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gulf of Oman</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kuwait</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Middle East</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Oman</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Turkey</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Persian Gulf</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Qatar</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saudi Arabia</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-gulf-reaction-zchb/02iran-blog-gulf-reaction-zchb-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      <media:description>President Trump with Crown Prince Mohammed bin Salman of Saudi Arabia, the kingdom’s de facto leader, in 2025. The Saudi ruler urged the president on Friday to choose diplomacy over renewed war, to no avail.</media:description>
+    </item>
+    <item>
+      <title>For Eisenkot, a War He Didn’t Want Has Political Advantages</title>
+      <link>https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html" rel="standout"></atom:link>
+      <description>Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.</description>
+      <dc:creator>David M. Halbfinger</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 10:18:34 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Middle East</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tehran (Iran)</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-israel-iran-assess-lqhj/02iran-blog-israel-iran-assess-lqhj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Pool photo by Ohad Zwigenberg</media:credit>
+      <media:description>Gadi Eisenkot, the Israeli Prime Minister, in Jerusalem last month.</media:description>
+    </item>
+    <item>
+      <title>Canada’s New Oil Pipeline Worries Indigenous Groups</title>
+      <link>https://www.nytimes.com/video/world/canada/100000011275779/canadas-new-oil-pipeline-worries-indigenous-groups.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/video/world/canada/100000011275779/canadas-new-oil-pipeline-worries-indigenous-groups.html</guid>
+      <atom:link href="https://www.nytimes.com/video/world/canada/100000011275779/canadas-new-oil-pipeline-worries-indigenous-groups.html" rel="standout"></atom:link>
+      <description>A decade ago, a small oil spill off Canada’s Pacific Coast devastated an Indigenous community. With a new pipeline in the works, coastal First Nations worry it was a cautionary tale of what’s to come. Our Canada bureau chief, Matina Stevis-Gridneff, visited the Heiltsuk Nation to learn more about the spill’s impact.</description>
+      <dc:creator>Matina Stevis-Gridneff, Rebecca Suner, Joey Sendaydiego and Amber Bracken</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 10:00:25 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Indigenous People</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pipelines</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil Spills</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+    </item>
+    <item>
+      <title>Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29</title>
+      <link>https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html" rel="standout"></atom:link>
+      <description>Unofficial restrictions at clubs in Seoul cater to Gen Z revelers by keeping millennials out. They reflect gentrification and South Korean social norms.</description>
+      <dc:creator>Hahna Yoon</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 13:06:19 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bars and Nightclubs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Millennial Generation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gentrification</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Seoul (South Korea)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Generation Z</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Music</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">South Korea</category>
+    </item>
+    <item>
+      <title>Why Canada Wants a New Oil Pipeline</title>
+      <link>https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html</guid>
+      <atom:link href="https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html" rel="standout"></atom:link>
+      <description>Canada, squeezed by the Trump administration and pressured by Alberta, its oil-rich province, is putting aside environmental concerns and planning a major pipeline to export more oil to Asia. Matina Stevis-Gridneff, The New York Times’s Canada bureau chief, reports from Vancouver.</description>
+      <dc:creator>Matina Stevis-Gridneff, Rebecca Suner, Joey Sendaydiego and Amber Bracken</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 10:00:03 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pipelines</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vancouver (British Columbia)</category>
+    </item>
+    <item>
+      <title>What sites have been targeted by the U.S., Israel and Iran?</title>
+      <link>https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html" rel="standout"></atom:link>
+      <description>After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.</description>
+      <dc:creator>Yan Zhuang</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 13:01:24 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Iran-Israel War (2025- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Popular Mobilization Forces (Iraq)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Islamic Revolutionary Guards Corps</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Fordo (Iran)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saudi Arabia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Oman</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-targets-ghwv/01iran-blog-targets-ghwv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
+      <media:description>Milad Tower after airstrikes on Tehran on Saturday. Senior leaders were targeted in the city, Iranian officials said.</media:description>
+    </item>
+    <item>
+      <title>Here’s the latest.</title>
+      <link>https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Aaron Boxerman, Yeganeh Torbati and Johnatan Reiss</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 12:28:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran</title>
+      <link>https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html" rel="standout"></atom:link>
+      <description>The nearly 22,000-pound weapon, which President Trump said was dropped on an Iranian island in the latest attacks, is the most powerful nonnuclear weapon in the American arsenal.</description>
+      <dc:creator>Yan Zhuang</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 07:26:00 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bombs and Explosives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Afghanistan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <media:content height="578" medium="image" url="https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-moab-explained-ckzh/01iran-blog-moab-explained-ckzh-mediumSquareAt3X.jpg" width="579"></media:content>
+      <media:credit>Eglin Air Force Base, via Reuters</media:credit>
+      <media:description>The GBU-43/B Massive Ordnance Air Blast is the most powerful conventional bomb in the American arsenal.</media:description>
+    </item>
+    <item>
+      <title>Why Targeting Iran’s Leadership Hasn’t Brought Regime Change</title>
+      <link>https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html" rel="standout"></atom:link>
+      <description>It was not immediately clear whether Ayatollah Mojtaba Khamenei had been killed in the latest strikes. But Iran has tried to show that its government is not dependent on any one man.</description>
+      <dc:creator>Yeganeh Torbati</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 07:10:02 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assassinations and Attempted Assassinations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Assembly of Experts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Khamenei, Mojtaba (1969- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-iran-leadership/01iran-blog-iran-leadership-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
+      <media:description>A woman holding a picture of the country’s supreme leader, Ayatollah Mojtaba Khamenei, at a gathering after U.S.-Israeli airstrikes in Tehran, Iran, on Saturday.</media:description>
+    </item>
+    <item>
+      <title>What I Saw at the Cuban Site Bombed by the U.S.</title>
+      <link>https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html</guid>
+      <atom:link href="https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html" rel="standout"></atom:link>
+      <description>Our reporter Jack Nicas visited the Cuban military complex hit by U.S. bombs. Here’s what he saw on the tour arranged by the Cuban military.</description>
+      <dc:creator>Jack Nicas, Leila Medina, Stephanie Swart and Diana Karla Hernández</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 04:18:09 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Cuba Conflict (2026- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Military Bases and Installations</category>
+    </item>
+    <item>
+      <title>Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal</title>
+      <link>https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html" rel="standout"></atom:link>
+      <description>The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.</description>
+      <dc:creator>David E. Sanger</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 06:14:06 +0000</pubDate>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-trump-interview/01iran-blog-trump-interview-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Pete Marovich for The New York Times</media:credit>
+      <media:description>President Trump at Mar-a-Lago on Tuesday.</media:description>
+    </item>
+    <item>
+      <title>Congressional Democrats Vow to Curb Trump’s Use of Military Force</title>
+      <link>https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html" rel="standout"></atom:link>
+      <description>“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.</description>
+      <dc:creator>Michael Gold</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 03:37:19 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Impeachment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Coons, Christopher A</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jeffries, Hakeem</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jordan, Jim (1964- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Khanna, Ro</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Meeks, Gregory W</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Schumer, Charles E</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-live-congress-reax-fwgb/01iran-blog-live-congress-reax-fwgb-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Tierney L. Cross for The New York Times</media:credit>
+      <media:description>Senator Chuck Schumer, who will become the Senate majority leader soon, said that the war on Iran must come to a quick end.</media:description>
+    </item>
+    <item>
+      <title>Kuwait says it is intercepting missile attacks from Iran.</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Zane Irwin</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 01:52:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>The top Democrat on the House Intelligence Committee raises concerns over escalation.</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Michael Gold</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 01:47:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran</title>
+      <link>https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html" rel="standout"></atom:link>
+      <description>The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”</description>
+      <dc:creator>Aaron Boxerman</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 02:08:45 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Iran-Israel War (2025- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+    </item>
+    <item>
+      <title>Trump says he will hold a news conference Saturday morning.</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Erica L. Green and Tyler Pager</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 03:11:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Edward Wong</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 01:48:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Democrats threaten to withhold funding over war.</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Michael Gold</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 01:49:13 +0000</pubDate>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-democrats-funding-hcgb/01iran-blog-democrats-funding-hcgb-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Kenny Holston/The New York Times</media:credit>
+    </item>
+    <item>
+      <title>Reports of deaths and injuries begin to surface in Iranian media.</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Shirin Hakim</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 01:25:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jordan says it is facing a missile attack.</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Ephrat Livni</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 01:49:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>The incoming chair of the Senate Armed Services Committee criticizes the strikes.</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Eric Schmitt</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 03:12:31 +0000</pubDate>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-jack-reed-fvpw/01iran-blog-jack-reed-fvpw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Kenny Holston/The New York Times</media:credit>
+    </item>
+    <item>
+      <title>Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Ismaeel Naar</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 05:08:25 +0000</pubDate>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-live-ru-ptgv/01iran-blog-live-ru-ptgv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Alaa Al-Marjani/Reuters</media:credit>
+      <media:description>Emergency personnel in Karbala, Iraq, working at the site of a mosque damaged in an airstrike on Saturday.</media:description>
+    </item>
+    <item>
+      <title>Renewed strikes follow a rushed entry into war.</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Erica L. Green</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 01:50:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Saudi Arabia urges de-escalation.</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Ephrat Livni</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 01:50:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Iran’s security council tries to reassure its citizens.</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens</guid>
+      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Shirin Hakim</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 01:12:38 +0000</pubDate>
     </item>
     <item>
       <title>Lebanon’s prime minister calls for ‘reason to prevail.’</title>
@@ -302,16 +712,18 @@
       <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail" rel="standout"></atom:link>
       <description></description>
       <dc:creator>Ephrat Livni</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 01:07:12 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 01:53:08 +0000</pubDate>
     </item>
     <item>
-      <title>Hegseth says intelligence shows Iran’s “insatiable appetite for terror.”</title>
+      <title>Hegseth says intelligence shows Iran’s ‘insatiable appetite for terror.’</title>
       <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror</link>
       <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror</guid>
       <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror" rel="standout"></atom:link>
       <description></description>
       <dc:creator>Eric Schmitt</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 01:07:03 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 01:50:43 +0000</pubDate>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-hegseth-vhgz/01iran-blog-hegseth-vhgz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Pete Marovich for The New York Times</media:credit>
     </item>
     <item>
       <title>U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.</title>
@@ -320,16 +732,18 @@
       <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing" rel="standout"></atom:link>
       <description></description>
       <dc:creator>Zane Irwin</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 01:03:18 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 01:51:09 +0000</pubDate>
     </item>
     <item>
-      <title>Coons calls strikes “reckless escalation.”</title>
+      <title>Coons calls the Iran strikes a ‘reckless escalation.’</title>
       <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation</link>
       <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation</guid>
       <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation" rel="standout"></atom:link>
       <description></description>
       <dc:creator>Michael Gold</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:59:27 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 01:35:29 +0000</pubDate>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-coons-jfcg/01iran-blog-coons-jfcg-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Tierney L. Cross/The New York Times</media:credit>
     </item>
     <item>
       <title>Police and bomb disposal teams scour sites in Israel.</title>
@@ -338,7 +752,7 @@
       <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel" rel="standout"></atom:link>
       <description></description>
       <dc:creator>Ephrat Livni</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:53:59 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 01:53:42 +0000</pubDate>
     </item>
     <item>
       <title>Iran has closed its airspace.</title>
@@ -356,7 +770,7 @@
       <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes" rel="standout"></atom:link>
       <description></description>
       <dc:creator>Eric Schmitt</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:47:21 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 01:54:07 +0000</pubDate>
       <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-mbs-mpfl/01iran-blog-mbs-mpfl-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Kenny Holston/The New York Times</media:credit>
     </item>
@@ -376,7 +790,7 @@
       <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump" rel="standout"></atom:link>
       <description></description>
       <dc:creator>Tyler Pager</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:33:24 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 01:54:29 +0000</pubDate>
     </item>
     <item>
       <title>Blasts reported in Dubai.</title>
@@ -388,17 +802,22 @@
       <pubDate>Sat, 02 Jan 2027 00:36:08 +0000</pubDate>
     </item>
     <item>
-      <title>Airstrikes on Tehran targeted Iran’s senior leadership.</title>
-      <link>https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html" rel="standout"></atom:link>
-      <description>Mojtaba Khamenei, the supreme</description>
+      <title>Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be</title>
+      <link>https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html</guid>
+      <atom:link href="https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html" rel="standout"></atom:link>
+      <description>Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.</description>
       <dc:creator>Farnaz Fassihi</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 01:05:38 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 01:10:45 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tehran (Iran)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mohseni-Ejei, Gholam-Hossein</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Khamenei, Mojtaba (1969- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ghalibaf, Mohammad Baqer</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Aref, Mohammad Reza</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Islamic Revolutionary Guards Corps</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-khameni-targeted1-fgbm/01iran-blog-khameni-targeted1-fgbm-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
       <media:description>Photos of Mojtaba Khamenei, Iran’s supreme leader, are held up during a memorial for victims of the war, in Tehran in May.</media:description>
@@ -410,7 +829,9 @@
       <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout" rel="standout"></atom:link>
       <description></description>
       <dc:creator>Shirin Hakim</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:20:02 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 01:40:31 +0000</pubDate>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-internet-blackout-clpk/01iran-blog-internet-blackout-clpk-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
     </item>
     <item>
       <title>Schumer says he told Rubio the war needs to ‘end immediately.’</title>
@@ -428,19 +849,19 @@
       <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/intelligence-cited-by-trump-involved-lethal-plotting-against-us-officials" rel="standout"></atom:link>
       <description></description>
       <dc:creator>Julian E. Barnes</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:16:33 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 01:55:04 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Classified Information and State Secrets</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
     </item>
     <item>
-      <title>Blasts reported across Iran, according to state media.</title>
+      <title>Blasts are reported across Iran.</title>
       <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media</link>
       <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media</guid>
       <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media" rel="standout"></atom:link>
       <description></description>
       <dc:creator>Shirin Hakim</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:01:58 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 03:22:28 +0000</pubDate>
     </item>
     <item>
       <title>Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.</title>
@@ -477,335 +898,11 @@
       <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration</guid>
       <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration" rel="standout"></atom:link>
       <description></description>
-      <dc:creator>Julian E. Barnes, Eric Schmidt and Michael Gold</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:11:57 +0000</pubDate>
+      <dc:creator>Julian E. Barnes, Eric Schmitt and Michael Gold</dc:creator>
+      <pubDate>Sat, 02 Jan 2027 02:49:40 +0000</pubDate>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-schumer-iran-strikes1-zplt/01iran-blog-schumer-iran-strikes1-zplt-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Haiyun Jiang/The New York Times</media:credit>
       <media:description>Senator Chuck Schumer of New York, right, the Senate Democratic leader, and Senator Mark Warner of Virginia, the top Democrat on the Senate Intelligence Committee in 2022.</media:description>
-    </item>
-    <item>
-      <title>Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes</title>
-      <link>https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html" rel="standout"></atom:link>
-      <description>The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative.</description>
-      <dc:creator>Erica L. Green</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 23:59:17 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-trump1-whbg/01iran-blog-trump1-whbg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Pete Marovich for The New York Times</media:credit>
-      <media:description>President Trump at a news conference at Mar-a-Lago on Monday.</media:description>
-    </item>
-    <item>
-      <title>Iran has closed its airspace.</title>
-      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks</guid>
-      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks" rel="standout"></atom:link>
-      <description></description>
-      <dc:creator>Shirin Hakim</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:40:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jeffries promises ‘binding legislation’ to end U.S. attacks on Iran.</title>
-      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran</guid>
-      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran" rel="standout"></atom:link>
-      <description></description>
-      <dc:creator>Michael Gold</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 23:55:57 +0000</pubDate>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-jeffries-gtmc/01iran-blog-jeffries-gtmc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Alex Kent/The New York Times</media:credit>
-    </item>
-    <item>
-      <title>Early strikes appear to have targeted Iran’s supreme leader.</title>
-      <link>https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html" rel="standout"></atom:link>
-      <description></description>
-      <dc:creator>Farnaz Fassihi</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:04:17 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">live-detached</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-khameni-targeted1-fgbm/01iran-blog-khameni-targeted1-fgbm-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
-      <media:description>Photos of Mojtaba Khamenei, Iran’s supreme leader, are held up during a memorial for victims of the war, in Tehran in May.</media:description>
-    </item>
-    <item>
-      <title>Explosions are heard in Tehran.</title>
-      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran</guid>
-      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran" rel="standout"></atom:link>
-      <description></description>
-      <dc:creator>Shirin Hakim</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:41:56 +0000</pubDate>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-Iran-explosions-wqpj/01iran-blog-Iran-explosions-wqpj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
-      <media:description>People checking their phones after airstrikes on Tehran, on Saturday.</media:description>
-    </item>
-    <item>
-      <title>In Israel, the sound of jets, sirens and cellphone warnings split the night.</title>
-      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/in-israel-the-sound-of-jets-sirens-and-cellphone-warnings-split-the-night</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/in-israel-the-sound-of-jets-sirens-and-cellphone-warnings-split-the-night</guid>
-      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/in-israel-the-sound-of-jets-sirens-and-cellphone-warnings-split-the-night" rel="standout"></atom:link>
-      <description></description>
-      <dc:creator>David M. Halbfinger and Aaron Boxerman</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 23:37:27 +0000</pubDate>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-israel-more-reports1-htwq/01iran-blog-israel-more-reports1-htwq-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ohad Zwigenberg/Associated Press</media:credit>
-      <media:description>People take shelter as a siren sounds in Tel Aviv, on Saturday.</media:description>
-    </item>
-    <item>
-      <title>The Israeli military announce a joint U.S. operation against Iran.</title>
-      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran</guid>
-      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran" rel="standout"></atom:link>
-      <description></description>
-      <dc:creator>Aaron Boxerman</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:41:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Israel closes its airspace to civilian flights.</title>
-      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights</guid>
-      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights" rel="standout"></atom:link>
-      <description></description>
-      <dc:creator>Aaron Boxerman and Ronen Bergman</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 23:37:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump officials wrote to Iran in December seeking direct talks.</title>
-      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks</guid>
-      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks" rel="standout"></atom:link>
-      <description></description>
-      <dc:creator>David E. Sanger</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 23:50:27 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Bessent, Scott</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-    </item>
-    <item>
-      <title>Blasts are heard in cities around Iran.</title>
-      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran</guid>
-      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran" rel="standout"></atom:link>
-      <description></description>
-      <dc:creator>Shirin Hakim</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:41:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Top Trump officials have been divided over resuming strikes.</title>
-      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-trump-officials-iran-strikes</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-trump-officials-iran-strikes</guid>
-      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-trump-officials-iran-strikes" rel="standout"></atom:link>
-      <description></description>
-      <dc:creator>David E. Sanger, Eric Schmitt and Ronen Bergman</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 23:06:16 +0000</pubDate>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/00iran-blog-runup-mckp/00iran-blog-runup-mckp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Haiyun Jiang/The New York Times</media:credit>
-      <media:description>President Trump’s advisers, including Vice President JD Vance, far left, Secretary of State Marco Rubio and Treasury Secretary Scott Bessent, have been divided on resuming strikes on Iran.</media:description>
-    </item>
-    <item>
-      <title>Here’s the latest.</title>
-      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest</guid>
-      <atom:link href="https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest" rel="standout"></atom:link>
-      <description></description>
-      <dc:creator>Aaron Boxerman, Tyler Pager and Farnaz Fassihi</dc:creator>
-      <pubDate>Sat, 02 Jan 2027 00:41:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries</title>
-      <link>https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html</guid>
-      <atom:link href="https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html" rel="standout"></atom:link>
-      <description>The deadliest strike under Colombia’s new president came hours before an attack blamed on the armed group ELN killed two civilians near an army base.</description>
-      <dc:creator>Genevieve Glatsky</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 23:17:52 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">National Liberation Army (Colombia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">De La Espriella, Abelardo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Colombia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Latin America</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/02/01/multimedia/01int-colombia-strike-tfcw/01int-colombia-strike-tfcw-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Schneyder Mendoza/Agence France-Presse — Getty Images</media:credit>
-      <media:description>A damaged house after an attack attributed to the ELN guerrilla group in Pamplona, Colombia, on Friday.</media:description>
-    </item>
-    <item>
-      <title>Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal</title>
-      <link>https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html" rel="standout"></atom:link>
-      <description>Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.</description>
-      <dc:creator>Genevieve Glatsky</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 23:33:45 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Martinelli, Ricardo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Decisions and Verdicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Money Laundering</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Panama</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bribery and Kickbacks</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Odebrecht SA</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Corruption (Institutional)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-panama-president-wtzf/31int-panama-president-wtzf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Roberto Cisneros/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Ricardo Martinelli, a former president of Panama, at a news conference in Panama City in 2023.</media:description>
-    </item>
-    <item>
-      <title>Islamic State Militants Behead 34 Catholics in Mozambique</title>
-      <link>https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html" rel="standout"></atom:link>
-      <description>An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.</description>
-      <dc:creator>Tavares Cebola and Lynsey Chutel</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 21:10:22 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mozambique</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Islamic State Mozambique</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Churches (Buildings)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Kidnapping and Hostages</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Roman Catholic Church</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Terrorism</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-mozambique-1-gbtz/31int-mozambique-1-gbtz-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Joao Silva/The New York Times</media:credit>
-      <media:description>Soldiers in Cabo Delgado Province, Mozambique, in 2024.</media:description>
-    </item>
-    <item>
-      <title>Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel</title>
-      <link>https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html" rel="standout"></atom:link>
-      <description>Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.</description>
-      <dc:creator>David M. Halbfinger and Johnatan Reiss</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 18:14:49 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ronen Zvulun/Reuters</media:credit>
-      <media:description>Benjamin Netanyahu, Israel’s former prime minister, at the Parliament in Jerusalem last month.</media:description>
-    </item>
-    <item>
-      <title>Chancellor Friedrich Merz of Germany Delivers New Year’s Speech</title>
-      <link>https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html" rel="standout"></atom:link>
-      <description>A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.</description>
-      <dc:creator>Christopher F. Schuetze</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 15:57:43 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">New Year</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Alternative for Germany</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Christian Democratic Union (Germany)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Berlin (Germany)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Germany</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saxony-Anhalt (Germany)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Merz, Friedrich</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-germany-merz-vplg/31int-germany-merz-vplg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Pool photo by Markus Schreiber</media:credit>
-      <media:description>Friedrich Merz after recording his New Year’s speech in Berlin on Tuesday. “The most important news,” he said, “is the fact that we are living in security — despite all the threats.” </media:description>
-    </item>
-    <item>
-      <title>New Year’s 2027: Celebrations Around the World</title>
-      <link>https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html" rel="standout"></atom:link>
-      <description>See how people across the globe ushered in the new year.</description>
-      <dc:creator>Victor Mather</dc:creator>
-      <pubDate>Fri, 01 Jan 2027 08:55:18 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">New Year</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Seven</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2027/01/31/multimedia/31xp-new-years-eve-photos-blwg/31xp-new-years-eve-photos-blwg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>David Dee Delgado/Reuters</media:credit>
-      <media:description>Confetti in Times Square at midnight.</media:description>
-    </item>
-    <item>
-      <title>Al Jazeera Journalist Killed in Strikes on Sudan Hotel</title>
-      <link>https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html" rel="standout"></atom:link>
-      <description>Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.</description>
-      <dc:creator>Brian O. Otieno and Abdalrahman Altayeb</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 19:18:08 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">News and News Media</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Al Jazeera</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Rapid Support Forces (Sudan)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Security Council (UN)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">State Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Miliband, Edward S</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Ahmed, Abiy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ethiopia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sudan</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-sudan-strike-tzbp/31int-sudan-strike-tzbp-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Abdulrahman Gumaa/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Members of the Sudan Shield Forces, which fight alongside the Sudanese Army, in Gedaref, Sudan, this month. </media:description>
-    </item>
-    <item>
-      <title>Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead</title>
-      <link>https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html" rel="standout"></atom:link>
-      <description>At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.</description>
-      <dc:creator>Showkat Nanda, Hari Kumar and Jeremy W. Peters</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 20:02:29 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Avalanches</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Snow and Snowstorms</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kashmir</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kashmir and Jammu (India)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rescues</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-india-avalanche-jtgb/31int-india-avalanche-jtgb-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Reuters</media:credit>
-      <media:description>Heavy snowfall in the Indian-controlled part of Kashmir on Thursday was hampering rescue efforts. </media:description>
-    </item>
-    <item>
-      <title>Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes</title>
-      <link>https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html" rel="standout"></atom:link>
-      <description>The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.</description>
-      <dc:creator>Yeganeh Torbati and Sanam Mahoozi</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 15:08:32 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Strait of Hormuz</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Ships and Shipping</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
-      <media:description>Placards of Mojtaba Khamenei, Iran’s supreme leader, on display outside the former U.S. Embassy in Tehran. His father and predecessor was killed at the beginning of the war.</media:description>
-    </item>
-    <item>
-      <title>Street Names and Numbers Are Coming to Rural Canadian Communities</title>
-      <link>https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html" rel="standout"></atom:link>
-      <description>In the Northwest Territories, small communities are adopting street names for the first time as they face pressure to modernize.</description>
-      <dc:creator>Mark Colley</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 10:01:04 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Names, Geographical</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Roads and Traffic</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rural Areas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Northwest Territories (Canada)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/11/multimedia/00xp-nameless-streets/00xp-nameless-streets-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Christine Wenman</media:credit>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T09:11:28+08:00",
+ "fetched_at": "2027-01-02T21:13:51+08:00",
  "timezone": "Asia/Taipei",
  "items": [
   {
@@ -8,7 +8,52 @@
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "青衣水泥廠驚傳爆炸聲濃煙沖天 惹火警驚魂 調查後列誤會",
+   "title": "女子報警誣指防水褲不防水 商家不接受道歉",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102200234775-0102_00822_001.html",
+   "summary": "",
+   "published": "2027-01-02T20:02:34+08:00",
+   "categories": [
+    "news"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "銅鑼灣八旬婆婆失12萬燕窩 疑已離職印傭偷走",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102195048279-0102_00822_001.html",
+   "summary": "",
+   "published": "2027-01-02T19:50:48+08:00",
+   "categories": [
+    "news"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "東網直播六合彩新年金多寶攪珠 今期頭獎1.28億！",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102185235983-0102_00822_001.html",
+   "summary": "",
+   "published": "2027-01-02T18:52:35+08:00",
+   "categories": [
+    "news"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "青衣運水泥船儲存缸閥門故障 傳爆炸聲粉塵煙沖天惹火警驚魂",
    "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102071021850-0102_00822_001.html",
    "summary": "",
    "published": "2027-01-02T07:10:21+08:00",
@@ -23,10 +68,10 @@
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "126歲人瑞慶生 六代同堂齊聚賀壽",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102080110519-0102_00822_001.html",
+   "title": "香港仔運動場男子踢波暈倒 昏迷送院救治",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102183727836-0102_00822_001.html",
    "summary": "",
-   "published": "2027-01-02T08:01:10+08:00",
+   "published": "2027-01-02T18:37:27+08:00",
    "categories": [
     "news"
    ],
@@ -38,10 +83,10 @@
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "祖堯邨單位電熱氈疑過熱失火 3女及時逃生",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102060024844-0102_00822_001.html",
+   "title": "石澳道廣告創作男踩單車自炒 撞山坡頭部重傷送院不治",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102133708349-0102_00822_001.html",
    "summary": "",
-   "published": "2027-01-02T06:00:24+08:00",
+   "published": "2027-01-02T13:37:08+08:00",
    "categories": [
     "news"
    ],
@@ -53,10 +98,10 @@
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "慈善團體獲發公開籌款許可證 今日進行賣旗活動",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102060218283-0102_00822_001.html",
+   "title": "刷新紀錄 內地完成萬米級浮空風電驗證試驗",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102170106994-0102_00822_001.html",
    "summary": "",
-   "published": "2027-01-02T06:02:18+08:00",
+   "published": "2027-01-02T17:01:06+08:00",
    "categories": [
     "news"
    ],
@@ -68,10 +113,10 @@
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "傅崐萁續任國民黨團總召 4人參選爭兩職位",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102060136235-0102_00822_001.html",
+   "title": "曼谷抵港3內地漢行李藏毒被捕 檢190萬元大麻花",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102165812468-0102_00822_001.html",
    "summary": "",
-   "published": "2027-01-02T06:01:36+08:00",
+   "published": "2027-01-02T16:58:12+08:00",
    "categories": [
     "news"
    ],
@@ -83,10 +128,10 @@
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "秀茂坪安泰邨男子高處墮下 當場死亡",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102044438274-0102_00822_001.html",
+   "title": "葵涌永基路掘地疑觸及電纜釀爆炸 2工人燒傷送院",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102111644979-0102_00822_001.html",
    "summary": "",
-   "published": "2027-01-02T04:44:38+08:00",
+   "published": "2027-01-02T11:16:44+08:00",
    "categories": [
     "news"
    ],
@@ -98,10 +143,10 @@
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "受冬季季候風影響 市區最低氣溫約14°C 新界部分地區寒冷",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102041541323-0102_00822_001.html",
+   "title": "青衣鋼鐵廠踩單車倉務員 被貨車撞捲車底輾斃 司機涉危駕被捕",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102083503601-0102_00822_001.html",
    "summary": "",
-   "published": "2027-01-02T04:15:41+08:00",
+   "published": "2027-01-02T08:35:03+08:00",
    "categories": [
     "news"
    ],
@@ -113,12 +158,621 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
+   "title": "新疆MERS不排除有限度人傳人 台灣強化邊境檢疫",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102160543499-0102_00822_001.html",
+   "summary": "新疆烏魯木齊近期出現3宗中東呼吸綜合症（MERS）病例，其中一人死亡，也有確診者同住家人檢出MERS抗體。台灣疾管署副署長曾淑慧周六（2日）表示，目前尚無疫情擴大或持續性人際傳播的證據，但不排除有限度人傳人或存在尚未被辨識的傳播鏈，現階段維持對台整體風險評估為低，新疆旅遊疫情建議等",
+   "published": "2027-01-02T16:05:43+08:00",
+   "categories": [
+    "news",
+    "台灣"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "中國經濟學者茅于軾溫哥華離世 終年98歲",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102155726290-0102_00822_001.html",
+   "summary": "中國經濟學者茅于軾周五（1日）於加拿大溫哥華病逝，終年98歲。茅于軾身處內地時曾與其他學者創立民間智庫天則經濟研究所，主張市場化、支持憲政民主，曾引起爭議。 另一民間智庫周六（2日）發訃告指，茅于軾長期致力於經濟學研究與公共事務，關切普通人",
+   "published": "2027-01-02T15:57:26+08:00",
+   "categories": [
+    "news",
+    "中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "首屆學界接力跑開賽 卅校百八中學生競速 師兄姐回校傳承經驗",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102154846130-0102_00822_001.html",
+   "summary": "首屆亞瑟士(ASICS)「香港承傳」學界接力跑2027(ASICS Hong Kong Inherit – Grand Relay)今早(2日)開跑，來自全港30所中學的180名學生跑手，每校6人一隊，每人跑約9公里，合力完成約54公里接力挑戰，讓學生以跑步迎接新一年，在接力中鍛煉",
+   "published": "2027-01-02T15:48:46+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "今冬珠江枯水期補水7.6億立方米 壓制河口鹹潮上溯",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102150100190-0102_00822_001.html",
+   "summary": "水利部珠江水利委員會周五（2027年1月1日）通報，2026年12月上旬，按照水利部統一部署，該委統籌供水、生態、航運、發電等用水需求，實施2026至2027年枯水期首次「壓鹹補淡」集中補水，累計補水7.6億立方米，成功壓制河口鹹潮上溯。",
+   "published": "2027-01-02T15:01:00+08:00",
+   "categories": [
+    "news",
+    "中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "芙蓉泌村致命工業意外 9黑工續還押 2.12再提訊",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102144517950-0102_00822_001.html",
+   "summary": "工業意外時有發生。在本周一(12月28日)，沙田飛鵝山道芙蓉泌村一小路發生山泥傾瀉，一名姓溫(50歲)內地男工人在上址一護土牆附近工作期間，突然被倒塌的泥石中活埋死亡，並揭發有人涉僱黑工從事違例斜坡工程。繼公司董事和黑工於本周四(12月31日)提堂後，7名外籍家傭和2名內地外勞今(",
+   "published": "2027-01-02T14:45:17+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "私家車失控撞收費亭 彈起後下墜險壓毀鄰車",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102140421944-0102_00822_001.html",
+   "summary": "陝西省西安市繞城曲江收費站出口日前發生一宗交通事故。一輛私家車撞上收費站設施後騰空而起，墜落到逆向行車線，險壓中另一輛駛經的私家車。 據西安警方周六（2027年1月2日）通報，周四（2026年12月31日）上午8時許，在西安繞城曲江收費站出",
+   "published": "2027-01-02T14:04:21+08:00",
+   "categories": [
+    "news",
+    "陝西"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "1.28億新年金多寶今晚攪珠 市民投注站打蛇餅買彩票",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102140056279-0102_00822_001.html",
+   "summary": "新一年發達機會嚟啦！六合彩新年金多寶將於今日(2日)晚上9時30分攪珠，估計頭獎若一注獨中將獲1.28億港元，截至目前，投注額已累計達178,937,451港元。 東網記者在下午到投注站視察，只見站內已出現人龍，不少市民打住蛇餅輪候買彩票。",
+   "published": "2027-01-02T14:00:56+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "參加喪事爆發口角傷人致死 男子投案自首",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102133208024-0102_00822_001.html",
+   "summary": "廣西來賓市平安夜發生一宗刑案。一名男子參與喪事時與他人鬥嘴，繼而動武，對方最終傷重不治身亡。當地警方事後發懸賞公告通緝傷人男子，疑兇已於周五（1日）向警方自首。 案發後，廣西來賓市公安局興賓區分局先後於2026年12月26日和30日發布懸賞",
+   "published": "2027-01-02T13:32:08+08:00",
+   "categories": [
+    "news",
+    "廣西"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "鐵路12306優化候補訂單功能 增設深夜暫停兌票",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102132159616-0102_00822_001.html",
+   "summary": "中國鐵路12306技術中心近期優化系統候補購票功能，新增「接受夜間兌現和通知」自主選項、「關聯候補訂單」和「預填訊息轉候補」功能，調整候補訂單「車次+日期」組合數量，進一步提升旅客購票體驗。 新增「接受夜間兌現和通知」選項，主要考慮凌晨時段",
+   "published": "2027-01-02T13:21:59+08:00",
+   "categories": [
+    "news",
+    "中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "不擔心浸大整體排名 陳家亮：願聽意見「門常開」",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102132041405-0102_00822_001.html",
+   "summary": "香港浸會大學在最新QS世界大學排名全球216名。浸大候任校長陳家亮今日(2日)在電視節目表示，浸大已具備科研實力，但科研名氣未追得上，形容情況與當年接掌中文大學醫學院時常被看低一線類似，他相信未來科研上面的名氣會隨着時間來上升，故整體排名方面不是那麼擔心。 &l",
+   "published": "2027-01-02T13:20:41+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "元旦逾131萬人次出入境 港人出遊按年飆約36%",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102132020476-0102_00822_001.html",
+   "summary": "昨日(1月1日)是元旦假期，入境處數據顯示，昨日有逾131萬人次進出香港，較去年同期的逾118萬人次，按年升11%。出境方面，昨日有逾67.3萬人次出境，較去年同期的約51.6萬人次，按年升30.4%；入境方面，昨日有約63.7萬人次入境，較去年同期的66.4萬人次，按年微跌4.1",
+   "published": "2027-01-02T13:20:20+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "長者健齡推出首日 數十老友記參與 大部分完成檢視",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102123737989-0102_00822_001.html",
+   "summary": "政府在本周三(12月30日)起推出「長者健齡服務」。基層醫療健康專員彭飛舟今日(1月2日)表示，推出第一日有數十名市民已前往地區康健中心，一天之內完成大部分檢視，並收到感激信，有市民很喜歡這服務，當局很鼓舞並想令服務可改善。 「長者健齡服務",
+   "published": "2027-01-02T12:37:37+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "將軍澳環保大道3泥頭車串燒相撞 1司機受傷被困",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102123647953-0102_00822_001.html",
+   "summary": "將軍澳發生交通意外。今午(2日)12時16分，環保大道321號對開，有3輛泥頭車發生首尾相撞撞意外，其中1名司機被困。救援人員接報到場將司機救出，他受傷清醒送院治理。警員正調查意外原因。 據了解，現場共有4輛泥頭車，事發時首3輛泥頭車因應交",
+   "published": "2027-01-02T12:36:47+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "中國使館籲公民警惕 密切關注伊朗和以色列形勢",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102090155799-0102_00822_001.html",
+   "summary": "中國駐伊朗使館周六（2日）發布消息，指伊朗再次遭受軍事打擊，當地安全形勢極為嚴峻複雜，提醒在伊中國公民切實加強安全防範。 中國駐伊朗使領館特別提醒在伊中國公民密切關注形勢發展，保持鎮定，提高警惕，加強安全防範，立即做好緊急避險，切勿前往敏感",
+   "published": "2027-01-02T09:01:55+08:00",
+   "categories": [
+    "news",
+    "中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "宋濤新年向台胞寄語 重申打擊台獨反對外來干涉",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102121819643-0102_00822_001.html",
+   "summary": "中共中央台辦、國台辦主任宋濤周六（2日）在2027年第1期《台灣工作通訊》雜誌發表的新年寄語中表示，大陸將深入貫徹落實新時代黨解決台灣問題的總體方略，堅持「一個中國」原則和九二共識，打擊「台獨」分裂，反對外來干涉，堅定推進國家統一。 宋濤以",
+   "published": "2027-01-02T12:18:19+08:00",
+   "categories": [
+    "news",
+    "中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "華於東海共同開發區附近試採天然氣 日提抗議",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102120056317-0102_00822_001.html",
+   "summary": "日本共同社周五（1日）報道，中國去年2月在距離東海中日油氣田共同開發區域僅約兩公里處試採天然氣，是至今發現的中國鑽探地點中最靠近共同開發區的一處。日本政府認為在中日尚未劃定界線的海域單方面開發有違協議精神，已通過外交渠道向中方提出抗議。 據",
+   "published": "2027-01-02T12:00:56+08:00",
+   "categories": [
+    "news",
+    "中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "明早市區料相當清涼最低13°C 新界普遍寒冷",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102114654362-0102_00822_001.html",
+   "summary": "乾燥的冬季季候風正影響華南。在今日(2日)正午時分，香港多處地區的相對濕度維持在百分之50左右。此外，一道廣闊雲帶覆蓋廣東。天文台透過特別天氣提示預料，受冬季季候風影響，明日(3日)早上市區相當清涼，最低氣溫在攝氏13度左右，新界普遍寒冷，日間天色好轉。市民應注意保暖，並關顧長者及",
+   "published": "2027-01-02T11:46:54+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "港鐵古洞站料今年啟用 馬鞍山交匯處二期工程年內落成",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102113025233-0102_00822_001.html",
+   "summary": "港府全力催谷北部都會區發展，其中古洞北公共運輸交匯處已於上周日(12月20日)啟用。運輸及物流局局長陳美寶今日(2日)發表網誌，形容正以「北都速度」提早規劃交通配套，交匯處位置鄰近預計今年啟用的港鐵古洞站，將配合區內首批房屋項目即將入伙，主要應付鄰近地區日常的專營巴士、專線小巴及的",
+   "published": "2027-01-02T11:30:25+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "華客挪威坐巴士遭拒 司機讓遲到白人先上車",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102112221881-0102_00822_001.html",
+   "summary": "挪威北部小鎮比耶克維克近日發生一宗涉及中國遊客巴士拒載事件，約20多人（多為中國遊客）當日持車票等待乘坐巴士時，遭司機拒載，最終在-3°C的雪地上滯留約1個半小時。期間曾發生爭執，司機搶走遊客手機擲掉，但又讓當地白人優先上車。 根據網上消息",
+   "published": "2027-01-02T11:22:21+08:00",
+   "categories": [
+    "news",
+    "中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "冬季流感未達最高峰 專家料持續至農曆新年後始回落",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102111512150-0102_00822_001.html",
+   "summary": "香港目前已進入冬季流感季節，亦與在去年6月起一直持續的夏季流感季節重疊。港大臨床醫學學院內科學系講座教授孔繁毅今日(2日)在電台節目表示，有理由相信今年的冬季流感可能較長，估計現時疫情仍未達最高峰，尤其即將開學及農曆新年假期，疫情有機會持續4至6周才回落。 &l",
+   "published": "2027-01-02T11:15:12+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "愉景灣男子行山失足墮坡受傷 神志迷糊送院治理",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102110745190-0102_00822_001.html",
+   "summary": "今晨(2日)10時38分，執法部門接報，指愉景灣海堤徑26號對開山坡，一名姓毛(38歲)男子倒臥上址受傷。救援人員接報到場，發現毛男面及手部受傷，神志迷糊，救護車將其送往瑪嘉烈醫院治理，並需戴上頸箍固定頭部及用氧氣罩協助呼吸。 警員經初步調",
+   "published": "2027-01-02T11:07:45+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美情報指古巴依賴中俄支持 研軍用無人機防禦",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102110244516-0102_00822_001.html",
+   "summary": "美國周五（1日）公布一份解密情報報告，顯示古巴和尼加拉瓜在發展軍用無人機系統方面，主要依賴中國，也需要俄羅斯等其他國家支持，中俄為其提供無人機零部件、人員培訓和技術援助。中國駐美大使館發言人劉暢同日回應指，中古合作公開透明，受國際法和兩國法律保護，不針對第三方，也不威脅任何人。&l",
+   "published": "2027-01-02T11:02:44+08:00",
+   "categories": [
+    "news",
+    "中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "巴士加費明日起生效 運輸局：加價從來不易",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102110000710-0102_00822_001.html",
+   "summary": "三間專營巴士公司早前獲批加價，並將於明日(3日)起生效，其中城巴平均加幅達9%，嶼巴上調8.5%，九巴加7.3%。運輸及物流局局長陳美寶今日(2日)透過網誌表示，加價的決定從來不容易，當局會繼續推動巴士營辦商提供更多票價優惠，減輕對乘客的影響，九巴亦會延續學生月票優惠，讓合資格學生",
+   "published": "2027-01-02T11:00:00+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "祖堯邨單位電熱氈疑過熱失火 3女及時逃生",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102060024844-0102_00822_001.html",
+   "summary": "今日(2日)清晨5時45分，葵涌祖堯邨啟恒樓8樓一單位發生火警。消防到場開動1條喉及派出1隊煙帽隊撲救，並於清晨6時18分將火救熄，涉事單位外牆被熏黑，消防正調查火警起因。事件中，約70名住客冒寒疏散到樓下暫避，無人受傷。 據了解，涉事單位",
+   "published": "2027-01-02T06:00:24+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "餐飲業除夕錄4億生意額追近疫情前 酒店業聖誕入住率最高95%",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102104516316-0102_00822_001.html",
+   "summary": "香港經濟在過去一年持續面臨挑戰。有旅遊及餐飲業界人士今日(2日)均表示，剛過去的聖誕節假期及除夕生意理想，有酒店在聖誕假期的入住率最高達95%，整體按年升1個百分點。餐飲業平安夜及除夕夜整體生意額分別達3.5億及4億港元，生意屬新冠疫情後最理想。兩者均對農曆年市道保持樂觀，有酒店預",
+   "published": "2027-01-02T10:45:16+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "藥物免費供應非很好機制 港府指病人可能囤積不用或用錯",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102103918363-0102_00822_001.html",
+   "summary": "日前推出的社區藥物名冊涵蓋151項藥物，而新增藥項費用僅為市價約十分之一至三分之一，配合政府為共同治理網絡參加者推出的藥費資助，減輕慢性病患者的長期藥物開支。港府今日(2日)表示，藥物供應完全免費並非很好的機制，包括病人可能儲存大量藥物在家不用或用錯等，故慢病共治計劃下原本提供免費",
+   "published": "2027-01-02T10:39:18+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "元旦日內地跨區人流料逾2億人次 廣州地鐵總客運量創紀錄",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102101255972-0102_00822_001.html",
+   "summary": "交通運輸部周五（2027年1月1日）發布消息，預計當日全社會跨區域人員流動量超2億人次。廣州地鐵同時公布數據，周四（2026年12月31日），廣州地鐵線網總客運量約1,415萬人次，刷新廣州以及全國地鐵單日客運量歷史紀錄。此前也是由廣州地鐵創造，是2025年12月31日約1,409",
+   "published": "2027-01-02T10:12:55+08:00",
+   "categories": [
+    "news",
+    "中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "網傳邊境對峙期間 中印士兵用印地語合唱情歌",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102100142167-0102_00822_001.html",
+   "summary": "中國和印度持續就邊界問題進行會晤磋商，兩國士兵近日則被指在邊境面對面合唱情歌。 長期關注印度軍隊的社交平台X軍事帳號Spadex95發布了一段影片，畫面顯示中印兩國士兵在邊境衝突地點一邊對峙，一邊唱歌。片段中有聲音用英語表示：「你唱首印地語",
+   "published": "2027-01-02T10:01:42+08:00",
+   "categories": [
+    "news",
+    "中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "招募APP事故3天後再中招 警務處反詐中心網成假冒對象",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102093957269-0102_00822_001.html",
+   "summary": "香港警察招募APP日前出現大批帳戶遭未經授權登入，事發3天後，警方商業罪案調查科於2017年7月成立的反詐騙協調中心被發現成為假冒對象。警方今日(2日)表示，發現一個偽冒反詐騙協調中心的虛假網站，誘騙市民提供個人資料，呼籲市民提高警覺。 警",
+   "published": "2027-01-02T09:39:57+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "天氣清涼上午錄16°C 大致多雲及乾燥",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102093929702-0102_00822_001.html",
+   "summary": "冬季季候風正影響華南。此外，一道廣闊雲帶正覆蓋華南沿岸。在今日(2日)上午9時，天文台錄得氣溫攝氏16度，相對濕度百分之52。過去一小時，京士柏錄得的平均紫外線指數是0.4，強度屬於低。火災危險警告為紅色，表示火災危險性極高。 預測今日天氣",
+   "published": "2027-01-02T09:39:29+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "懶理遭稅務部門催報稅 張欣晒與夫雪山合照",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102091526010-0102_00822_001.html",
+   "summary": "內地知名地產商潘石屹的妻子張欣約一周前遭國家稅務總局公開點名提醒未辦理離岸信託個人所得稅申報事宜。惟張欣心情似未受影響，近日在社交平台發布與丈夫在雪山上的合照。 張欣周四（2026年12月31）以中英雙語在社交平台X發文稱，2027感恩又一",
+   "published": "2027-01-02T09:15:26+08:00",
+   "categories": [
+    "news",
+    "北京"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "港島堅尼地道小巴翻側 來回行車線交通一度受阻",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102085241353-0102_00822_001.html",
+   "summary": "港島中半山發生車禍。今晨(2日)8時09分，一輛28號專線小巴，沿堅尼地道西行駛至波老道交界一右彎位時，姓李(58歲)司機報稱突然有物件飛過車頭，他向左扭軚閃避導致小巴失控，撼及路邊石壆後，繼而向右翻側橫亘於行車線。 救援人員接報趕抵，證實",
+   "published": "2027-01-02T08:52:41+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "女孩穿Lolita裙逛杭州 遭執勤人員攔下要求換衣服",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102081734018-0102_00822_001.html",
+   "summary": "浙江省杭州市湖濱商圈某商場周四（2026年12月31日）除夕夜，兩名穿着蘿莉塔（Lolita）裙的女孩被幾名執勤人員攔下，要求更換服裝。雙方交涉期間，一名男性路人替上述女孩討要說法，質問：「老百姓穿甚麼衣服你要管嗎？」當地有關部門暫未公開回應相關影片，未知上述女孩最終是否更換了衣服",
+   "published": "2027-01-02T08:17:34+08:00",
+   "categories": [
+    "news",
+    "浙江"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "126歲人瑞慶生 六代同堂齊聚賀壽",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102080110519-0102_00822_001.html",
+   "summary": "四川南充市南部縣花罐鎮柴氏祠村周四（2026年12月31日）為126歲的邱柴氏太婆舉辦壽宴，數百名親友鄉鄰從全國各地趕來，齊聚農家小院賀壽。她身穿紅色蜀錦棉襖端坐堂屋，後輩依次上前行禮、送上壽果壽米和利是。壽宴上一名外曾孫女抱着剛滿百天的嬰兒到場，這是太婆的第6代晚輩，一長一幼相隔",
+   "published": "2027-01-02T08:01:10+08:00",
+   "categories": [
+    "news",
+    "四川"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "慈善團體獲發公開籌款許可證 今日進行賣旗活動",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102060218283-0102_00822_001.html",
+   "summary": "社會福利署（社署）發言人表示，香港神託會獲發公開籌款許可證在今日（2日）由上午7時至下午12時30分，進行全港賣旗活動。所有獲發許可證於公眾地方進行的慈善籌款活動詳情，包括任何更新的資料，已透過香港政府一站通網頁發布，而賣旗日許可證亦已上載至社署網頁，以供查閱賣旗機構的聯絡方法及已",
+   "published": "2027-01-02T06:02:18+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "傅崐萁續任國民黨團總召 4人參選爭兩職位",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102060136235-0102_00822_001.html",
+   "summary": "國民黨立法院黨團周四（2026年12月31日）完成2027年度黨團總召、書記長及首席副書記長候選人登記。登記結果顯示，國民黨團總召傅崐萁將續任，其餘有國民黨立委吳宗憲、林倩綺、王育敏及謝龍介等人登記參選。 國民黨團表示，總召僅現任總召傅崐萁",
+   "published": "2027-01-02T06:01:36+08:00",
+   "categories": [
+    "news",
+    "台灣"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "秀茂坪安泰邨男子高處墮下 當場死亡",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102044438274-0102_00822_001.html",
+   "summary": "秀茂坪有人墮樓，現場在安泰邨智泰樓，今日(2日)凌晨1時53分，保安聽聞一聲巨響，循聲查看後，發現一名男子倒臥在大廈對開，昏迷不醒，懷疑從高處墮下，於是報案。救援人員到場證實事主已當場死亡。警員經初步調查，相信姓施(53歲)事主從上址一單位墮下，現場沒有檢獲遺書，其死因有待驗屍後確",
+   "published": "2027-01-02T04:44:38+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "受冬季季候風影響 市區最低氣溫約14°C 新界部分地區寒冷",
+   "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102041541323-0102_00822_001.html",
+   "summary": "受冬季季候風及一道廣闊雲帶影響，今明(2及3日)兩日廣東沿岸漸轉寒冷。預料覆蓋華南的雲帶會在下週初轉薄，該區日間氣溫略為回升，早晚仍然相當清涼。冬季季候風補充會在下週中後期持續為華南帶來寒冷及乾燥的天氣，該區天色大致良好。 本港地區今日天氣",
+   "published": "2027-01-02T04:15:41+08:00",
+   "categories": [
+    "news",
+    "香港"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
    "title": "泰警拘逾期居留華漢 揭名列紅色通緝令",
    "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102040345511-0102_00822_001.html",
-   "summary": "",
+   "summary": "泰國移民警察周二（2026年12月29日）在龍仔厝府拘捕一名中國籍男子，他涉嫌逾期居留1,069天，同時名列國際刑警組織紅色通緝令，與洗黑錢集團有關，通緝細節尚未公布。 警方在新年前展開打擊犯罪行動，針對外國人違反移民法規，周二在一處住所內",
    "published": "2027-01-02T04:03:45+08:00",
    "categories": [
-    "news"
+    "news",
+    "中國"
    ],
    "via": "text"
   },
@@ -130,10 +784,11 @@
    "drop_reason": "",
    "title": "郊野公園不再免費 研修例收錢預約制",
    "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102034056403-0102_00822_001.html",
-   "summary": "",
+   "summary": "政府計劃在今年內提交及實施多項針對特定範疇的修例，大幅提高相關罪行或違規行為的罰款，例如增加罰款以加強主人對動物管束，以及打破郊野公園及行山徑長久以來免費對公眾開放的模式，研究修例在指定時間及地點實施預約收費。 早前接連發生「狗咬人」、「狗",
    "published": "2027-01-02T03:40:56+08:00",
    "categories": [
-    "news"
+    "news",
+    "香港"
    ],
    "via": "text"
   },
@@ -145,10 +800,11 @@
    "drop_reason": "",
    "title": "文憑試費用再上漲 5年間升幅超通脹",
    "link": "https://hk.on.cc/hk/bkn/cnt/news/20270102/bkn-20270102033535374-0102_00822_001.html",
-   "summary": "",
+   "summary": "香港中學文憑試（DSE）將調整考試費及附加費。持香港永久性居民身份證的學校考生和自修生，2027年文憑試科目費及報名費按年上調約4%，報考6科如兩個語文及4個其他科目，總科目費為3,776元；有關費用在過去5年間累積升幅高達約16%，遠超通脹。內地考場應考的考生，報名費由2,500",
    "published": "2027-01-02T03:35:35+08:00",
    "categories": [
-    "news"
+    "news",
+    "香港"
    ],
    "via": "text"
   },
@@ -1513,12 +2169,324 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "美以恢復空襲德黑蘭等地 伊朗射導彈反擊",
-   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102053026380-0102_00992_001.html",
+   "title": "中國男遊客尼泊爾墮湖溺斃 同行華女獲救",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102190433676-0102_00992_001.html",
    "summary": "",
-   "published": "2027-01-02T05:30:26+08:00",
+   "published": "2027-01-02T19:04:33+08:00",
    "categories": [
     "intnews"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "爭取2028年總統提名 兩民主黨人擬參加初選",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102183347597-0102_00992_001.html",
+   "summary": "",
+   "published": "2027-01-02T18:33:47+08:00",
+   "categories": [
+    "intnews"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "再突破大陸封鎖 蕭美琴低調訪奧地利今返台",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102180302031-0102_00992_001.html",
+   "summary": "",
+   "published": "2027-01-02T18:03:02+08:00",
+   "categories": [
+    "intnews"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "「人口時鐘」罕見倒行 全美平均每154秒減1人",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102170930932-0102_00992_001.html",
+   "summary": "",
+   "published": "2027-01-02T17:09:30+08:00",
+   "categories": [
+    "intnews"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美軍炸伊朗前夕 英國沙特勸阻特朗普無果",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102170222614-0102_00992_001.html",
+   "summary": "",
+   "published": "2027-01-02T17:02:22+08:00",
+   "categories": [
+    "intnews"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "捷藍航空客機起落架塌陷 迫降佛州5人傷",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102161547872-0102_00992_001.html",
+   "summary": "",
+   "published": "2027-01-02T16:15:47+08:00",
+   "categories": [
+    "intnews"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "元旦日以色列空襲加薩20人亡 沙特炸也門11死17傷",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102160530262-0102_00992_001.html",
+   "summary": "",
+   "published": "2027-01-02T16:05:30+08:00",
+   "categories": [
+    "intnews"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "日航羽田機場行李系統故障 航班延誤取消 櫃台排長龍",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102140131914-0102_00992_001.html",
+   "summary": "",
+   "published": "2027-01-02T14:01:31+08:00",
+   "categories": [
+    "intnews"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "特朗普解密情報 揭伊朗策劃生化襲擊以色列",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102155246906-0102_00992_001.html",
+   "summary": "",
+   "published": "2027-01-02T15:52:46+08:00",
+   "categories": [
+    "intnews"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "伊朗反擊美據點摧毀以國防部 禁油輪停靠海灣港口",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102142200984-0102_00992_001.html",
+   "summary": "美國和以色列恢復空襲，伊朗革命衞隊周六（2日）凌晨宣布發動反擊，動用彈道導彈及無人機群打擊美國和以色列區內軍事據點，並宣稱摧毀以色列國防部建築物。革命衞隊同時宣布禁止油輪停靠波斯灣及阿曼灣港口，港口若違反禁令將成為攻擊目標。 革命衞隊指，美",
+   "published": "2027-01-02T14:22:00+08:00",
+   "categories": [
+    "intnews",
+    "伊朗"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美以恢復空襲德黑蘭等地 伊朗射逾30枚彈道導彈",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102053026380-0102_00992_001.html",
+   "summary": "美國和以色列當地時間周六（2日）對伊朗發動新一輪空襲，首都德黑蘭等地傳出爆炸聲，行動料持續數天。美國總統特朗普證實，美國動用導彈、航空力量和無人機，對伊朗發動了襲擊，其規模在現代軍事史上實屬罕見。伊媒指，伊朗福爾多核設施遭美以襲擊，伊朗武裝部隊已向敵方目標發射導彈，以較短間隔向以色",
+   "published": "2027-01-02T05:30:26+08:00",
+   "categories": [
+    "intnews",
+    "伊朗"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "英航取消中東航班客機中途折返 英撤駐伊朗人員",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102151003583-0102_00992_001.html",
+   "summary": "美以恢復襲擊伊朗後，英國航空取消倫敦與中東之間的部分航班。其中BA105航班周五（1日）出發往阿聯酋杜拜後，周六（2日）凌晨在地中海上空折返，回到倫敦希思路機場。 英國外交部周五發聲明指，出於對當前安全形勢考慮，在伊朗的英國工作人員暫時撤離",
+   "published": "2027-01-02T15:10:03+08:00",
+   "categories": [
+    "intnews",
+    "英國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "曾助無數婦女擺脫男性暴力 69歲嫗命喪子手",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102150010428-0102_00992_001.html",
+   "summary": "英國知名前家事律師卡魯（Melanie Carew）周一（2026年12月28日）被發現倒斃倫敦南部達利奇村寓所，終年69歲。其子紐瑟夫（Joseph Carew）因涉嫌謀殺被捕，已於周三（2026年12月30日）提堂，案件移交倫敦中央刑事法院審理。 <b",
+   "published": "2027-01-02T15:00:10+08:00",
+   "categories": [
+    "intnews",
+    "英國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "與俄互斥違反新年停火協議 烏6死15傷",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102130418229-0102_00992_001.html",
+   "summary": "俄羅斯與烏克蘭互指對方違反為期48小時的新年停火協議，多達數千次。烏克蘭武裝部隊總參謀部周五（1日）指，自美國斡旋今次停火開始以來，俄羅斯在烏克蘭各地的襲擊已造成至少6名平民死亡、15人受傷。 烏克蘭武裝部隊總參謀部在聲明中指出，自周五停火",
+   "published": "2027-01-02T13:04:18+08:00",
+   "categories": [
+    "intnews",
+    "烏克蘭"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "國會民主黨人誓阻伊朗戰爭 擬彈劾特朗普",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102130131571-0102_00992_001.html",
+   "summary": "美國總統特朗普升級對伊朗軍事行動，國會民主黨領袖周五（1日）揚言，會在下周日（3日）新一屆會期掌控參眾兩院後，動用一切手段限制特朗普的戰爭權力。兩名民主黨眾議員預告，會在下周日會議提出條款彈劾特朗普，且必須停止批出撥款供他發動戰爭。 候任眾",
+   "published": "2027-01-02T13:01:31+08:00",
+   "categories": [
+    "intnews",
+    "美國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美軍以「炸彈之母」攻擊伊朗 10年來首次使用",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102091410871-0102_00992_001.html",
+   "summary": "美媒周五（1日）引述美軍官員消息指，美軍今次投下被稱為「炸彈之母」的GBU-43/B大型空爆炸彈（MOAB）轟炸伊朗，是美軍近10年來首次使用該炸彈。 據報道，「炸彈之母」是從一架美軍C130飛機上，投放到伊朗革命衞隊基地。這是一款超大型全",
+   "published": "2027-01-02T09:14:10+08:00",
+   "categories": [
+    "intnews",
+    "伊朗"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "阿聯酋關閉部分空域 杜拜機場13航班取消逾百延誤",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102120209808-0102_00992_001.html",
+   "summary": "美以對伊朗恢復空襲，令中東局勢瞬間升溫，並影響區內航空交通。阿聯酋杜拜國際機場周六（2日）宣布，因應國內部分空域暫時關閉，一些航班可能延誤或取消。 實時航班監測網站Flightradar24數據顯示，截至當地時間周六上午5時29分，杜拜機場",
+   "published": "2027-01-02T12:02:09+08:00",
+   "categories": [
+    "intnews",
+    "阿聯酋"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "金正恩元旦攜妻女及幹部 參謁錦繡山太陽宮",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102111714894-0102_00992_001.html",
+   "summary": "朝中社周六（2日）報道，北韓領袖金正恩於周五（1日）元旦，帶同妻子李雪主、女兒金主愛以及勞動黨與政府領導幹部等，一同參謁錦繡山太陽宮，迎接新年。 金正恩參謁錦繡山太陽宮期間，向祖父金日成和父親金正日的立像獻花籃並致敬。報道指，勞動黨中央領導",
+   "published": "2027-01-02T11:17:14+08:00",
+   "categories": [
+    "intnews",
+    "北韓"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "伊朗多名高官於美以襲擊中喪生 包括前首席核談判代表",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102100905622-0102_00992_001.html",
+   "summary": "伊朗媒體周六（2日）報道，伊朗多名高官在美國和以色列今次空襲中死亡，包括伊朗革命領袖高級顧問、前最高安全官員賈利利（Saeed Jalili）和最高國家安全委員會秘書副手巴蓋里。 報道引述與賈利利關係密切的人士透露，賈利利及其妻子和兒子於周",
+   "published": "2027-01-02T10:09:05+08:00",
+   "categories": [
+    "intnews",
+    "伊朗"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "傳美軍準備二度打擊古巴 特朗普未最終決定",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102100302588-0102_00992_001.html",
+   "summary": "美國《華爾街日報》周五（1日）引述消息報道，美國正部署進攻性軍事裝備，一旦總統特朗普下令，便可對古巴發動第二輪打擊。美國官員則指，特朗普尚未決定是否下令發動更多打擊，希望為外交留出空間。 美國官員透露，國防部已指示美國南方司令部進一步完善兩",
+   "published": "2027-01-02T10:03:02+08:00",
+   "categories": [
+    "intnews",
+    "美國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "oriental",
+   "source": "東方日報／東網",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "特朗普控伊朗策劃暗殺發展化武 以總理稱與伊外交已盡",
+   "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102081330692-0102_00992_001.html",
+   "summary": "美國總統特朗普發表長篇貼文解釋美以今次對伊朗發動襲擊的理由，提到伊朗策劃暗殺美國官員以至他自己，並迅速發展化學武器。以色列總理艾森科特周六（2日）則指摘伊朗加速建設核設施，又稱與伊朗的外交已走到盡頭。 特朗普在貼文中指出，伊朗近數月日益肆無",
+   "published": "2027-01-02T08:13:30+08:00",
+   "categories": [
+    "intnews",
+    "伊朗"
    ],
    "via": "text"
   },
@@ -1530,10 +2498,11 @@
    "drop_reason": "",
    "title": "澤連斯基頒令 解除前軍頭駐英大使職務",
    "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102070151056-0102_00992_001.html",
-   "summary": "",
+   "summary": "烏克蘭總統澤連斯基周四（2026年12月31日）頒布法令，免去前武裝部隊總司令扎盧日內的駐英國大使職務。扎盧日內日前遞交辭呈，媒體顧問稱與他拒絕與澤連斯基政治合作有關。 扎盧日內於上月18日辭職，外交部長瑟比加同月21日證實收到辭呈。扎盧日",
    "published": "2027-01-02T07:01:51+08:00",
    "categories": [
-    "intnews"
+    "intnews",
+    "烏克蘭"
    ],
    "via": "text"
   },
@@ -1545,10 +2514,11 @@
    "drop_reason": "",
    "title": "京都嵯峨野觀光小火車 初代列車正式退役",
    "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102061322132-0102_00992_001.html",
-   "summary": "",
+   "summary": "日本傳媒周四（2026年12月31日）報道，京都著名景點保津峽的嵯峨野觀光小火車日前結束本季營運，自1991年開業以來行駛至今的初代列車正式退役。紀念活動在京都市右京區的小火車嵯峨站舉行，營運小火車的嵯峨野觀光鐵道公司社長三戶尉行致詞稱全體員工都感到非常不捨。",
    "published": "2027-01-02T06:13:22+08:00",
    "categories": [
-    "intnews"
+    "intnews",
+    "日本"
    ],
    "via": "text"
   },
@@ -1560,10 +2530,11 @@
    "drop_reason": "",
    "title": "年捐7.5萬澳元食物 社區菜園致力助弱勢",
    "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102050601579-0102_00992_001.html",
-   "summary": "",
+   "summary": "澳洲傳媒周五（1日）報道，西澳省班伯里一處社區菜園過去一年向當地食物銀行，捐出價值約7.5萬澳元（約38.1萬港元）的新鮮蔬果，在生活成本壓力攀升之際，向有需要人士提供支援。 該社區菜園創立於2009年，旨在為低收入人士種植健康食物，如今被",
    "published": "2027-01-02T05:06:01+08:00",
    "categories": [
-    "intnews"
+    "intnews",
+    "澳洲"
    ],
    "via": "text"
   },
@@ -1575,7 +2546,7 @@
    "drop_reason": "報紙版頭／專欄／非新聞",
    "title": "【東方日報世界視線】工黨友華難自主 澳洲夾縫求平衡",
    "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102030048525-0102_00992_001.html",
-   "summary": "",
+   "summary": "中國與澳洲關係的改善，歷來與澳洲工黨政府推動的亞洲外交政策有密切關係。澳洲工黨多名總理均主張加強與中國的經貿合作，包括基廷、陸克文、吉拉德，以及2022年上台至今的阿爾巴內塞。中間偏左的工黨與中間偏右的自由黨，兩黨最大分別，在於工黨較着重在中美之間採取平衡，重視與中國建立良好商貿關",
    "published": "2027-01-02T03:00:48+08:00",
    "categories": [
     "intnews"
@@ -1590,10 +2561,11 @@
    "drop_reason": "",
    "title": "研究證狗比貓更依賴主人 印證刻板印象",
    "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270102/bkn-20270102010542801-0102_00992_001.html",
-   "summary": "",
+   "summary": "英國傳媒周四（2026年12月31日）報道，意大利坎帕尼亞大區那不勒斯費德里科二世大學最近一項研究，針對貓狗的獨立性展開調查，發現狗狗比貓咪更依賴主人，證實了「狗熱情、貓高冷」的刻板印象。研究論文已在學術期刊《應用動物行為科學》發表。 研究",
    "published": "2027-01-02T01:05:42+08:00",
    "categories": [
-    "intnews"
+    "intnews",
+    "意大利"
    ],
    "via": "text"
   },
@@ -1843,7 +2815,7 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "亞洲多地跨年迎新 煙火鐘聲寄託希望",
+   "title": "星馬歡慶跨年 濱海灣及雙子塔辦璀璨煙火表演",
    "link": "https://hk.on.cc/hk/bkn/cnt/intnews/20270101/bkn-20270101071436163-0101_00992_001.html",
    "summary": "",
    "published": "2027-01-01T07:14:36+08:00",
@@ -2095,6 +3067,2451 @@
   {
    "source_id": "hk01",
    "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "文武廟辦文昌啟智禮派Offer God福物 人龍一度長達300米延至PMQ",
+   "link": "https://www.hk01.com/社會新聞/60428312/文武廟辦文昌啟智禮派offer-god福物-人龍一度長達300米延至pmq",
+   "summary": "正值年尾還神「旺季」，被譽為「仙界勞工處」、位於上環的文武廟連日出現排隊人龍，早已引來網上熱議，今午（2日）廟方舉行一年一度「文昌啟智禮」",
+   "published": "2027-01-02T20:39:39+08:00",
+   "categories": [
+    "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "尖沙咀諾士佛臺酒吧起火冒濃煙 消防拖喉救熄",
+   "link": "https://www.hk01.com/突發/60428315/尖沙咀諾士佛臺酒吧起火冒濃煙-消防拖喉救熄",
+   "summary": "",
+   "published": "2027-01-02T20:35:04+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "大陸國防部元旦發｢回家｣影片 直接回覆台軍｢台灣是不可分割領土｣",
+   "link": "https://www.hk01.com/即時中國/60428310/大陸國防部元旦發-回家-影片-直接回覆台軍-台灣是不可分割領土",
+   "summary": "",
+   "published": "2027-01-02T20:30:33+08:00",
+   "categories": [
+    "即時中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "崔錦棠車禍後左手韌帶斷九成 完成修復手術打石膏自嘲變Iron Man",
+   "link": "https://www.hk01.com/即時娛樂/60428275/崔錦棠車禍後左手韌帶斷九成-完成修復手術打石膏自嘲變iron-man",
+   "summary": "",
+   "published": "2027-01-02T20:00:59+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（大國小事）",
+   "title": "天冷沖涼1小時險喪命！汕頭男一氧化碳中毒 醫生：恐現｢假癒期｣",
+   "link": "https://www.hk01.com/大國小事/60428293/天冷沖涼1小時險喪命-汕頭男一氧化碳中毒-醫生-恐現-假癒期",
+   "summary": "",
+   "published": "2027-01-02T20:00:38+08:00",
+   "categories": [
+    "大國小事"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（01TV）",
+   "title": "今日娛樂熱話｜炎明熹同TVB終破冰｜Moon Tang落淚片曝光",
+   "link": "https://www.hk01.com/01TV/60428296/今日娛樂熱話-炎明熹同tvb終破冰-moon-tang落淚片曝光",
+   "summary": "",
+   "published": "2027-01-02T20:00:27+08:00",
+   "categories": [
+    "01TV"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美以襲伊朗 多地航班繞過波斯灣地區 卡塔爾能源稱暫停港口運作",
+   "link": "https://www.hk01.com/即時國際/60428298/美以襲伊朗-多地航班繞過波斯灣地區-卡塔爾能源稱暫停港口運作",
+   "summary": "",
+   "published": "2027-01-02T20:00:16+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "天后金都洋樓八旬女住戶失3盒燕窩值$12萬 警緝44歲前印傭",
+   "link": "https://www.hk01.com/突發/60428313/天后金都洋樓八旬女住戶失3盒燕窩值-12萬-警緝44歲前印傭",
+   "summary": "",
+   "published": "2027-01-02T19:59:45+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "開業7年社企厨尊月底結業 46員工恐失業 創辦人冀有企業聘員工",
+   "link": "https://www.hk01.com/社會新聞/60428291/開業7年社企厨尊月底結業-46員工恐失業-創辦人冀有企業聘員工",
+   "summary": "專門聘請及訓練殘疾人士、在港開業近7年的新加坡社企餐廳「厨尊」今日（2日）宣布，將於本月31日結業，受影響業務包括旗下3間二手書攤「孺尊」。創",
+   "published": "2027-01-02T19:42:40+08:00",
+   "categories": [
+    "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "特首選舉2027｜提名期勢撞兩會 兩港區人大倡修例交特首定選期",
+   "link": "https://www.hk01.com/政情/60428304/特首選舉2027-提名期勢撞兩會-兩港區人大倡修例交特首定選期",
+   "summary": "",
+   "published": "2027-01-02T19:41:07+08:00",
+   "categories": [
+    "政情"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時體育）",
+   "title": "英超｜66歲賓尼迪斯驚喜回歸 接掌榜尾葉士域治爭護級",
+   "link": "https://www.hk01.com/即時體育/60428311/英超-66歲賓尼迪斯驚喜回歸-接掌榜尾葉士域治爭護級",
+   "summary": "",
+   "published": "2027-01-02T19:39:09+08:00",
+   "categories": [
+    "即時體育"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（穿搭筆記）",
+   "title": "日本女生圍巾穿搭技巧公開 4種顯瘦配搭靈感 輕鬆提升冬日質感",
+   "link": "https://www.hk01.com/穿搭筆記/60425850/日本女生圍巾穿搭技巧公開-4種顯瘦配搭靈感-輕鬆提升冬日質感",
+   "summary": "",
+   "published": "2027-01-02T19:30:29+08:00",
+   "categories": [
+    "穿搭筆記"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "65歲景黛音素顏近照驚艷網民 25歲嫁高層楊健恩息影退圈內幕曝光",
+   "link": "https://www.hk01.com/即時娛樂/60428273/65歲景黛音素顏近照驚艷網民-25歲嫁高層楊健恩息影退圈內幕曝光",
+   "summary": "",
+   "published": "2027-01-02T19:30:22+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
+   "title": "遊日注意！東京元旦天刮強風 途人寸步難行急避難：以為世界末日",
+   "link": "https://www.hk01.com/熱爆話題/60428256/遊日注意-東京元旦天刮強風-途人寸步難行急避難-以為世界末日",
+   "summary": "",
+   "published": "2027-01-02T19:20:19+08:00",
+   "categories": [
+    "熱爆話題"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "食環署第2日打擊網購包裹阻街 再發2張定額罰單 觀塘有重現個案",
+   "link": "https://www.hk01.com/社會新聞/60428295/食環署第2日打擊網購包裹阻街-再發2張定額罰單-觀塘有重現個案",
+   "summary": "",
+   "published": "2027-01-02T19:17:09+08:00",
+   "categories": [
+    "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "香港仔運動場56歲漢疑獨自踢波期間暈倒 昏迷送院救治",
+   "link": "https://www.hk01.com/突發/60428305/香港仔運動場56歲漢疑獨自踢波期間暈倒-昏迷送院救治",
+   "summary": "",
+   "published": "2027-01-02T19:13:28+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "日本暴雪肆虐 北海道有積雪1.5米堵塞民眾家門 48航班取消",
+   "link": "https://www.hk01.com/即時國際/60428292/日本暴雪肆虐-北海道有積雪1-5米堵塞民眾家門-48航班取消",
+   "summary": "",
+   "published": "2027-01-02T19:00:59+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（開罐）",
+   "title": "世上沒有完全防水的腕錶？不碰水膠圈照樣老化 一文看清密封真相",
+   "link": "https://www.hk01.com/開罐/60428021/世上沒有完全防水的腕錶-不碰水膠圈照樣老化-一文看清密封真相",
+   "summary": "",
+   "published": "2027-01-02T19:00:32+08:00",
+   "categories": [
+    "開罐"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "叱咤2026｜容祖兒爆林家謙最愛欲拒還迎︰每個崗位都先拒絕後接受",
+   "link": "https://www.hk01.com/即時娛樂/60428281/叱咤2026-容祖兒爆林家謙最愛欲拒還迎-每個崗位都先拒絕後接受",
+   "summary": "",
+   "published": "2027-01-02T19:00:24+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（01專欄）",
+   "title": "由山寨炭疽菌到網購無人機：美國動武藉口越來越不用心｜安經緯",
+   "link": "https://www.hk01.com/01專欄/60427639/由山寨炭疽菌到網購無人機-美國動武藉口越來越不用心-安經緯",
+   "summary": "",
+   "published": "2027-01-02T19:00:19+08:00",
+   "categories": [
+    "01專欄"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "中日邦交正常化55周年 經團聯率團擬3月訪華求稀土解禁救供應鏈",
+   "link": "https://www.hk01.com/即時國際/60428264/中日邦交正常化55周年-經團聯率團擬3月訪華求稀土解禁救供應鏈",
+   "summary": "",
+   "published": "2027-01-02T19:30:16+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（大國小事）",
+   "title": "國產寬體客機C929迎國家評審轉段 航程可達1.2萬公里",
+   "link": "https://www.hk01.com/大國小事/60428289/國產寬體客機c929迎國家評審轉段-航程可達1-2萬公里",
+   "summary": "",
+   "published": "2027-01-02T19:00:11+08:00",
+   "categories": [
+    "大國小事"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（01論壇）",
+   "title": "日本2026年度漢字 道盡亞洲民眾心聲｜論壇",
+   "link": "https://www.hk01.com/01論壇/60427356/日本2026年度漢字-道盡亞洲民眾心聲-論壇",
+   "summary": "",
+   "published": "2027-01-02T19:00:06+08:00",
+   "categories": [
+    "01論壇"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（大國小事）",
+   "title": "除夕夜拼多多包裹翻山越嶺：25歲女孩用一條村口郵路改變偏鄉命運",
+   "link": "https://www.hk01.com/大國小事/60428210/除夕夜拼多多包裹翻山越嶺-25歲女孩用一條村口郵路改變偏鄉命運",
+   "summary": "",
+   "published": "2027-01-02T19:30:19+08:00",
+   "categories": [
+    "大國小事"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "1.28億新年金多寶六合彩｜今晚9時半攪珠 即看五大最旺號碼",
+   "link": "https://www.hk01.com/社會新聞/60428261/1-28億新年金多寶六合彩-今晚9時半攪珠-即看五大最旺號碼",
+   "summary": "",
+   "published": "2027-01-02T18:48:47+08:00",
+   "categories": [
+    "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "前東張女神利穎怡比堅尼抱仔浸溫泉 1歲關少爺全裸疑走光急回應",
+   "link": "https://www.hk01.com/即時娛樂/60428286/前東張女神利穎怡比堅尼抱仔浸溫泉-1歲關少爺全裸疑走光急回應",
+   "summary": "",
+   "published": "2027-01-02T18:30:32+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（大國小事）",
+   "title": "元旦好意頭｜廣東9408對新人拉埋天窗 廣州2662對居首兼破紀錄",
+   "link": "https://www.hk01.com/大國小事/60428244/元旦好意頭-廣東9408對新人拉埋天窗-廣州2662對居首兼破紀錄",
+   "summary": "",
+   "published": "2027-01-02T18:30:25+08:00",
+   "categories": [
+    "大國小事"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "捷藍航空客機起落架失靈迫降 機鼻着地現火光乘客疏散5傷｜有片",
+   "link": "https://www.hk01.com/即時國際/60428288/捷藍航空客機起落架失靈迫降-機鼻着地現火光乘客疏散5傷-有片",
+   "summary": "",
+   "published": "2027-01-02T18:30:22+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
+   "title": "中國古代最強5大皇帝 唐太宗僅第4 暴君隋煬帝憑兩大功績排第2",
+   "link": "https://www.hk01.com/熱爆話題/60427616/中國古代最強5大皇帝-唐太宗僅第4-暴君隋煬帝憑兩大功績排第2",
+   "summary": "",
+   "published": "2027-01-02T18:30:22+08:00",
+   "categories": [
+    "熱爆話題"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "2026彭博富豪榜揭曉！黃仁勳醜聞身家縮水 張一鳴登亞洲首富",
+   "link": "https://www.hk01.com/即時國際/60428280/2026彭博富豪榜揭曉-黃仁勳醜聞身家縮水-張一鳴登亞洲首富",
+   "summary": "",
+   "published": "2027-01-02T18:00:28+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "羅天宇激讚陳懿德主持滿分 爆張景淳認愛後變晒：收唔埋個笑容",
+   "link": "https://www.hk01.com/即時娛樂/60428270/羅天宇激讚陳懿德主持滿分-爆張景淳認愛後變晒-收唔埋個笑容",
+   "summary": "",
+   "published": "2027-01-02T20:30:13+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（大國小事）",
+   "title": "海底撈正式上線婚宴預訂服務 須提前45天預約 變臉撈麵表演全包",
+   "link": "https://www.hk01.com/大國小事/60428269/海底撈正式上線婚宴預訂服務-須提前45天預約-變臉撈麵表演全包",
+   "summary": "",
+   "published": "2027-01-02T18:00:01+08:00",
+   "categories": [
+    "大國小事"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "青衣水泥廠揚粉塵｜環保署：運送船壞閥門洩水泥 空氣質素無異常",
+   "link": "https://www.hk01.com/突發/60428285/青衣水泥廠揚粉塵-環保署-運送船壞閥門洩水泥-空氣質素無異常",
+   "summary": "",
+   "published": "2027-01-02T17:51:02+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（穿搭筆記）",
+   "title": "Emily in Paris第6季延續法式美學！$373起首飾混搭、5招增高級感",
+   "link": "https://www.hk01.com/穿搭筆記/60427822/emily-in-paris第6季延續法式美學-373起首飾混搭-5招增高級感",
+   "summary": "",
+   "published": "2027-01-02T17:29:58+08:00",
+   "categories": [
+    "穿搭筆記"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美以再襲伊朗 美媒揭特朗普決策過程 上周與以色列總理拍板",
+   "link": "https://www.hk01.com/即時國際/60428277/美以再襲伊朗-美媒揭特朗普決策過程-上周與以色列總理拍板",
+   "summary": "",
+   "published": "2027-01-02T17:26:39+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
+   "title": "內地客來港跨年慳酒店錢 瞓街凍醒：有點浪漫 網民問何不返深圳",
+   "link": "https://www.hk01.com/熱爆話題/60428225/內地客來港跨年慳酒店錢-瞓街凍醒-有點浪漫-網民問何不返深圳",
+   "summary": "",
+   "published": "2027-01-02T17:24:10+08:00",
+   "categories": [
+    "熱爆話題"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "朴寶英被爆熱戀細4歲孔明共度平安夜斷正 雙方火速大方認愛",
+   "link": "https://www.hk01.com/即時娛樂/60428283/朴寶英被爆熱戀細4歲孔明共度平安夜斷正-雙方火速大方認愛",
+   "summary": "",
+   "published": "2027-01-02T17:21:51+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美以再襲伊朗 中國外交部譴責：無視地區國家期盼和平共同願望",
+   "link": "https://www.hk01.com/即時國際/60428282/美以再襲伊朗-中國外交部譴責-無視地區國家期盼和平共同願望",
+   "summary": "",
+   "published": "2027-01-02T17:16:34+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "行李藏$190萬大麻花及私煙入境 3曼谷抵港內地漢遭海關拘捕",
+   "link": "https://www.hk01.com/突發/60428279/行李藏-190萬大麻花及私煙入境-3曼谷抵港內地漢遭海關拘捕",
+   "summary": "",
+   "published": "2027-01-02T17:15:09+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "石澳道單車意外｜廣告人疑撞山墮地亡 車友見救護車後折返悉噩耗",
+   "link": "https://www.hk01.com/突發/60428265/石澳道單車意外-廣告人疑撞山墮地亡-車友見救護車後折返悉噩耗",
+   "summary": "石澳道發生奪命單車意外。今日（2日）中午12時半，一名人稱「佘仔」的58歲男子，與6名廣告同業友人踏公路單車由石澳回程往柴灣期間，在爛泥灣附近",
+   "published": "2027-01-02T17:08:04+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "男子困詐騙園區被標價1.5萬美元轉賣 絕望求助ChatGPT終逃出",
+   "link": "https://www.hk01.com/即時中國/60428250/男子困詐騙園區被標價1-5萬美元轉賣-絕望求助chatgpt終逃出",
+   "summary": "",
+   "published": "2027-01-02T17:00:59+08:00",
+   "categories": [
+    "即時中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（財經快訊）",
+   "title": "比亞迪開年給經銷商發近10億紅包",
+   "link": "https://www.hk01.com/財經快訊/60428267/比亞迪開年給經銷商發近10億紅包",
+   "summary": "",
+   "published": "2027-01-02T17:00:39+08:00",
+   "categories": [
+    "財經快訊"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（開罐）",
+   "title": "00後見工連爆真心話震撼職場老鬼 網民力撐做自己：是前人太虛偽",
+   "link": "https://www.hk01.com/開罐/60407758/00後見工連爆真心話震撼職場老鬼-網民力撐做自己-是前人太虛偽",
+   "summary": "",
+   "published": "2027-01-02T17:00:37+08:00",
+   "categories": [
+    "開罐"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（旅遊）",
+   "title": "歐洲窮遊去哪好？20歲男預算2萬6求悠閒獨遊地 網推4國景美價廉",
+   "link": "https://www.hk01.com/旅遊/60415135/歐洲窮遊去哪好-20歲男預算2萬6求悠閒獨遊地-網推4國景美價廉",
+   "summary": "",
+   "published": "2027-01-02T17:00:11+08:00",
+   "categories": [
+    "旅遊"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美以再襲伊朗局勢升溫 據報美軍暫停在霍爾木茲海峽護航船隻",
+   "link": "https://www.hk01.com/即時國際/60428278/美以再襲伊朗局勢升溫-據報美軍暫停在霍爾木茲海峽護航船隻",
+   "summary": "",
+   "published": "2027-01-02T16:57:37+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "鄧炳強玩你問我答首揭聲沙之謎 騷法文教「埋單」｜政壇諸事町",
+   "link": "https://www.hk01.com/政情/60428254/鄧炳強玩你問我答首揭聲沙之謎-騷法文教-埋單-政壇諸事町",
+   "summary": "",
+   "published": "2027-01-02T16:47:21+08:00",
+   "categories": [
+    "政情"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "縣委書記超愛籃球！要求每天有比賽、每鄉鎮組隊 逼企業平攤費用",
+   "link": "https://www.hk01.com/即時中國/60428271/縣委書記超愛籃球-要求每天有比賽-每鄉鎮組隊-逼企業平攤費用",
+   "summary": "",
+   "published": "2027-01-02T16:45:29+08:00",
+   "categories": [
+    "即時中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "有片｜倫敦跨年手機被盜！女子憑定位花壇挖土 竟掘出4部被盜機",
+   "link": "https://www.hk01.com/即時中國/60428266/有片-倫敦跨年手機被盜-女子憑定位花壇挖土-竟掘出4部被盜機",
+   "summary": "",
+   "published": "2027-01-02T16:38:37+08:00",
+   "categories": [
+    "即時中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（眾樂迷）",
+   "title": "叱咤2026｜姜濤5奪最喜愛男歌手創7連霸 發長文護粉：有咩衝我嚟",
+   "link": "https://www.hk01.com/眾樂迷/60428252/叱咤2026-姜濤5奪最喜愛男歌手創7連霸-發長文護粉-有咩衝我嚟",
+   "summary": "",
+   "published": "2027-01-02T16:30:38+08:00",
+   "categories": [
+    "眾樂迷"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "郭富城演唱會後台7歲二女拒被狂拍：不要再拍我了 方媛反應獲讚",
+   "link": "https://www.hk01.com/即時娛樂/60428239/郭富城演唱會後台7歲二女拒被狂拍-不要再拍我了-方媛反應獲讚",
+   "summary": "",
+   "published": "2027-01-02T18:00:22+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時體育）",
+   "title": "ATP香港賽｜黃澤林歷豐收一年仍不忘初心 2027第一擊鬥西班牙",
+   "link": "https://www.hk01.com/即時體育/60428214/atp香港賽-黃澤林歷豐收一年仍不忘初心-2027第一擊鬥西班牙",
+   "summary": "",
+   "published": "2027-01-02T16:26:20+08:00",
+   "categories": [
+    "即時體育"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "無人機襲擊 美國駐伊拉克使館附近冒煙 傳駐沙特使館起火｜有片",
+   "link": "https://www.hk01.com/即時國際/60428262/無人機襲擊-美國駐伊拉克使館附近冒煙-傳駐沙特使館起火-有片",
+   "summary": "",
+   "published": "2027-01-02T16:19:52+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時體育）",
+   "title": "體壇札記｜「一人一城」今難求 格連交易背後 理智與感情的暗戰",
+   "link": "https://www.hk01.com/即時體育/60428243/體壇札記-一人一城-今難求-格連交易背後-理智與感情的暗戰",
+   "summary": "",
+   "published": "2027-01-02T16:14:46+08:00",
+   "categories": [
+    "即時體育"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美以再襲伊朗 美國將中東7國旅遊警示升至最高 使領館接令避難",
+   "link": "https://www.hk01.com/即時國際/60428260/美以再襲伊朗-美國將中東7國旅遊警示升至最高-使領館接令避難",
+   "summary": "",
+   "published": "2027-01-02T16:06:41+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美以再空襲伊朗 直指政權核心 最高領袖及軍政官員成打擊目標",
+   "link": "https://www.hk01.com/即時國際/60428257/美以再空襲伊朗-直指政權核心-最高領袖及軍政官員成打擊目標",
+   "summary": "",
+   "published": "2027-01-02T16:04:59+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（開罐）",
+   "title": "羽絨外套內搭薄衫竟比厚毛衣暖？日本節目曾實測 關鍵在空氣層",
+   "link": "https://www.hk01.com/開罐/60425734/羽絨外套內搭薄衫竟比厚毛衣暖-日本節目曾實測-關鍵在空氣層",
+   "summary": "",
+   "published": "2027-01-02T16:00:40+08:00",
+   "categories": [
+    "開罐"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "梁朝偉劉嘉玲二世古甜蜜迎接2027 大展30年功架：不滑雪就不拍戲",
+   "link": "https://www.hk01.com/即時娛樂/60428200/梁朝偉劉嘉玲二世古甜蜜迎接2027-大展30年功架-不滑雪就不拍戲",
+   "summary": "",
+   "published": "2027-01-02T16:00:25+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（環球趣聞）",
+   "title": "黃仁勳聖誕脫下招牌皮衣溫馨下廚 網民看細節急問：老婆去哪了",
+   "link": "https://www.hk01.com/環球趣聞/60428238/黃仁勳聖誕脫下招牌皮衣溫馨下廚-網民看細節急問-老婆去哪了",
+   "summary": "",
+   "published": "2027-01-02T16:00:24+08:00",
+   "categories": [
+    "環球趣聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（教煮）",
+   "title": "糖尿病不敢吃生果？營養師教4大控糖原則 推薦冬季低GI水果",
+   "link": "https://www.hk01.com/教煮/60424158/糖尿病不敢吃生果-營養師教4大控糖原則-推薦冬季低gi水果",
+   "summary": "",
+   "published": "2027-01-02T16:00:20+08:00",
+   "categories": [
+    "教煮"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（財經快訊）",
+   "title": "中國法院裁定恒大集團的主要境內子公司破產",
+   "link": "https://www.hk01.com/財經快訊/60428259/中國法院裁定恒大集團的主要境內子公司破產",
+   "summary": "",
+   "published": "2027-01-02T15:41:14+08:00",
+   "categories": [
+    "財經快訊"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（眾樂迷）",
+   "title": "叱咤突收緊「我最喜愛」門檻 八連霸「歌曲大獎」姜濤隨時斷纜",
+   "link": "https://www.hk01.com/眾樂迷/60428255/叱咤突收緊-我最喜愛-門檻-八連霸-歌曲大獎-姜濤隨時斷纜",
+   "summary": "",
+   "published": "2027-01-02T15:40:09+08:00",
+   "categories": [
+    "眾樂迷"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "嘉道理農場聘農務員引熱議 養雞執蛋月薪1.5萬元 不設學歷要求",
+   "link": "https://www.hk01.com/社會新聞/60428258/嘉道理農場聘農務員引熱議-養雞執蛋月薪1-5萬元-不設學歷要求",
+   "summary": "",
+   "published": "2027-01-02T15:39:56+08:00",
+   "categories": [
+    "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "麥美娟帶隊整蛋糕回顧2026 大讚關愛隊社區送暖年終無休",
+   "link": "https://www.hk01.com/政情/60428253/麥美娟帶隊整蛋糕回顧2026-大讚關愛隊社區送暖年終無休",
+   "summary": "",
+   "published": "2027-01-02T15:35:18+08:00",
+   "categories": [
+    "政情"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（教煮）",
+   "title": "揀番薯貼士｜日本專家2招目測揀香甜番薯 圓胖或細長更甜更綿？",
+   "link": "https://www.hk01.com/教煮/60428249/揀番薯貼士-日本專家2招目測揀香甜番薯-圓胖或細長更甜更綿",
+   "summary": "",
+   "published": "2027-01-02T15:33:49+08:00",
+   "categories": [
+    "教煮"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（人氣話題）",
+   "title": "男子挑戰41米高滑水梯 時速97公里突騰空而起 落地零擦傷｜有片",
+   "link": "https://www.hk01.com/人氣話題/60427777/男子挑戰41米高滑水梯-時速97公里突騰空而起-落地零擦傷-有片",
+   "summary": "",
+   "published": "2027-01-02T16:30:25+08:00",
+   "categories": [
+    "人氣話題"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "1.28億新年金多寶六合彩今攪珠 有人走遍中環屯門3區投注站購票",
+   "link": "https://www.hk01.com/社會新聞/60428251/1-28億新年金多寶六合彩今攪珠-有人走遍中環屯門3區投注站購票",
+   "summary": "",
+   "published": "2027-01-02T15:28:28+08:00",
+   "categories": [
+    "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
+   "title": "霸王餐？港人北上食日本菜 掃碼付款疑出蠱惑 店員倒貼人工買單",
+   "link": "https://www.hk01.com/熱爆話題/60428114/霸王餐-港人北上食日本菜-掃碼付款疑出蠱惑-店員倒貼人工買單",
+   "summary": "",
+   "published": "2027-01-02T15:23:32+08:00",
+   "categories": [
+    "熱爆話題"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（眾樂迷）",
+   "title": "Moon Tang叱咤失聲冇唱被封「mute tang」 後台吸霧氣落淚片曝光",
+   "link": "https://www.hk01.com/眾樂迷/60428248/moon-tang叱咤失聲冇唱被封-mute-tang-後台吸霧氣落淚片曝光",
+   "summary": "",
+   "published": "2027-01-02T15:00:56+08:00",
+   "categories": [
+    "眾樂迷"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（01論壇）",
+   "title": "出口貨值升幅強勁 AI 即將改寫香港空運｜論壇",
+   "link": "https://www.hk01.com/01論壇/60426880/出口貨值升幅強勁-ai-即將改寫香港空運-論壇",
+   "summary": "",
+   "published": "2027-01-02T15:00:49+08:00",
+   "categories": [
+    "01論壇"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（教煮）",
+   "title": "早餐蛋白質增肌最有效 日醫揭4大長壽食材 西蘭花抗衰老降血壓",
+   "link": "https://www.hk01.com/教煮/60414032/早餐蛋白質增肌最有效-日醫揭4大長壽食材-西蘭花抗衰老降血壓",
+   "summary": "",
+   "published": "2027-01-02T15:00:40+08:00",
+   "categories": [
+    "教煮"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（食玩買）",
+   "title": "戴耳塞睡覺3大風險隨時失聰！專家3招房間降噪＋正確佩載耳塞方法",
+   "link": "https://www.hk01.com/食玩買/60427059/戴耳塞睡覺3大風險隨時失聰-專家3招房間降噪-正確佩載耳塞方法",
+   "summary": "",
+   "published": "2027-01-02T15:00:37+08:00",
+   "categories": [
+    "食玩買"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（旅遊）",
+   "title": "韶關藍山源度假區歎天然溫泉+峇里島按摩！必食團圓盆菜/牛骨火鍋",
+   "link": "https://www.hk01.com/旅遊/60427444/韶關藍山源度假區歎天然溫泉-峇里島按摩-必食團圓盆菜-牛骨火鍋",
+   "summary": "",
+   "published": "2027-01-02T15:00:31+08:00",
+   "categories": [
+    "旅遊"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（旅遊）",
+   "title": "日本廁所沖廁用手或腳引熱議！名廠揭正確做法+3大如廁禮儀別敲門",
+   "link": "https://www.hk01.com/旅遊/60427055/日本廁所沖廁用手或腳引熱議-名廠揭正確做法-3大如廁禮儀別敲門",
+   "summary": "",
+   "published": "2027-01-02T15:00:28+08:00",
+   "categories": [
+    "旅遊"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "岑珈其考平安卡鋪後路？盤點5大藝人轉戰地盤血淚史吳浩康做老闆",
+   "link": "https://www.hk01.com/即時娛樂/60428100/岑珈其考平安卡鋪後路-盤點5大藝人轉戰地盤血淚史吳浩康做老闆",
+   "summary": "",
+   "published": "2027-01-02T17:00:50+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "經濟學家茅于軾溫哥華病逝 享壽98歲 創辦天則研究所倡自由經濟",
+   "link": "https://www.hk01.com/即時中國/60428246/經濟學家茅于軾溫哥華病逝-享壽98歲-創辦天則研究所倡自由經濟",
+   "summary": "",
+   "published": "2027-01-02T14:55:27+08:00",
+   "categories": [
+    "即時中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（大國小事）",
+   "title": "四川女鬧店指衝鋒褲滲水 商家怒澆冷熱水實測打臉拒和解｜有片",
+   "link": "https://www.hk01.com/大國小事/60428241/四川女鬧店指衝鋒褲滲水-商家怒澆冷熱水實測打臉拒和解-有片",
+   "summary": "",
+   "published": "2027-01-02T14:49:56+08:00",
+   "categories": [
+    "大國小事"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "飛鵝山工傷｜再有2女7男涉違反逗留條件等罪提堂 2.12再提訊",
+   "link": "https://www.hk01.com/社會新聞/60428245/飛鵝山工傷-再有2女7男涉違反逗留條件等罪提堂-2-12再提訊",
+   "summary": "",
+   "published": "2027-01-02T14:44:12+08:00",
+   "categories": [
+    "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美以再襲伊朗 民主黨領袖稱將制衡特朗普 另有議員支持對伊行動",
+   "link": "https://www.hk01.com/即時國際/60428240/美以再襲伊朗-民主黨領袖稱將制衡特朗普-另有議員支持對伊行動",
+   "summary": "",
+   "published": "2027-01-02T14:43:44+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "石澳道男子踩單車時疑「自炒」重傷 送院後不治",
+   "link": "https://www.hk01.com/突發/60428242/石澳道男子踩單車時疑-自炒-重傷-送院後不治",
+   "summary": "",
+   "published": "2027-01-02T14:26:04+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（天氣）",
+   "title": "林超英憂愈來愈熱︰回望2026年「驚心動魄」 持續升溫恐大難臨頭",
+   "link": "https://www.hk01.com/天氣/60428230/林超英憂愈來愈熱-回望2026年-驚心動魄-持續升溫恐大難臨頭",
+   "summary": "",
+   "published": "2027-01-02T14:03:50+08:00",
+   "categories": [
+    "天氣"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美國解密情報 聲稱伊朗持續提升生化戰能力 數周內或可搭載導彈",
+   "link": "https://www.hk01.com/即時國際/60428226/美國解密情報-聲稱伊朗持續提升生化戰能力-數周內或可搭載導彈",
+   "summary": "",
+   "published": "2027-01-02T14:02:51+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
+   "title": "俄羅斯機械人剷雪滑倒翌日當場扔鏟離場 網民笑爆：比人還早罷工",
+   "link": "https://www.hk01.com/熱爆話題/60427584/俄羅斯機械人剷雪滑倒翌日當場扔鏟離場-網民笑爆-比人還早罷工",
+   "summary": "",
+   "published": "2027-01-02T14:02:34+08:00",
+   "categories": [
+    "熱爆話題"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（開罐）",
+   "title": "日本熱傳「野餐便當」心理測驗！4款菜式測出誰正在暗中利用你",
+   "link": "https://www.hk01.com/開罐/60425579/日本熱傳-野餐便當-心理測驗-4款菜式測出誰正在暗中利用你",
+   "summary": "",
+   "published": "2027-01-02T14:00:32+08:00",
+   "categories": [
+    "開罐"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "黃偉文叱咤迫「釋放」彭羚 林海峰20年前親解引退真相講足5分鐘",
+   "link": "https://www.hk01.com/即時娛樂/60428235/黃偉文叱咤迫-釋放-彭羚-林海峰20年前親解引退真相講足5分鐘",
+   "summary": "",
+   "published": "2027-01-02T14:00:30+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "伊朗反擊襲美軍中東基地 阿聯酋沙特攔截導彈 杜拜1死2傷｜有片",
+   "link": "https://www.hk01.com/即時國際/60428236/伊朗反擊襲美軍中東基地-阿聯酋沙特攔截導彈-杜拜1死2傷-有片",
+   "summary": "",
+   "published": "2027-01-02T14:00:17+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "東京羽田機場行李系統故障 大批航班延誤",
+   "link": "https://www.hk01.com/即時國際/60428237/東京羽田機場行李系統故障-大批航班延誤",
+   "summary": "",
+   "published": "2027-01-02T13:57:40+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（大國小事）",
+   "title": "有片｜杭州少女跨年夜穿Lolita遭警要求換裝 正義大叔嗆：犯法？",
+   "link": "https://www.hk01.com/大國小事/60428231/有片-杭州少女跨年夜穿lolita遭警要求換裝-正義大叔嗆-犯法",
+   "summary": "",
+   "published": "2027-01-02T13:52:55+08:00",
+   "categories": [
+    "大國小事"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "綾瀨遙結婚了！閃嫁差11歲SixTONES傑西 拍拖2年姐弟戀修成正果",
+   "link": "https://www.hk01.com/即時娛樂/60428228/綾瀨遙結婚了-閃嫁差11歲sixtones傑西-拍拖2年姐弟戀修成正果",
+   "summary": "",
+   "published": "2027-01-02T13:46:41+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（大國小事）",
+   "title": "網紅開｢女神課｣疑呃錢稱：年收5百萬內是窮人、親一下會傳染窮病",
+   "link": "https://www.hk01.com/大國小事/60428224/網紅開-女神課-疑呃錢稱-年收5百萬內是窮人-親一下會傳染窮病",
+   "summary": "",
+   "published": "2027-01-02T13:39:12+08:00",
+   "categories": [
+    "大國小事"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（財經快訊）",
+   "title": "比亞迪海外年銷量首破180萬輛 今年內需迎新購新能源汽車補貼",
+   "link": "https://www.hk01.com/財經快訊/60428232/比亞迪海外年銷量首破180萬輛-今年內需迎新購新能源汽車補貼",
+   "summary": "",
+   "published": "2027-01-02T13:34:29+08:00",
+   "categories": [
+    "財經快訊"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "毛舜筠元旦晒一家五口合照 罕有同框大女婿Andrew親密翹實手臂",
+   "link": "https://www.hk01.com/即時娛樂/60428195/毛舜筠元旦晒一家五口合照-罕有同框大女婿andrew親密翹實手臂",
+   "summary": "",
+   "published": "2027-01-02T13:30:47+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美以聯手襲伊朗 中國呼籲駐伊朗及以色列公民加強警惕",
+   "link": "https://www.hk01.com/即時國際/60428227/美以聯手襲伊朗-中國呼籲駐伊朗及以色列公民加強警惕",
+   "summary": "",
+   "published": "2027-01-02T13:27:13+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "青衣車禍｜57歲倉務員踩單車捲吊臂車底輾斃 司機涉危駕被捕",
+   "link": "https://www.hk01.com/突發/60428222/青衣車禍-57歲倉務員踩單車捲吊臂車底輾斃-司機涉危駕被捕",
+   "summary": "今日（2日）早上青衣西草灣路一間鋼鐵廠發生車禍，57歲騎單車男子，被吊臂車撞倒輾斃。據了解，死者是現場鋼鐵廠的倉務員，他踏單車經過時遭吊臂車",
+   "published": "2027-01-02T13:15:56+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "回歸30周年｜陳國基：辦系列活動展示璀璨前景 施政聚焦五方向",
+   "link": "https://www.hk01.com/政情/60428217/回歸30周年-陳國基-辦系列活動展示璀璨前景-施政聚焦五方向",
+   "summary": "",
+   "published": "2027-01-02T13:04:32+08:00",
+   "categories": [
+    "政情"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（眾樂迷）",
+   "title": "叱咤2026｜黃偉文迫林海峰釋放彭羚 妻債夫償唱《無人駕駛》",
+   "link": "https://www.hk01.com/眾樂迷/60428223/叱咤2026-黃偉文迫林海峰釋放彭羚-妻債夫償唱-無人駕駛",
+   "summary": "",
+   "published": "2027-01-02T13:03:48+08:00",
+   "categories": [
+    "眾樂迷"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
+   "title": "光頭男搭小巴剃頭 剃半程車乘客爆粗 林盛斌Bob留言讚手法正宗",
+   "link": "https://www.hk01.com/熱爆話題/60428205/光頭男搭小巴剃頭-剃半程車乘客爆粗-林盛斌bob留言讚手法正宗",
+   "summary": "",
+   "published": "2027-01-02T13:02:06+08:00",
+   "categories": [
+    "熱爆話題"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（01專欄）",
+   "title": "6歲到80歲都愛MIRROR 追星何須分年齡性別？｜蔚觀全局",
+   "link": "https://www.hk01.com/01專欄/60427289/6歲到80歲都愛mirror-追星何須分年齡性別-蔚觀全局",
+   "summary": "",
+   "published": "2027-01-02T13:00:50+08:00",
+   "categories": [
+    "01專欄"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "韓國恐怖情殺 女藥劑師不甘被悔婚 落藥迷暈狂刺百刀狠殺未婚夫",
+   "link": "https://www.hk01.com/即時國際/60428192/韓國恐怖情殺-女藥劑師不甘被悔婚-落藥迷暈狂刺百刀狠殺未婚夫",
+   "summary": "",
+   "published": "2027-01-02T13:00:26+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（穿搭筆記）",
+   "title": "SEVENTEEN VERNON演繹秋冬丹寧穿搭！ MARITHÉ推新春限定小羊衛衣",
+   "link": "https://www.hk01.com/穿搭筆記/60427034/seventeen-vernon演繹秋冬丹寧穿搭-marithé推新春限定小羊衛衣",
+   "summary": "",
+   "published": "2027-01-02T13:00:14+08:00",
+   "categories": [
+    "穿搭筆記"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（醫美Easy）",
+   "title": "瘦20kg仲唔挨餓？ 醫生教你「蛋白質減肥法」輕鬆減脂＋菜單推薦",
+   "link": "https://www.hk01.com/醫美Easy/60391243/瘦20kg仲唔挨餓-醫生教你-蛋白質減肥法-輕鬆減脂-菜單推薦",
+   "summary": "",
+   "published": "2027-01-02T13:00:05+08:00",
+   "categories": [
+    "醫美Easy"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美媒：以色列通報美方 強烈跡象指穆傑塔巴在被夷平大樓或已喪命",
+   "link": "https://www.hk01.com/即時國際/60428219/美媒-以色列通報美方-強烈跡象指穆傑塔巴在被夷平大樓或已喪命",
+   "summary": "",
+   "published": "2027-01-02T12:58:23+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "將軍澳環保大道3部泥頭車「串燒」相撞 1人被困",
+   "link": "https://www.hk01.com/突發/60428220/將軍澳環保大道3部泥頭車-串燒-相撞-1人被困",
+   "summary": "",
+   "published": "2027-01-02T12:48:53+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（地產樓市）",
+   "title": "新地「天環．廣州南」商業項目開幕 出租率90%",
+   "link": "https://www.hk01.com/地產樓市/60428221/新地-天環-廣州南-商業項目開幕-出租率90",
+   "summary": "",
+   "published": "2027-01-02T12:47:25+08:00",
+   "categories": [
+    "地產樓市"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（國際分析）",
+   "title": "「變天」的美國以色列 為何會再打伊朗？",
+   "link": "https://www.hk01.com/國際分析/60428218/變天-的美國以色列-為何會再打伊朗",
+   "summary": "",
+   "published": "2027-01-02T12:45:31+08:00",
+   "categories": [
+    "國際分析"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "巴士1.3加價｜陳美寶：准加價決定從來不容易 鼓勵推出更多優惠",
+   "link": "https://www.hk01.com/社會新聞/60428208/巴士1-3加價-陳美寶-准加價決定從來不容易-鼓勵推出更多優惠",
+   "summary": "",
+   "published": "2027-01-02T12:31:27+08:00",
+   "categories": [
+    "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（研數所）",
+   "title": "萬千星輝2026│視帝10強熱度比併 《璀璨之城》張智霖演反派領先",
+   "link": "https://www.hk01.com/研數所/60428076/萬千星輝2026-視帝10強熱度比併-璀璨之城-張智霖演反派領先",
+   "summary": "",
+   "published": "2027-01-02T12:30:05+08:00",
+   "categories": [
+    "研數所"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（地產樓市）",
+   "title": "視后佘詩曼1800萬沽西貢村屋 明賺實蝕170萬｜多圖",
+   "link": "https://www.hk01.com/地產樓市/60428216/視后佘詩曼1800萬沽西貢村屋-明賺實蝕170萬-多圖",
+   "summary": "",
+   "published": "2027-01-02T12:27:33+08:00",
+   "categories": [
+    "地產樓市"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（天氣）",
+   "title": "天文台料明早新界寒冷 小寒後季候風再襲 1.8臘月有區急凍僅5度",
+   "link": "https://www.hk01.com/天氣/60428207/天文台料明早新界寒冷-小寒後季候風再襲-1-8臘月有區急凍僅5度",
+   "summary": "【香港天文台／HKO／寒冷天氣警告／明天的天氣／季候風／小寒】天文台今日（2日）早上11時45分發出特別天氣提示指，受冬季季候風影響，明日（3日）",
+   "published": "2027-01-02T12:27:29+08:00",
+   "categories": [
+    "天氣"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（財經快訊）",
+   "title": "從選上到發威時間短 「逆勢聚能股」魅力十足｜聶振邦",
+   "link": "https://www.hk01.com/財經快訊/60428203/從選上到發威時間短-逆勢聚能股-魅力十足-聶振邦",
+   "summary": "",
+   "published": "2027-01-02T12:12:06+08:00",
+   "categories": [
+    "財經快訊"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（大國小事）",
+   "title": "AI復活自殺亡兒向母鞠躬認錯惹議 網民怒轟「賽博鞭屍」｜有片",
+   "link": "https://www.hk01.com/大國小事/60428201/ai復活自殺亡兒向母鞠躬認錯惹議-網民怒轟-賽博鞭屍-有片",
+   "summary": "",
+   "published": "2027-01-02T12:11:43+08:00",
+   "categories": [
+    "大國小事"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "陳瀅公開火辣比堅尼泳照為王敏奕慶生 沙灘椅交疊攬實畫面勁養眼",
+   "link": "https://www.hk01.com/即時娛樂/60428209/陳瀅公開火辣比堅尼泳照為王敏奕慶生-沙灘椅交疊攬實畫面勁養眼",
+   "summary": "陳瀅（Jeannie）與王敏奕（Venus）因2013年拍攝無綫劇集《女人俱樂部》而結緣，相識逾十三年依然感情極好。即使近年兩人工作各有各忙，只要一有空",
+   "published": "2027-01-02T12:01:38+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（寵物）",
+   "title": "拉布拉多上班在警車擺臭臉 網民以為走丟想領養 警署：牠是警犬",
+   "link": "https://www.hk01.com/寵物/60425379/拉布拉多上班在警車擺臭臉-網民以為走丟想領養-警署-牠是警犬",
+   "summary": "",
+   "published": "2027-01-02T12:00:31+08:00",
+   "categories": [
+    "寵物"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（開罐）",
+   "title": "Google街景驚現警捉鴕鳥 網民鬥曬騎呢截圖 友人被捕瞬間竟入鏡",
+   "link": "https://www.hk01.com/開罐/60428013/google街景驚現警捉鴕鳥-網民鬥曬騎呢截圖-友人被捕瞬間竟入鏡",
+   "summary": "",
+   "published": "2027-01-02T12:00:26+08:00",
+   "categories": [
+    "開罐"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（01論壇）",
+   "title": "啟德智軌單靠車費怎麼回本？｜論壇",
+   "link": "https://www.hk01.com/01論壇/60427267/啟德智軌單靠車費怎麼回本-論壇",
+   "summary": "",
+   "published": "2027-01-02T12:00:22+08:00",
+   "categories": [
+    "01論壇"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（藝文）",
+   "title": "NewJeans前成員Danielle墨爾本辦慈善畫展 村上隆捧場互訪展覽",
+   "link": "https://www.hk01.com/藝文/60427806/newjeans前成員danielle墨爾本辦慈善畫展-村上隆捧場互訪展覽",
+   "summary": "",
+   "published": "2027-01-02T12:00:09+08:00",
+   "categories": [
+    "藝文"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "以色列總理：美國認為無法再透過外交解決伊朗問題 有打擊需要",
+   "link": "https://www.hk01.com/即時國際/60428204/以色列總理-美國認為無法再透過外交解決伊朗問題-有打擊需要",
+   "summary": "",
+   "published": "2027-01-02T12:00:03+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "國台辦主任宋濤發表新年寄語：堅定推進統一大業，打擊｢台獨｣分裂",
+   "link": "https://www.hk01.com/即時中國/60428206/國台辦主任宋濤發表新年寄語-堅定推進統一大業-打擊-台獨-分裂",
+   "summary": "",
+   "published": "2027-01-02T11:54:07+08:00",
+   "categories": [
+    "即時中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "愉景灣男子疑行山失足墮坡 頭及身體多處受傷 送院治理",
+   "link": "https://www.hk01.com/突發/60428185/愉景灣男子疑行山失足墮坡-頭及身體多處受傷-送院治理",
+   "summary": "",
+   "published": "2027-01-02T11:53:46+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "特朗普：對伊朗軍事行動遠未結束 今次動用火力是史詩狂怒2倍",
+   "link": "https://www.hk01.com/即時國際/60428202/特朗普-對伊朗軍事行動遠未結束-今次動用火力是史詩狂怒2倍",
+   "summary": "",
+   "published": "2027-01-02T11:48:41+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "流感｜孔繁毅料未達高峰 或農曆年後始回落 雙峰重疊拉長疫期",
+   "link": "https://www.hk01.com/社會新聞/60428197/流感-孔繁毅料未達高峰-或農曆年後始回落-雙峰重疊拉長疫期",
+   "summary": "",
+   "published": "2027-01-02T11:47:30+08:00",
+   "categories": [
+    "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "叱咤2026｜ZPOT奪新力軍金獎爆喊 不挑戰MIRROR稱謹守初心更重要",
+   "link": "https://www.hk01.com/即時娛樂/60428170/叱咤2026-zpot奪新力軍金獎爆喊-不挑戰mirror稱謹守初心更重要",
+   "summary": "",
+   "published": "2027-01-02T11:30:57+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
+   "title": "穿耳誘發蟹足腫 坊間療法風險高",
+   "link": "https://www.hk01.com/熱爆話題/60427447/穿耳誘發蟹足腫-坊間療法風險高",
+   "summary": "",
+   "published": "2027-01-02T11:30:37+08:00",
+   "categories": [
+    "熱爆話題"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（美容手帳）",
+   "title": "化妝｜彩妝師教2027開運眉妝 掌握3大重點提升好人緣添事業運",
+   "link": "https://www.hk01.com/美容手帳/60426955/化妝-彩妝師教2027開運眉妝-掌握3大重點提升好人緣添事業運",
+   "summary": "",
+   "published": "2027-01-02T11:30:00+08:00",
+   "categories": [
+    "美容手帳"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "葵涌煤氣工程 工人挖路疑觸及電纜釀爆炸三傷 其中2人燒傷",
+   "link": "https://www.hk01.com/突發/60428199/葵涌煤氣工程-工人挖路疑觸及電纜釀爆炸三傷-其中2人燒傷",
+   "summary": "",
+   "published": "2027-01-02T11:22:38+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "叱咤2026｜COLLAR周年活動冇簽名合照遭喊罷去 Winka：我唔擔心",
+   "link": "https://www.hk01.com/即時娛樂/60428165/叱咤2026-collar周年活動冇簽名合照遭喊罷去-winka-我唔擔心",
+   "summary": "",
+   "published": "2027-01-02T11:15:50+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "聖誕新年｜尖沙咀銅鑼灣酒店入住逾九成 業界形容很久未如此旺過",
+   "link": "https://www.hk01.com/社會新聞/60428193/聖誕新年-尖沙咀銅鑼灣酒店入住逾九成-業界形容很久未如此旺過",
+   "summary": "",
+   "published": "2027-01-02T11:14:47+08:00",
+   "categories": [
+    "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "有片｜挪威司機涉歧視 拒載25名亞洲客留-3°C雪地 白人優先上車",
+   "link": "https://www.hk01.com/即時中國/60428190/有片-挪威司機涉歧視-拒載25名亞洲客留-3-c雪地-白人優先上車",
+   "summary": "",
+   "published": "2027-01-02T11:06:47+08:00",
+   "categories": [
+    "即時中國"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "巴士加價｜九巴、城巴、嶼巴1.3加價 附口岸線及新車費搜尋連結",
+   "link": "https://www.hk01.com/社會新聞/60428196/巴士加價-九巴-城巴-嶼巴1-3加價-附口岸線及新車費搜尋連結",
+   "summary": "",
+   "published": "2027-01-02T11:05:39+08:00",
+   "categories": [
+    "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
+   "title": "港人北上深圳質素下降？內地女列3宗罪斥高傲 網民揭原因惹共鳴",
+   "link": "https://www.hk01.com/熱爆話題/60427570/港人北上深圳質素下降-內地女列3宗罪斥高傲-網民揭原因惹共鳴",
+   "summary": "",
+   "published": "2027-01-02T11:02:11+08:00",
+   "categories": [
+    "熱爆話題"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "叱咤2026｜泳兒首奪女金罕有大聲感言 爸爸醫院睇直播傳片段",
+   "link": "https://www.hk01.com/即時娛樂/60428172/叱咤2026-泳兒首奪女金罕有大聲感言-爸爸醫院睇直播傳片段",
+   "summary": "",
+   "published": "2027-01-02T11:00:19+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（01論壇）",
+   "title": "韓台增加公眾假期搶人才 香港打工仔幾時有得唞唞？｜黃遠康",
+   "link": "https://www.hk01.com/01論壇/60427246/韓台增加公眾假期搶人才-香港打工仔幾時有得唞唞-黃遠康",
+   "summary": "",
+   "published": "2027-01-02T11:00:07+08:00",
+   "categories": [
+    "01論壇"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（開罐）",
+   "title": "經濟系畢業做文員3年突被裁 律師樓僅剩4員工 網民嘆難敵AI衝擊",
+   "link": "https://www.hk01.com/開罐/60427175/經濟系畢業做文員3年突被裁-律師樓僅剩4員工-網民嘆難敵ai衝擊",
+   "summary": "",
+   "published": "2027-01-02T11:00:06+08:00",
+   "categories": [
+    "開罐"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "伊朗前首席核談判代表賈利利與妻兒 在美以空襲中喪生",
+   "link": "https://www.hk01.com/即時國際/60428191/伊朗前首席核談判代表賈利利與妻兒-在美以空襲中喪生",
+   "summary": "",
+   "published": "2027-01-02T10:58:21+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "美軍「炸彈之母」空襲伊朗 特朗普批准動用 屬近十年首次│有片",
+   "link": "https://www.hk01.com/即時國際/60428189/美軍-炸彈之母-空襲伊朗-特朗普批准動用-屬近十年首次-有片",
+   "summary": "美國及以色列聯手在1月2日空襲伊朗多個地點，以媒稱伊朗政權多名高層都是目標。一名華府官員證實，美國總統特朗普（Donald Trump，又譯川普）批准",
+   "published": "2027-01-02T10:47:52+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "叱咤2026｜陳柏宇被指疑暗串moon tang 明言唔理：都冇嘢好解釋",
+   "link": "https://www.hk01.com/即時娛樂/60428162/叱咤2026-陳柏宇被指疑暗串moon-tang-明言唔理-都冇嘢好解釋",
+   "summary": "",
+   "published": "2027-01-02T10:45:05+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（大國小事）",
+   "title": "杭州贅婿出「冠名權」娶身家上億千金 稱月薪¥2萬包辦家務引熱議",
+   "link": "https://www.hk01.com/大國小事/60428188/杭州贅婿出-冠名權-娶身家上億千金-稱月薪-2萬包辦家務引熱議",
+   "summary": "",
+   "published": "2027-01-02T10:43:03+08:00",
+   "categories": [
+    "大國小事"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（眾樂迷）",
+   "title": "郭富城啟德首演｜一家後台合照 除夕倒數後齊食宵夜︰覺得好幸福",
+   "link": "https://www.hk01.com/眾樂迷/60428155/郭富城啟德首演-一家後台合照-除夕倒數後齊食宵夜-覺得好幸福",
+   "summary": "",
+   "published": "2027-01-02T10:30:06+08:00",
+   "categories": [
+    "眾樂迷"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "特朗普指控伊朗策劃謀殺美方官員 民主黨誓言下周上台推立法終戰",
+   "link": "https://www.hk01.com/即時國際/60428187/特朗普指控伊朗策劃謀殺美方官員-民主黨誓言下周上台推立法終戰",
+   "summary": "",
+   "published": "2027-01-02T10:20:12+08:00",
+   "categories": [
+    "即時國際"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "你看不到的叱咤｜湯令山同Ｍoon零尷尬 VIVA枱下開餐極「貼地」",
+   "link": "https://www.hk01.com/即時娛樂/60428177/你看不到的叱咤-湯令山同ｍoon零尷尬-viva枱下開餐極-貼地",
+   "summary": "《2026年度叱咤樂壇流行榜頒獎典禮》昨日（1日）於亞博圓滿落幕，網民在社交平台洗版式討論賽果與神級演出。但電視直播拍到的只是冰山一角，真正最",
+   "published": "2027-01-02T10:15:33+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
+   "title": "【每日星座】12星座最難追求排名曝光 冠軍追三個月仍像普通朋友",
+   "link": "https://www.hk01.com/熱爆話題/60427120/每日星座-12星座最難追求排名曝光-冠軍追三個月仍像普通朋友",
+   "summary": "",
+   "published": "2027-01-02T10:02:28+08:00",
+   "categories": [
+    "熱爆話題"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（地產樓市）",
+   "title": "新盤貨尾量1.8萬伙微跌1% 美聯：結構洗牌 開放式、千呎戶大減",
+   "link": "https://www.hk01.com/地產樓市/60427415/新盤貨尾量1-8萬伙微跌1-美聯-結構洗牌-開放式-千呎戶大減",
+   "summary": "",
+   "published": "2027-01-02T10:00:59+08:00",
+   "categories": [
+    "地產樓市"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（親子）",
+   "title": "網傳4大水果傷嬰兒健康？醫生揭真相：1歲前唯一禁止食物是蜂蜜",
+   "link": "https://www.hk01.com/親子/60424981/網傳4大水果傷嬰兒健康-醫生揭真相-1歲前唯一禁止食物是蜂蜜",
+   "summary": "",
+   "published": "2027-01-02T10:00:48+08:00",
+   "categories": [
+    "親子"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（開罐）",
+   "title": "古代沒有暖氣怎過冬？紫禁城「地暖系統」超先進！平民靠火炕禦寒",
+   "link": "https://www.hk01.com/開罐/60427491/古代沒有暖氣怎過冬-紫禁城-地暖系統-超先進-平民靠火炕禦寒",
+   "summary": "",
+   "published": "2027-01-02T10:00:46+08:00",
+   "categories": [
+    "開罐"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（美容手帳）",
+   "title": "冬天搽極Lotion都唔保濕？醫生揭致命洗澡雷區 附3分鐘黃金鎖水法",
+   "link": "https://www.hk01.com/美容手帳/60427788/冬天搽極lotion都唔保濕-醫生揭致命洗澡雷區-附3分鐘黃金鎖水法",
+   "summary": "",
+   "published": "2027-01-02T10:00:44+08:00",
+   "categories": [
+    "美容手帳"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "林正英長女林式瓦罕曝光 悼亡父冥壽感謝影迷守護：爸爸應該開心",
+   "link": "https://www.hk01.com/即時娛樂/60428067/林正英長女林式瓦罕曝光-悼亡父冥壽感謝影迷守護-爸爸應該開心",
+   "summary": "",
+   "published": "2027-01-02T10:00:38+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（醫師Easy）",
+   "title": "長者健康｜92歲婦大腸癌腫瘤破裂險喪命 醫：別讓長輩忍痛成大病",
+   "link": "https://www.hk01.com/醫師Easy/60313505/長者健康-92歲婦大腸癌腫瘤破裂險喪命-醫-別讓長輩忍痛成大病",
+   "summary": "",
+   "published": "2027-01-02T10:00:30+08:00",
+   "categories": [
+    "醫師Easy"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（美容手帳）",
+   "title": "周慧敏59歲凍齡秘訣!5個習慣告別焦慮 薄妝+早起飲熱水養出高級感",
+   "link": "https://www.hk01.com/美容手帳/60427710/周慧敏59歲凍齡秘訣-5個習慣告別焦慮-薄妝-早起飲熱水養出高級感",
+   "summary": "",
+   "published": "2027-01-02T10:00:20+08:00",
+   "categories": [
+    "美容手帳"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（大國小事）",
+   "title": "《我不是藥神》原型陸勇宣布停藥！回顧奮鬥史 因代病友買藥被關",
+   "link": "https://www.hk01.com/大國小事/60428088/我不是藥神-原型陸勇宣布停藥-回顧奮鬥史-因代病友買藥被關",
+   "summary": "",
+   "published": "2027-01-02T10:00:18+08:00",
+   "categories": [
+    "大國小事"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（一物）",
+   "title": "LONGINES浪琴2027羊年錶登場！名匠系列雙尺寸無羊圖案更顯高級",
+   "link": "https://www.hk01.com/一物/60424715/longines浪琴2027羊年錶登場-名匠系列雙尺寸無羊圖案更顯高級",
+   "summary": "",
+   "published": "2027-01-02T10:00:15+08:00",
+   "categories": [
+    "一物"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（01論壇）",
+   "title": "照顧者需要的不是一句「加油」｜論壇",
+   "link": "https://www.hk01.com/01論壇/60427320/照顧者需要的不是一句-加油-論壇",
+   "summary": "",
+   "published": "2027-01-02T10:00:14+08:00",
+   "categories": [
+    "01論壇"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（國際分析）",
+   "title": "死結三｜矽盾變靶心：當晶片鎖上歷史，台海還能維持現狀嗎？",
+   "link": "https://www.hk01.com/國際分析/60427371/死結三-矽盾變靶心-當晶片鎖上歷史-台海還能維持現狀嗎",
+   "summary": "",
+   "published": "2027-01-02T10:00:02+08:00",
+   "categories": [
+    "國際分析"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
+   "title": "日男扮狗爆紅現況曝光 金髮美女帶出街散步「交狗朋友」下場尷尬",
+   "link": "https://www.hk01.com/熱爆話題/60425472/日男扮狗爆紅現況曝光-金髮美女帶出街散步-交狗朋友-下場尷尬",
+   "summary": "",
+   "published": "2027-01-02T09:30:46+08:00",
+   "categories": [
+    "熱爆話題"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（電影）",
+   "title": "內地85花「爛劇女王」TOP 8！趙麗穎、劉詩詩上榜 三強齊佔10部",
+   "link": "https://www.hk01.com/電影/60427000/內地85花-爛劇女王-top-8-趙麗穎-劉詩詩上榜-三強齊佔10部",
+   "summary": "",
+   "published": "2027-01-02T13:00:28+08:00",
+   "categories": [
+    "電影"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（眾樂迷）",
+   "title": "郭富城啟德首演｜忍痛艱苦排練 力證︰香港歌手都壓得住呢個舞台",
+   "link": "https://www.hk01.com/眾樂迷/60428158/郭富城啟德首演-忍痛艱苦排練-力證-香港歌手都壓得住呢個舞台",
+   "summary": "",
+   "published": "2027-01-02T09:30:30+08:00",
+   "categories": [
+    "眾樂迷"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "中環堅尼地道專線小巴撞壆翻側 來往行車線一度受阻",
+   "link": "https://www.hk01.com/突發/60428184/中環堅尼地道專線小巴撞壆翻側-來往行車線一度受阻",
+   "summary": "",
+   "published": "2027-01-02T09:19:02+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "詐騙｜反詐騙協調中心也遭偽冒 警方呼籲提防 勿點擊相關超連結",
+   "link": "https://www.hk01.com/社會新聞/60428186/詐騙-反詐騙協調中心也遭偽冒-警方呼籲提防-勿點擊相關超連結",
+   "summary": "",
+   "published": "2027-01-02T09:12:41+08:00",
+   "categories": [
+    "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
+   "title": "【重話當年】1988年股壇教父李福兆遭廉署拘捕 涉上市審批分餅仔",
+   "link": "https://www.hk01.com/熱爆話題/60428117/重話當年-1988年股壇教父李福兆遭廉署拘捕-涉上市審批分餅仔",
+   "summary": "",
+   "published": "2027-01-02T09:10:58+08:00",
+   "categories": [
+    "熱爆話題"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "hk",
+   "kept": true,
+   "drop_reason": "",
+   "title": "青衣西草灣路單車漢遭重型貨車撞倒輾過 昏迷送院不治",
+   "link": "https://www.hk01.com/突發/60428183/青衣西草灣路單車漢遭重型貨車撞倒輾過-昏迷送院不治",
+   "summary": "",
+   "published": "2027-01-02T09:05:00+08:00",
+   "categories": [
+    "突發"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（財經快訊）",
+   "title": "世界黃金協會展望2027年︰金價上行空間或大於下行風險",
+   "link": "https://www.hk01.com/財經快訊/60428178/世界黃金協會展望2027年-金價上行空間或大於下行風險",
+   "summary": "",
+   "published": "2027-01-02T09:04:08+08:00",
+   "categories": [
+    "財經快訊"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "intl",
+   "kept": true,
+   "drop_reason": "",
+   "title": "華強北AI耳機實測 內建AI助理可即時翻譯還能拍片 成本不到¥200",
+   "link": "https://www.hk01.com/北上廣東/60428071/華強北ai耳機實測-內建ai助理可即時翻譯還能拍片-成本不到-200",
+   "summary": "",
+   "published": "2027-01-02T09:00:56+08:00",
+   "categories": [
+    "北上廣東"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（01專欄）",
+   "title": "中巴航天合作突破天花板 少數族裔青年迎太空機遇｜利哲宏",
+   "link": "https://www.hk01.com/01專欄/60427222/中巴航天合作突破天花板-少數族裔青年迎太空機遇-利哲宏",
+   "summary": "",
+   "published": "2027-01-02T09:00:49+08:00",
+   "categories": [
+    "01專欄"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "【今日當年】「叮噹」林保全逝世 棄銀行工入行成洪金寶御用配音",
+   "link": "https://www.hk01.com/即時娛樂/60428030/今日當年-叮噹-林保全逝世-棄銀行工入行成洪金寶御用配音",
+   "summary": "",
+   "published": "2027-01-02T09:00:12+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（跑步）",
+   "title": "渣打馬拉松．親民碳板跑鞋推薦｜教練解構配速門檻 三類跑手慎選",
+   "link": "https://www.hk01.com/跑步/60428143/渣打馬拉松-親民碳板跑鞋推薦-教練解構配速門檻-三類跑手慎選",
+   "summary": "",
+   "published": "2027-01-02T09:00:05+08:00",
+   "categories": [
+    "跑步"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
    "region": "intl",
    "kept": true,
    "drop_reason": "",
@@ -2160,7 +5577,7 @@
    "drop_reason": "非港聞／國際新聞版（即時娛樂）",
    "title": "TVB小花豪宅｜陳懿德住獨立屋 何依婷擁樓王 胡美貽進駐4億大宅",
    "link": "https://www.hk01.com/即時娛樂/60428015/tvb小花豪宅-陳懿德住獨立屋-何依婷擁樓王-胡美貽進駐4億大宅",
-   "summary": "",
+   "summary": "近年唔少TVB小花及前小花都嫁入豪門、撻着富三代或本身家底豐厚，一眾「富貴人妻」與「隱形富婆」不時在社交平台分享生活日常，意外曝光其奢華居所",
    "published": "2027-01-02T08:00:18+08:00",
    "categories": [
     "即時娛樂"
@@ -2218,10 +5635,10 @@
    "region": "intl",
    "kept": true,
    "drop_reason": "",
-   "title": "特朗普及以軍證實對伊朗發動新輪空襲 伊朗向以方發射導彈｜最新",
-   "link": "https://www.hk01.com/即時國際/60428171/特朗普及以軍證實對伊朗發動新輪空襲-伊朗向以方發射導彈-最新",
+   "title": "美軍以色列空襲伊朗 美媒Axios：穆傑塔巴「或已葬身瓦礫」",
+   "link": "https://www.hk01.com/即時國際/60428171/美軍以色列空襲伊朗-美媒axios-穆傑塔巴-或已葬身瓦礫",
    "summary": "路透社引述伊朗半官方法爾斯通訊社（Fars）及伊朗國家電視台報道，伊朗首都德黑蘭及東北部城市馬什哈德（Mashhad）等地1月2日傳出爆炸聲。美媒Axio",
-   "published": "2027-01-02T07:40:11+08:00",
+   "published": "2027-01-02T17:11:48+08:00",
    "categories": [
     "即時國際"
    ],
@@ -2248,8 +5665,8 @@
    "region": "hk",
    "kept": true,
    "drop_reason": "",
-   "title": "有片｜葵涌祖堯邨電毯疑過熱起火 住戶帶同母親女兒等走火警",
-   "link": "https://www.hk01.com/突發/60428174/有片-葵涌祖堯邨電毯疑過熱起火-住戶帶同母親女兒等走火警",
+   "title": "有片｜葵涌祖堯邨電毯疑短路起火 住戶帶同母親女兒等走火警",
+   "link": "https://www.hk01.com/突發/60428174/有片-葵涌祖堯邨電毯疑短路起火-住戶帶同母親女兒等走火警",
    "summary": "",
    "published": "2027-01-02T07:07:48+08:00",
    "categories": [
@@ -2475,7 +5892,7 @@
    "drop_reason": "非港聞／國際新聞版（眾樂迷）",
    "title": "叱咤2026｜炎明熹同TVB終破冰 被採訪Gigi驚問：真係可以咩？",
    "link": "https://www.hk01.com/眾樂迷/60428154/叱咤2026-炎明熹同tvb終破冰-被採訪gigi驚問-真係可以咩",
-   "summary": "炎明熹（Gigi）於《叱咤頒獎典禮2026》奪得十大第二位，在後台接受包括TVB娛樂新聞台在內的多間傳媒訪問。當年Gigi在TVB被雪藏時，TVB連派人探訪也",
+   "summary": "",
    "published": "2027-01-02T01:22:30+08:00",
    "categories": [
     "眾樂迷"
@@ -2550,7 +5967,7 @@
    "drop_reason": "非港聞／國際新聞版（數碼生活）",
    "title": "八達通舊卡2027即將失效快換！到期不換將付行政費！免費換卡攻略",
    "link": "https://www.hk01.com/數碼生活/60427802/八達通舊卡2027即將失效快換-到期不換將付行政費-免費換卡攻略",
-   "summary": "",
+   "summary": "八達通舊卡2027即將失效，舊批次快換卡！到期不換將付行政費！八達通換卡計劃持續推進，下一批舊版實體卡最快將於2027年1月30日正式失效，緊接另一",
    "published": "2027-01-02T00:01:12+08:00",
    "categories": [
     "數碼生活"
@@ -2565,7 +5982,7 @@
    "drop_reason": "非港聞／國際新聞版（即時娛樂）",
    "title": "犯罪者們｜19歲女遭恐怖情人僅用1分鐘割頭 兇手捧頭吻別極變態",
    "link": "https://www.hk01.com/即時娛樂/60428097/犯罪者們-19歲女遭恐怖情人僅用1分鐘割頭-兇手捧頭吻別極變態",
-   "summary": "",
+   "summary": "香港開埠百多年來，發生過多宗震驚全港、至今仍充滿謎團的離奇命案，當中更有不少案件被拍成經典電影。由花家姐聯同楊潮凱、敖嘉年主持的HOY TV節",
    "published": "2027-01-02T00:00:11+08:00",
    "categories": [
     "即時娛樂"
@@ -2655,7 +6072,7 @@
    "drop_reason": "非港聞／國際新聞版（眾樂迷）",
    "title": "叱咤2026｜姜濤締造7連霸神話兼5奪男歌手 曾受盡網絡攻擊想退圈",
    "link": "https://www.hk01.com/眾樂迷/60426897/叱咤2026-姜濤締造7連霸神話兼5奪男歌手-曾受盡網絡攻擊想退圈",
-   "summary": "《2026年度叱咤樂壇流行榜頒獎典禮》於元旦夜（1日）舉行。MIRROR 人氣王姜濤再度寫下香港樂壇歷史新頁。即使在2026年未有推出全新個人單曲，單憑",
+   "summary": "",
    "published": "2027-01-01T23:20:47+08:00",
    "categories": [
     "眾樂迷"
@@ -2790,7 +6207,7 @@
    "drop_reason": "非港聞／國際新聞版（眾樂迷）",
    "title": "叱咤2026｜黃偉文讚海外歌手為廣東歌做事 公開控訴林海峰沒出力",
    "link": "https://www.hk01.com/眾樂迷/60428142/叱咤2026-黃偉文讚海外歌手為廣東歌做事-公開控訴林海峰沒出力",
-   "summary": "《2026年度叱咤樂壇流行榜頒獎典禮》今晚舉行，著名填詞人黃偉文（Wyman）奪得「叱咤樂壇填詞人大獎」後透過片段發表感言。片中黃偉文身穿粉紅色毛",
+   "summary": "",
    "published": "2027-01-01T22:28:56+08:00",
    "categories": [
     "眾樂迷"
@@ -2820,7 +6237,7 @@
    "drop_reason": "非港聞／國際新聞版（眾樂迷）",
    "title": "叱咤樂壇流行榜頒獎典禮2026｜得獎名單直播即時更新",
    "link": "https://www.hk01.com/眾樂迷/60428095/叱咤樂壇流行榜頒獎典禮2026-得獎名單直播即時更新",
-   "summary": "《2026年度叱咤樂壇流行榜頒獎典禮》於今晚（2027年1月1日）假亞洲國際博覽館隆重舉行，本屆主題為「我攬你」，以音樂傳遞陪伴、支持與鼓勵的力量",
+   "summary": "",
    "published": "2027-01-01T23:41:04+08:00",
    "categories": [
     "眾樂迷"
@@ -2851,7 +6268,7 @@
    "title": "鄭世豪離巢後轉行 遊米蘭被誤認20歲：地勤妹妹攞起Passport呆咗",
    "link": "https://www.hk01.com/即時娛樂/60428090/鄭世豪離巢後轉行-遊米蘭被誤認20歲-地勤妹妹攞起passport呆咗",
    "summary": "",
-   "published": "2027-01-01T22:00:24+08:00",
+   "published": "2027-01-02T14:30:47+08:00",
    "categories": [
     "即時娛樂"
    ],
@@ -2895,7 +6312,7 @@
    "drop_reason": "非港聞／國際新聞版（眾樂迷）",
    "title": "叱咤2026｜MC張天賦疑寸Ian陳卓賢：我folder入面冇幾百隻demo",
    "link": "https://www.hk01.com/眾樂迷/60428137/叱咤2026-mc張天賦疑寸ian陳卓賢-我folder入面冇幾百隻demo",
-   "summary": "MC張天賦今日在《叱咤樂壇流行榜頒獎典禮 2027》憑《男人怎可以》「專業推介叱咤十大」第八位，台上得獎後，當然要答謝幕後功臣，但其中兩句就令不",
+   "summary": "",
    "published": "2027-01-01T21:40:59+08:00",
    "categories": [
     "眾樂迷"
@@ -3840,7 +7257,7 @@
    "drop_reason": "",
    "title": "微信「刷掌支付」攻入澳門跨境渡輪 據悉視運作情況或拓展至香港",
    "link": "https://www.hk01.com/社會新聞/60427078/微信-刷掌支付-攻入澳門跨境渡輪-據悉視運作情況或拓展至香港",
-   "summary": "【跨年／除夕／元旦／微信／WeChat／刷掌支付】香港未來將引入「刷掌支付」？微信由今年12月底起，在澳門內港往來珠海灣仔的跨境航線引入「刷掌支",
+   "summary": "",
    "published": "2027-01-01T16:40:43+08:00",
    "categories": [
     "社會新聞"
@@ -3960,7 +7377,7 @@
    "drop_reason": "",
    "title": "英媒：黑客迅速開發工具 3.5億部iPhone或遭入侵 不點擊也中招",
    "link": "https://www.hk01.com/即時國際/60428065/英媒-黑客迅速開發工具-3-5億部iphone或遭入侵-不點擊也中招",
-   "summary": "路透社12月31日引述研究報道，黑客正迅速開發出可能危及3.5億部iPhone安全的攻擊程式。在最壞的情況下，即使iPhone用戶沒有點擊連結或下載檔案，都",
+   "summary": "",
    "published": "2027-01-01T16:09:33+08:00",
    "categories": [
     "即時國際"
@@ -4905,7 +8322,7 @@
    "drop_reason": "非港聞／國際新聞版（即時娛樂）",
    "title": "岑珈其轉行做工友 演藝陷寒冬 集10類車牌後再考獲「平安卡」",
    "link": "https://www.hk01.com/即時娛樂/60428009/岑珈其轉行做工友-演藝陷寒冬-集10類車牌後再考獲-平安卡",
-   "summary": "近年演藝圈陷入寒冬，影視製作量銳減，不少藝人都趁空檔增值自己兼鋪好後路。憑ViuTV綜藝《膠戰》成功入屋、身為兩子之父的岑珈其，繼早前成功集齊",
+   "summary": "",
    "published": "2027-01-01T12:25:39+08:00",
    "categories": [
     "即時娛樂"
@@ -4939,6 +8356,21 @@
    "published": "2027-01-01T12:08:11+08:00",
    "categories": [
     "社會新聞"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
+   "title": "港女生稱住獨立屋嫌男友住居屋！交往7個月逼搬遭拒 網民籲分手",
+   "link": "https://www.hk01.com/熱爆話題/60427502/港女生稱住獨立屋嫌男友住居屋-交往7個月逼搬遭拒-網民籲分手",
+   "summary": "",
+   "published": "2027-01-02T12:02:03+08:00",
+   "categories": [
+    "熱爆話題"
    ],
    "via": "text"
   },
@@ -5145,7 +8577,7 @@
    "drop_reason": "",
    "title": "2027元旦BB｜「搶閘」男嬰提早3周出世 媽媽：令家庭更圓滿熱鬧",
    "link": "https://www.hk01.com/突發/60427974/2027元旦bb-搶閘-男嬰提早3周出世-媽媽-令家庭更圓滿熱鬧",
-   "summary": "2027年元旦，本港迎來5位搶閘「元旦嬰兒」。其中搶在最前、於今日凌晨零時零分零秒，在香港中文大學醫院順產出世的B仔，是父母的第三胎；加上兩個",
+   "summary": "",
    "published": "2027-01-01T11:28:10+08:00",
    "categories": [
     "突發"
@@ -5295,7 +8727,7 @@
    "drop_reason": "",
    "title": "灣仔奪命車禍｜來港跨年倒數內地女身亡 64歲的士司機涉危駕被捕",
    "link": "https://www.hk01.com/突發/60427966/灣仔奪命車禍-來港跨年倒數內地女身亡-64歲的士司機涉危駕被捕",
-   "summary": "元旦（1月1日）凌晨灣仔發生致命車禍，一名30歲內地女子來港跨年，倒數後前往搭巴士返深圳，期間懷疑衝出過馬路時遭一輛的士撞斃。警方經調查後，",
+   "summary": "",
    "published": "2027-01-01T10:47:24+08:00",
    "categories": [
     "突發"
@@ -5595,7 +9027,7 @@
    "drop_reason": "",
    "title": "有片｜港鐵旺角站男乘客點線香 被職員勸阻 淡定回應：唔使緊張",
    "link": "https://www.hk01.com/突發/60427954/有片-港鐵旺角站男乘客點線香-被職員勸阻-淡定回應-唔使緊張",
-   "summary": "港鐵旺角站今日（2027年1月1月）清晨5時許發生離奇事件。社交媒體Facebook流傳一段影片，顯示一名男子在往黃埔方向的月台上欲點線香，被港鐵職員勸",
+   "summary": "",
    "published": "2027-01-01T09:35:11+08:00",
    "categories": [
     "突發"
@@ -5822,6 +9254,21 @@
    "link": "https://www.hk01.com/即時娛樂/60427662/石天欣發長文揭離婚被逼-只准生仔-細數4大tvb苦命小花悲慘史",
    "summary": "",
    "published": "2027-01-01T08:30:38+08:00",
+   "categories": [
+    "即時娛樂"
+   ],
+   "via": "text"
+  },
+  {
+   "source_id": "hk01",
+   "source": "香港01",
+   "region": "",
+   "kept": false,
+   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
+   "title": "「第一代玉女掌門人」森森激罕返港 曾托肥姐向鄭少秋傳分手信",
+   "link": "https://www.hk01.com/即時娛樂/60427638/第一代玉女掌門人-森森激罕返港-曾托肥姐向鄭少秋傳分手信",
+   "summary": "",
+   "published": "2027-01-02T12:30:16+08:00",
    "categories": [
     "即時娛樂"
    ],
@@ -6150,7 +9597,7 @@
    "drop_reason": "",
    "title": "結伴到灣仔看完煙花 元旦醉女疑衝出馬路遭的士撞傷 昏迷送院亡",
    "link": "https://www.hk01.com/突發/60427938/結伴到灣仔看完煙花-元旦醉女疑衝出馬路遭的士撞傷-昏迷送院亡",
-   "summary": "灣仔發生致命車禍。今日元旦（1月1日）凌晨3時41分，一輛的士沿告士打道往金鐘方向行駛，至告士打道123號舊灣仔警署對開收掣不及，撞倒一名由欄杆",
+   "summary": "",
    "published": "2027-01-01T04:41:18+08:00",
    "categories": [
     "突發"
@@ -9450,7 +12897,7 @@
    "drop_reason": "非港聞／國際新聞版（01偵查）",
    "title": "飛鵝山工傷｜一文看清調查報道 與詐騙園區、黑錢、議員有何關係",
    "link": "https://www.hk01.com/01偵查/60427519/飛鵝山工傷-一文看清調查報道-與詐騙園區-黑錢-議員有何關係",
-   "summary": "",
+   "summary": "飛鵝山芙蓉泌村2026年12月28日致命工業意外，六名非法勞工做未經批准的斜坡工程，其後斜坡倒塌，一人遭塌下的泥石活埋致死。警方共拘捕17人，包括",
    "published": "2026-12-31T16:40:35+08:00",
    "categories": [
     "01偵查"
@@ -12259,2031 +15706,6 @@
    "published": "2026-12-30T21:02:10+08:00",
    "categories": [
     "熱爆話題"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（01TV）",
-   "title": "周美鳳港人生｜親身走過鬼門關 才明白生命何其脆弱",
-   "link": "https://www.hk01.com/01TV/60417875/周美鳳港人生-親身走過鬼門關-才明白生命何其脆弱",
-   "summary": "",
-   "published": "2026-12-30T21:01:33+08:00",
-   "categories": [
-    "01TV"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "今日新聞8分鐘｜日籍男港鐵放「詐彈」被捕｜劉馬車連環非禮12女",
-   "link": "https://www.hk01.com/社會新聞/60427456/今日新聞8分鐘-日籍男港鐵放-詐彈-被捕-劉馬車連環非禮12女",
-   "summary": "",
-   "published": "2026-12-30T21:00:24+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "犯罪者們｜藍田童黨虐殺230磅少女溶屍案 誤信減肥被騙落入魔窟",
-   "link": "https://www.hk01.com/即時娛樂/60427417/犯罪者們-藍田童黨虐殺230磅少女溶屍案-誤信減肥被騙落入魔窟",
-   "summary": "",
-   "published": "2026-12-30T21:00:17+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "美媒爆黃仁勳黃樂婚外情內幕：足跡遍及5城市 在英偉達總部接待",
-   "link": "https://www.hk01.com/即時國際/60427499/美媒爆黃仁勳黃樂婚外情內幕-足跡遍及5城市-在英偉達總部接待",
-   "summary": "",
-   "published": "2026-12-30T20:59:27+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "珍惜生命｜西環均益大廈男子燒炭亡 妻子揭發報案惜太遲",
-   "link": "https://www.hk01.com/突發/60427504/珍惜生命-西環均益大廈男子燒炭亡-妻子揭發報案惜太遲",
-   "summary": "",
-   "published": "2026-12-30T20:54:30+08:00",
-   "categories": [
-    "突發"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（01偵查）",
-   "title": "飛鵝山工傷｜芙蓉泌村王氏家族8年買14億元香港資產 做半個馬主",
-   "link": "https://www.hk01.com/01偵查/60427496/飛鵝山工傷-芙蓉泌村王氏家族8年買14億元香港資產-做半個馬主",
-   "summary": "",
-   "published": "2026-12-30T20:51:15+08:00",
-   "categories": [
-    "01偵查"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "央視跨年晚會公布港星陣容 甄子丹領軍王祖藍李若彤何超蓮齊聚",
-   "link": "https://www.hk01.com/即時娛樂/60427422/央視跨年晚會公布港星陣容-甄子丹領軍王祖藍李若彤何超蓮齊聚",
-   "summary": "",
-   "published": "2026-12-30T20:45:42+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "社工新守則｜註冊局稱客觀演繹維護人權等理想 六成意見支持修訂",
-   "link": "https://www.hk01.com/社會新聞/60427501/社工新守則-註冊局稱客觀演繹維護人權等理想-六成意見支持修訂",
-   "summary": "",
-   "published": "2026-12-30T20:44:34+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（知性女生）",
-   "title": "年末斷捨離清單！研究揭雜物推高壓力 最該清走的10大物件助減壓",
-   "link": "https://www.hk01.com/知性女生/541456/年末斷捨離清單-研究揭雜物推高壓力-最該清走的10大物件助減壓",
-   "summary": "",
-   "published": "2026-12-30T20:30:59+08:00",
-   "categories": [
-    "知性女生"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
-   "title": "是海報還是甜筒？神級平面廣告捲起即變雪糕 零文字秒吸路人眼球",
-   "link": "https://www.hk01.com/熱爆話題/60426406/是海報還是甜筒-神級平面廣告捲起即變雪糕-零文字秒吸路人眼球",
-   "summary": "",
-   "published": "2026-12-30T20:30:54+08:00",
-   "categories": [
-    "熱爆話題"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "中國雙軌推進六代機兩年內密集試飛 美軍F-47為何面臨追趕壓力？",
-   "link": "https://www.hk01.com/即時中國/60427257/中國雙軌推進六代機兩年內密集試飛-美軍f-47為何面臨追趕壓力",
-   "summary": "",
-   "published": "2026-12-30T20:30:24+08:00",
-   "categories": [
-    "即時中國"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（電影）",
-   "title": "傳IShowSpeed將加入《復仇者聯盟6》 飾演動畫「蜘蛛俠」Miles",
-   "link": "https://www.hk01.com/電影/60427378/傳ishowspeed將加入-復仇者聯盟6-飾演動畫-蜘蛛俠-miles",
-   "summary": "",
-   "published": "2026-12-30T20:30:04+08:00",
-   "categories": [
-    "電影"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "九巴城巴嶼巴1.3起加價 城巴額外燃油開支3億 附新車費搜尋連結",
-   "link": "https://www.hk01.com/社會新聞/60427472/九巴城巴嶼巴1-3起加價-城巴額外燃油開支3億-附新車費搜尋連結",
-   "summary": "",
-   "published": "2026-12-30T20:29:41+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "北都｜教育大學、嶺南大學向教育局提交申請 擬進駐洪水橋大學城",
-   "link": "https://www.hk01.com/社會新聞/60427493/北都-教育大學-嶺南大學向教育局提交申請-擬進駐洪水橋大學城",
-   "summary": "",
-   "published": "2026-12-30T20:22:24+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "呂慧儀曬《愛回家》聚會飲茶大合照 劉丹精神奕奕齊賀李泳豪奪獎",
-   "link": "https://www.hk01.com/即時娛樂/60427470/呂慧儀曬-愛回家-聚會飲茶大合照-劉丹精神奕奕齊賀李泳豪奪獎",
-   "summary": "",
-   "published": "2026-12-30T20:15:06+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "警深水埗楓樹街遊樂場打擊街頭賭博 拘4男檢賭具現金",
-   "link": "https://www.hk01.com/突發/60427487/警深水埗楓樹街遊樂場打擊街頭賭博-拘4男檢賭具現金",
-   "summary": "",
-   "published": "2026-12-30T20:11:44+08:00",
-   "categories": [
-    "突發"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "傳南大碎屍案91歲兇手落網 南京警未「闢謠」僅稱持續盯辦惹期待",
-   "link": "https://www.hk01.com/即時中國/60427497/傳南大碎屍案91歲兇手落網-南京警未-闢謠-僅稱持續盯辦惹期待",
-   "summary": "",
-   "published": "2026-12-30T20:08:51+08:00",
-   "categories": [
-    "即時中國"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（01TV）",
-   "title": "陳懿德開派對 周志文「求婚對象」曝光｜周柏豪疑似浴袍片瘋傳",
-   "link": "https://www.hk01.com/01TV/60427485/陳懿德開派對-周志文-求婚對象-曝光-周柏豪疑似浴袍片瘋傳",
-   "summary": "",
-   "published": "2026-12-30T20:00:49+08:00",
-   "categories": [
-    "01TV"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "朝鮮改組領導層 朱昌日任最高人民會議議長 金正恩重整權力核心",
-   "link": "https://www.hk01.com/即時國際/60427400/朝鮮改組領導層-朱昌日任最高人民會議議長-金正恩重整權力核心",
-   "summary": "",
-   "published": "2026-12-30T20:00:41+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "徐小鳳契女麥家瑜拒靠父蔭 自爆曾零收入低谷幸獲胞姊回港扶一把",
-   "link": "https://www.hk01.com/即時娛樂/60427413/徐小鳳契女麥家瑜拒靠父蔭-自爆曾零收入低谷幸獲胞姊回港扶一把",
-   "summary": "",
-   "published": "2026-12-30T19:45:51+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（知性女生）",
-   "title": "東京秋葉原站76年牛奶店無限期休業!80歲社長揭原因 杜如風曾激讚",
-   "link": "https://www.hk01.com/知性女生/60427482/東京秋葉原站76年牛奶店無限期休業-80歲社長揭原因-杜如風曾激讚",
-   "summary": "",
-   "published": "2026-12-30T19:41:16+08:00",
-   "categories": [
-    "知性女生"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（01偵查）",
-   "title": "飛鵝山工傷｜涉詐騙園區芙蓉泌村創辦人 告渣打還四億洗黑錢資金",
-   "link": "https://www.hk01.com/01偵查/60427475/飛鵝山工傷-涉詐騙園區芙蓉泌村創辦人-告渣打還四億洗黑錢資金",
-   "summary": "",
-   "published": "2026-12-30T19:33:21+08:00",
-   "categories": [
-    "01偵查"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "佐敦官涌街市元旦起關閉 九成商戶交吉離場 肉檔老闆趁結業退休",
-   "link": "https://www.hk01.com/社會新聞/60427488/佐敦官涌街市元旦起關閉-九成商戶交吉離場-肉檔老闆趁結業退休",
-   "summary": "",
-   "published": "2026-12-30T19:31:45+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "許紹雄愛女許惠菁傳撻著劉浩龍 老闆林盛斌：就算係真都係好嘢",
-   "link": "https://www.hk01.com/即時娛樂/60427492/許紹雄愛女許惠菁傳撻著劉浩龍-老闆林盛斌-就算係真都係好嘢",
-   "summary": "",
-   "published": "2026-12-30T19:30:38+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "歷時近1年大修！山東艦半出塢引發升級猜測 能否兼容殲-35成焦點",
-   "link": "https://www.hk01.com/即時中國/60427365/歷時近1年大修-山東艦半出塢引發升級猜測-能否兼容殲-35成焦點",
-   "summary": "",
-   "published": "2026-12-30T19:30:00+08:00",
-   "categories": [
-    "即時中國"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（環球趣聞）",
-   "title": "《哈利波特》HBO劇集版片場設真學校 330名童星邊拍攝邊上課",
-   "link": "https://www.hk01.com/環球趣聞/60427489/哈利波特-hbo劇集版片場設真學校-330名童星邊拍攝邊上課",
-   "summary": "",
-   "published": "2026-12-30T19:27:15+08:00",
-   "categories": [
-    "環球趣聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "有片｜土瓜灣立基大廈單位起火 冒大量濃煙 消防升雲梯開喉救熄",
-   "link": "https://www.hk01.com/突發/60427494/有片-土瓜灣立基大廈單位起火-冒大量濃煙-消防升雲梯開喉救熄",
-   "summary": "",
-   "published": "2026-12-30T19:23:54+08:00",
-   "categories": [
-    "突發"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "洪磊升任中國外交部副部長 曾任新聞發言人及駐芝加哥總領事",
-   "link": "https://www.hk01.com/即時中國/60427490/洪磊升任中國外交部副部長-曾任新聞發言人及駐芝加哥總領事",
-   "summary": "",
-   "published": "2026-12-30T19:17:45+08:00",
-   "categories": [
-    "即時中國"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "惠英紅長文賀張凌赫29歲生日 期待合作更甜喊：My No.18 baby",
-   "link": "https://www.hk01.com/即時娛樂/60427396/惠英紅長文賀張凌赫29歲生日-期待合作更甜喊-my-no-18-baby",
-   "summary": "",
-   "published": "2026-12-30T21:30:40+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（環球趣聞）",
-   "title": "執到寶 英國12歲女童沙灘尋獲70萬年前猛獁象牙 險當石頭扔回海",
-   "link": "https://www.hk01.com/環球趣聞/60427469/執到寶-英國12歲女童沙灘尋獲70萬年前猛獁象牙-險當石頭扔回海",
-   "summary": "",
-   "published": "2026-12-30T19:15:06+08:00",
-   "categories": [
-    "環球趣聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "黎姿為父親與胞弟黎嬰齊慶生 銀髮黎父戴派對眼鏡鬼馬精靈",
-   "link": "https://www.hk01.com/即時娛樂/60427358/黎姿為父親與胞弟黎嬰齊慶生-銀髮黎父戴派對眼鏡鬼馬精靈",
-   "summary": "",
-   "published": "2026-12-30T19:15:01+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
-   "title": "美夫婦暴雪夜臨時改道 遇墮冰湖男女3分鐘救起 鄰居登門揭真相",
-   "link": "https://www.hk01.com/熱爆話題/60427169/美夫婦暴雪夜臨時改道-遇墮冰湖男女3分鐘救起-鄰居登門揭真相",
-   "summary": "",
-   "published": "2026-12-30T19:02:36+08:00",
-   "categories": [
-    "熱爆話題"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（財經快訊）",
-   "title": "青年失業率15% GDP升5%市民無感！3個失業1個齋等半年｜2026回顧",
-   "link": "https://www.hk01.com/財經快訊/60427427/青年失業率15-gdp升5-市民無感-3個失業1個齋等半年-2026回顧",
-   "summary": "",
-   "published": "2026-12-30T19:02:21+08:00",
-   "categories": [
-    "財經快訊"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（01專欄）",
-   "title": "高市內閣三個月內損兩將：醜聞一再重演，首相難辭其咎｜張遠深",
-   "link": "https://www.hk01.com/01專欄/60426891/高市內閣三個月內損兩將-醜聞一再重演-首相難辭其咎-張遠深",
-   "summary": "",
-   "published": "2026-12-30T19:00:53+08:00",
-   "categories": [
-    "01專欄"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（財經快訊）",
-   "title": "港人網購北移400億 本地零售失一成 旅客旺丁不旺財｜2026回顧",
-   "link": "https://www.hk01.com/財經快訊/60427437/港人網購北移400億-本地零售失一成-旅客旺丁不旺財-2026回顧",
-   "summary": "",
-   "published": "2026-12-30T19:00:38+08:00",
-   "categories": [
-    "財經快訊"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "假HR中介訛稱代辦外勞簽證 17內地男失$60萬 警拘董事等4人",
-   "link": "https://www.hk01.com/突發/60427458/假hr中介訛稱代辦外勞簽證-17內地男失-60萬-警拘董事等4人",
-   "summary": "",
-   "published": "2026-12-30T19:00:32+08:00",
-   "categories": [
-    "突發"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（大國小事）",
-   "title": "內地「羊蹄美甲」迎羊年爆紅 分叉造型單指80元 網民嘲似灰甲",
-   "link": "https://www.hk01.com/大國小事/60427426/內地-羊蹄美甲-迎羊年爆紅-分叉造型單指80元-網民嘲似灰甲",
-   "summary": "",
-   "published": "2026-12-30T19:00:32+08:00",
-   "categories": [
-    "大國小事"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（開罐）",
-   "title": "Google地圖｜不用打電話問家人到家沒 3步驟分享即時位置更安心",
-   "link": "https://www.hk01.com/開罐/60426596/google地圖-不用打電話問家人到家沒-3步驟分享即時位置更安心",
-   "summary": "",
-   "published": "2026-12-31T19:00:58+08:00",
-   "categories": [
-    "開罐"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（開罐）",
-   "title": "Apple更新過時產品名單 兩款經典iPhone確定淘汰 官方停止維修",
-   "link": "https://www.hk01.com/開罐/60424702/apple更新過時產品名單-兩款經典iphone確定淘汰-官方停止維修",
-   "summary": "",
-   "published": "2026-12-30T19:00:25+08:00",
-   "categories": [
-    "開罐"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "李治廷中秋做人父 王鷗坦承獨自撫養 馮薪朵未婚生子",
-   "link": "https://www.hk01.com/即時娛樂/60425805/李治廷中秋做人父-王鷗坦承獨自撫養-馮薪朵未婚生子",
-   "summary": "",
-   "published": "2026-12-30T19:00:20+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Google兩AI模型程式碼遭盜竊 專家憂權重外泄成黑客犯罪工具",
-   "link": "https://www.hk01.com/即時國際/60427455/google兩ai模型程式碼遭盜竊-專家憂權重外泄成黑客犯罪工具",
-   "summary": "",
-   "published": "2026-12-30T18:59:18+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "美國加州女司機開Tesla自動駕駛 公路飛馳呼呼大睡涉違規｜有片",
-   "link": "https://www.hk01.com/即時國際/60427443/美國加州女司機開tesla自動駕駛-公路飛馳呼呼大睡涉違規-有片",
-   "summary": "",
-   "published": "2026-12-30T18:55:16+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "垃圾車司機倒車撞斃過路九旬婦 官指被告無觀察顯示器 囚14月",
-   "link": "https://www.hk01.com/社會新聞/60427480/垃圾車司機倒車撞斃過路九旬婦-官指被告無觀察顯示器-囚14月",
-   "summary": "",
-   "published": "2026-12-30T18:46:34+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "于正爆內地娛樂圈「四大癲公」引全網競猜 網民反嘲：自己都幾癲",
-   "link": "https://www.hk01.com/即時娛樂/60427340/于正爆內地娛樂圈-四大癲公-引全網競猜-網民反嘲-自己都幾癲",
-   "summary": "",
-   "published": "2026-12-30T18:45:52+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "流感｜保良局何壽南小學6歲男童無打疫苗 染甲流併發腦病變危殆",
-   "link": "https://www.hk01.com/社會新聞/60427474/流感-保良局何壽南小學6歲男童無打疫苗-染甲流併發腦病變危殆",
-   "summary": "",
-   "published": "2026-12-30T18:44:56+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "蕭亞軒傳快花光母親7000萬遺產 靠弟弟金援度日 經理人火速駁斥",
-   "link": "https://www.hk01.com/即時娛樂/60427232/蕭亞軒傳快花光母親7000萬遺產-靠弟弟金援度日-經理人火速駁斥",
-   "summary": "",
-   "published": "2026-12-30T18:30:41+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
-   "title": "「黃金辣椒醬」騙局再現 誤信網友隨時失畢生積蓄 詐騙套路曝光",
-   "link": "https://www.hk01.com/熱爆話題/60427178/黃金辣椒醬-騙局再現-誤信網友隨時失畢生積蓄-詐騙套路曝光",
-   "summary": "",
-   "published": "2026-12-30T18:30:02+08:00",
-   "categories": [
-    "熱爆話題"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（環球趣聞）",
-   "title": "東京銀座廁所一地衛生巾垃圾 網民嘆「整潔日本」形象不再｜有片",
-   "link": "https://www.hk01.com/環球趣聞/60427457/東京銀座廁所一地衛生巾垃圾-網民嘆-整潔日本-形象不再-有片",
-   "summary": "",
-   "published": "2026-12-30T18:25:54+08:00",
-   "categories": [
-    "環球趣聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（財經快訊）",
-   "title": "The North Face逆市求生推「露臍羽絨」 炒至逾四千人仔仍斷貨",
-   "link": "https://www.hk01.com/財經快訊/60427466/the-north-face逆市求生推-露臍羽絨-炒至逾四千人仔仍斷貨",
-   "summary": "",
-   "published": "2026-12-30T18:24:52+08:00",
-   "categories": [
-    "財經快訊"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "堂本光一宣布當爸 47歲喜迎一胎 傳閃婚《花樣男子》佐藤惠1年",
-   "link": "https://www.hk01.com/即時娛樂/60427428/堂本光一宣布當爸-47歲喜迎一胎-傳閃婚-花樣男子-佐藤惠1年",
-   "summary": "",
-   "published": "2026-12-30T18:15:41+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（知性女生）",
-   "title": "MBC歌謠大祭典2026除夕直播懶人包｜Karina珉豪搭檔、38組演出",
-   "link": "https://www.hk01.com/知性女生/60422438/mbc歌謠大祭典2026除夕直播懶人包-karina珉豪搭檔-38組演出",
-   "summary": "",
-   "published": "2026-12-30T18:11:05+08:00",
-   "categories": [
-    "知性女生"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
-   "title": "香港機場驚現4個電動行李喼遭棄置 估值逾萬元！目擊港人揭內情",
-   "link": "https://www.hk01.com/熱爆話題/60427370/香港機場驚現4個電動行李喼遭棄置-估值逾萬元-目擊港人揭內情",
-   "summary": "",
-   "published": "2026-12-30T18:02:21+08:00",
-   "categories": [
-    "熱爆話題"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（藝文中國）",
-   "title": "中國領導人為何在元旦而非春節發表賀詞？拆解「雙新年」百年淵源",
-   "link": "https://www.hk01.com/藝文中國/60427296/中國領導人為何在元旦而非春節發表賀詞-拆解-雙新年-百年淵源",
-   "summary": "",
-   "published": "2026-12-30T18:00:31+08:00",
-   "categories": [
-    "藝文中國"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "上海揭黑心販用工業染劑染黃魚 泡10分鐘通體金黃 水沖不掉色",
-   "link": "https://www.hk01.com/即時中國/60427445/上海揭黑心販用工業染劑染黃魚-泡10分鐘通體金黃-水沖不掉色",
-   "summary": "",
-   "published": "2026-12-30T18:00:14+08:00",
-   "categories": [
-    "即時中國"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "2026內娛結婚盤點｜霍啟山婚宴王室雲集 陳牧馳娶33億餐飲千金",
-   "link": "https://www.hk01.com/即時娛樂/60426452/2026內娛結婚盤點-霍啟山婚宴王室雲集-陳牧馳娶33億餐飲千金",
-   "summary": "",
-   "published": "2026-12-30T18:00:01+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "郭富城除夕啟德主場館開跨年騷 體育園籲入場觀眾盡量用公共交通",
-   "link": "https://www.hk01.com/社會新聞/60427429/郭富城除夕啟德主場館開跨年騷-體育園籲入場觀眾盡量用公共交通",
-   "summary": "",
-   "published": "2026-12-30T17:57:13+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "的士司機粗魯卸行李｜運輸署：零容忍違規 營辦商與司機終止關係",
-   "link": "https://www.hk01.com/突發/60427454/的士司機粗魯卸行李-運輸署-零容忍違規-營辦商與司機終止關係",
-   "summary": "",
-   "published": "2026-12-30T17:53:26+08:00",
-   "categories": [
-    "突發"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（國際分析）",
-   "title": "炸彈只扔了32分鐘 算盤卻打到了2028年｜古巴",
-   "link": "https://www.hk01.com/國際分析/60427453/炸彈只扔了32分鐘-算盤卻打到了2028年-古巴",
-   "summary": "",
-   "published": "2026-12-30T17:50:35+08:00",
-   "categories": [
-    "國際分析"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（親子）",
-   "title": "蜆開殼不等於熟透｜開殼即食恐中諾如病毒 開殼多滾30秒才安全",
-   "link": "https://www.hk01.com/親子/60427388/蜆開殼不等於熟透-開殼即食恐中諾如病毒-開殼多滾30秒才安全",
-   "summary": "",
-   "published": "2026-12-30T17:50:33+08:00",
-   "categories": [
-    "親子"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "李家超與緬甸總統敏昂萊會面 倡兩地加強合作打擊跨境詐騙",
-   "link": "https://www.hk01.com/政情/60427450/李家超與緬甸總統敏昂萊會面-倡兩地加強合作打擊跨境詐騙",
-   "summary": "",
-   "published": "2026-12-30T17:48:22+08:00",
-   "categories": [
-    "政情"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "SM宣布與CBX終止合約！EXO由12人變6人團 14年解約時間線一文睇",
-   "link": "https://www.hk01.com/即時娛樂/60427266/sm宣布與cbx終止合約-exo由12人變6人團-14年解約時間線一文睇",
-   "summary": "",
-   "published": "2026-12-30T17:45:35+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時體育）",
-   "title": "2026全球百大帥哥比寧咸高踞第3 8足球員上榜51歲碧咸再入圍",
-   "link": "https://www.hk01.com/即時體育/60427406/2026全球百大帥哥比寧咸高踞第3-8足球員上榜51歲碧咸再入圍",
-   "summary": "",
-   "published": "2026-12-30T17:38:07+08:00",
-   "categories": [
-    "即時體育"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（大國小事）",
-   "title": "山東2歲「壯漢寶寶」高1米重20公斤！媽媽嘆：快抱不動了",
-   "link": "https://www.hk01.com/大國小事/60427424/山東2歲-壯漢寶寶-高1米重20公斤-媽媽嘆-快抱不動了",
-   "summary": "",
-   "published": "2026-12-30T17:36:41+08:00",
-   "categories": [
-    "大國小事"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "石天欣發長文揭離婚真相被逼｢只准生仔｣ 返港伴癌母卻遇前夫偷食",
-   "link": "https://www.hk01.com/即時娛樂/60427306/石天欣發長文揭離婚真相被逼-只准生仔-返港伴癌母卻遇前夫偷食",
-   "summary": "",
-   "published": "2026-12-30T17:35:01+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（食玩買）",
-   "title": "香港旅遊｜內地客帶66支煙入境 收天價罰單崩潰：會留案底？",
-   "link": "https://www.hk01.com/食玩買/60427048/香港旅遊-內地客帶66支煙入境-收天價罰單崩潰-會留案底",
-   "summary": "",
-   "published": "2026-12-30T17:33:51+08:00",
-   "categories": [
-    "食玩買"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（人氣話題）",
-   "title": "台灣藝術家「矽膠加陰毛」雕塑被轟低俗 語音導覽更露骨館方急刪",
-   "link": "https://www.hk01.com/人氣話題/60427321/台灣藝術家-矽膠加陰毛-雕塑被轟低俗-語音導覽更露骨館方急刪",
-   "summary": "",
-   "published": "2026-12-30T17:30:17+08:00",
-   "categories": [
-    "人氣話題"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（穿搭筆記）",
-   "title": "2026回顧｜國際十大時尚事件：Dior公關車禍逝世、復仇裙天價成交",
-   "link": "https://www.hk01.com/穿搭筆記/60427279/2026回顧-國際十大時尚事件-dior公關車禍逝世-復仇裙天價成交",
-   "summary": "",
-   "published": "2026-12-30T17:29:51+08:00",
-   "categories": [
-    "穿搭筆記"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "日本宮崎縣新知事擬設「外國人監督員」 遭網民狠批「歧視」",
-   "link": "https://www.hk01.com/即時國際/60427408/日本宮崎縣新知事擬設-外國人監督員-遭網民狠批-歧視",
-   "summary": "",
-   "published": "2026-12-30T18:00:55+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "小紅書帖文炒作999直升機救援 保安局：非隨傳隨到 濫用或違法",
-   "link": "https://www.hk01.com/社會新聞/60427419/小紅書帖文炒作999直升機救援-保安局-非隨傳隨到-濫用或違法",
-   "summary": "",
-   "published": "2026-12-30T17:24:40+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Meta砸10億美元吞書餵AI 切書脊逐頁掃描 「獸皮紙計劃」內幕曝",
-   "link": "https://www.hk01.com/即時國際/60427376/meta砸10億美元吞書餵ai-切書脊逐頁掃描-獸皮紙計劃-內幕曝",
-   "summary": "",
-   "published": "2026-12-30T17:24:28+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "私家車衝紅燈撼鐵騎夫婦 男事主被拋飛6米亡 司機認危駕囚20月",
-   "link": "https://www.hk01.com/社會新聞/60427449/私家車衝紅燈撼鐵騎夫婦-男事主被拋飛6米亡-司機認危駕囚20月",
-   "summary": "",
-   "published": "2026-12-30T17:23:56+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "海關聯消防葵涌搗鬼油站檢1400公升私油 拘操作員及顧客扣兩車",
-   "link": "https://www.hk01.com/突發/60427394/海關聯消防葵涌搗鬼油站檢1400公升私油-拘操作員及顧客扣兩車",
-   "summary": "",
-   "published": "2026-12-30T17:17:49+08:00",
-   "categories": [
-    "突發"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（財經快訊）",
-   "title": "金管局收逾10宗網安通報 八成直攻銀行系統 兩宗未經授權交易",
-   "link": "https://www.hk01.com/財經快訊/60427440/金管局收逾10宗網安通報-八成直攻銀行系統-兩宗未經授權交易",
-   "summary": "",
-   "published": "2026-12-30T17:15:33+08:00",
-   "categories": [
-    "財經快訊"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "夫妻肺片｜黃翠如大爆蕭正楠廁紙惡行 談性能力阿蕭嚇到當場變面",
-   "link": "https://www.hk01.com/即時娛樂/60427357/夫妻肺片-黃翠如大爆蕭正楠廁紙惡行-談性能力阿蕭嚇到當場變面",
-   "summary": "",
-   "published": "2026-12-30T17:15:00+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時體育）",
-   "title": "WTT2026獎金榜王楚欽十大不入 孫穎莎排第二國乒男將無人入圍",
-   "link": "https://www.hk01.com/即時體育/60427343/wtt2026獎金榜王楚欽十大不入-孫穎莎排第二國乒男將無人入圍",
-   "summary": "",
-   "published": "2026-12-30T17:07:19+08:00",
-   "categories": [
-    "即時體育"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "警搗偷酒集團拘8人 涉偷85支酒值$4萬 備「防盜扣解鎖器」犯案",
-   "link": "https://www.hk01.com/突發/60427391/警搗偷酒集團拘8人-涉偷85支酒值-4萬-備-防盜扣解鎖器-犯案",
-   "summary": "",
-   "published": "2026-12-30T17:06:51+08:00",
-   "categories": [
-    "突發"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
-   "title": "逾10馬騮入火車站抱團取暖！印度寒流氣溫4.5度 乘客暖心零驅趕",
-   "link": "https://www.hk01.com/熱爆話題/60427345/逾10馬騮入火車站抱團取暖-印度寒流氣溫4-5度-乘客暖心零驅趕",
-   "summary": "",
-   "published": "2026-12-30T20:02:16+08:00",
-   "categories": [
-    "熱爆話題"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
-   "title": "結婚3年妻突病危 夫收走鑰匙趕出門兼擬撤銷婚姻！婦聯證實跟進",
-   "link": "https://www.hk01.com/熱爆話題/60427154/結婚3年妻突病危-夫收走鑰匙趕出門兼擬撤銷婚姻-婦聯證實跟進",
-   "summary": "",
-   "published": "2026-12-30T17:02:58+08:00",
-   "categories": [
-    "熱爆話題"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "中國社科院研討沖繩問題 專家：1879年至今領土主權長期未確定",
-   "link": "https://www.hk01.com/即時中國/60427432/中國社科院研討沖繩問題-專家-1879年至今領土主權長期未確定",
-   "summary": "",
-   "published": "2026-12-30T17:00:36+08:00",
-   "categories": [
-    "即時中國"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（01專欄）",
-   "title": "美媒試駕比亞迪被斥「中共宣傳」：「看一眼」都是通敵？｜安經緯",
-   "link": "https://www.hk01.com/01專欄/60426555/美媒試駕比亞迪被斥-中共宣傳-看一眼-都是通敵-安經緯",
-   "summary": "",
-   "published": "2026-12-30T17:00:18+08:00",
-   "categories": [
-    "01專欄"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "比亞迪高層笑談馬斯克15年前嘲諷：不在乎 關稅不會令美企變強大",
-   "link": "https://www.hk01.com/即時國際/60427412/比亞迪高層笑談馬斯克15年前嘲諷-不在乎-關稅不會令美企變強大",
-   "summary": "",
-   "published": "2026-12-30T17:00:06+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（教煮）",
-   "title": "日日吃堅果吞魚油竟白費心機？營養師破解三高和素食Omega-3迷思",
-   "link": "https://www.hk01.com/教煮/60421960/日日吃堅果吞魚油竟白費心機-營養師破解三高和素食omega-3迷思",
-   "summary": "",
-   "published": "2026-12-30T17:00:01+08:00",
-   "categories": [
-    "教煮"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（一物）",
-   "title": "致敬保時捷儀表盤!Singer推Sayyid極簡鈦金屬特別版腕錶 全球15枚",
-   "link": "https://www.hk01.com/一物/60425692/致敬保時捷儀表盤-singer推sayyid極簡鈦金屬特別版腕錶-全球15枚",
-   "summary": "",
-   "published": "2026-12-30T16:50:52+08:00",
-   "categories": [
-    "一物"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（教煮）",
-   "title": "臘腸膶腸｜老字號教揀靚臘腸5招 睇腸衣皺紋！蒸煮前多1步減油膩",
-   "link": "https://www.hk01.com/教煮/60416858/臘腸膶腸-老字號教揀靚臘腸5招-睇腸衣皺紋-蒸煮前多1步減油膩",
-   "summary": "",
-   "published": "2026-12-30T16:46:12+08:00",
-   "categories": [
-    "教煮"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "美軍襲古巴｜特朗普稱美古談判非常好：魯比奧每小時都在聯繫",
-   "link": "https://www.hk01.com/即時國際/60427382/美軍襲古巴-特朗普稱美古談判非常好-魯比奧每小時都在聯繫",
-   "summary": "",
-   "published": "2026-12-30T16:45:58+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "陳穎欣與老公罕有合體放閃 年初澳洲完婚獲Super Girls隊友見證",
-   "link": "https://www.hk01.com/即時娛樂/60427352/陳穎欣與老公罕有合體放閃-年初澳洲完婚獲super-girls隊友見證",
-   "summary": "",
-   "published": "2026-12-30T16:45:27+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（開罐）",
-   "title": "周柏豪捲桃色風波｜私家偵探曝男人出軌5大特徵 作息突變要小心",
-   "link": "https://www.hk01.com/開罐/60427379/周柏豪捲桃色風波-私家偵探曝男人出軌5大特徵-作息突變要小心",
-   "summary": "",
-   "published": "2026-12-30T16:43:56+08:00",
-   "categories": [
-    "開罐"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（地產樓市）",
-   "title": "新地沙田One Centric料下周開價 首批涉70伙 最快1月初賣樓",
-   "link": "https://www.hk01.com/地產樓市/60427420/新地沙田one-centric料下周開價-首批涉70伙-最快1月初賣樓",
-   "summary": "",
-   "published": "2026-12-30T16:41:25+08:00",
-   "categories": [
-    "地產樓市"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（財經快訊）",
-   "title": "AI晶片霸權恐變天？谷歌料自研晶片明年追平英偉達",
-   "link": "https://www.hk01.com/財經快訊/60427323/ai晶片霸權恐變天-谷歌料自研晶片明年追平英偉達",
-   "summary": "",
-   "published": "2026-12-30T16:37:42+08:00",
-   "categories": [
-    "財經快訊"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "美國發布中國軍力報告 指北京未改對台方針 2027建三大戰略能力",
-   "link": "https://www.hk01.com/即時國際/60427338/美國發布中國軍力報告-指北京未改對台方針-2027建三大戰略能力",
-   "summary": "",
-   "published": "2026-12-30T16:36:11+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "男子以女僕打扮入女更衣室自拍 官稱易服癖非犯案理由 囚4星期",
-   "link": "https://www.hk01.com/社會新聞/60427418/男子以女僕打扮入女更衣室自拍-官稱易服癖非犯案理由-囚4星期",
-   "summary": "",
-   "published": "2026-12-30T16:34:55+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（眾樂迷）",
-   "title": "許志安演唱會2027澳門｜2場門票$488起＋購票連結＋座位表",
-   "link": "https://www.hk01.com/眾樂迷/60427301/許志安演唱會2027澳門-2場門票-488起-購票連結-座位表",
-   "summary": "",
-   "published": "2026-12-30T16:33:18+08:00",
-   "categories": [
-    "眾樂迷"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時體育）",
-   "title": "網球｜中國一姐鄭欽文重新出發 盼新一年保持健康冀戰至2032奧運",
-   "link": "https://www.hk01.com/即時體育/60427308/網球-中國一姐鄭欽文重新出發-盼新一年保持健康冀戰至2032奧運",
-   "summary": "",
-   "published": "2026-12-30T16:31:06+08:00",
-   "categories": [
-    "即時體育"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "袁冰妍收684萬片酬卻反賠2500萬 曾搭鍾漢良關智斌演CP",
-   "link": "https://www.hk01.com/即時娛樂/60427184/袁冰妍收684萬片酬卻反賠2500萬-曾搭鍾漢良關智斌演cp",
-   "summary": "",
-   "published": "2026-12-30T16:30:59+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "九龍塘站可疑行李｜日籍男落網 疑用電動單車被捕 將電池棄站內",
-   "link": "https://www.hk01.com/突發/60427411/九龍塘站可疑行李-日籍男落網-疑用電動單車被捕-將電池棄站內",
-   "summary": "",
-   "published": "2026-12-30T16:29:31+08:00",
-   "categories": [
-    "突發"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "麥當勞元旦推全日早餐朱古力熱香餅登場 下周一推10元9件麥樂雞",
-   "link": "https://www.hk01.com/社會新聞/60427367/麥當勞元旦推全日早餐朱古力熱香餅登場-下周一推10元9件麥樂雞",
-   "summary": "",
-   "published": "2026-12-30T16:25:03+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（地產樓市）",
-   "title": "沙田One Centric連裝修兩房改半開放式 玄關頂可收納四個行李箱",
-   "link": "https://www.hk01.com/地產樓市/60427199/沙田one-centric連裝修兩房改半開放式-玄關頂可收納四個行李箱",
-   "summary": "",
-   "published": "2026-12-30T16:25:02+08:00",
-   "categories": [
-    "地產樓市"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（眾樂迷）",
-   "title": "陳欣健八年再踏個唱舞台 胡楓許冠文黃百鳴肥媽等星級好友撐場",
-   "link": "https://www.hk01.com/眾樂迷/60427347/陳欣健八年再踏個唱舞台-胡楓許冠文黃百鳴肥媽等星級好友撐場",
-   "summary": "",
-   "published": "2026-12-30T16:15:02+08:00",
-   "categories": [
-    "眾樂迷"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "指定培訓計劃簽證｜明年首季公布首批「入閘 」機構 讀畢須離港",
-   "link": "https://www.hk01.com/社會新聞/60427381/指定培訓計劃簽證-明年首季公布首批-入閘-機構-讀畢須離港",
-   "summary": "",
-   "published": "2026-12-30T16:14:05+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "觀塘裕民坊運輸交匯處兩小巴相撞 一車剷行人路撞更亭 兩人受傷",
-   "link": "https://www.hk01.com/突發/60427401/觀塘裕民坊運輸交匯處兩小巴相撞-一車剷行人路撞更亭-兩人受傷",
-   "summary": "",
-   "published": "2026-12-30T16:13:45+08:00",
-   "categories": [
-    "突發"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（國際分析）",
-   "title": "特朗普對古巴動手 萬斯為何「隱身」事外",
-   "link": "https://www.hk01.com/國際分析/60427249/特朗普對古巴動手-萬斯為何-隱身-事外",
-   "summary": "",
-   "published": "2026-12-30T16:12:43+08:00",
-   "categories": [
-    "國際分析"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（環球趣聞）",
-   "title": "星巴克要賣迷你Pizza 救業績發布2027新菜單 搶攻下午茶商機",
-   "link": "https://www.hk01.com/環球趣聞/60427337/星巴克要賣迷你pizza-救業績發布2027新菜單-搶攻下午茶商機",
-   "summary": "",
-   "published": "2026-12-30T16:07:08+08:00",
-   "categories": [
-    "環球趣聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "滙豐前女客戶主任稱患病被解僱 曾遭同事斥阻住收工 覺歧視索償",
-   "link": "https://www.hk01.com/社會新聞/60427392/滙豐前女客戶主任稱患病被解僱-曾遭同事斥阻住收工-覺歧視索償",
-   "summary": "",
-   "published": "2026-12-30T16:06:31+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Gucci母企CEO私下嘲VIP是「瘋子」：像乳牛般榨乾他們的奶｜有片",
-   "link": "https://www.hk01.com/即時國際/60427348/gucci母企ceo私下嘲vip是-瘋子-像乳牛般榨乾他們的奶-有片",
-   "summary": "",
-   "published": "2026-12-30T16:03:48+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
-   "title": "少女湯泉館過夜遭陌生男爬床問「一起睡不？」 賠¥1.5萬辯稱醉酒",
-   "link": "https://www.hk01.com/熱爆話題/60427155/少女湯泉館過夜遭陌生男爬床問-一起睡不-賠-1-5萬辯稱醉酒",
-   "summary": "",
-   "published": "2026-12-30T16:02:31+08:00",
-   "categories": [
-    "熱爆話題"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "內地五大衛視跨年晚會陣容名單曝光 張凌赫獻唱湯令山《玻璃》",
-   "link": "https://www.hk01.com/即時娛樂/60427171/內地五大衛視跨年晚會陣容名單曝光-張凌赫獻唱湯令山-玻璃",
-   "summary": "",
-   "published": "2026-12-30T16:00:57+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（數碼生活）",
-   "title": "加國機械人Arc助Tesla自動充電 泊歪少許照插槍 柔性臂源於深圳",
-   "link": "https://www.hk01.com/數碼生活/60427312/加國機械人arc助tesla自動充電-泊歪少許照插槍-柔性臂源於深圳",
-   "summary": "",
-   "published": "2026-12-30T16:00:44+08:00",
-   "categories": [
-    "數碼生活"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（教煮）",
-   "title": "減肥戒澱粉反傷身？營養師揭5大升糖組合：麵包配黑咖啡也中招",
-   "link": "https://www.hk01.com/教煮/60409395/減肥戒澱粉反傷身-營養師揭5大升糖組合-麵包配黑咖啡也中招",
-   "summary": "",
-   "published": "2026-12-30T16:00:21+08:00",
-   "categories": [
-    "教煮"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "新加坡博彩公司系統遭入侵 近50萬客戶資料外洩",
-   "link": "https://www.hk01.com/即時國際/60427317/新加坡博彩公司系統遭入侵-近50萬客戶資料外洩",
-   "summary": "",
-   "published": "2026-12-30T19:00:17+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（旅遊）",
-   "title": "重慶全國首列熊貓主題列車萌爆登場！45分鐘不停站飽覽山城江景",
-   "link": "https://www.hk01.com/旅遊/60426593/重慶全國首列熊貓主題列車萌爆登場-45分鐘不停站飽覽山城江景",
-   "summary": "",
-   "published": "2026-12-30T16:00:01+08:00",
-   "categories": [
-    "旅遊"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（長者健康）",
-   "title": "骨質疏鬆免費測試｜紅十字會流動健康車1月時間表+地點+長者體檢",
-   "link": "https://www.hk01.com/長者健康/60427372/骨質疏鬆免費測試-紅十字會流動健康車1月時間表-地點-長者體檢",
-   "summary": "",
-   "published": "2026-12-30T15:59:14+08:00",
-   "categories": [
-    "長者健康"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "國泰CX584香港飛札幌航班中途轉降台北：因乘客需緊急醫療協助",
-   "link": "https://www.hk01.com/即時中國/60427389/國泰cx584香港飛札幌航班中途轉降台北-因乘客需緊急醫療協助",
-   "summary": "",
-   "published": "2026-12-30T15:55:28+08:00",
-   "categories": [
-    "即時中國"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（健康Easy）",
-   "title": "姜濤患急性腸胃炎入院｜拆解常見成因 教你居家紓緩及飲食宜忌",
-   "link": "https://www.hk01.com/健康Easy/60427292/姜濤患急性腸胃炎入院-拆解常見成因-教你居家紓緩及飲食宜忌",
-   "summary": "",
-   "published": "2026-12-30T15:52:49+08:00",
-   "categories": [
-    "健康Easy"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "為搶PS5痛下殺手？美24歲男聖誕前夕遭好友槍殺 疑犯母卻稱自衛",
-   "link": "https://www.hk01.com/即時國際/60427336/為搶ps5痛下殺手-美24歲男聖誕前夕遭好友槍殺-疑犯母卻稱自衛",
-   "summary": "",
-   "published": "2026-12-30T15:48:09+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（藝文）",
-   "title": "《長靴皇后》極具視聽之娛 讓我們一同在逆境中踩出華麗步伐|何故",
-   "link": "https://www.hk01.com/藝文/60427377/長靴皇后-極具視聽之娛-讓我們一同在逆境中踩出華麗步伐-何故",
-   "summary": "",
-   "published": "2026-12-30T15:40:43+08:00",
-   "categories": [
-    "藝文"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "46歲大媽帶¥700萬赴美閃嫁66歲低保漢 兩年半敗光身家淪住房車",
-   "link": "https://www.hk01.com/即時中國/60427350/46歲大媽帶-700萬赴美閃嫁66歲低保漢-兩年半敗光身家淪住房車",
-   "summary": "",
-   "published": "2026-12-30T15:39:12+08:00",
-   "categories": [
-    "即時中國"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "劉馬車4日多區連環非禮12女 官斥有14案底未吸取教訓 囚2年半",
-   "link": "https://www.hk01.com/社會新聞/60427373/劉馬車4日多區連環非禮12女-官斥有14案底未吸取教訓-囚2年半",
-   "summary": "",
-   "published": "2026-12-30T15:32:41+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "20歲男馬來西亞飛回港 海關揭手提行藏$370萬可卡因拉人",
-   "link": "https://www.hk01.com/突發/60427375/20歲男馬來西亞飛回港-海關揭手提行藏-370萬可卡因拉人",
-   "summary": "",
-   "published": "2026-12-30T15:31:03+08:00",
-   "categories": [
-    "突發"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（熱爆話題）",
-   "title": "網紅猴Panchi病逝 猩猩黑熊灰狼接連逃脫 日本動物園管理怎麼了",
-   "link": "https://www.hk01.com/熱爆話題/60426504/網紅猴panchi病逝-猩猩黑熊灰狼接連逃脫-日本動物園管理怎麼了",
-   "summary": "",
-   "published": "2026-12-30T15:30:52+08:00",
-   "categories": [
-    "熱爆話題"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "周柏豪昔遭狂粉「岑晉晴」當男友纏足多年 疑曾於更衣室被偷拍",
-   "link": "https://www.hk01.com/即時娛樂/60427265/周柏豪昔遭狂粉-岑晉晴-當男友纏足多年-疑曾於更衣室被偷拍",
-   "summary": "",
-   "published": "2026-12-30T15:30:49+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（即時娛樂）",
-   "title": "羅子溢直播「砰」一聲消失鏡頭前 王敏奕笑個不停：老人家係咁",
-   "link": "https://www.hk01.com/即時娛樂/60427126/羅子溢直播-砰-一聲消失鏡頭前-王敏奕笑個不停-老人家係咁",
-   "summary": "",
-   "published": "2026-12-30T15:45:30+08:00",
-   "categories": [
-    "即時娛樂"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（大國小事）",
-   "title": "從通關到創業｜福建公布19條惠台措施 台胞可用醫保價買罕病藥",
-   "link": "https://www.hk01.com/大國小事/60427334/從通關到創業-福建公布19條惠台措施-台胞可用醫保價買罕病藥",
-   "summary": "",
-   "published": "2026-12-30T15:30:23+08:00",
-   "categories": [
-    "大國小事"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "港人有份！2027國補新政公布 買手機無得慳500蚊 電視雪櫃退出",
-   "link": "https://www.hk01.com/即時中國/60427339/港人有份-2027國補新政公布-買手機無得慳500蚊-電視雪櫃退出",
-   "summary": "",
-   "published": "2026-12-30T15:28:03+08:00",
-   "categories": [
-    "即時中國"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "intl",
-   "kept": true,
-   "drop_reason": "",
-   "title": "Meta首席AI官私下稱人類「低能」 就言論致歉但反指遭斷章取義",
-   "link": "https://www.hk01.com/即時國際/60427351/meta首席ai官私下稱人類-低能-就言論致歉但反指遭斷章取義",
-   "summary": "",
-   "published": "2026-12-30T15:22:46+08:00",
-   "categories": [
-    "即時國際"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（親子）",
-   "title": "遊日注意｜日本2027年收緊尿袋規定 最多帶2個、超過100Wh禁上機",
-   "link": "https://www.hk01.com/親子/60427293/遊日注意-日本2027年收緊尿袋規定-最多帶2個-超過100wh禁上機",
-   "summary": "",
-   "published": "2026-12-30T15:17:14+08:00",
-   "categories": [
-    "親子"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（地產樓市）",
-   "title": "新世界尖沙咀奕館下月價單推售 一周連環招標沽4伙特色戶",
-   "link": "https://www.hk01.com/地產樓市/60427366/新世界尖沙咀奕館下月價單推售-一周連環招標沽4伙特色戶",
-   "summary": "",
-   "published": "2026-12-30T15:14:03+08:00",
-   "categories": [
-    "地產樓市"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "謝謝你的愛！前宿生聖誕回娘家謝家舍家長 從受助到助人立志行醫",
-   "link": "https://www.hk01.com/社會新聞/60427330/謝謝你的愛-前宿生聖誕回娘家謝家舍家長-從受助到助人立志行醫",
-   "summary": "",
-   "published": "2026-12-30T15:11:14+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "科大內地生涉發訊息稱要隨機捅人 曾言仇女感覺良好 裁表證成立",
-   "link": "https://www.hk01.com/社會新聞/60427359/科大內地生涉發訊息稱要隨機捅人-曾言仇女感覺良好-裁表證成立",
-   "summary": "",
-   "published": "2026-12-30T15:05:29+08:00",
-   "categories": [
-    "社會新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（穿搭筆記）",
-   "title": "秋冬名牌手袋買哪款？4女星上身示範 ROSÉ同款YSL復古信封包爆紅",
-   "link": "https://www.hk01.com/穿搭筆記/60425596/秋冬名牌手袋買哪款-4女星上身示範-rosé同款ysl復古信封包爆紅",
-   "summary": "",
-   "published": "2026-12-30T15:02:48+08:00",
-   "categories": [
-    "穿搭筆記"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（人氣話題）",
-   "title": "地盤工午睡勃起 怕工友看見竟徒手拗斷陰莖！忍痛至入夜急做手術",
-   "link": "https://www.hk01.com/人氣話題/60426753/地盤工午睡勃起-怕工友看見竟徒手拗斷陰莖-忍痛至入夜急做手術",
-   "summary": "",
-   "published": "2026-12-30T15:02:10+08:00",
-   "categories": [
-    "人氣話題"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "hk",
-   "kept": true,
-   "drop_reason": "",
-   "title": "青協跨代運動計劃擴至黃大仙元朗 長者玩「街健」對年輕世代改觀",
-   "link": "https://www.hk01.com/18區新聞/60427316/青協跨代運動計劃擴至黃大仙元朗-長者玩-街健-對年輕世代改觀",
-   "summary": "",
-   "published": "2026-12-30T15:01:32+08:00",
-   "categories": [
-    "18區新聞"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（旅遊）",
-   "title": "高鐵退票攻略｜零手續費3步即退+把握2黃金時間 附教學+注意事項",
-   "link": "https://www.hk01.com/旅遊/60427018/高鐵退票攻略-零手續費3步即退-把握2黃金時間-附教學-注意事項",
-   "summary": "",
-   "published": "2026-12-30T15:00:43+08:00",
-   "categories": [
-    "旅遊"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（醫美Easy）",
-   "title": "無糖飲料竟能助減肥？哈佛28年追蹤研究揭真相 飲一物效果勝一籌",
-   "link": "https://www.hk01.com/醫美Easy/60420457/無糖飲料竟能助減肥-哈佛28年追蹤研究揭真相-飲一物效果勝一籌",
-   "summary": "",
-   "published": "2026-12-30T15:00:27+08:00",
-   "categories": [
-    "醫美Easy"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（旅遊）",
-   "title": "搭飛機遇小孩狂踢椅背竟被叫坐商務艙 網民授反制妙招：以牙還牙",
-   "link": "https://www.hk01.com/旅遊/60426357/搭飛機遇小孩狂踢椅背竟被叫坐商務艙-網民授反制妙招-以牙還牙",
-   "summary": "",
-   "published": "2026-12-30T15:00:24+08:00",
-   "categories": [
-    "旅遊"
-   ],
-   "via": "text"
-  },
-  {
-   "source_id": "hk01",
-   "source": "香港01",
-   "region": "",
-   "kept": false,
-   "drop_reason": "非港聞／國際新聞版（01論壇）",
-   "title": "上海金融法院再劃紅線 幣圈17年投資舊帳該如何清算？｜論壇",
-   "link": "https://www.hk01.com/01論壇/60426516/上海金融法院再劃紅線-幣圈17年投資舊帳該如何清算-論壇",
-   "summary": "",
-   "published": "2026-12-30T15:00:19+08:00",
-   "categories": [
-    "01論壇"
    ],
    "via": "text"
   }
