@@ -1,78 +1,104 @@
 {
-  "date": "2027-01-01",
-  "note": "夜晚自動精選後，合併同一單新聞，並剔除誤併入嘅唔相關來源。",
+  "date": "2027-01-02",
+  "note": "朝早自動精選後，合併同一單新聞（克什米爾雪崩中英文、青衣水泥廠、美以空襲伊朗），並將誤入香港焦點嘅重慶事故換成本港新聞。",
   "hk": [
+    {
+      "match": "羅淑佩：去年訪港旅客達5549萬人次 按年升11%"
+    },
     {
       "match": "警方長沙灣拘一女子 檢市值約8.1萬元毒品"
     },
     {
-      "match": "羅淑佩：去年訪港旅客達5549萬人次 按年升11%"
+      "match": "青衣水泥廠驚傳爆炸聲濃煙沖天 惹火警驚魂 調查後列誤會",
+      "merge": [
+        "警方接報指青衣水泥廠起火 到場證實卸載水泥掀起塵埃"
+      ]
     },
     {
       "match": "中大醫院一男嬰在元旦零時零分出生"
     },
     {
-      "match": "食環署巡視149個網購包裹阻街重點地點 發六張定額罰款通知書"
+      "match": "食環署巡視149個網購包裹阻街重點地點 發6張定額罰款通知書"
     },
     {
       "match": "國泰CX407元旦台北飛香港延誤10小時 旅客苦等批：新年天崩開局"
     },
     {
-      "match": "新蒲崗大有街兩電單車相撞 一人受傷送院"
+      "match": "比亞迪電子執行董事江向榮遭刑拘 董事會：即時暫停其所有職務"
     },
     {
-      "match": "佐敦華豐大廈單位內 54歲男子暈倒 胞姐發現報警惜不治"
+      "match": "天水圍天恩邨五旬漢家中暈倒 子揭發報案 昏迷送院搶救"
     },
     {
-      "match": "去年本港平均氣溫24.8度 自1884年以來其中一個最暖年份"
+      "match": "唯一具資格董事辭職 宏福苑消防裝置承辦商中華發展永久除名"
     },
     {
-      "match": "唯一具資格董事辭職 宏福苑校方裝置承辦商中華發展永久除名"
-    },
-    {
-      "match": "李家超：2027年意義非凡 香港三十而立展現新擔當新作為"
+      "match": "2027元旦｜李家超感謝習近平對港澳關心 承諾持續深化改革"
     }
   ],
   "intl": [
     {
-      "match": "Tour Bus Crash in Turkey Kills at Least 23"
+      "match": "Trump escalates trade war with Canada over vehicle tariffs"
     },
     {
-      "match": "Who did New Year best? The world welcomes 2027"
+      "match": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "merge": [
+        "Trump says US and Israel have resumed strikes on Iran",
+        "美以恢復空襲德黑蘭等地 伊朗射導彈反擊",
+        "特朗普：美國對伊朗發動新一輪打擊",
+        "伊朗局勢 | 特朗普宣布對伊新一輪打擊"
+      ],
+      "drop_links": [
+        "nothing imminent",
+        "Trump Weighs Strikes",
+        "Iran to Host Talks"
+      ]
     },
     {
-      "match": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes"
+      "match": "Israeli strikes in Gaza kill at least 20 Palestinians",
+      "merge": [
+        "以軍空襲加沙增至最少20死"
+      ]
+    },
+    {
+      "match": "Russia, Ukraine accuse each other of ceasefire violations"
+    },
+    {
+      "match": "New year storm hits California"
+    },
+    {
+      "match": "'Don't forget': Survivors, bereaved mark Swiss bar fire a year on",
+      "merge": [
+        "Crans Montana: Swiss bar fire remembered one year on"
+      ]
     },
     {
       "match": "李在明新年致辭：將續尋求與朝鮮對話 迅速從美國收回戰時指揮權",
-      "merge": [
-        "韓依傳統敲鐘迎新年 李在明：續尋求與朝對話"
-      ],
       "drop_links": [
         "Cambodia Says It Arrested a North Korean Cyber Scammer",
         "North Korea’s Kim vows"
-      ]
-    },
-    {
-      "match": "Trump urges US probes under Cold War-era anti-communist law"
-    },
-    {
-      "match": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+      ],
       "merge": [
-        "印控克什米爾北部大規模雪崩 增至逾65死"
+        "韓依傳統敲鐘迎新年 李在明：續尋求與朝對話"
       ]
     },
     {
-      "match": "Trump raises US auto tariffs on Canada in trade war escalation"
+      "match": "印控克什米爾山區村莊被雪崩掩埋 增至72死至少10人仍失蹤",
+      "merge": [
+        "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+        "印控克什米爾地區雪崩 逾65人死亡",
+        "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+        "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+        "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+        "Avalache in Indian Kashmir buries Himalaya village"
+      ]
     },
     {
-      "match": "特朗普已聽取古巴無人機或襲擊海湖莊園的情報簡報"
+      "match": "DR Congo and rebel alliance agree to month-long ceasefire"
     },
     {
-      "match": "特朗普稱未決定是否重啟對伊朗大規模打擊"
-    },
-    {
-      "match": "14 killed in Israeli strikes on Gaza"
+      "match": "Truck explosion in New York City injures eight people"
     }
   ]
 }

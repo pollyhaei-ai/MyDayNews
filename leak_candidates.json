@@ -1,7 +1,7 @@
 {
- "scanned_at": "2027-01-01T21:18:15+08:00",
+ "scanned_at": "2027-01-02T09:11:41+08:00",
  "timezone": "Asia/Taipei",
- "rss_fetched_at": "2027-01-01T21:17:19+08:00",
+ "rss_fetched_at": "2027-01-02T09:10:45+08:00",
  "window_hours": 36,
  "keywords": [
   "資料外洩",
@@ -52,8 +52,23 @@
   "unauthorized access",
   "stolen customer"
  ],
- "candidate_count": 14,
+ "candidate_count": 9,
  "candidates": [
+  {
+   "title": "Commentary: Amid slew of cyberattacks, is it time to cut the digital cord in 2027?",
+   "link": "https://www.channelnewsasia.com/commentary/ai-cyberattack-cut-digital-cord-2027-6742651",
+   "source": "CNA（World）",
+   "published": "2027-01-02T06:00:00+08:00",
+   "summary": "One person on social media jokingly compared daily emails about compromised personal data to an Advent calendar, says the Financial Times’ Stephen Bush.",
+   "keywords": [
+    "personal data",
+    "cyberattack"
+   ],
+   "hong_kong_related": false,
+   "status": "非香港事件",
+   "matched_records": [],
+   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
+  },
   {
    "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
    "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
@@ -76,35 +91,6 @@
     }
    ],
    "note": "提及已收錄機構：Turnitin；報道日期遲過專題庫已知最新日期 2026-12-09，請人手核實係咪新進展。"
-  },
-  {
-   "title": "Beyond phishing: what the Maybank Singapore cyberattack reveals about banking risks",
-   "link": "https://www.scmp.com/week-asia/economics/article/3379948/beyond-phishing-what-maybank-singapore-cyberattack-reveals-about-banking-risks",
-   "source": "南華早報 SCMP（News）",
-   "published": "2027-01-01T08:00:16+08:00",
-   "summary": "A cyberattack on Maybank Singapore in which security checks were bypassed to transfer money out of customers’ accounts has raised fresh concerns about the evolving nature of bank breaches as cybercriminals gain access to increasingly sophisticated tools. Maybank Singapore disclosed on Sunday that ab",
-   "keywords": [
-    "cyberattack"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
-  },
-  {
-   "title": "France takes down ID and passport website as a precaution after hacks",
-   "link": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
-   "source": "France 24",
-   "published": "2027-01-01T02:12:23+08:00",
-   "summary": "The French website for processing ID cards, passports and driving licences was temporarily pulled offline \"as a precautionary measure\" on Thursday after users' personal data was stolen in the second such breach this year. It comes a day after Prime Minister Sébastien Lecornu warned that the country ",
-   "keywords": [
-    "personal data",
-    "cyberattack"
-   ],
-   "hong_kong_related": false,
-   "status": "非香港事件",
-   "matched_records": [],
-   "note": "未見同香港機構或香港人士有關，一般唔屬於本專題庫範圍。"
   },
   {
    "title": "Adventist Hospital breach larger than thought as 646,000 and 965,000 records hit",
@@ -212,64 +198,6 @@
    "summary": "",
    "keywords": [
     "未授權存取"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "HKTVmall denies customer data for sale on dark web, calls claims ‘fabricated’",
-   "link": "https://www.scmp.com/news/hong-kong/society/article/3379894/hktvmall-denies-customer-data-sale-dark-web-calls-claims-fabricated",
-   "source": "南華早報 SCMP（Hong Kong）",
-   "published": "2026-12-31T12:29:32+08:00",
-   "summary": "Hong Kong online retailer HKTVmall has dismissed claims that personal data of more than two million customers was being sold on the dark web, saying its internal investigation found the information was fabricated. The group issued the clarification on Thursday after social media posts earlier this w",
-   "keywords": [
-    "customer data",
-    "personal data",
-    "dark web"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "網傳暗網售200萬條客戶數據 HKTVmall確認為虛假資料",
-   "link": "https://hk.on.cc/hk/bkn/cnt/news/20261231/bkn-20261231095721965-1231_00822_001.html",
-   "source": "東方日報／東網",
-   "published": "2026-12-31T09:57:21+08:00",
-   "summary": "",
-   "keywords": [
-    "暗網"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "HKTVmall資料在暗網轉售？ 公司急否認︰均為偽造的不真確資訊",
-   "link": "https://www.hk01.com/財經快訊/60427573/hktvmall資料在暗網轉售-公司急否認-均為偽造的不真確資訊",
-   "source": "香港01",
-   "published": "2026-12-31T09:46:52+08:00",
-   "summary": "",
-   "keywords": [
-    "暗網"
-   ],
-   "hong_kong_related": true,
-   "status": "可能新事件",
-   "matched_records": [],
-   "note": "未喺專題庫搵到對應機構，需核實是否香港個人資料外洩事件。"
-  },
-  {
-   "title": "HKTVmall澄清流傳「暗網客戶資料」為虛假資料 非源自該公司系統",
-   "link": "https://www.hk01.com/社會新聞/60427568/hktvmall澄清流傳-暗網客戶資料-為虛假資料-非源自該公司系統",
-   "source": "香港01",
-   "published": "2026-12-31T09:36:55+08:00",
-   "summary": "",
-   "keywords": [
-    "暗網"
    ],
    "hong_kong_related": true,
    "status": "可能新事件",
